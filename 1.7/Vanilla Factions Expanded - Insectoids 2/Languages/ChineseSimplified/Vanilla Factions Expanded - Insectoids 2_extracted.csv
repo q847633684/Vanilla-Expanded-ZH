@@ -1,82 +1,244 @@
 key,text,tag,file,type
 VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription->[asker_nameFull]、[asker_faction_leaderTitle] 向我们发送了一条消息。附近地区出现了一个新的类昆虫蜂巢。如果不被消灭，它很快就会形成一个新的群体，在该地区传播感染。蜂巢由 [siteFaction_name] 控制。
 
+[asker_nameDef] 要求我们摧毁蜂巢，这意味着消灭所有昆虫和巢穴。 [asker_label] 表示 [sitePart0_description]。",VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.0,questName->[insectoid] [hive],VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.1,questName->[insectoid] [hive],VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.2,questName->[asker_nameDef] 和 [hive],VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.3,hive->蜂巢,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.4,hive->巢穴,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.5,hive->殖民地,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.6,hive->群,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.7,insectoid->类昆虫,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.8,insectoid->爬行,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.9,insectoid->几丁质,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.10,insectoid->野性,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.11,insectoid->贪婪,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_Util_GenerateSite.root.singleSitePartRules.rulesStrings.0,root->有 (*威胁)[count] 昆虫 hives(/Threat),VFEI2_Util_GenerateSite.root.singleSitePartRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.0,damage_source->一条[grinding]蠹鱼[crushed],VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.1,destroyed_present(p=3)->撕下,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.2,grinding->踩踏,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.3,grinding->通过,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.4,性器摩擦(p=10)->,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.5,crushed(p=8)->粉碎,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.6,crushed->粉碎,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.7,crushed->被压扁,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.0,r_name->[inhive] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.1,r_name->[hiveadjective] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.2,r_name->[hiveadjective] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.3,r_name->[inhive] [hiveadjective] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.4,r_name->[inhive] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.5,inhive->[insectsyllable][insectsyllable]配置单元,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.6,inhive->[insectsyllable][insectsyllable]氏族,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.7,inhive->[insectsyllable][insectsyllable]群,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.8,inhive->[insectsyllable][insectsyllable]菌落,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.9,hivename->[insectsyllable][insectsyllable][insectsyllable],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.10,hivename->[insectsyllable][insectsyllable][suffix],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.11,hivename->[prefix][insectsyllable][insectsyllable],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.12,hiveadjective->[insectadjective],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.13,insectsyllable->skrit,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.14,insectsyllable->克拉克斯,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.15,insectsyllable->维特,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.16,insectsyllable->扎恩,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.17,insectsyllable->克拉克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.18,insectsyllable->他,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.18,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.19,insectsyllable->格里克斯,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.19,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.20,insectsyllable->德里克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.20,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.21,insectsyllable->刹车,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.21,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.22,insectsyllable->克拉克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.22,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.23,insectsyllable->某事,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.23,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.24,insectsyllable->不好,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.24,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.25,insectsyllable->勾选,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.25,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.26,insectsyllable->沃克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.26,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.27,insectsyllable->性,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.27,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.28,insectsyllable->trak,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.28,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.29,insectsyllable->砂砾,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.29,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.30,prefix->如果,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.30,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.31,prefix->人,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.31,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.32,prefix->基,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.32,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.33,prefix->VA,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.33,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.34,prefix->拉,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.34,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.35,prefix->三,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.35,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.36,prefix->皮肤,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.36,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.37,prefix->我,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.37,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.38,prefix->法,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.38,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.39,suffix->tor,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.39,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.40,suffix->lox,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.40,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.41,suffix->rix,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.41,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.42,suffix->佐斯,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.42,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.43,suffix->卡尔,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.43,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.44,suffix->乐,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.44,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.45,suffix->戈尔恩,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.45,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.46,suffix->vrax,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.46,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.47,suffix->德拉克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.47,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.48,insectadjective->有毒,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.48,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.49,insectadjective->几丁质,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.49,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.50,insectadjective->有翼,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.50,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.51,insectadjective->夹击,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.51,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.52,insectadjective->长牙,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.52,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.53,insectadjective->已分段,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.53,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.54,insectadjective->嘶嘶声,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.54,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.55,insectadjective->利爪,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.55,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.56,insectadjective->装甲,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.56,RulePackDef/RulePackDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription->[asker_nameFull]、[asker_faction_leaderTitle] 向我们发送了一条消息。附近地区出现了一个新的类昆虫蜂巢。如果不被消灭，它很快就会形成一个新的群体，在该地区传播感染。蜂巢由 [siteFaction_name] 控制。
+
 [asker_nameDef] 要求我们摧毁蜂巢，这意味着消灭所有昆虫和巢穴。 [asker_label] 表示 [sitePart0_description]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription->[asker_nameFull]、[asker_faction_leaderTitle] 向我们发送了一条消息。附近地区出现了一个新的类昆虫蜂巢。如果不被消灭，它很快就会形成一个新的群体，在该地区传播感染。蜂巢由 [siteFaction_name] 控制。
+
+[asker_nameDef] 要求我们摧毁蜂巢，这意味着消灭所有昆虫和巢穴。 [asker_label] 表示 [sitePart0_description]。",VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.0,questName->[insectoid] [hive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.0,questName->[insectoid] [hive],VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.1,questName->[insectoid] [hive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.1,questName->[insectoid] [hive],VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.2,questName->[asker_nameDef] 和 [hive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.2,questName->[asker_nameDef] 和 [hive],VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.3,hive->蜂巢,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.3,hive->蜂巢,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.4,hive->巢穴,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.4,hive->巢穴,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.5,hive->殖民地,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.5,hive->殖民地,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.6,hive->群,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.6,hive->群,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.7,insectoid->类昆虫,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.7,insectoid->类昆虫,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.8,insectoid->爬行,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.8,insectoid->爬行,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.9,insectoid->几丁质,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.9,insectoid->几丁质,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.10,insectoid->野性,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.10,insectoid->野性,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.11,insectoid->贪婪,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.11,insectoid->贪婪,VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_Util_GenerateSite.root.singleSitePartRules.rulesStrings.0,root->有 (*威胁)[count] 昆虫 hives(/Threat),li,QuestScriptDef/QuestScriptDef.xml,def
+VFEI2_Util_GenerateSite.root.singleSitePartRules.rulesStrings.0,root->有 (*威胁)[count] 昆虫 hives(/Threat),VFEI2_Util_GenerateSite.root.singleSitePartRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.0,damage_source->一条[grinding]蠹鱼[crushed],li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.0,damage_source->一条[grinding]蠹鱼[crushed],VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.1,destroyed_present(p=3)->撕下,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.1,destroyed_present(p=3)->撕下,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.2,grinding->踩踏,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.2,grinding->踩踏,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.3,grinding->通过,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.3,grinding->通过,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.4,性器摩擦(p=10)->,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.4,性器摩擦(p=10)->,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.5,crushed(p=8)->粉碎,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.5,crushed(p=8)->粉碎,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.6,crushed->粉碎,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.6,crushed->粉碎,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
 VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.7,crushed->被压扁,li,RulePackDef/RulePackDef.xml,def
+VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.7,crushed->被压扁,VFEI2_DamageEvent_Crushing.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.0,r_name->[inhive] [hivename],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.0,r_name->[inhive] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.1,r_name->[hiveadjective] [hivename],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.1,r_name->[hiveadjective] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.2,r_name->[hiveadjective] [hivename],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.2,r_name->[hiveadjective] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.3,r_name->[inhive] [hiveadjective] [hivename],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.3,r_name->[inhive] [hiveadjective] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.4,r_name->[inhive] [hivename],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.4,r_name->[inhive] [hivename],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.5,inhive->[insectsyllable][insectsyllable]配置单元,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.5,inhive->[insectsyllable][insectsyllable]配置单元,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.6,inhive->[insectsyllable][insectsyllable]氏族,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.6,inhive->[insectsyllable][insectsyllable]氏族,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.7,inhive->[insectsyllable][insectsyllable]群,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.7,inhive->[insectsyllable][insectsyllable]群,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.8,inhive->[insectsyllable][insectsyllable]菌落,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.8,inhive->[insectsyllable][insectsyllable]菌落,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.9,hivename->[insectsyllable][insectsyllable][insectsyllable],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.9,hivename->[insectsyllable][insectsyllable][insectsyllable],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.10,hivename->[insectsyllable][insectsyllable][suffix],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.10,hivename->[insectsyllable][insectsyllable][suffix],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.11,hivename->[prefix][insectsyllable][insectsyllable],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.11,hivename->[prefix][insectsyllable][insectsyllable],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.12,hiveadjective->[insectadjective],li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.12,hiveadjective->[insectadjective],VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.13,insectsyllable->skrit,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.13,insectsyllable->skrit,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.14,insectsyllable->克拉克斯,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.14,insectsyllable->克拉克斯,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.15,insectsyllable->维特,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.15,insectsyllable->维特,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.16,insectsyllable->扎恩,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.16,insectsyllable->扎恩,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.17,insectsyllable->克拉克,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.17,insectsyllable->克拉克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.18,insectsyllable->他,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.18,insectsyllable->他,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.18,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.19,insectsyllable->格里克斯,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.19,insectsyllable->格里克斯,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.19,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.20,insectsyllable->德里克,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.20,insectsyllable->德里克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.20,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.21,insectsyllable->刹车,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.21,insectsyllable->刹车,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.21,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.22,insectsyllable->克拉克,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.22,insectsyllable->克拉克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.22,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.23,insectsyllable->某事,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.23,insectsyllable->某事,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.23,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.24,insectsyllable->不好,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.24,insectsyllable->不好,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.24,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.25,insectsyllable->勾选,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.25,insectsyllable->勾选,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.25,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.26,insectsyllable->沃克,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.26,insectsyllable->沃克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.26,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.27,insectsyllable->性,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.27,insectsyllable->性,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.27,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.28,insectsyllable->trak,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.28,insectsyllable->trak,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.28,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.29,insectsyllable->砂砾,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.29,insectsyllable->砂砾,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.29,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.30,prefix->如果,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.30,prefix->如果,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.30,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.31,prefix->人,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.31,prefix->人,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.31,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.32,prefix->基,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.32,prefix->基,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.32,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.33,prefix->VA,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.33,prefix->VA,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.33,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.34,prefix->拉,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.34,prefix->拉,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.34,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.35,prefix->三,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.35,prefix->三,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.35,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.36,prefix->皮肤,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.36,prefix->皮肤,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.36,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.37,prefix->我,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.37,prefix->我,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.37,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.38,prefix->法,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.38,prefix->法,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.38,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.39,suffix->tor,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.39,suffix->tor,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.39,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.40,suffix->lox,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.40,suffix->lox,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.40,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.41,suffix->rix,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.41,suffix->rix,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.41,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.42,suffix->佐斯,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.42,suffix->佐斯,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.42,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.43,suffix->卡尔,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.43,suffix->卡尔,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.43,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.44,suffix->乐,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.44,suffix->乐,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.44,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.45,suffix->戈尔恩,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.45,suffix->戈尔恩,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.45,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.46,suffix->vrax,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.46,suffix->vrax,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.46,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.47,suffix->德拉克,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.47,suffix->德拉克,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.47,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.48,insectadjective->有毒,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.48,insectadjective->有毒,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.48,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.49,insectadjective->几丁质,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.49,insectadjective->几丁质,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.49,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.50,insectadjective->有翼,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.50,insectadjective->有翼,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.50,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.51,insectadjective->夹击,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.51,insectadjective->夹击,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.51,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.52,insectadjective->长牙,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.52,insectadjective->长牙,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.52,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.53,insectadjective->已分段,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.53,insectadjective->已分段,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.53,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.54,insectadjective->嘶嘶声,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.54,insectadjective->嘶嘶声,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.54,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.55,insectadjective->利爪,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.55,insectadjective->利爪,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.55,RulePackDef/RulePackDef.xml,def
 VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.56,insectadjective->装甲,li,RulePackDef/RulePackDef.xml,def
+VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.56,insectadjective->装甲,VFE_NamerFactionInsectoidHives.rulePack.rulesStrings.56,RulePackDef/RulePackDef.xml,def

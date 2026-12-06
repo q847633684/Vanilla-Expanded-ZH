@@ -1,132 +1,394 @@
 key,text,tag,file,type
 VCEV_CookingBook_Description.rulePack.rulesStrings.0,"desc->此[writingQualityAdjective][bookType][follows]a[chef]为[protagHe][storyStruggles]。 [writingQualitySentence]。 [maybe_date]
 
+一旦阅读，这本书将为读者提供一种新的最喜欢的食材或膳食，然后它将被销毁。",VCEV_CookingBook_Description.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.1,follows->涵盖以下食谱,VCEV_CookingBook_Description.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.2,follows->列出了来自,VCEV_CookingBook_Description.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.3,protagHe->他,VCEV_CookingBook_Description.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.4,protagHis->他的,VCEV_CookingBook_Description.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.5,protagHim->他,VCEV_CookingBook_Description.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.6,storyStruggles->尝试深入了解新的、令人兴奋的成分,VCEV_CookingBook_Description.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.7,storyStruggles->旨在探索大胆创新成分的世界,VCEV_CookingBook_Description.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.8,storyStruggles->深入探索新鲜刺激的口味,VCEV_CookingBook_Description.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.9,storyStruggles->试图揭开独特和异国成分的秘密,VCEV_CookingBook_Description.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.10,storyStruggles->让您一睹充满活力、陌生成分的领域,VCEV_CookingBook_Description.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.11,storyStruggles->深入探索令人兴奋的新颖成分,VCEV_CookingBook_Description.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.12,storyStruggles->努力揭示新的和冒险成分的潜力,VCEV_CookingBook_Description.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.13,storyStruggles->踏上探索未被发现的烹饪宝石魔力的旅程,VCEV_CookingBook_Description.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.14,storyStruggles->提供了使用创新和诱人成分的全新视角,VCEV_CookingBook_Description.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.15,storyStruggles->冒险进入有趣的新成分的未知领域,VCEV_CookingBook_Description.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.16,storyStruggles->展示了大胆的、未被充分开发的成分的吸引力和多功能性,VCEV_CookingBook_Description.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.17,chef->厨师,VCEV_CookingBook_Description.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.18,chef->烹饪艺术家,VCEV_CookingBook_Description.rulePack.rulesStrings.18,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.19,chef->美食家,VCEV_CookingBook_Description.rulePack.rulesStrings.19,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.20,chef->厨师长,VCEV_CookingBook_Description.rulePack.rulesStrings.20,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.21,chef->厨房大师,VCEV_CookingBook_Description.rulePack.rulesStrings.21,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.22,chef->美食专家,VCEV_CookingBook_Description.rulePack.rulesStrings.22,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.23,chef->糕点师,VCEV_CookingBook_Description.rulePack.rulesStrings.23,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.24,chef->副厨师长,VCEV_CookingBook_Description.rulePack.rulesStrings.24,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.25,chef->食品专家,VCEV_CookingBook_Description.rulePack.rulesStrings.25,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.26,chef->美食厨师,VCEV_CookingBook_Description.rulePack.rulesStrings.26,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.27,writingQualityAdjective(quality==6)->写得非常好,VCEV_CookingBook_Description.rulePack.rulesStrings.27,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.28,writingQualityAdjective(quality==5)->聪明且富有洞察力,VCEV_CookingBook_Description.rulePack.rulesStrings.28,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.29,writingQualityAdjective(quality==4)->深思熟虑、雄辩,VCEV_CookingBook_Description.rulePack.rulesStrings.29,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.30,writingQualityAdjective(quality==3)->写得好,VCEV_CookingBook_Description.rulePack.rulesStrings.30,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.31,writingQualityAdjective(quality==2)->平庸,VCEV_CookingBook_Description.rulePack.rulesStrings.31,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.32,writingQualityAdjective(quality==1)->写得不好,VCEV_CookingBook_Description.rulePack.rulesStrings.32,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.33,writingQualityAdjective(quality==0)->几乎不连贯,VCEV_CookingBook_Description.rulePack.rulesStrings.33,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.34,writingQualitySentence(quality[greater_than]4)->是[excellentDesc] [excellentExtra],VCEV_CookingBook_Description.rulePack.rulesStrings.34,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.35,"writingQualitySentence(quality[less_than]5,quality[greater_than]1)->是[decentDesc] [decentExtra]",VCEV_CookingBook_Description.rulePack.rulesStrings.35,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.36,writingQualitySentence(quality[less_than]2)->是[awfulDesc] [awfulExtra],VCEV_CookingBook_Description.rulePack.rulesStrings.36,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.37,excellentDesc->对烹饪精神的深思熟虑的探索,VCEV_CookingBook_Description.rulePack.rulesStrings.37,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.38,excellentDesc->对烹饪的复杂性有深刻的洞察,VCEV_CookingBook_Description.rulePack.rulesStrings.38,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.39,excellentDesc->文笔严谨，充满异域风情,VCEV_CookingBook_Description.rulePack.rulesStrings.39,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.40,excellentDesc->创意且原创,VCEV_CookingBook_Description.rulePack.rulesStrings.40,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.41,excellentDesc->原创且制作精良,VCEV_CookingBook_Description.rulePack.rulesStrings.41,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.42,excellentDesc->充满了相关的幽默厨房轶事,VCEV_CookingBook_Description.rulePack.rulesStrings.42,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.43,excellentExtra->。每个菜谱的描述自然地融入到下一个菜谱中,VCEV_CookingBook_Description.rulePack.rulesStrings.43,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.44,excellentExtra->。这是一本引人入胜的书，让人爱不释手，每个菜谱都比前一个更好,VCEV_CookingBook_Description.rulePack.rulesStrings.44,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.45,excellentExtra->。它的食谱不断地让读者大吃一惊,VCEV_CookingBook_Description.rulePack.rulesStrings.45,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.46,decentDesc->不错的菜肴收藏,VCEV_CookingBook_Description.rulePack.rulesStrings.46,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.47,decentDesc->有趣且引人入胜，还有巧妙的烹饪创意,VCEV_CookingBook_Description.rulePack.rulesStrings.47,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.48,decentDesc->专注于一种有趣的烹饪技术,VCEV_CookingBook_Description.rulePack.rulesStrings.48,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.49,decentDesc->时不时有点幽默,VCEV_CookingBook_Description.rulePack.rulesStrings.49,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.50,decentDesc->吸引某种类型的厨师,VCEV_CookingBook_Description.rulePack.rulesStrings.50,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.51,decentExtra-> 但有一些可怕的烹饪遗漏,VCEV_CookingBook_Description.rulePack.rulesStrings.51,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.52,decentExtra-> 但它的食谱通常很难遵循,VCEV_CookingBook_Description.rulePack.rulesStrings.52,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.53,decentExtra-> 但充满了烹饪错误,VCEV_CookingBook_Description.rulePack.rulesStrings.53,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.54,decentExtra-> 但其配方缺乏深度复杂性,VCEV_CookingBook_Description.rulePack.rulesStrings.54,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.55,decentExtra-> 但食谱陈腐且简单,VCEV_CookingBook_Description.rulePack.rulesStrings.55,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.56,decentExtra-> 但作者不断使用不恰当的词语，试图显得聪明,VCEV_CookingBook_Description.rulePack.rulesStrings.56,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.57,decentExtra->但是在每个食谱之前都有一面巨大的文字墙详细介绍了作者愚蠢的旅行经历。只要给我们食谱！,VCEV_CookingBook_Description.rulePack.rulesStrings.57,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.58,decentExtra->但是文笔太华丽了,VCEV_CookingBook_Description.rulePack.rulesStrings.58,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.59,decentExtra->但其食谱中的许多成分都是不必要的，并且不会添加任何味道,VCEV_CookingBook_Description.rulePack.rulesStrings.59,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.60,awfulDesc->写得很差，好像是业余厨师写的，,VCEV_CookingBook_Description.rulePack.rulesStrings.60,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.61,awfulDesc->由不应该在厨房工作的人撰写,VCEV_CookingBook_Description.rulePack.rulesStrings.61,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.62,awfulDesc->充满了不相关的轶事，对所描述的菜肴没有任何帮助,VCEV_CookingBook_Description.rulePack.rulesStrings.62,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.63,awfulDesc->难以理解,VCEV_CookingBook_Description.rulePack.rulesStrings.63,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.64,awfulDesc->缺乏吸引人的菜肴,VCEV_CookingBook_Description.rulePack.rulesStrings.64,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.65,awfulDesc->呈现非常奇怪的菜肴，但非原创,VCEV_CookingBook_Description.rulePack.rulesStrings.65,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.66,awfulDesc->太长了，充满了多余的食谱,VCEV_CookingBook_Description.rulePack.rulesStrings.66,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.67,awfulExtra-> 和菜谱几乎不连贯,VCEV_CookingBook_Description.rulePack.rulesStrings.67,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.68,awfulExtra-> 而且食谱非常难以遵循,VCEV_CookingBook_Description.rulePack.rulesStrings.68,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.69,awfulExtra-> 和一些食谱听起来像是会彻底杀死你,VCEV_CookingBook_Description.rulePack.rulesStrings.69,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.70,awfulExtra-> 和食谱缺乏任何主题感或意义,VCEV_CookingBook_Description.rulePack.rulesStrings.70,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.71,awfulExtra-> 及其食谱根本没有提出任何有趣的想法,VCEV_CookingBook_Description.rulePack.rulesStrings.71,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.72,awfulExtra->及其食谱平淡无味,VCEV_CookingBook_Description.rulePack.rulesStrings.72,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.73,awfulExtra-> 从表面上看，它基本上是食物中毒的指南,VCEV_CookingBook_Description.rulePack.rulesStrings.73,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.74,awfulExtra-> 并且它倾向于用低质量的替代品来替代成分,VCEV_CookingBook_Description.rulePack.rulesStrings.74,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.75,maybe_date->,VCEV_CookingBook_Description.rulePack.rulesStrings.75,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.76,maybe_date->该书已出版 [date_form]。,VCEV_CookingBook_Description.rulePack.rulesStrings.76,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.77,maybe_date->该文本首次打印[date_form]。,VCEV_CookingBook_Description.rulePack.rulesStrings.77,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.78,maybe_date->尚不清楚这本书的具体写作时间。,VCEV_CookingBook_Description.rulePack.rulesStrings.78,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.79,date_form->最近,VCEV_CookingBook_Description.rulePack.rulesStrings.79,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.80,date_form->许多世纪前,VCEV_CookingBook_Description.rulePack.rulesStrings.80,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.81,date_form->在 [date],VCEV_CookingBook_Description.rulePack.rulesStrings.81,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.82,date_form->在[date_season],VCEV_CookingBook_Description.rulePack.rulesStrings.82,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.83,bookType(p=4)->食谱,VCEV_CookingBook_Description.rulePack.rulesStrings.83,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.84,bookType(p=2)->食谱书,VCEV_CookingBook_Description.rulePack.rulesStrings.84,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.85,bookType->烹饪指南,VCEV_CookingBook_Description.rulePack.rulesStrings.85,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.86,bookType->食谱手册,VCEV_CookingBook_Description.rulePack.rulesStrings.86,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.87,bookType->厨房指南,VCEV_CookingBook_Description.rulePack.rulesStrings.87,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.88,bookType->美食指南,VCEV_CookingBook_Description.rulePack.rulesStrings.88,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.89,bookType->烹饪参考,VCEV_CookingBook_Description.rulePack.rulesStrings.89,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.0,title->[titleBasic],VCEV_CookingBook_Namer.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.1,title(p=2)->[titleAuthoredNoSubject],VCEV_CookingBook_Namer.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.2,titleBasic(p=6)->[randAdjective] [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.3,titleBasic(p=6)->[randNoun] 和 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.4,titleBasic->[subject_primary] 的味道,VCEV_CookingBook_Namer.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.5,titleBasic->咸味 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.6,titleBasic->全球美食[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.7,titleBasic->来自 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.8,titleBasic->[subject_primary] 上的《香料奥德赛》,VCEV_CookingBook_Namer.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.9,titleBasic->[subject_primary] 快捷方便的周末晚餐,VCEV_CookingBook_Namer.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.10,titleBasic->[subject_primary]奶奶的厨房,VCEV_CookingBook_Namer.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.11,titleBasic->[subject_primary]的健康餐盘,VCEV_CookingBook_Namer.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.12,titleBasic->[subject_primary] 中的终极素食食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.13,titleBasic->[subject_primary] 的烹饪经典,VCEV_CookingBook_Namer.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.14,titleBasic->在[subject_primary]中用爱烹饪,VCEV_CookingBook_Namer.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.15,titleBasic->火与烟：烧烤者指南 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.16,titleBasic->轻松烘焙：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.17,titleBasic->融合盛宴：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.18,titleBasic->深情的南方烹饪：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.18,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.19,titleBasic->一锅奇迹：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.19,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.20,titleBasic->[subject_primary] 的懒厨师手册,VCEV_CookingBook_Namer.rulePack.rulesStrings.20,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.21,titleBasic->每次都完美的意大利面：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.21,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.22,titleBasic->健康的家庭膳食：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.22,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.23,titleBasic->[subject_primary] 的提示、技巧和秘诀,VCEV_CookingBook_Namer.rulePack.rulesStrings.23,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.24,titleBasic->美味甜点：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.24,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.25,titleBasic->[subject_primary]的巧克力爱好者食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.25,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.26,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.26,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.27,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[randAdjective][subject_primary]的食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.27,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.28,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.28,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.29,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]烹饪指南,VCEV_CookingBook_Namer.rulePack.rulesStrings.29,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.30,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的食谱集,VCEV_CookingBook_Namer.rulePack.rulesStrings.30,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.31,titleAuthoredNoSubject->[ANYPAWN_nameIndef][subject_primary]的厨房手册,VCEV_CookingBook_Namer.rulePack.rulesStrings.31,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.32,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的烹饪书,VCEV_CookingBook_Namer.rulePack.rulesStrings.32,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.33,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]美食指南,VCEV_CookingBook_Namer.rulePack.rulesStrings.33,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.34,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的饮食指南,VCEV_CookingBook_Namer.rulePack.rulesStrings.34,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.35,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的厨师手册,VCEV_CookingBook_Namer.rulePack.rulesStrings.35,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.36,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的烹饪纲要,VCEV_CookingBook_Namer.rulePack.rulesStrings.36,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.37,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的厨师同伴,VCEV_CookingBook_Namer.rulePack.rulesStrings.37,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.38,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的美食圣经,VCEV_CookingBook_Namer.rulePack.rulesStrings.38,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.0,"desc->此[writingQualityAdjective][bookType][follows]a[chef]为[protagHe][storyStruggles]。 [writingQualitySentence]。 [maybe_date]
+
 一旦阅读，这本书将为读者提供一种新的最喜欢的食材或膳食，然后它将被销毁。",li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.0,"desc->此[writingQualityAdjective][bookType][follows]a[chef]为[protagHe][storyStruggles]。 [writingQualitySentence]。 [maybe_date]
+
+一旦阅读，这本书将为读者提供一种新的最喜欢的食材或膳食，然后它将被销毁。",VCEV_CookingBook_Description.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.1,follows->涵盖以下食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.1,follows->涵盖以下食谱,VCEV_CookingBook_Description.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.2,follows->列出了来自,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.2,follows->列出了来自,VCEV_CookingBook_Description.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.3,protagHe->他,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.3,protagHe->他,VCEV_CookingBook_Description.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.4,protagHis->他的,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.4,protagHis->他的,VCEV_CookingBook_Description.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.5,protagHim->他,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.5,protagHim->他,VCEV_CookingBook_Description.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.6,storyStruggles->尝试深入了解新的、令人兴奋的成分,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.6,storyStruggles->尝试深入了解新的、令人兴奋的成分,VCEV_CookingBook_Description.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.7,storyStruggles->旨在探索大胆创新成分的世界,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.7,storyStruggles->旨在探索大胆创新成分的世界,VCEV_CookingBook_Description.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.8,storyStruggles->深入探索新鲜刺激的口味,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.8,storyStruggles->深入探索新鲜刺激的口味,VCEV_CookingBook_Description.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.9,storyStruggles->试图揭开独特和异国成分的秘密,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.9,storyStruggles->试图揭开独特和异国成分的秘密,VCEV_CookingBook_Description.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.10,storyStruggles->让您一睹充满活力、陌生成分的领域,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.10,storyStruggles->让您一睹充满活力、陌生成分的领域,VCEV_CookingBook_Description.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.11,storyStruggles->深入探索令人兴奋的新颖成分,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.11,storyStruggles->深入探索令人兴奋的新颖成分,VCEV_CookingBook_Description.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.12,storyStruggles->努力揭示新的和冒险成分的潜力,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.12,storyStruggles->努力揭示新的和冒险成分的潜力,VCEV_CookingBook_Description.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.13,storyStruggles->踏上探索未被发现的烹饪宝石魔力的旅程,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.13,storyStruggles->踏上探索未被发现的烹饪宝石魔力的旅程,VCEV_CookingBook_Description.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.14,storyStruggles->提供了使用创新和诱人成分的全新视角,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.14,storyStruggles->提供了使用创新和诱人成分的全新视角,VCEV_CookingBook_Description.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.15,storyStruggles->冒险进入有趣的新成分的未知领域,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.15,storyStruggles->冒险进入有趣的新成分的未知领域,VCEV_CookingBook_Description.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.16,storyStruggles->展示了大胆的、未被充分开发的成分的吸引力和多功能性,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.16,storyStruggles->展示了大胆的、未被充分开发的成分的吸引力和多功能性,VCEV_CookingBook_Description.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.17,chef->厨师,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.17,chef->厨师,VCEV_CookingBook_Description.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.18,chef->烹饪艺术家,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.18,chef->烹饪艺术家,VCEV_CookingBook_Description.rulePack.rulesStrings.18,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.19,chef->美食家,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.19,chef->美食家,VCEV_CookingBook_Description.rulePack.rulesStrings.19,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.20,chef->厨师长,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.20,chef->厨师长,VCEV_CookingBook_Description.rulePack.rulesStrings.20,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.21,chef->厨房大师,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.21,chef->厨房大师,VCEV_CookingBook_Description.rulePack.rulesStrings.21,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.22,chef->美食专家,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.22,chef->美食专家,VCEV_CookingBook_Description.rulePack.rulesStrings.22,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.23,chef->糕点师,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.23,chef->糕点师,VCEV_CookingBook_Description.rulePack.rulesStrings.23,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.24,chef->副厨师长,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.24,chef->副厨师长,VCEV_CookingBook_Description.rulePack.rulesStrings.24,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.25,chef->食品专家,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.25,chef->食品专家,VCEV_CookingBook_Description.rulePack.rulesStrings.25,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.26,chef->美食厨师,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.26,chef->美食厨师,VCEV_CookingBook_Description.rulePack.rulesStrings.26,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.27,writingQualityAdjective(quality==6)->写得非常好,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.27,writingQualityAdjective(quality==6)->写得非常好,VCEV_CookingBook_Description.rulePack.rulesStrings.27,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.28,writingQualityAdjective(quality==5)->聪明且富有洞察力,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.28,writingQualityAdjective(quality==5)->聪明且富有洞察力,VCEV_CookingBook_Description.rulePack.rulesStrings.28,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.29,writingQualityAdjective(quality==4)->深思熟虑、雄辩,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.29,writingQualityAdjective(quality==4)->深思熟虑、雄辩,VCEV_CookingBook_Description.rulePack.rulesStrings.29,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.30,writingQualityAdjective(quality==3)->写得好,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.30,writingQualityAdjective(quality==3)->写得好,VCEV_CookingBook_Description.rulePack.rulesStrings.30,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.31,writingQualityAdjective(quality==2)->平庸,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.31,writingQualityAdjective(quality==2)->平庸,VCEV_CookingBook_Description.rulePack.rulesStrings.31,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.32,writingQualityAdjective(quality==1)->写得不好,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.32,writingQualityAdjective(quality==1)->写得不好,VCEV_CookingBook_Description.rulePack.rulesStrings.32,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.33,writingQualityAdjective(quality==0)->几乎不连贯,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.33,writingQualityAdjective(quality==0)->几乎不连贯,VCEV_CookingBook_Description.rulePack.rulesStrings.33,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.34,writingQualitySentence(quality[greater_than]4)->是[excellentDesc] [excellentExtra],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.34,writingQualitySentence(quality[greater_than]4)->是[excellentDesc] [excellentExtra],VCEV_CookingBook_Description.rulePack.rulesStrings.34,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.35,"writingQualitySentence(quality[less_than]5,quality[greater_than]1)->是[decentDesc] [decentExtra]",li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.35,"writingQualitySentence(quality[less_than]5,quality[greater_than]1)->是[decentDesc] [decentExtra]",VCEV_CookingBook_Description.rulePack.rulesStrings.35,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.36,writingQualitySentence(quality[less_than]2)->是[awfulDesc] [awfulExtra],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.36,writingQualitySentence(quality[less_than]2)->是[awfulDesc] [awfulExtra],VCEV_CookingBook_Description.rulePack.rulesStrings.36,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.37,excellentDesc->对烹饪精神的深思熟虑的探索,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.37,excellentDesc->对烹饪精神的深思熟虑的探索,VCEV_CookingBook_Description.rulePack.rulesStrings.37,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.38,excellentDesc->对烹饪的复杂性有深刻的洞察,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.38,excellentDesc->对烹饪的复杂性有深刻的洞察,VCEV_CookingBook_Description.rulePack.rulesStrings.38,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.39,excellentDesc->文笔严谨，充满异域风情,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.39,excellentDesc->文笔严谨，充满异域风情,VCEV_CookingBook_Description.rulePack.rulesStrings.39,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.40,excellentDesc->创意且原创,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.40,excellentDesc->创意且原创,VCEV_CookingBook_Description.rulePack.rulesStrings.40,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.41,excellentDesc->原创且制作精良,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.41,excellentDesc->原创且制作精良,VCEV_CookingBook_Description.rulePack.rulesStrings.41,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.42,excellentDesc->充满了相关的幽默厨房轶事,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.42,excellentDesc->充满了相关的幽默厨房轶事,VCEV_CookingBook_Description.rulePack.rulesStrings.42,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.43,excellentExtra->。每个菜谱的描述自然地融入到下一个菜谱中,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.43,excellentExtra->。每个菜谱的描述自然地融入到下一个菜谱中,VCEV_CookingBook_Description.rulePack.rulesStrings.43,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.44,excellentExtra->。这是一本引人入胜的书，让人爱不释手，每个菜谱都比前一个更好,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.44,excellentExtra->。这是一本引人入胜的书，让人爱不释手，每个菜谱都比前一个更好,VCEV_CookingBook_Description.rulePack.rulesStrings.44,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.45,excellentExtra->。它的食谱不断地让读者大吃一惊,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.45,excellentExtra->。它的食谱不断地让读者大吃一惊,VCEV_CookingBook_Description.rulePack.rulesStrings.45,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.46,decentDesc->不错的菜肴收藏,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.46,decentDesc->不错的菜肴收藏,VCEV_CookingBook_Description.rulePack.rulesStrings.46,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.47,decentDesc->有趣且引人入胜，还有巧妙的烹饪创意,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.47,decentDesc->有趣且引人入胜，还有巧妙的烹饪创意,VCEV_CookingBook_Description.rulePack.rulesStrings.47,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.48,decentDesc->专注于一种有趣的烹饪技术,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.48,decentDesc->专注于一种有趣的烹饪技术,VCEV_CookingBook_Description.rulePack.rulesStrings.48,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.49,decentDesc->时不时有点幽默,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.49,decentDesc->时不时有点幽默,VCEV_CookingBook_Description.rulePack.rulesStrings.49,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.50,decentDesc->吸引某种类型的厨师,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.50,decentDesc->吸引某种类型的厨师,VCEV_CookingBook_Description.rulePack.rulesStrings.50,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.51,decentExtra-> 但有一些可怕的烹饪遗漏,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.51,decentExtra-> 但有一些可怕的烹饪遗漏,VCEV_CookingBook_Description.rulePack.rulesStrings.51,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.52,decentExtra-> 但它的食谱通常很难遵循,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.52,decentExtra-> 但它的食谱通常很难遵循,VCEV_CookingBook_Description.rulePack.rulesStrings.52,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.53,decentExtra-> 但充满了烹饪错误,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.53,decentExtra-> 但充满了烹饪错误,VCEV_CookingBook_Description.rulePack.rulesStrings.53,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.54,decentExtra-> 但其配方缺乏深度复杂性,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.54,decentExtra-> 但其配方缺乏深度复杂性,VCEV_CookingBook_Description.rulePack.rulesStrings.54,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.55,decentExtra-> 但食谱陈腐且简单,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.55,decentExtra-> 但食谱陈腐且简单,VCEV_CookingBook_Description.rulePack.rulesStrings.55,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.56,decentExtra-> 但作者不断使用不恰当的词语，试图显得聪明,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.56,decentExtra-> 但作者不断使用不恰当的词语，试图显得聪明,VCEV_CookingBook_Description.rulePack.rulesStrings.56,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.57,decentExtra->但是在每个食谱之前都有一面巨大的文字墙详细介绍了作者愚蠢的旅行经历。只要给我们食谱！,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.57,decentExtra->但是在每个食谱之前都有一面巨大的文字墙详细介绍了作者愚蠢的旅行经历。只要给我们食谱！,VCEV_CookingBook_Description.rulePack.rulesStrings.57,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.58,decentExtra->但是文笔太华丽了,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.58,decentExtra->但是文笔太华丽了,VCEV_CookingBook_Description.rulePack.rulesStrings.58,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.59,decentExtra->但其食谱中的许多成分都是不必要的，并且不会添加任何味道,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.59,decentExtra->但其食谱中的许多成分都是不必要的，并且不会添加任何味道,VCEV_CookingBook_Description.rulePack.rulesStrings.59,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.60,awfulDesc->写得很差，好像是业余厨师写的，,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.60,awfulDesc->写得很差，好像是业余厨师写的，,VCEV_CookingBook_Description.rulePack.rulesStrings.60,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.61,awfulDesc->由不应该在厨房工作的人撰写,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.61,awfulDesc->由不应该在厨房工作的人撰写,VCEV_CookingBook_Description.rulePack.rulesStrings.61,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.62,awfulDesc->充满了不相关的轶事，对所描述的菜肴没有任何帮助,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.62,awfulDesc->充满了不相关的轶事，对所描述的菜肴没有任何帮助,VCEV_CookingBook_Description.rulePack.rulesStrings.62,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.63,awfulDesc->难以理解,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.63,awfulDesc->难以理解,VCEV_CookingBook_Description.rulePack.rulesStrings.63,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.64,awfulDesc->缺乏吸引人的菜肴,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.64,awfulDesc->缺乏吸引人的菜肴,VCEV_CookingBook_Description.rulePack.rulesStrings.64,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.65,awfulDesc->呈现非常奇怪的菜肴，但非原创,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.65,awfulDesc->呈现非常奇怪的菜肴，但非原创,VCEV_CookingBook_Description.rulePack.rulesStrings.65,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.66,awfulDesc->太长了，充满了多余的食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.66,awfulDesc->太长了，充满了多余的食谱,VCEV_CookingBook_Description.rulePack.rulesStrings.66,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.67,awfulExtra-> 和菜谱几乎不连贯,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.67,awfulExtra-> 和菜谱几乎不连贯,VCEV_CookingBook_Description.rulePack.rulesStrings.67,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.68,awfulExtra-> 而且食谱非常难以遵循,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.68,awfulExtra-> 而且食谱非常难以遵循,VCEV_CookingBook_Description.rulePack.rulesStrings.68,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.69,awfulExtra-> 和一些食谱听起来像是会彻底杀死你,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.69,awfulExtra-> 和一些食谱听起来像是会彻底杀死你,VCEV_CookingBook_Description.rulePack.rulesStrings.69,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.70,awfulExtra-> 和食谱缺乏任何主题感或意义,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.70,awfulExtra-> 和食谱缺乏任何主题感或意义,VCEV_CookingBook_Description.rulePack.rulesStrings.70,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.71,awfulExtra-> 及其食谱根本没有提出任何有趣的想法,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.71,awfulExtra-> 及其食谱根本没有提出任何有趣的想法,VCEV_CookingBook_Description.rulePack.rulesStrings.71,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.72,awfulExtra->及其食谱平淡无味,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.72,awfulExtra->及其食谱平淡无味,VCEV_CookingBook_Description.rulePack.rulesStrings.72,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.73,awfulExtra-> 从表面上看，它基本上是食物中毒的指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.73,awfulExtra-> 从表面上看，它基本上是食物中毒的指南,VCEV_CookingBook_Description.rulePack.rulesStrings.73,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.74,awfulExtra-> 并且它倾向于用低质量的替代品来替代成分,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.74,awfulExtra-> 并且它倾向于用低质量的替代品来替代成分,VCEV_CookingBook_Description.rulePack.rulesStrings.74,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.75,maybe_date->,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.75,maybe_date->,VCEV_CookingBook_Description.rulePack.rulesStrings.75,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.76,maybe_date->该书已出版 [date_form]。,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.76,maybe_date->该书已出版 [date_form]。,VCEV_CookingBook_Description.rulePack.rulesStrings.76,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.77,maybe_date->该文本首次打印[date_form]。,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.77,maybe_date->该文本首次打印[date_form]。,VCEV_CookingBook_Description.rulePack.rulesStrings.77,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.78,maybe_date->尚不清楚这本书的具体写作时间。,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.78,maybe_date->尚不清楚这本书的具体写作时间。,VCEV_CookingBook_Description.rulePack.rulesStrings.78,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.79,date_form->最近,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.79,date_form->最近,VCEV_CookingBook_Description.rulePack.rulesStrings.79,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.80,date_form->许多世纪前,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.80,date_form->许多世纪前,VCEV_CookingBook_Description.rulePack.rulesStrings.80,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.81,date_form->在 [date],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.81,date_form->在 [date],VCEV_CookingBook_Description.rulePack.rulesStrings.81,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.82,date_form->在[date_season],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.82,date_form->在[date_season],VCEV_CookingBook_Description.rulePack.rulesStrings.82,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.83,bookType(p=4)->食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.83,bookType(p=4)->食谱,VCEV_CookingBook_Description.rulePack.rulesStrings.83,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.84,bookType(p=2)->食谱书,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.84,bookType(p=2)->食谱书,VCEV_CookingBook_Description.rulePack.rulesStrings.84,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.85,bookType->烹饪指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.85,bookType->烹饪指南,VCEV_CookingBook_Description.rulePack.rulesStrings.85,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.86,bookType->食谱手册,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.86,bookType->食谱手册,VCEV_CookingBook_Description.rulePack.rulesStrings.86,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.87,bookType->厨房指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.87,bookType->厨房指南,VCEV_CookingBook_Description.rulePack.rulesStrings.87,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.88,bookType->美食指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.88,bookType->美食指南,VCEV_CookingBook_Description.rulePack.rulesStrings.88,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Description.rulePack.rulesStrings.89,bookType->烹饪参考,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Description.rulePack.rulesStrings.89,bookType->烹饪参考,VCEV_CookingBook_Description.rulePack.rulesStrings.89,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.0,title->[titleBasic],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.0,title->[titleBasic],VCEV_CookingBook_Namer.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.1,title(p=2)->[titleAuthoredNoSubject],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.1,title(p=2)->[titleAuthoredNoSubject],VCEV_CookingBook_Namer.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.2,titleBasic(p=6)->[randAdjective] [subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.2,titleBasic(p=6)->[randAdjective] [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.3,titleBasic(p=6)->[randNoun] 和 [subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.3,titleBasic(p=6)->[randNoun] 和 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.4,titleBasic->[subject_primary] 的味道,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.4,titleBasic->[subject_primary] 的味道,VCEV_CookingBook_Namer.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.5,titleBasic->咸味 [subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.5,titleBasic->咸味 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.6,titleBasic->全球美食[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.6,titleBasic->全球美食[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.7,titleBasic->来自 [subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.7,titleBasic->来自 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.8,titleBasic->[subject_primary] 上的《香料奥德赛》,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.8,titleBasic->[subject_primary] 上的《香料奥德赛》,VCEV_CookingBook_Namer.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.9,titleBasic->[subject_primary] 快捷方便的周末晚餐,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.9,titleBasic->[subject_primary] 快捷方便的周末晚餐,VCEV_CookingBook_Namer.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.10,titleBasic->[subject_primary]奶奶的厨房,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.10,titleBasic->[subject_primary]奶奶的厨房,VCEV_CookingBook_Namer.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.11,titleBasic->[subject_primary]的健康餐盘,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.11,titleBasic->[subject_primary]的健康餐盘,VCEV_CookingBook_Namer.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.12,titleBasic->[subject_primary] 中的终极素食食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.12,titleBasic->[subject_primary] 中的终极素食食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.13,titleBasic->[subject_primary] 的烹饪经典,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.13,titleBasic->[subject_primary] 的烹饪经典,VCEV_CookingBook_Namer.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.14,titleBasic->在[subject_primary]中用爱烹饪,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.14,titleBasic->在[subject_primary]中用爱烹饪,VCEV_CookingBook_Namer.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.15,titleBasic->火与烟：烧烤者指南 [subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.15,titleBasic->火与烟：烧烤者指南 [subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.16,titleBasic->轻松烘焙：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.16,titleBasic->轻松烘焙：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.17,titleBasic->融合盛宴：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.17,titleBasic->融合盛宴：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.18,titleBasic->深情的南方烹饪：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.18,titleBasic->深情的南方烹饪：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.18,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.19,titleBasic->一锅奇迹：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.19,titleBasic->一锅奇迹：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.19,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.20,titleBasic->[subject_primary] 的懒厨师手册,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.20,titleBasic->[subject_primary] 的懒厨师手册,VCEV_CookingBook_Namer.rulePack.rulesStrings.20,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.21,titleBasic->每次都完美的意大利面：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.21,titleBasic->每次都完美的意大利面：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.21,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.22,titleBasic->健康的家庭膳食：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.22,titleBasic->健康的家庭膳食：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.22,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.23,titleBasic->[subject_primary] 的提示、技巧和秘诀,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.23,titleBasic->[subject_primary] 的提示、技巧和秘诀,VCEV_CookingBook_Namer.rulePack.rulesStrings.23,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.24,titleBasic->美味甜点：[subject_primary],li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.24,titleBasic->美味甜点：[subject_primary],VCEV_CookingBook_Namer.rulePack.rulesStrings.24,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.25,titleBasic->[subject_primary]的巧克力爱好者食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.25,titleBasic->[subject_primary]的巧克力爱好者食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.25,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.26,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.26,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.26,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.27,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[randAdjective][subject_primary]的食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.27,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[randAdjective][subject_primary]的食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.27,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.28,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]食谱,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.28,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]食谱,VCEV_CookingBook_Namer.rulePack.rulesStrings.28,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.29,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]烹饪指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.29,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]烹饪指南,VCEV_CookingBook_Namer.rulePack.rulesStrings.29,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.30,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的食谱集,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.30,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的食谱集,VCEV_CookingBook_Namer.rulePack.rulesStrings.30,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.31,titleAuthoredNoSubject->[ANYPAWN_nameIndef][subject_primary]的厨房手册,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.31,titleAuthoredNoSubject->[ANYPAWN_nameIndef][subject_primary]的厨房手册,VCEV_CookingBook_Namer.rulePack.rulesStrings.31,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.32,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的烹饪书,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.32,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的烹饪书,VCEV_CookingBook_Namer.rulePack.rulesStrings.32,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.33,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]美食指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.33,titleAuthoredNoSubject->[ANYPAWN_nameIndef]的[subject_primary]美食指南,VCEV_CookingBook_Namer.rulePack.rulesStrings.33,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.34,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的饮食指南,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.34,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的饮食指南,VCEV_CookingBook_Namer.rulePack.rulesStrings.34,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.35,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的厨师手册,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.35,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的厨师手册,VCEV_CookingBook_Namer.rulePack.rulesStrings.35,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.36,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的烹饪纲要,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.36,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的烹饪纲要,VCEV_CookingBook_Namer.rulePack.rulesStrings.36,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.37,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的厨师同伴,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.37,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的厨师同伴,VCEV_CookingBook_Namer.rulePack.rulesStrings.37,RulePackDef/RulePackDef.xml,def
 VCEV_CookingBook_Namer.rulePack.rulesStrings.38,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的美食圣经,li,RulePackDef/RulePackDef.xml,def
+VCEV_CookingBook_Namer.rulePack.rulesStrings.38,titleAuthoredNoSubject->[ANYPAWN_nameIndef] [subject_primary] 的美食圣经,VCEV_CookingBook_Namer.rulePack.rulesStrings.38,RulePackDef/RulePackDef.xml,def

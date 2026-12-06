@@ -7,14 +7,227 @@ VFED_AerodroneStation.questDescriptionRules.rulesStrings.0,"questDescription->�
 \n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
 \n该站受到监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
 \n这次任务的目标是通过任何必要手段摧毁目前驻扎在这里的所有无人机。
+\n一旦我们到达空间站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_AerodroneStation.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_AerodroneStation.questNameRules.rulesStrings.0,questName->航空飞机站破坏,VFED_AerodroneStation.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ChasedDeserter.questDescriptionRules.rulesStrings.0,"questDescription->[asker_nameFull]，[asker_titleIndef] 正在从附近呼叫。 [asker_pronoun] 已经抛弃了 [asker_factionName] 的军队，并且正在被（*威胁）一支忠诚小队（/威胁）追捕。 [asker_pronoun] 希望在 [map_definite] 与您会面。
+\n当心 -如果你接受 [asker_nameDef]，你将成为 [asker_factionName] 的敌人！追击的忠诚小队将立即发起进攻。它由以下部分组成：\n\n[raid/raidPawnKinds]
+\n仅当您想对抗 [asker_factionName] 时才接受。
+\n选择逃兵一方将使帝国永久处于敌对状态，但是它也将使您可以通过通讯控制台访问逃兵网络。您将能够获得有关破碎帝国的情报，并用这些情报换取强大的帝国装备、逃兵发明和新任务。在某些时候，你将能够对狂热的帝国人物发起暗杀任务，以破坏帝国的稳定。
+\n如果你控制着一个有头衔的贵族，他们将失去所有头衔，以及对头衔的要求。然而，他们会为你生成一笔情报，情报的数量取决于他们目前在破碎帝国的排名。",VFED_ChasedDeserter.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ChasedDeserter.questNameRules.rulesStrings.0,questName->被追赶的逃兵,VFED_ChasedDeserter.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ControlStationRaid.questDescriptionRules.rulesStrings.0,"questDescription->线人网络已向我们转发了属于[empire_name]的控制站的信息。这些前沿哨所负责勘察帝国利益点周围的区域，并向他们发出任何迫在眉睫的威胁的警报。
+\n我们可能会在控制站周围发现一些有用的物资。如果我们有时间，我们应该尽我们所能。
+\n控制站受以下保护：
+[力量_描述]
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n控制站受到大量监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这次任务的目标是摧毁监视站终端。一旦完成，奖励就会到来，我们将不得不逃跑。航站楼通常防御严密，位于坚固的建筑内。
+\n一旦我们到达控制站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ControlStationRaid.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ControlStationRaid.questNameRules.rulesStrings.0,questName->控制站突袭,VFED_ControlStationRaid.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeadDrop.questDescriptionRules.rulesStrings.0,questDescription->我们收到了逃兵线人发来的消息，我们的订单已准备好在距离 [map_definite] 不远的地方领取。我们会在那里找到的物品有：\n\n[itemStashContents]\n\n由于这些物品的价值以及[empire_name]在意识到它们丢失后不可避免地会寻找它们的事实，我们应该让我们的物品尽快到达死点。\n\n我们应该确保我们有足够的运载能力来带回所有物品。,VFED_DeadDrop.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeadDrop.questNameRules.rulesStrings.0,questName->逃兵死亡地点,VFED_DeadDrop.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeserterEndgame.questContentRules.rulesStrings.0,"shuttleLetterText->地球上的所有逃兵小组都已被告知现在将要发生的事情。谁都知道，现在是唯一出击的时机。
+\n\n一辆逃兵班车已降落在您所在的地区。它的任务是运送一支逃兵打击部队，包括你选择派去执行此任务的任何人，进入宙斯大炮装置。你的士兵将得到逃兵增援的协助。
+\n\n该装置受到严密保护。此外，帝国的援军几乎会在登陆后立即派遣。你可以期待帝国会带来他们最好、最强大的武器来试图阻止你。
+\n\n你的目标是占领宙斯炮台的控制室。只要你在主控站的射程之内，宙斯大炮就会源源不断地向帝国旗舰开火。目标装甲厚重，击落它需要大量火力。
+\n\n该装置由帝国巨型高盾保护，只要您保持恒定的电源供应，它就可以保护您免受无人机轰炸和切片光束的伤害。",VFED_DeserterEndgame.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeserterEndgame.questDescriptionRules.rulesStrings.0,"questDescription->[noble_nameFull] 是 [empire_name] 的皇帝。一个以自我为中心的统治者，将传统看得比[高贵占有欲]人民的生活更重要，[高贵代词]必须不惜一切代价制止。 [noble_pronoun]拒绝适应索菲亚蒙达破碎后的新现实，而是坚持维持旧的生活方式，导致无数生命的浪费。
+\n\n尽管我们发出了[noble_objective]警告，并且有明显的厄运即将来临的迹象，[noble_pronoun]仍然以[noble_possessive]方式顽固不化，将帝国推向某种毁灭。逃兵唯一的希望就是摧毁轨道上的帝国旗舰，这给皇帝带来了压倒性的军事优势。
+\n\n为了做到这一点，我们必须控制位于地球不同地方的三门宙斯大炮。这项任务需要在所有战线上同时执行，因为一旦拿下第一门宙斯大炮，我们的机会就很有限。同时激活这三个功能将确保帝国旗舰彻底毁灭，之后帝国将别无选择，只能解散。",VFED_DeserterEndgame.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeserterEndgame.questNameRules.rulesStrings.0,questName->以自我为中心的皇帝,VFED_DeserterEndgame.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.0,"questDescription->最近 [lastTarget_nameFull] 被暗杀的消息像野火一样在 [empire_name] 贵族中蔓延，助长了异议和叛乱的火焰。曾经被视为微不足道的叛逃者，现在已经开始在各个战线上取得胜利，震动了贵族的镀金笼子。在贵族宫廷阴暗的大厅里，空气中弥漫着窃窃私语，有人向汹涌的叛军提出绝望的讨价还价。
+\n有趣的是，这样的提议已经找到了你。朝廷使者已向[map_label]发送了一封加密信函。如果你选择放弃逃兵的颜色，他们会用精心编码的语言详细说明他们准备向你提供的赏金：
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.1,"questDescription->[lastTarget_nameFull] 的过早消亡给 [empire_name] 的贵族带来了冲击，将异议的余烬煽成了熊熊的火焰。曾经被视为微不足道的叛逃，现在却在许多战线上取得了胜利，动摇了贵族阶级曾经牢固的堡垒。在贵族宫廷的低声议论声中，空气中弥漫着向迅速崛起的叛军做出疯狂让步的低语。
+\n这个建议也适用于你。帝国的特使已经向[map_label]发送了一份加密公报，概述了如果你决定抛弃逃兵，你将获得的可观利益。
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.2,"questDescription->[lastTarget_nameFull] 的突然暗杀令 [empire_name] 的贵族圈子感到寒意，引发了一场反抗和反抗的风暴。那些曾经叛逃、被认为无关紧要的人现在正在夺取关键的胜利，导致贵族权力动态发生巨大变化。在迷宫般的宫廷深处，有关与不断壮大的叛乱进行仓促交易的传言令人毛骨悚然地回荡着。
+\n您并没有被排除在这个诱人的交易之外。帝国大使已向 [map_label] 传送了一条神秘信息，揭示了如果你抛弃逃兵，你将获得的奖励。
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.3,"questDescription->[lastTarget_nameFull] 突然而残酷的暗杀席卷了 [empire_name] 的精英阶层，煽动了叛乱和反抗的火焰。曾经被蔑视为微不足道的叛逃者正在取得意想不到的胜利，动摇了贵族看似坚不可摧的堡垒。在宫廷的阴暗角落里，空气中弥漫着向汹涌的叛军提出绝望联盟的低语。
+\n这个诱人的优惠也已呈现给您。帝国的特使已经向你在[map_label]的前哨站转发了一封隐藏的信件，暗示如果你脱离逃兵，你可以获得的好处。
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questNameRules.rulesStrings.0,questName->来自 [empire_name] 的提议,VFED_EmpireBargain.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireRuins.questDescriptionRules.rulesStrings.0,"questDescription->[empire_name] 的大崩溃是一个历史性事件，它改变了这个星球的进程。这艘曾经雄伟的帝国旗舰是帝国技术实力的证明，现在却在一个僻静的地方遭到破坏。
+\n这艘巨轮的残骸散落在数英里的险恶地形上。虽然已破碎并处于休眠状态，但人们相信在其熔化的金属怀抱中埋藏着最后的帝国技术——技术印刷品、独特的装置，甚至可能还有世人尚未见过的机械。对于那些能够驾驭这些被遗忘的奇迹的人来说，进步的潜力甚至可能是统治地位的潜力都很大。
+\n而且，这里还是帝国贵族最后的安息之地。皇帝，这位帝国最受尊敬的人物，可能就是在那艘船上结束了他的生命。如果属实，他和他的贵族宫廷的遗骸可能就是他们自己的宝库，揭示秘密或携带价值不菲的财产。
+\n时间至关重要。这次事故并没有被忽视。其他渴望权力和知识的派系也将目光投向了沉船。如果我们不抓紧时间，我们就有可能因时间的流逝和竞争对手的野心而失去这个机会。",VFED_EmpireRuins.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireRuins.questNameRules.rulesStrings.0,questName->帝国废墟,VFED_EmpireRuins.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialConvoy.questDescriptionRules.rulesStrings.0,"questDescription->我们已获悉我们附近有一支属于 [empire_name] 的 maxpack 车队。车队不得不紧急停车，这对我们来说是一次突袭的绝佳机会。虽然最大背包不会受到任何闯入尝试的影响，但卡车周围肯定散落着许多其他贵重物品。
+\n我们需要在他们继续前进之前消灭掉车队中的所有人。
+\n车队受到以下保护：
+[力量_描述]
+\n在这样的意外停留期间，帝国会在临时营地周围放置攻击浮标。这些攻击浮标将向帝国发出我们位置的警报，并将触发附近的无人机向浮标位置发射导弹。我们应该优先考虑避免这些陷阱。
+\n这次任务的目标是消灭该地区的所有敌方人员。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达车队位置，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ImperialConvoy.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialConvoy.questNameRules.rulesStrings.0,questName->帝国车队,VFED_ImperialConvoy.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialUnderfarmRaid.questDescriptionRules.rulesStrings.0,"questDescription->我们的情报表明[empire_name]在我们的位置附近有一个农场综合体。地下农场为帝国定居点提供稳定的食物供应。摧毁这个农场下的建筑群必然会引起下层阶级的骚乱，因为食物变得稀缺。
+\n该地点有大片空旷的地形，看不到任何掩体。我们应该思考如何解决这个问题。
+\nUnderfarm 综合体受到以下保护：
+[力量描述]。
+\n安装处设有 kontarion 炮塔。这是帝国用来消灭远处敌方目标的强大远程武器。 Kontarion 炮塔以令人难以置信的速度发射超密集铀弹，甚至可以穿透最重的装甲。它的弹药需要存放在它旁边，精确的射击可能会引发连锁爆炸。
+\n农田综合体受到许多监视支柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这项任务的目标是摧毁为农场供水的水管。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达建筑群，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ImperialUnderfarmRaid.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialUnderfarmRaid.questNameRules.rulesStrings.0,questName->帝国underfarm突袭,VFED_ImperialUnderfarmRaid.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.0,raid/approach_label->袭击,VFED_PlotMission.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.1,shootDown/approach_label->击落,VFED_PlotMission.questContentRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.2,falseInvitation/approach_label->虚假邀请,VFED_PlotMission.questContentRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.3,raid/approach_desc->[noble_nameFull] 住在 [map_label] 附近的豪宅中。该建筑防御森严，防御严密。袭击这座宅邸将吸引我们最少的注意力，但也意味着最艰难的战斗。,VFED_PlotMission.questContentRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.4,shootDown/approach_desc->[noble_nameFull] 正在 [map_label] 附近乘坐班车。其他逃兵同意将航天飞机降落在我们附近，但我们必须冒险前往坠毁的航天飞机地点并解决他们。,VFED_PlotMission.questContentRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.5,falseInvitation/approach_desc->利用我们的联系，我们可以邀请 [noble_nameFull] 加入 [map_label]。他们会以为自己是在进行一次例行的贵族访问，但实际上他们将走向厄运。这肯定会引起我们的注意。,VFED_PlotMission.questContentRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.0,"questDescription(nobleTitle==Knight)->[noble_nameFull] 是 [empire_name] 的一名骑士，因残酷的战术和从囚犯那里获取信息的无情方法而臭名昭著。 [noble_pronoun]因[noble_pronoun]以皇帝的名义犯下的残暴行为而获得了[noble_possessive]的名字，并在其身后留下了毁灭的痕迹。
+\n消灭 [noble_nameFull] 将是逃兵事业的重大胜利，因为 [noble_pronoun] 负责抓捕和审讯我们的许多同情者。完成此任务将扰乱帝国的情报收集行动，并阻碍他们追踪和定位逃兵小组的能力。",VFED_PlotMission.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.1,"questDescription(nobleTitle==Praetor)->[noble_nameFull]是[empire_name]的执政官，以[noble_possessive]心胸狭隘和报复心重而闻名，经常因轻微的违规行为而惩罚下属并以此为乐对他人施加[高贵的占有]权力。 [noble_pronoun] 获得了 [noble_possessive] 绰号，因为 [noble_possessive] 倾向于关注琐碎的不满而不是更重要的问题。
+\n暗杀 [noble_nameFull] 对逃兵来说是一个重大福音，因为 [noble_pronoun] 负责监督几个关键定居点的占领，并以对持不同政见者特别严厉而闻名。剥夺[noble_objective]的权力将削弱帝国对该地区的控制，并可能激励其他臣民起来反抗压迫者。",VFED_PlotMission.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.2,"questDescription(nobleTitle==Baron)->[noble_nameFull]是[empire_name]的男爵，以[noble_possessive]偏见观点和对非基线者的歧视性政策而闻名。 [noble_pronoun]由于不宽容和狭隘的世界观而获得这个绰号，这给[noble_possessive]统治下的许多人带来了巨大的痛苦和不公正。
+\n暗杀[noble_nameFull]对于逃兵来说将是一次至关重要的胜利，因为[noble_pronoun]是帝国反异种政策的关键人物，也是他们镇压和征服非基线者的推动力。 [noble_possessive]的死亡将向其他帝国领导人传达一个信息：逃兵不会容忍这种偏执和歧视。",VFED_PlotMission.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.3,"questDescription(nobleTitle==Count)->[noble_nameFull]是[empire_name]的一个伯爵，以[noble_possessive]腐败和诡计多端而闻名，利用财富和影响力来操纵政治和推进[noble_possessive] ] 自己的利益。 [noble_pronoun] 由于不诚实和不道德的行为而获得这个绰号，经常从事不正当交易并欺骗那些反对 [noble_objective] 的人。
+\n刺杀[noble_nameFull]将对帝国造成重大打击，因为[noble_pronoun]是帝国宫廷的关键人物，拥有巨大的权力和影响力。 [noble_possessive]死亡会破坏政治平衡，并可能引发敌对派系之间的内讧，削弱帝国的凝聚力和应对逃兵威胁的能力。",VFED_PlotMission.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.4,"questDescription(nobleTitle==VFEE_Archcount)->[noble_nameFull] 是 [empire_name] 的一个拱计数，因 [noble_possessive] 施虐倾向和残酷对待 [noble_possessive] 指挥下的人而臭名昭著。 [noble_pronoun]因虐待行为而获得这个绰号，这种行为在[noble_possessive]之后留下了破碎的生活和破碎的精神。
+\n暗杀 [noble_nameFull] 对于逃兵来说将是一次重大胜利，因为 [noble_pronoun] 负责监督几个重要的帝国防御工事的建设以及囚犯遭受可怕条件的劳改营的管理。 [noble_possessive]的死亡会扰乱帝国的建设项目，并可能激发受压迫劳动者的起义。",VFED_PlotMission.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.5,"questDescription(nobleTitle==VFEE_Marquess)->[noble_nameFull] 是 [empire_name] 的一位侯爵，以 [noble_possessive] 侵略性和军国主义的治理方式而闻名，主张扩张帝国的军事力量和压制不同的声音。 [noble_pronoun] 由于对军事力量和纪律的热忱奉献以及战争是解决所有问题的信念而获得这个绰号。
+\n消灭[noble_nameFull]对于逃兵来说将是一次至关重要的胜利，因为[noble_pronoun]是帝国军事化努力的主要支持者，也是其扩张主义政策背后的推动力。 [noble_possessive]的死亡会扰乱帝国的征服计划，并可能阻止其他领导人采取类似的侵略策略。",VFED_PlotMission.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.6,"questDescription(nobleTitle==Duke)->[noble_nameFull] 是一位 [empire_name] 公爵，以享乐主义生活方式和堕落行为而闻名，利用财富和影响力沉迷于各种恶习和放荡。 [noble_pronoun] 由于不道德和腐败行为而获得这个绰号，经常利用权力剥削和虐待他下面的人。
+\n刺杀[noble_nameFull]将对帝国造成重大打击，因为[noble_pronoun]是帝国宫廷的关键人物，拥有巨大的权力和影响力。 [noble_possessive] 死亡会破坏政治平衡，并有可能为逃兵间谍和同情者提供获取宝贵情报的机会。",VFED_PlotMission.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.7,"questDescription(nobleTitle==VFEE_Archduke)->[noble_nameFull] 是 [empire_name] 的大公，以 [noble_possessive] 对那些 [noble_pronoun] 认为低于 [noble_objective] 的人采取傲慢和轻蔑的态度而闻名，经常贬低并侮辱[贵族占有]下属和对手。 [noble_pronoun] 因压倒性的权利感和优越感而获得这个绰号，这也为 [noble_objective] 赢得了难以共事且令人不愉快的声誉。
+\n[noble_nameFull] 在 [noble_possessive] 同行中普遍不受欢迎，他们可能会欢迎指挥变更并投奔我们的事业，从而提供宝贵的资源和信息。 [noble_possessive]的死亡也将警告其他帝国领导人，逃兵不会容忍这种傲慢和对他人的不尊重，这可能会激励帝国士兵加入逃兵事业并推翻压迫性的帝国。",VFED_PlotMission.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.8,"questDescription(nobleTitle==Consul)->[noble_nameFull] 是 [empire_name] 的执政官，在帝国宫廷中身居高位，以 [noble_possessive] 不道德和不道德的行为而闻名。 [noble_pronoun] 因贿赂、贪污和其他腐败行为而获得这个绰号，[noble_pronoun] 利用这些行为来维持 [noble_possessive] 的地位和对皇帝的影响。
+\n[noble_nameFull] 深受人民的厌恶，他们遭受 [noble_possessive] 腐败行为以及由此造成的经济不平等和不公正。 [noble_possessive] 的死亡可能会激发受压迫人群的叛乱，并可能影响帝国宫廷的其他成员投奔逃兵事业，为对抗帝国提供宝贵的资源和支持。",VFED_PlotMission.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.9,"questDescription(nobleTitle==VFEE_Magister)->[noble_nameFull]是[empire_name]的一名魔导师，在帝国宫廷中身居高位，以[noble_possessive]残酷和压迫性战术而闻名。 [noble_pronoun] 因为了维持服从并向其他民众灌输恐惧而屠杀 [noble_possessive] 自己的臣民而闻名，因此获得了 [noble_possessive] 绰号。
+\n刺杀[noble_nameFull]将是对帝国的重大打击，也是逃兵的重大胜利，让我们离最终任务又近了一步。 [noble_possessive]的死亡不仅会破坏政治平衡，还会消除一个对人民进行残酷压迫和征服的关键人物。",VFED_PlotMission.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.10,"questDescription(nobleTitle==VFEE_Despot)->[noble_nameFull] 是 [empire_name] 的暴君，在帝国宫廷中身居高位，以 [noble_possessive] 的疯狂和堕落而闻名。 [noble_pronoun] 因 [noble_possessive] 施虐和残忍行为而闻名，包括强迫众多臣民在 [noble_possessive] 个人游乐屋中服役，不服从将被处以死刑。
+\n暗杀[noble_nameFull]将是逃兵事业的关键胜利，因为[noble_possessive]下台不仅会破坏政治平衡，还会消除一个对人民的不人道待遇负有责任的关键人物。 [noble_possessive]死亡也可能会削弱帝国军队的士气，并可能激发受压迫群众的叛乱。",VFED_PlotMission.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.11,"questDescription(nobleTitle==Stellarch)->[noble_nameFull] 是 [empire_name] 的一位强大且令人畏惧的星领主，以 [noble_possessive] 无情的战术和优生信仰而闻名。 [noble_pronoun] 因 [noble_possessive] 对任何有任何畸形或残疾的贵族儿童强制安乐死而闻名，这种做法是残酷、不人道和错误的，因此赢得了 [noble_possessive] 绰号。
+\n暗杀[noble_nameFull]将是对帝国政权的重大打击，因为它将消除一个对优生实践和迫害残疾人负责的关键人物。它还将对帝国宣传机器造成打击，该机器声称该政权正在促进“基因纯度”以改善帝国。完成此任务将使我们掌握最终的任务。",VFED_PlotMission.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.12,"questDescription(nobleTitle==VFEE_HighStellarch)->[noble_nameFull] 是 [empire_name] 的一位高级领主，因在 [noble_possessive] 统治下采用无情战术和残酷对待公民而臭名昭著，经常下令大规模屠杀处决、神圣地狱的轰炸以及对哪怕是最轻微的违规行为的严厉惩罚。 [noble_pronoun] 受到许多生活在 [noble_possessive] 管辖下的人的恐惧和鄙视。
+\n刺杀[noble_nameFull]将严重削弱帝国的军事和政治权力，因为[noble_pronoun]是皇帝最信任的顾问和指挥官之一。此外，这还会激发长期在其残暴政权下受苦受难的人民的反抗和抵抗。完成这个任务将为我们的最终任务奠定基础，揭露 t我们需要三个宙斯大炮位置才能击落帝国旗舰。",VFED_PlotMission.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questNameRules.rulesStrings.0,questName->[plotName],VFED_PlotMission.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings.0,"questDescription->我们的情报使我们能够查明属于[empire_name]的航天飞机中转站的位置。这些中转站允许航天飞机在目的地之间加油。摧毁它将极大地阻碍帝国在星球上自由航行和为其前沿基地补给的能力。
+\n我们也许能够触发燃料容器的连锁爆炸，造成严重破坏，让我们的工作变得更容易。
+\n我们可能会在中转站周围发现一些有用的物资。如果我们有时间，我们应该尽我们所能。
+\n航天飞机中转站受到以下保护：
+[力量_描述]
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n中转站有监视柱保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n此任务的目标是摧毁所有燃料容器。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达中转站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ShuttleStagingPost.questNameRules.rulesStrings.0,questName->航天飞机停靠站,VFED_ShuttleStagingPost.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_SupplyDepotRaid.questDescriptionRules.rulesStrings.0,"questDescription->我们收集到的情报使我们能够深入了解属于[empire_name]的补给站的位置。像这样的补给站通常分散在帝国定居点周围，作为最有价值资源的安全储存。将这些补给站隐藏起来可以阻止任何袭击者攻击这些定居点。
+\n该化合物保证包含大量补给箱。窃取这些物品必然会减慢帝国战争的速度。
+\n我们也有可能会发现额外的生物安全板条箱，它只能由贵族出身的人打开。
+\n补给站受以下保护：
+[力量_描述]
+\n该院落受到监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n此任务的目标是打开该地区的所有补给箱。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达大院，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_SupplyDepotRaid.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_SupplyDepotRaid.questNameRules.rulesStrings.0,questName->补给站突袭,VFED_SupplyDepotRaid.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_TechprinterDemolition.questDescriptionRules.rulesStrings.0,"questDescription->我们收到了在我们位置附近安装了属于 [empire_name] 的 techprinter 的消息。技术印刷机对环境造成了巨大的危害，技术修道士利用技术印刷机在技术印刷品上复制他们的知识。
+\n此过程中使用的 Techite 圆盘具有剧毒且易燃。我们也许能够点燃一堆这样的圆盘并看到地狱的展开。
+\ntechprinter 安装受以下保护：
+[力量描述]。
+\n安装处有两个帕林托炮塔。它们是强大的反步兵武器，能够以令人难以置信的速度发射大口径炮弹，在相当远的范围内造成严重伤害。他们的弹药需要存放在他们旁边，精确的射击可能会引发连锁爆炸。
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n两名技术人员肯定正在安装。杀死他们是没有必要的。
+\nTechprinter 安装受到许多监视支柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这项任务的目标是通过任何必要的手段摧毁技术打印机。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达安装地点，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_TechprinterDemolition.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_TechprinterDemolition.questNameRules.rulesStrings.0,questName->Techprinter 拆除,VFED_TechprinterDemolition.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.0,subject->要塞工程,VFED_ImperialDefenses.generalRules.rulesStrings.0,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.1,subject_story->设计了最强大的防御，仅靠谣言威慑潜在的征服者,VFED_ImperialDefenses.generalRules.rulesStrings.1,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.2,subject_story->精心制作的炮塔将古代设计原理与未来武器相结合,VFED_ImperialDefenses.generalRules.rulesStrings.2,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.3,subject_story->确保帝国的边界坚不可摧，这是帝国独创性的证明,VFED_ImperialDefenses.generalRules.rulesStrings.3,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.4,subject_gerund->重新定义防御艺术,VFED_ImperialDefenses.generalRules.rulesStrings.4,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.0,subject->先进军械,VFED_ImperialWarSolutions.generalRules.rulesStrings.0,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.1,subject_story->创新的火炮弹药，只需一次齐射即可将战场变为优势,VFED_ImperialWarSolutions.generalRules.rulesStrings.1,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.2,subject_story->开发了炮弹，可以刺穿最坚韧的盔甲或用无情的弹片驱散敌人,VFED_ImperialWarSolutions.generalRules.rulesStrings.2,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.3,subject_story->将帝国的炮兵转变为一支能够决定交战条件的力量,VFED_ImperialWarSolutions.generalRules.rulesStrings.3,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.4,subject_gerund->掌握破坏科学,VFED_ImperialWarSolutions.generalRules.rulesStrings.4,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.0,subject->战术拆除,VFED_RemoteDemolition.generalRules.rulesStrings.0,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.1,subject_story->率先使用遥控炸药，改变了攻城战的动态,VFED_RemoteDemolition.generalRules.rulesStrings.1,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.2,subject_story->精心设计的陷阱可以在完美的时刻引爆，在敌人队伍中制造混乱,VFED_RemoteDemolition.generalRules.rulesStrings.2,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.3,subject_story->将战场变成了一个精心控制的环境，每一步都可能是最后一步,VFED_RemoteDemolition.generalRules.rulesStrings.3,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.4,subject_gerund->将惊喜元素提升为一种艺术形式,VFED_RemoteDemolition.generalRules.rulesStrings.4,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.0,operationName->手术 [AdjectiveAny] [NounAny],VFED_OperationName.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.1,NounAny->[ConceptAny],VFED_OperationName.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.2,NounAny->[ColorAny],VFED_OperationName.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.3,NounAny->[Vegetable],VFED_OperationName.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.4,NounAny->[Game],VFED_OperationName.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.5,NounAny->[AnimalAny],VFED_OperationName.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.6,NounAny->[Weapon],VFED_OperationName.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.7,NounAny->[TerrainFeature],VFED_OperationName.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.8,NounAny->[NaturalObject],VFED_OperationName.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.9,NounAny->[TreeType],VFED_OperationName.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.10,NounAny->[Enemy],VFED_OperationName.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.11,NounAny->[Apparel],VFED_OperationName.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.12,NounAny->[Gore],VFED_OperationName.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.13,NounAny->[BodyPart],VFED_OperationName.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.14,ColorAny->[Color],VFED_OperationName.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.15,ColorAny->[ColorBadass],VFED_OperationName.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.16,AnimalAny->[Animal],VFED_OperationName.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.17,AnimalAny->[AnimalBadass],VFED_OperationName.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.0,plotName(nobleTitle==Knight)->无情的骑士,VFED_PlotName.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.1,plotName(nobleTitle==Praetor)->小执政官,VFED_PlotName.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.2,plotName(nobleTitle==Baron)->偏执男爵,VFED_PlotName.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.3,plotName(nobleTitle==Count)->弯曲计数,VFED_PlotName.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.4,plotName(nobleTitle==VFEE_Archcount)->滥用拱计数,VFED_PlotName.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.5,plotName(nobleTitle==VFEE_Marquess)->好战侯爵,VFED_PlotName.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.6,plotName(nobleTitle==Duke)->堕落公爵,VFED_PlotName.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.7,plotName(nobleTitle==VFEE_Archduke)->傲慢大公,VFED_PlotName.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.8,plotName(nobleTitle==Consul)->损坏的consul,VFED_PlotName.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.9,plotName(nobleTitle==VFEE_Magister)->恶意魔导师,VFED_PlotName.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.10,plotName(nobleTitle==VFEE_Despot)->疯狂暴君,VFED_PlotName.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.11,plotName(nobleTitle==Stellarch)->令人作呕的星辰,VFED_PlotName.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.12,plotName(nobleTitle==VFEE_HighStellarch)->令人发指的高星,VFED_PlotName.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.13,plotName(nobleTitle==Emperor)->以自我为中心的皇帝,VFED_PlotName.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
+VFED_AerodroneStation.questDescriptionRules.rulesStrings.0,"questDescription->感谢我们获得的情报，我们现在知道了属于[empire_name]的一个无人机站的位置。这些站点为强大的无人机进行充电和重新装载，这些无人机是可以用强大的导弹齐射轰炸目标的自主无人机。
+\n这些无人机对所有不同意帝国的人都是威胁。他们需要被摧毁。
+\n我们可能会在车站周围发现一些有用的物资。重要的是要记住，弹药库和无人机电池非常不稳定，我们也许可以利用它们来发挥我们的优势。
+\n无人机站受以下保护：
+[力量_描述]
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n该站受到监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这次任务的目标是通过任何必要手段摧毁目前驻扎在这里的所有无人机。
 \n一旦我们到达空间站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_AerodroneStation.questDescriptionRules.rulesStrings.0,"questDescription->感谢我们获得的情报，我们现在知道了属于[empire_name]的一个无人机站的位置。这些站点为强大的无人机进行充电和重新装载，这些无人机是可以用强大的导弹齐射轰炸目标的自主无人机。
+\n这些无人机对所有不同意帝国的人都是威胁。他们需要被摧毁。
+\n我们可能会在车站周围发现一些有用的物资。重要的是要记住，弹药库和无人机电池非常不稳定，我们也许可以利用它们来发挥我们的优势。
+\n无人机站受以下保护：
+[力量_描述]
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n该站受到监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这次任务的目标是通过任何必要手段摧毁目前驻扎在这里的所有无人机。
+\n一旦我们到达空间站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_AerodroneStation.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_AerodroneStation.questNameRules.rulesStrings.0,questName->航空飞机站破坏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_AerodroneStation.questNameRules.rulesStrings.0,questName->航空飞机站破坏,VFED_AerodroneStation.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ChasedDeserter.questDescriptionRules.rulesStrings.0,"questDescription->[asker_nameFull]，[asker_titleIndef] 正在从附近呼叫。 [asker_pronoun] 已经抛弃了 [asker_factionName] 的军队，并且正在被（*威胁）一支忠诚小队（/威胁）追捕。 [asker_pronoun] 希望在 [map_definite] 与您会面。
 \n当心 -如果你接受 [asker_nameDef]，你将成为 [asker_factionName] 的敌人！追击的忠诚小队将立即发起进攻。它由以下部分组成：\n\n[raid/raidPawnKinds]
 \n仅当您想对抗 [asker_factionName] 时才接受。
 \n选择逃兵一方将使帝国永久处于敌对状态，但是它也将使您可以通过通讯控制台访问逃兵网络。您将能够获得有关破碎帝国的情报，并用这些情报换取强大的帝国装备、逃兵发明和新任务。在某些时候，你将能够对狂热的帝国人物发起暗杀任务，以破坏帝国的稳定。
 \n如果你控制着一个有头衔的贵族，他们将失去所有头衔，以及对头衔的要求。然而，他们会为你生成一笔情报，情报的数量取决于他们目前在破碎帝国的排名。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ChasedDeserter.questDescriptionRules.rulesStrings.0,"questDescription->[asker_nameFull]，[asker_titleIndef] 正在从附近呼叫。 [asker_pronoun] 已经抛弃了 [asker_factionName] 的军队，并且正在被（*威胁）一支忠诚小队（/威胁）追捕。 [asker_pronoun] 希望在 [map_definite] 与您会面。
+\n当心 -如果你接受 [asker_nameDef]，你将成为 [asker_factionName] 的敌人！追击的忠诚小队将立即发起进攻。它由以下部分组成：\n\n[raid/raidPawnKinds]
+\n仅当您想对抗 [asker_factionName] 时才接受。
+\n选择逃兵一方将使帝国永久处于敌对状态，但是它也将使您可以通过通讯控制台访问逃兵网络。您将能够获得有关破碎帝国的情报，并用这些情报换取强大的帝国装备、逃兵发明和新任务。在某些时候，你将能够对狂热的帝国人物发起暗杀任务，以破坏帝国的稳定。
+\n如果你控制着一个有头衔的贵族，他们将失去所有头衔，以及对头衔的要求。然而，他们会为你生成一笔情报，情报的数量取决于他们目前在破碎帝国的排名。",VFED_ChasedDeserter.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ChasedDeserter.questNameRules.rulesStrings.0,questName->被追赶的逃兵,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ChasedDeserter.questNameRules.rulesStrings.0,questName->被追赶的逃兵,VFED_ChasedDeserter.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ControlStationRaid.questDescriptionRules.rulesStrings.0,"questDescription->线人网络已向我们转发了属于[empire_name]的控制站的信息。这些前沿哨所负责勘察帝国利益点周围的区域，并向他们发出任何迫在眉睫的威胁的警报。
 \n我们可能会在控制站周围发现一些有用的物资。如果我们有时间，我们应该尽我们所能。
 \n控制站受以下保护：
@@ -23,20 +236,54 @@ VFED_ControlStationRaid.questDescriptionRules.rulesStrings.0,"questDescription->
 \n控制站受到大量监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
 \n这次任务的目标是摧毁监视站终端。一旦完成，奖励就会到来，我们将不得不逃跑。航站楼通常防御严密，位于坚固的建筑内。
 \n一旦我们到达控制站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ControlStationRaid.questDescriptionRules.rulesStrings.0,"questDescription->线人网络已向我们转发了属于[empire_name]的控制站的信息。这些前沿哨所负责勘察帝国利益点周围的区域，并向他们发出任何迫在眉睫的威胁的警报。
+\n我们可能会在控制站周围发现一些有用的物资。如果我们有时间，我们应该尽我们所能。
+\n控制站受以下保护：
+[力量_描述]
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n控制站受到大量监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这次任务的目标是摧毁监视站终端。一旦完成，奖励就会到来，我们将不得不逃跑。航站楼通常防御严密，位于坚固的建筑内。
+\n一旦我们到达控制站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ControlStationRaid.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ControlStationRaid.questNameRules.rulesStrings.0,questName->控制站突袭,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ControlStationRaid.questNameRules.rulesStrings.0,questName->控制站突袭,VFED_ControlStationRaid.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_DeadDrop.questDescriptionRules.rulesStrings.0,questDescription->我们收到了逃兵线人发来的消息，我们的订单已准备好在距离 [map_definite] 不远的地方领取。我们会在那里找到的物品有：\n\n[itemStashContents]\n\n由于这些物品的价值以及[empire_name]在意识到它们丢失后不可避免地会寻找它们的事实，我们应该让我们的物品尽快到达死点。\n\n我们应该确保我们有足够的运载能力来带回所有物品。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeadDrop.questDescriptionRules.rulesStrings.0,questDescription->我们收到了逃兵线人发来的消息，我们的订单已准备好在距离 [map_definite] 不远的地方领取。我们会在那里找到的物品有：\n\n[itemStashContents]\n\n由于这些物品的价值以及[empire_name]在意识到它们丢失后不可避免地会寻找它们的事实，我们应该让我们的物品尽快到达死点。\n\n我们应该确保我们有足够的运载能力来带回所有物品。,VFED_DeadDrop.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_DeadDrop.questNameRules.rulesStrings.0,questName->逃兵死亡地点,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeadDrop.questNameRules.rulesStrings.0,questName->逃兵死亡地点,VFED_DeadDrop.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_DeserterEndgame.questContentRules.rulesStrings.0,"shuttleLetterText->地球上的所有逃兵小组都已被告知现在将要发生的事情。谁都知道，现在是唯一出击的时机。
 \n\n一辆逃兵班车已降落在您所在的地区。它的任务是运送一支逃兵打击部队，包括你选择派去执行此任务的任何人，进入宙斯大炮装置。你的士兵将得到逃兵增援的协助。
 \n\n该装置受到严密保护。此外，帝国的援军几乎会在登陆后立即派遣。你可以期待帝国会带来他们最好、最强大的武器来试图阻止你。
 \n\n你的目标是占领宙斯炮台的控制室。只要你在主控站的射程之内，宙斯大炮就会源源不断地向帝国旗舰开火。目标装甲厚重，击落它需要大量火力。
 \n\n该装置由帝国巨型高盾保护，只要您保持恒定的电源供应，它就可以保护您免受无人机轰炸和切片光束的伤害。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeserterEndgame.questContentRules.rulesStrings.0,"shuttleLetterText->地球上的所有逃兵小组都已被告知现在将要发生的事情。谁都知道，现在是唯一出击的时机。
+\n\n一辆逃兵班车已降落在您所在的地区。它的任务是运送一支逃兵打击部队，包括你选择派去执行此任务的任何人，进入宙斯大炮装置。你的士兵将得到逃兵增援的协助。
+\n\n该装置受到严密保护。此外，帝国的援军几乎会在登陆后立即派遣。你可以期待帝国会带来他们最好、最强大的武器来试图阻止你。
+\n\n你的目标是占领宙斯炮台的控制室。只要你在主控站的射程之内，宙斯大炮就会源源不断地向帝国旗舰开火。目标装甲厚重，击落它需要大量火力。
+\n\n该装置由帝国巨型高盾保护，只要您保持恒定的电源供应，它就可以保护您免受无人机轰炸和切片光束的伤害。",VFED_DeserterEndgame.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_DeserterEndgame.questDescriptionRules.rulesStrings.0,"questDescription->[noble_nameFull] 是 [empire_name] 的皇帝。一个以自我为中心的统治者，将传统看得比[高贵占有欲]人民的生活更重要，[高贵代词]必须不惜一切代价制止。 [noble_pronoun]拒绝适应索菲亚蒙达破碎后的新现实，而是坚持维持旧的生活方式，导致无数生命的浪费。
 \n\n尽管我们发出了[noble_objective]警告，并且有明显的厄运即将来临的迹象，[noble_pronoun]仍然以[noble_possessive]方式顽固不化，将帝国推向某种毁灭。逃兵唯一的希望就是摧毁轨道上的帝国旗舰，这给皇帝带来了压倒性的军事优势。
 \n\n为了做到这一点，我们必须控制位于地球不同地方的三门宙斯大炮。这项任务需要在所有战线上同时执行，因为一旦拿下第一门宙斯大炮，我们的机会就很有限。同时激活这三个功能将确保帝国旗舰彻底毁灭，之后帝国将别无选择，只能解散。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeserterEndgame.questDescriptionRules.rulesStrings.0,"questDescription->[noble_nameFull] 是 [empire_name] 的皇帝。一个以自我为中心的统治者，将传统看得比[高贵占有欲]人民的生活更重要，[高贵代词]必须不惜一切代价制止。 [noble_pronoun]拒绝适应索菲亚蒙达破碎后的新现实，而是坚持维持旧的生活方式，导致无数生命的浪费。
+\n\n尽管我们发出了[noble_objective]警告，并且有明显的厄运即将来临的迹象，[noble_pronoun]仍然以[noble_possessive]方式顽固不化，将帝国推向某种毁灭。逃兵唯一的希望就是摧毁轨道上的帝国旗舰，这给皇帝带来了压倒性的军事优势。
+\n\n为了做到这一点，我们必须控制位于地球不同地方的三门宙斯大炮。这项任务需要在所有战线上同时执行，因为一旦拿下第一门宙斯大炮，我们的机会就很有限。同时激活这三个功能将确保帝国旗舰彻底毁灭，之后帝国将别无选择，只能解散。",VFED_DeserterEndgame.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_DeserterEndgame.questNameRules.rulesStrings.0,questName->以自我为中心的皇帝,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_DeserterEndgame.questNameRules.rulesStrings.0,questName->以自我为中心的皇帝,VFED_DeserterEndgame.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_EmpireBargain.questDescriptionRules.rulesStrings.0,"questDescription->最近 [lastTarget_nameFull] 被暗杀的消息像野火一样在 [empire_name] 贵族中蔓延，助长了异议和叛乱的火焰。曾经被视为微不足道的叛逃者，现在已经开始在各个战线上取得胜利，震动了贵族的镀金笼子。在贵族宫廷阴暗的大厅里，空气中弥漫着窃窃私语，有人向汹涌的叛军提出绝望的讨价还价。
 \n有趣的是，这样的提议已经找到了你。朝廷使者已向[map_label]发送了一封加密信函。如果你选择放弃逃兵的颜色，他们会用精心编码的语言详细说明他们准备向你提供的赏金：
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.0,"questDescription->最近 [lastTarget_nameFull] 被暗杀的消息像野火一样在 [empire_name] 贵族中蔓延，助长了异议和叛乱的火焰。曾经被视为微不足道的叛逃者，现在已经开始在各个战线上取得胜利，震动了贵族的镀金笼子。在贵族宫廷阴暗的大厅里，空气中弥漫着窃窃私语，有人向汹涌的叛军提出绝望的讨价还价。
+\n有趣的是，这样的提议已经找到了你。朝廷使者已向[map_label]发送了一封加密信函。如果你选择放弃逃兵的颜色，他们会用精心编码的语言详细说明他们准备向你提供的赏金：
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.1,"questDescription->[lastTarget_nameFull] 的过早消亡给 [empire_name] 的贵族带来了冲击，将异议的余烬煽成了熊熊的火焰。曾经被视为微不足道的叛逃，现在却在许多战线上取得了胜利，动摇了贵族阶级曾经牢固的堡垒。在贵族宫廷的低声议论声中，空气中弥漫着向迅速崛起的叛军做出疯狂让步的低语。
+\n这个建议也适用于你。帝国的特使已经向[map_label]发送了一份加密公报，概述了如果你决定抛弃逃兵，你将获得的可观利益。
 [奖励描述]
 \n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
 您还必须面对逃兵报复部队，其中包括：
@@ -48,9 +295,23 @@ VFED_EmpireBargain.questDescriptionRules.rulesStrings.1,"questDescription->[last
 \n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
 您还必须面对逃兵报复部队，其中包括：
 [突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.2,"questDescription->[lastTarget_nameFull] 的突然暗杀令 [empire_name] 的贵族圈子感到寒意，引发了一场反抗和反抗的风暴。那些曾经叛逃、被认为无关紧要的人现在正在夺取关键的胜利，导致贵族权力动态发生巨大变化。在迷宫般的宫廷深处，有关与不断壮大的叛乱进行仓促交易的传言令人毛骨悚然地回荡着。
+\n您并没有被排除在这个诱人的交易之外。帝国大使已向 [map_label] 传送了一条神秘信息，揭示了如果你抛弃逃兵，你将获得的奖励。
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
 \n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",li,QuestScriptDef/QuestScriptDef.xml,def
 VFED_EmpireBargain.questDescriptionRules.rulesStrings.2,"questDescription->[lastTarget_nameFull] 的突然暗杀令 [empire_name] 的贵族圈子感到寒意，引发了一场反抗和反抗的风暴。那些曾经叛逃、被认为无关紧要的人现在正在夺取关键的胜利，导致贵族权力动态发生巨大变化。在迷宫般的宫廷深处，有关与不断壮大的叛乱进行仓促交易的传言令人毛骨悚然地回荡着。
 \n您并没有被排除在这个诱人的交易之外。帝国大使已向 [map_label] 传送了一条神秘信息，揭示了如果你抛弃逃兵，你将获得的奖励。
+[奖励描述]
+\n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
+您还必须面对逃兵报复部队，其中包括：
+[突袭/突袭PawnKinds]
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questDescriptionRules.rulesStrings.3,"questDescription->[lastTarget_nameFull] 突然而残酷的暗杀席卷了 [empire_name] 的精英阶层，煽动了叛乱和反抗的火焰。曾经被蔑视为微不足道的叛逃者正在取得意想不到的胜利，动摇了贵族看似坚不可摧的堡垒。在宫廷的阴暗角落里，空气中弥漫着向汹涌的叛军提出绝望联盟的低语。
+\n这个诱人的优惠也已呈现给您。帝国的特使已经向你在[map_label]的前哨站转发了一封隐藏的信件，暗示如果你脱离逃兵，你可以获得的好处。
 [奖励描述]
 \n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
 您还必须面对逃兵报复部队，其中包括：
@@ -62,13 +323,19 @@ VFED_EmpireBargain.questDescriptionRules.rulesStrings.3,"questDescription->[last
 \n如果你接受，你将不再与逃兵结盟。您将失去对逃兵网络的访问权限，并且您将永远无法再次重新加入他们的行列。您的可见度将降低至 0，并且您将成为 [empire_name] 的成员。您将能够使用贵族所带来的所有特权。任何当前活跃的与逃兵相关的任务都将自动失败。
 您还必须面对逃兵报复部队，其中包括：
 [突袭/突袭PawnKinds]
-\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",li,QuestScriptDef/QuestScriptDef.xml,def
+\n如果你继续你的道路，帝国可能会再次与你讨价还价，但不能保证。接下来提供的优惠可能会更加丰厚。",VFED_EmpireBargain.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VFED_EmpireBargain.questNameRules.rulesStrings.0,questName->来自 [empire_name] 的提议,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireBargain.questNameRules.rulesStrings.0,questName->来自 [empire_name] 的提议,VFED_EmpireBargain.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_EmpireRuins.questDescriptionRules.rulesStrings.0,"questDescription->[empire_name] 的大崩溃是一个历史性事件，它改变了这个星球的进程。这艘曾经雄伟的帝国旗舰是帝国技术实力的证明，现在却在一个僻静的地方遭到破坏。
 \n这艘巨轮的残骸散落在数英里的险恶地形上。虽然已破碎并处于休眠状态，但人们相信在其熔化的金属怀抱中埋藏着最后的帝国技术——技术印刷品、独特的装置，甚至可能还有世人尚未见过的机械。对于那些能够驾驭这些被遗忘的奇迹的人来说，进步的潜力甚至可能是统治地位的潜力都很大。
 \n而且，这里还是帝国贵族最后的安息之地。皇帝，这位帝国最受尊敬的人物，可能就是在那艘船上结束了他的生命。如果属实，他和他的贵族宫廷的遗骸可能就是他们自己的宝库，揭示秘密或携带价值不菲的财产。
 \n时间至关重要。这次事故并没有被忽视。其他渴望权力和知识的派系也将目光投向了沉船。如果我们不抓紧时间，我们就有可能因时间的流逝和竞争对手的野心而失去这个机会。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireRuins.questDescriptionRules.rulesStrings.0,"questDescription->[empire_name] 的大崩溃是一个历史性事件，它改变了这个星球的进程。这艘曾经雄伟的帝国旗舰是帝国技术实力的证明，现在却在一个僻静的地方遭到破坏。
+\n这艘巨轮的残骸散落在数英里的险恶地形上。虽然已破碎并处于休眠状态，但人们相信在其熔化的金属怀抱中埋藏着最后的帝国技术——技术印刷品、独特的装置，甚至可能还有世人尚未见过的机械。对于那些能够驾驭这些被遗忘的奇迹的人来说，进步的潜力甚至可能是统治地位的潜力都很大。
+\n而且，这里还是帝国贵族最后的安息之地。皇帝，这位帝国最受尊敬的人物，可能就是在那艘船上结束了他的生命。如果属实，他和他的贵族宫廷的遗骸可能就是他们自己的宝库，揭示秘密或携带价值不菲的财产。
+\n时间至关重要。这次事故并没有被忽视。其他渴望权力和知识的派系也将目光投向了沉船。如果我们不抓紧时间，我们就有可能因时间的流逝和竞争对手的野心而失去这个机会。",VFED_EmpireRuins.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_EmpireRuins.questNameRules.rulesStrings.0,questName->帝国废墟,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_EmpireRuins.questNameRules.rulesStrings.0,questName->帝国废墟,VFED_EmpireRuins.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ImperialConvoy.questDescriptionRules.rulesStrings.0,"questDescription->我们已获悉我们附近有一支属于 [empire_name] 的 maxpack 车队。车队不得不紧急停车，这对我们来说是一次突袭的绝佳机会。虽然最大背包不会受到任何闯入尝试的影响，但卡车周围肯定散落着许多其他贵重物品。
 \n我们需要在他们继续前进之前消灭掉车队中的所有人。
 \n车队受到以下保护：
@@ -76,7 +343,15 @@ VFED_ImperialConvoy.questDescriptionRules.rulesStrings.0,"questDescription->我�
 \n在这样的意外停留期间，帝国会在临时营地周围放置攻击浮标。这些攻击浮标将向帝国发出我们位置的警报，并将触发附近的无人机向浮标位置发射导弹。我们应该优先考虑避免这些陷阱。
 \n这次任务的目标是消灭该地区的所有敌方人员。一旦完成，奖励就会到来，我们将不得不逃跑。
 \n一旦我们到达车队位置，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialConvoy.questDescriptionRules.rulesStrings.0,"questDescription->我们已获悉我们附近有一支属于 [empire_name] 的 maxpack 车队。车队不得不紧急停车，这对我们来说是一次突袭的绝佳机会。虽然最大背包不会受到任何闯入尝试的影响，但卡车周围肯定散落着许多其他贵重物品。
+\n我们需要在他们继续前进之前消灭掉车队中的所有人。
+\n车队受到以下保护：
+[力量_描述]
+\n在这样的意外停留期间，帝国会在临时营地周围放置攻击浮标。这些攻击浮标将向帝国发出我们位置的警报，并将触发附近的无人机向浮标位置发射导弹。我们应该优先考虑避免这些陷阱。
+\n这次任务的目标是消灭该地区的所有敌方人员。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达车队位置，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ImperialConvoy.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ImperialConvoy.questNameRules.rulesStrings.0,questName->帝国车队,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialConvoy.questNameRules.rulesStrings.0,questName->帝国车队,VFED_ImperialConvoy.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ImperialUnderfarmRaid.questDescriptionRules.rulesStrings.0,"questDescription->我们的情报表明[empire_name]在我们的位置附近有一个农场综合体。地下农场为帝国定居点提供稳定的食物供应。摧毁这个农场下的建筑群必然会引起下层阶级的骚乱，因为食物变得稀缺。
 \n该地点有大片空旷的地形，看不到任何掩体。我们应该思考如何解决这个问题。
 \nUnderfarm 综合体受到以下保护：
@@ -85,41 +360,82 @@ VFED_ImperialUnderfarmRaid.questDescriptionRules.rulesStrings.0,"questDescriptio
 \n农田综合体受到许多监视支柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
 \n这项任务的目标是摧毁为农场供水的水管。一旦完成，奖励就会到来，我们将不得不逃跑。
 \n一旦我们到达建筑群，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialUnderfarmRaid.questDescriptionRules.rulesStrings.0,"questDescription->我们的情报表明[empire_name]在我们的位置附近有一个农场综合体。地下农场为帝国定居点提供稳定的食物供应。摧毁这个农场下的建筑群必然会引起下层阶级的骚乱，因为食物变得稀缺。
+\n该地点有大片空旷的地形，看不到任何掩体。我们应该思考如何解决这个问题。
+\nUnderfarm 综合体受到以下保护：
+[力量描述]。
+\n安装处设有 kontarion 炮塔。这是帝国用来消灭远处敌方目标的强大远程武器。 Kontarion 炮塔以令人难以置信的速度发射超密集铀弹，甚至可以穿透最重的装甲。它的弹药需要存放在它旁边，精确的射击可能会引发连锁爆炸。
+\n农田综合体受到许多监视支柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这项任务的目标是摧毁为农场供水的水管。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达建筑群，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ImperialUnderfarmRaid.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ImperialUnderfarmRaid.questNameRules.rulesStrings.0,questName->帝国underfarm突袭,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ImperialUnderfarmRaid.questNameRules.rulesStrings.0,questName->帝国underfarm突袭,VFED_ImperialUnderfarmRaid.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questContentRules.rulesStrings.0,raid/approach_label->袭击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.0,raid/approach_label->袭击,VFED_PlotMission.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questContentRules.rulesStrings.1,shootDown/approach_label->击落,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.1,shootDown/approach_label->击落,VFED_PlotMission.questContentRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questContentRules.rulesStrings.2,falseInvitation/approach_label->虚假邀请,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.2,falseInvitation/approach_label->虚假邀请,VFED_PlotMission.questContentRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questContentRules.rulesStrings.3,raid/approach_desc->[noble_nameFull] 住在 [map_label] 附近的豪宅中。该建筑防御森严，防御严密。袭击这座宅邸将吸引我们最少的注意力，但也意味着最艰难的战斗。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.3,raid/approach_desc->[noble_nameFull] 住在 [map_label] 附近的豪宅中。该建筑防御森严，防御严密。袭击这座宅邸将吸引我们最少的注意力，但也意味着最艰难的战斗。,VFED_PlotMission.questContentRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questContentRules.rulesStrings.4,shootDown/approach_desc->[noble_nameFull] 正在 [map_label] 附近乘坐班车。其他逃兵同意将航天飞机降落在我们附近，但我们必须冒险前往坠毁的航天飞机地点并解决他们。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.4,shootDown/approach_desc->[noble_nameFull] 正在 [map_label] 附近乘坐班车。其他逃兵同意将航天飞机降落在我们附近，但我们必须冒险前往坠毁的航天飞机地点并解决他们。,VFED_PlotMission.questContentRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questContentRules.rulesStrings.5,falseInvitation/approach_desc->利用我们的联系，我们可以邀请 [noble_nameFull] 加入 [map_label]。他们会以为自己是在进行一次例行的贵族访问，但实际上他们将走向厄运。这肯定会引起我们的注意。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questContentRules.rulesStrings.5,falseInvitation/approach_desc->利用我们的联系，我们可以邀请 [noble_nameFull] 加入 [map_label]。他们会以为自己是在进行一次例行的贵族访问，但实际上他们将走向厄运。这肯定会引起我们的注意。,VFED_PlotMission.questContentRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.0,"questDescription(nobleTitle==Knight)->[noble_nameFull] 是 [empire_name] 的一名骑士，因残酷的战术和从囚犯那里获取信息的无情方法而臭名昭著。 [noble_pronoun]因[noble_pronoun]以皇帝的名义犯下的残暴行为而获得了[noble_possessive]的名字，并在其身后留下了毁灭的痕迹。
 \n消灭 [noble_nameFull] 将是逃兵事业的重大胜利，因为 [noble_pronoun] 负责抓捕和审讯我们的许多同情者。完成此任务将扰乱帝国的情报收集行动，并阻碍他们追踪和定位逃兵小组的能力。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.0,"questDescription(nobleTitle==Knight)->[noble_nameFull] 是 [empire_name] 的一名骑士，因残酷的战术和从囚犯那里获取信息的无情方法而臭名昭著。 [noble_pronoun]因[noble_pronoun]以皇帝的名义犯下的残暴行为而获得了[noble_possessive]的名字，并在其身后留下了毁灭的痕迹。
+\n消灭 [noble_nameFull] 将是逃兵事业的重大胜利，因为 [noble_pronoun] 负责抓捕和审讯我们的许多同情者。完成此任务将扰乱帝国的情报收集行动，并阻碍他们追踪和定位逃兵小组的能力。",VFED_PlotMission.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.1,"questDescription(nobleTitle==Praetor)->[noble_nameFull]是[empire_name]的执政官，以[noble_possessive]心胸狭隘和报复心重而闻名，经常因轻微的违规行为而惩罚下属并以此为乐对他人施加[高贵的占有]权力。 [noble_pronoun] 获得了 [noble_possessive] 绰号，因为 [noble_possessive] 倾向于关注琐碎的不满而不是更重要的问题。
 \n暗杀 [noble_nameFull] 对逃兵来说是一个重大福音，因为 [noble_pronoun] 负责监督几个关键定居点的占领，并以对持不同政见者特别严厉而闻名。剥夺[noble_objective]的权力将削弱帝国对该地区的控制，并可能激励其他臣民起来反抗压迫者。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.1,"questDescription(nobleTitle==Praetor)->[noble_nameFull]是[empire_name]的执政官，以[noble_possessive]心胸狭隘和报复心重而闻名，经常因轻微的违规行为而惩罚下属并以此为乐对他人施加[高贵的占有]权力。 [noble_pronoun] 获得了 [noble_possessive] 绰号，因为 [noble_possessive] 倾向于关注琐碎的不满而不是更重要的问题。
+\n暗杀 [noble_nameFull] 对逃兵来说是一个重大福音，因为 [noble_pronoun] 负责监督几个关键定居点的占领，并以对持不同政见者特别严厉而闻名。剥夺[noble_objective]的权力将削弱帝国对该地区的控制，并可能激励其他臣民起来反抗压迫者。",VFED_PlotMission.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.2,"questDescription(nobleTitle==Baron)->[noble_nameFull]是[empire_name]的男爵，以[noble_possessive]偏见观点和对非基线者的歧视性政策而闻名。 [noble_pronoun]由于不宽容和狭隘的世界观而获得这个绰号，这给[noble_possessive]统治下的许多人带来了巨大的痛苦和不公正。
 \n暗杀[noble_nameFull]对于逃兵来说将是一次至关重要的胜利，因为[noble_pronoun]是帝国反异种政策的关键人物，也是他们镇压和征服非基线者的推动力。 [noble_possessive]的死亡将向其他帝国领导人传达一个信息：逃兵不会容忍这种偏执和歧视。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.2,"questDescription(nobleTitle==Baron)->[noble_nameFull]是[empire_name]的男爵，以[noble_possessive]偏见观点和对非基线者的歧视性政策而闻名。 [noble_pronoun]由于不宽容和狭隘的世界观而获得这个绰号，这给[noble_possessive]统治下的许多人带来了巨大的痛苦和不公正。
+\n暗杀[noble_nameFull]对于逃兵来说将是一次至关重要的胜利，因为[noble_pronoun]是帝国反异种政策的关键人物，也是他们镇压和征服非基线者的推动力。 [noble_possessive]的死亡将向其他帝国领导人传达一个信息：逃兵不会容忍这种偏执和歧视。",VFED_PlotMission.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.3,"questDescription(nobleTitle==Count)->[noble_nameFull]是[empire_name]的一个伯爵，以[noble_possessive]腐败和诡计多端而闻名，利用财富和影响力来操纵政治和推进[noble_possessive] ] 自己的利益。 [noble_pronoun] 由于不诚实和不道德的行为而获得这个绰号，经常从事不正当交易并欺骗那些反对 [noble_objective] 的人。
 \n刺杀[noble_nameFull]将对帝国造成重大打击，因为[noble_pronoun]是帝国宫廷的关键人物，拥有巨大的权力和影响力。 [noble_possessive]死亡会破坏政治平衡，并可能引发敌对派系之间的内讧，削弱帝国的凝聚力和应对逃兵威胁的能力。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.3,"questDescription(nobleTitle==Count)->[noble_nameFull]是[empire_name]的一个伯爵，以[noble_possessive]腐败和诡计多端而闻名，利用财富和影响力来操纵政治和推进[noble_possessive] ] 自己的利益。 [noble_pronoun] 由于不诚实和不道德的行为而获得这个绰号，经常从事不正当交易并欺骗那些反对 [noble_objective] 的人。
+\n刺杀[noble_nameFull]将对帝国造成重大打击，因为[noble_pronoun]是帝国宫廷的关键人物，拥有巨大的权力和影响力。 [noble_possessive]死亡会破坏政治平衡，并可能引发敌对派系之间的内讧，削弱帝国的凝聚力和应对逃兵威胁的能力。",VFED_PlotMission.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.4,"questDescription(nobleTitle==VFEE_Archcount)->[noble_nameFull] 是 [empire_name] 的一个拱计数，因 [noble_possessive] 施虐倾向和残酷对待 [noble_possessive] 指挥下的人而臭名昭著。 [noble_pronoun]因虐待行为而获得这个绰号，这种行为在[noble_possessive]之后留下了破碎的生活和破碎的精神。
 \n暗杀 [noble_nameFull] 对于逃兵来说将是一次重大胜利，因为 [noble_pronoun] 负责监督几个重要的帝国防御工事的建设以及囚犯遭受可怕条件的劳改营的管理。 [noble_possessive]的死亡会扰乱帝国的建设项目，并可能激发受压迫劳动者的起义。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.4,"questDescription(nobleTitle==VFEE_Archcount)->[noble_nameFull] 是 [empire_name] 的一个拱计数，因 [noble_possessive] 施虐倾向和残酷对待 [noble_possessive] 指挥下的人而臭名昭著。 [noble_pronoun]因虐待行为而获得这个绰号，这种行为在[noble_possessive]之后留下了破碎的生活和破碎的精神。
+\n暗杀 [noble_nameFull] 对于逃兵来说将是一次重大胜利，因为 [noble_pronoun] 负责监督几个重要的帝国防御工事的建设以及囚犯遭受可怕条件的劳改营的管理。 [noble_possessive]的死亡会扰乱帝国的建设项目，并可能激发受压迫劳动者的起义。",VFED_PlotMission.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.5,"questDescription(nobleTitle==VFEE_Marquess)->[noble_nameFull] 是 [empire_name] 的一位侯爵，以 [noble_possessive] 侵略性和军国主义的治理方式而闻名，主张扩张帝国的军事力量和压制不同的声音。 [noble_pronoun] 由于对军事力量和纪律的热忱奉献以及战争是解决所有问题的信念而获得这个绰号。
 \n消灭[noble_nameFull]对于逃兵来说将是一次至关重要的胜利，因为[noble_pronoun]是帝国军事化努力的主要支持者，也是其扩张主义政策背后的推动力。 [noble_possessive]的死亡会扰乱帝国的征服计划，并可能阻止其他领导人采取类似的侵略策略。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.5,"questDescription(nobleTitle==VFEE_Marquess)->[noble_nameFull] 是 [empire_name] 的一位侯爵，以 [noble_possessive] 侵略性和军国主义的治理方式而闻名，主张扩张帝国的军事力量和压制不同的声音。 [noble_pronoun] 由于对军事力量和纪律的热忱奉献以及战争是解决所有问题的信念而获得这个绰号。
+\n消灭[noble_nameFull]对于逃兵来说将是一次至关重要的胜利，因为[noble_pronoun]是帝国军事化努力的主要支持者，也是其扩张主义政策背后的推动力。 [noble_possessive]的死亡会扰乱帝国的征服计划，并可能阻止其他领导人采取类似的侵略策略。",VFED_PlotMission.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.6,"questDescription(nobleTitle==Duke)->[noble_nameFull] 是一位 [empire_name] 公爵，以享乐主义生活方式和堕落行为而闻名，利用财富和影响力沉迷于各种恶习和放荡。 [noble_pronoun] 由于不道德和腐败行为而获得这个绰号，经常利用权力剥削和虐待他下面的人。
 \n刺杀[noble_nameFull]将对帝国造成重大打击，因为[noble_pronoun]是帝国宫廷的关键人物，拥有巨大的权力和影响力。 [noble_possessive] 死亡会破坏政治平衡，并有可能为逃兵间谍和同情者提供获取宝贵情报的机会。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.6,"questDescription(nobleTitle==Duke)->[noble_nameFull] 是一位 [empire_name] 公爵，以享乐主义生活方式和堕落行为而闻名，利用财富和影响力沉迷于各种恶习和放荡。 [noble_pronoun] 由于不道德和腐败行为而获得这个绰号，经常利用权力剥削和虐待他下面的人。
+\n刺杀[noble_nameFull]将对帝国造成重大打击，因为[noble_pronoun]是帝国宫廷的关键人物，拥有巨大的权力和影响力。 [noble_possessive] 死亡会破坏政治平衡，并有可能为逃兵间谍和同情者提供获取宝贵情报的机会。",VFED_PlotMission.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.7,"questDescription(nobleTitle==VFEE_Archduke)->[noble_nameFull] 是 [empire_name] 的大公，以 [noble_possessive] 对那些 [noble_pronoun] 认为低于 [noble_objective] 的人采取傲慢和轻蔑的态度而闻名，经常贬低并侮辱[贵族占有]下属和对手。 [noble_pronoun] 因压倒性的权利感和优越感而获得这个绰号，这也为 [noble_objective] 赢得了难以共事且令人不愉快的声誉。
 \n[noble_nameFull] 在 [noble_possessive] 同行中普遍不受欢迎，他们可能会欢迎指挥变更并投奔我们的事业，从而提供宝贵的资源和信息。 [noble_possessive]的死亡也将警告其他帝国领导人，逃兵不会容忍这种傲慢和对他人的不尊重，这可能会激励帝国士兵加入逃兵事业并推翻压迫性的帝国。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.7,"questDescription(nobleTitle==VFEE_Archduke)->[noble_nameFull] 是 [empire_name] 的大公，以 [noble_possessive] 对那些 [noble_pronoun] 认为低于 [noble_objective] 的人采取傲慢和轻蔑的态度而闻名，经常贬低并侮辱[贵族占有]下属和对手。 [noble_pronoun] 因压倒性的权利感和优越感而获得这个绰号，这也为 [noble_objective] 赢得了难以共事且令人不愉快的声誉。
+\n[noble_nameFull] 在 [noble_possessive] 同行中普遍不受欢迎，他们可能会欢迎指挥变更并投奔我们的事业，从而提供宝贵的资源和信息。 [noble_possessive]的死亡也将警告其他帝国领导人，逃兵不会容忍这种傲慢和对他人的不尊重，这可能会激励帝国士兵加入逃兵事业并推翻压迫性的帝国。",VFED_PlotMission.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.8,"questDescription(nobleTitle==Consul)->[noble_nameFull] 是 [empire_name] 的执政官，在帝国宫廷中身居高位，以 [noble_possessive] 不道德和不道德的行为而闻名。 [noble_pronoun] 因贿赂、贪污和其他腐败行为而获得这个绰号，[noble_pronoun] 利用这些行为来维持 [noble_possessive] 的地位和对皇帝的影响。
 \n[noble_nameFull] 深受人民的厌恶，他们遭受 [noble_possessive] 腐败行为以及由此造成的经济不平等和不公正。 [noble_possessive] 的死亡可能会激发受压迫人群的叛乱，并可能影响帝国宫廷的其他成员投奔逃兵事业，为对抗帝国提供宝贵的资源和支持。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.8,"questDescription(nobleTitle==Consul)->[noble_nameFull] 是 [empire_name] 的执政官，在帝国宫廷中身居高位，以 [noble_possessive] 不道德和不道德的行为而闻名。 [noble_pronoun] 因贿赂、贪污和其他腐败行为而获得这个绰号，[noble_pronoun] 利用这些行为来维持 [noble_possessive] 的地位和对皇帝的影响。
+\n[noble_nameFull] 深受人民的厌恶，他们遭受 [noble_possessive] 腐败行为以及由此造成的经济不平等和不公正。 [noble_possessive] 的死亡可能会激发受压迫人群的叛乱，并可能影响帝国宫廷的其他成员投奔逃兵事业，为对抗帝国提供宝贵的资源和支持。",VFED_PlotMission.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.9,"questDescription(nobleTitle==VFEE_Magister)->[noble_nameFull]是[empire_name]的一名魔导师，在帝国宫廷中身居高位，以[noble_possessive]残酷和压迫性战术而闻名。 [noble_pronoun] 因为了维持服从并向其他民众灌输恐惧而屠杀 [noble_possessive] 自己的臣民而闻名，因此获得了 [noble_possessive] 绰号。
 \n刺杀[noble_nameFull]将是对帝国的重大打击，也是逃兵的重大胜利，让我们离最终任务又近了一步。 [noble_possessive]的死亡不仅会破坏政治平衡，还会消除一个对人民进行残酷压迫和征服的关键人物。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.9,"questDescription(nobleTitle==VFEE_Magister)->[noble_nameFull]是[empire_name]的一名魔导师，在帝国宫廷中身居高位，以[noble_possessive]残酷和压迫性战术而闻名。 [noble_pronoun] 因为了维持服从并向其他民众灌输恐惧而屠杀 [noble_possessive] 自己的臣民而闻名，因此获得了 [noble_possessive] 绰号。
+\n刺杀[noble_nameFull]将是对帝国的重大打击，也是逃兵的重大胜利，让我们离最终任务又近了一步。 [noble_possessive]的死亡不仅会破坏政治平衡，还会消除一个对人民进行残酷压迫和征服的关键人物。",VFED_PlotMission.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.10,"questDescription(nobleTitle==VFEE_Despot)->[noble_nameFull] 是 [empire_name] 的暴君，在帝国宫廷中身居高位，以 [noble_possessive] 的疯狂和堕落而闻名。 [noble_pronoun] 因 [noble_possessive] 施虐和残忍行为而闻名，包括强迫众多臣民在 [noble_possessive] 个人游乐屋中服役，不服从将被处以死刑。
 \n暗杀[noble_nameFull]将是逃兵事业的关键胜利，因为[noble_possessive]下台不仅会破坏政治平衡，还会消除一个对人民的不人道待遇负有责任的关键人物。 [noble_possessive]死亡也可能会削弱帝国军队的士气，并可能激发受压迫群众的叛乱。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.10,"questDescription(nobleTitle==VFEE_Despot)->[noble_nameFull] 是 [empire_name] 的暴君，在帝国宫廷中身居高位，以 [noble_possessive] 的疯狂和堕落而闻名。 [noble_pronoun] 因 [noble_possessive] 施虐和残忍行为而闻名，包括强迫众多臣民在 [noble_possessive] 个人游乐屋中服役，不服从将被处以死刑。
+\n暗杀[noble_nameFull]将是逃兵事业的关键胜利，因为[noble_possessive]下台不仅会破坏政治平衡，还会消除一个对人民的不人道待遇负有责任的关键人物。 [noble_possessive]死亡也可能会削弱帝国军队的士气，并可能激发受压迫群众的叛乱。",VFED_PlotMission.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.11,"questDescription(nobleTitle==Stellarch)->[noble_nameFull] 是 [empire_name] 的一位强大且令人畏惧的星领主，以 [noble_possessive] 无情的战术和优生信仰而闻名。 [noble_pronoun] 因 [noble_possessive] 对任何有任何畸形或残疾的贵族儿童强制安乐死而闻名，这种做法是残酷、不人道和错误的，因此赢得了 [noble_possessive] 绰号。
 \n暗杀[noble_nameFull]将是对帝国政权的重大打击，因为它将消除一个对优生实践和迫害残疾人负责的关键人物。它还将对帝国宣传机器造成打击，该机器声称该政权正在促进“基因纯度”以改善帝国。完成此任务将使我们掌握最终的任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.11,"questDescription(nobleTitle==Stellarch)->[noble_nameFull] 是 [empire_name] 的一位强大且令人畏惧的星领主，以 [noble_possessive] 无情的战术和优生信仰而闻名。 [noble_pronoun] 因 [noble_possessive] 对任何有任何畸形或残疾的贵族儿童强制安乐死而闻名，这种做法是残酷、不人道和错误的，因此赢得了 [noble_possessive] 绰号。
+\n暗杀[noble_nameFull]将是对帝国政权的重大打击，因为它将消除一个对优生实践和迫害残疾人负责的关键人物。它还将对帝国宣传机器造成打击，该机器声称该政权正在促进“基因纯度”以改善帝国。完成此任务将使我们掌握最终的任务。",VFED_PlotMission.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questDescriptionRules.rulesStrings.12,"questDescription(nobleTitle==VFEE_HighStellarch)->[noble_nameFull] 是 [empire_name] 的一位高级领主，因在 [noble_possessive] 统治下采用无情战术和残酷对待公民而臭名昭著，经常下令大规模屠杀处决、神圣地狱的轰炸以及对哪怕是最轻微的违规行为的严厉惩罚。 [noble_pronoun] 受到许多生活在 [noble_possessive] 管辖下的人的恐惧和鄙视。
 \n刺杀[noble_nameFull]将严重削弱帝国的军事和政治权力，因为[noble_pronoun]是皇帝最信任的顾问和指挥官之一。此外，这还会激发长期在其残暴政权下受苦受难的人民的反抗和抵抗。完成这个任务将为我们的最终任务奠定基础，揭露 t我们需要三个宙斯大炮位置才能击落帝国旗舰。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questDescriptionRules.rulesStrings.12,"questDescription(nobleTitle==VFEE_HighStellarch)->[noble_nameFull] 是 [empire_name] 的一位高级领主，因在 [noble_possessive] 统治下采用无情战术和残酷对待公民而臭名昭著，经常下令大规模屠杀处决、神圣地狱的轰炸以及对哪怕是最轻微的违规行为的严厉惩罚。 [noble_pronoun] 受到许多生活在 [noble_possessive] 管辖下的人的恐惧和鄙视。
+\n刺杀[noble_nameFull]将严重削弱帝国的军事和政治权力，因为[noble_pronoun]是皇帝最信任的顾问和指挥官之一。此外，这还会激发长期在其残暴政权下受苦受难的人民的反抗和抵抗。完成这个任务将为我们的最终任务奠定基础，揭露 t我们需要三个宙斯大炮位置才能击落帝国旗舰。",VFED_PlotMission.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VFED_PlotMission.questNameRules.rulesStrings.0,questName->[plotName],li,QuestScriptDef/QuestScriptDef.xml,def
-VFED_PlotMission.root.nodes.8.title,$nobleTitle,VFED_PlotMission.root.nodes.8.title,QuestScriptDef/QuestScriptDef.xml,def
+VFED_PlotMission.questNameRules.rulesStrings.0,questName->[plotName],VFED_PlotMission.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings.0,"questDescription->我们的情报使我们能够查明属于[empire_name]的航天飞机中转站的位置。这些中转站允许航天飞机在目的地之间加油。摧毁它将极大地阻碍帝国在星球上自由航行和为其前沿基地补给的能力。
 \n我们也许能够触发燃料容器的连锁爆炸，造成严重破坏，让我们的工作变得更容易。
 \n我们可能会在中转站周围发现一些有用的物资。如果我们有时间，我们应该尽我们所能。
@@ -129,7 +445,17 @@ VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings.0,"questDescription->
 \n中转站有监视柱保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
 \n此任务的目标是摧毁所有燃料容器。一旦完成，奖励就会到来，我们将不得不逃跑。
 \n一旦我们到达中转站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings.0,"questDescription->我们的情报使我们能够查明属于[empire_name]的航天飞机中转站的位置。这些中转站允许航天飞机在目的地之间加油。摧毁它将极大地阻碍帝国在星球上自由航行和为其前沿基地补给的能力。
+\n我们也许能够触发燃料容器的连锁爆炸，造成严重破坏，让我们的工作变得更容易。
+\n我们可能会在中转站周围发现一些有用的物资。如果我们有时间，我们应该尽我们所能。
+\n航天飞机中转站受到以下保护：
+[力量_描述]
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n中转站有监视柱保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n此任务的目标是摧毁所有燃料容器。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达中转站，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ShuttleStagingPost.questNameRules.rulesStrings.0,questName->航天飞机停靠站,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_ShuttleStagingPost.questNameRules.rulesStrings.0,questName->航天飞机停靠站,VFED_ShuttleStagingPost.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_SupplyDepotRaid.questDescriptionRules.rulesStrings.0,"questDescription->我们收集到的情报使我们能够深入了解属于[empire_name]的补给站的位置。像这样的补给站通常分散在帝国定居点周围，作为最有价值资源的安全储存。将这些补给站隐藏起来可以阻止任何袭击者攻击这些定居点。
 \n该化合物保证包含大量补给箱。窃取这些物品必然会减慢帝国战争的速度。
 \n我们也有可能会发现额外的生物安全板条箱，它只能由贵族出身的人打开。
@@ -138,7 +464,16 @@ VFED_SupplyDepotRaid.questDescriptionRules.rulesStrings.0,"questDescription->我
 \n该院落受到监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
 \n此任务的目标是打开该地区的所有补给箱。一旦完成，奖励就会到来，我们将不得不逃跑。
 \n一旦我们到达大院，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_SupplyDepotRaid.questDescriptionRules.rulesStrings.0,"questDescription->我们收集到的情报使我们能够深入了解属于[empire_name]的补给站的位置。像这样的补给站通常分散在帝国定居点周围，作为最有价值资源的安全储存。将这些补给站隐藏起来可以阻止任何袭击者攻击这些定居点。
+\n该化合物保证包含大量补给箱。窃取这些物品必然会减慢帝国战争的速度。
+\n我们也有可能会发现额外的生物安全板条箱，它只能由贵族出身的人打开。
+\n补给站受以下保护：
+[力量_描述]
+\n该院落受到监视柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n此任务的目标是打开该地区的所有补给箱。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达大院，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_SupplyDepotRaid.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_SupplyDepotRaid.questNameRules.rulesStrings.0,questName->补给站突袭,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_SupplyDepotRaid.questNameRules.rulesStrings.0,questName->补给站突袭,VFED_SupplyDepotRaid.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_TechprinterDemolition.questDescriptionRules.rulesStrings.0,"questDescription->我们收到了在我们位置附近安装了属于 [empire_name] 的 techprinter 的消息。技术印刷机对环境造成了巨大的危害，技术修道士利用技术印刷机在技术印刷品上复制他们的知识。
 \n此过程中使用的 Techite 圆盘具有剧毒且易燃。我们也许能够点燃一堆这样的圆盘并看到地狱的展开。
 \ntechprinter 安装受以下保护：
@@ -149,51 +484,109 @@ VFED_TechprinterDemolition.questDescriptionRules.rulesStrings.0,"questDescriptio
 \nTechprinter 安装受到许多监视支柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
 \n这项任务的目标是通过任何必要的手段摧毁技术打印机。一旦完成，奖励就会到来，我们将不得不逃跑。
 \n一旦我们到达安装地点，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_TechprinterDemolition.questDescriptionRules.rulesStrings.0,"questDescription->我们收到了在我们位置附近安装了属于 [empire_name] 的 techprinter 的消息。技术印刷机对环境造成了巨大的危害，技术修道士利用技术印刷机在技术印刷品上复制他们的知识。
+\n此过程中使用的 Techite 圆盘具有剧毒且易燃。我们也许能够点燃一堆这样的圆盘并看到地狱的展开。
+\ntechprinter 安装受以下保护：
+[力量描述]。
+\n安装处有两个帕林托炮塔。它们是强大的反步兵武器，能够以令人难以置信的速度发射大口径炮弹，在相当远的范围内造成严重伤害。他们的弹药需要存放在他们旁边，精确的射击可能会引发连锁爆炸。
+\n我们还获悉，该地点受到许多地面安装的前锋炮塔的保护。尽管射程有限，但这些炮塔可以轻松暴露我们的接近并为帝国军队提供火力掩护。
+\n两名技术人员肯定正在安装。杀死他们是没有必要的。
+\nTechprinter 安装受到许多监视支柱的保护。不应该接近它们，而应该从远处禁用它们——要么摧毁它们，要么切断它们的电源。一旦激活，它们将大大提高我们的知名度。
+\n这项任务的目标是通过任何必要的手段摧毁技术打印机。一旦完成，奖励就会到来，我们将不得不逃跑。
+\n一旦我们到达安装地点，如果我们的能见度足够高，我们就可以期待帝国的回应。我们只有有限的时间来完成任务。",VFED_TechprinterDemolition.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_TechprinterDemolition.questNameRules.rulesStrings.0,questName->Techprinter 拆除,li,QuestScriptDef/QuestScriptDef.xml,def
+VFED_TechprinterDemolition.questNameRules.rulesStrings.0,questName->Techprinter 拆除,VFED_TechprinterDemolition.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VFED_ImperialDefenses.generalRules.rulesStrings.0,subject->要塞工程,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.0,subject->要塞工程,VFED_ImperialDefenses.generalRules.rulesStrings.0,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialDefenses.generalRules.rulesStrings.1,subject_story->设计了最强大的防御，仅靠谣言威慑潜在的征服者,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.1,subject_story->设计了最强大的防御，仅靠谣言威慑潜在的征服者,VFED_ImperialDefenses.generalRules.rulesStrings.1,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialDefenses.generalRules.rulesStrings.2,subject_story->精心制作的炮塔将古代设计原理与未来武器相结合,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.2,subject_story->精心制作的炮塔将古代设计原理与未来武器相结合,VFED_ImperialDefenses.generalRules.rulesStrings.2,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialDefenses.generalRules.rulesStrings.3,subject_story->确保帝国的边界坚不可摧，这是帝国独创性的证明,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.3,subject_story->确保帝国的边界坚不可摧，这是帝国独创性的证明,VFED_ImperialDefenses.generalRules.rulesStrings.3,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialDefenses.generalRules.rulesStrings.4,subject_gerund->重新定义防御艺术,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialDefenses.generalRules.rulesStrings.4,subject_gerund->重新定义防御艺术,VFED_ImperialDefenses.generalRules.rulesStrings.4,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialWarSolutions.generalRules.rulesStrings.0,subject->先进军械,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.0,subject->先进军械,VFED_ImperialWarSolutions.generalRules.rulesStrings.0,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialWarSolutions.generalRules.rulesStrings.1,subject_story->创新的火炮弹药，只需一次齐射即可将战场变为优势,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.1,subject_story->创新的火炮弹药，只需一次齐射即可将战场变为优势,VFED_ImperialWarSolutions.generalRules.rulesStrings.1,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialWarSolutions.generalRules.rulesStrings.2,subject_story->开发了炮弹，可以刺穿最坚韧的盔甲或用无情的弹片驱散敌人,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.2,subject_story->开发了炮弹，可以刺穿最坚韧的盔甲或用无情的弹片驱散敌人,VFED_ImperialWarSolutions.generalRules.rulesStrings.2,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialWarSolutions.generalRules.rulesStrings.3,subject_story->将帝国的炮兵转变为一支能够决定交战条件的力量,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.3,subject_story->将帝国的炮兵转变为一支能够决定交战条件的力量,VFED_ImperialWarSolutions.generalRules.rulesStrings.3,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_ImperialWarSolutions.generalRules.rulesStrings.4,subject_gerund->掌握破坏科学,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_ImperialWarSolutions.generalRules.rulesStrings.4,subject_gerund->掌握破坏科学,VFED_ImperialWarSolutions.generalRules.rulesStrings.4,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_RemoteDemolition.generalRules.rulesStrings.0,subject->战术拆除,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.0,subject->战术拆除,VFED_RemoteDemolition.generalRules.rulesStrings.0,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_RemoteDemolition.generalRules.rulesStrings.1,subject_story->率先使用遥控炸药，改变了攻城战的动态,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.1,subject_story->率先使用遥控炸药，改变了攻城战的动态,VFED_RemoteDemolition.generalRules.rulesStrings.1,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_RemoteDemolition.generalRules.rulesStrings.2,subject_story->精心设计的陷阱可以在完美的时刻引爆，在敌人队伍中制造混乱,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.2,subject_story->精心设计的陷阱可以在完美的时刻引爆，在敌人队伍中制造混乱,VFED_RemoteDemolition.generalRules.rulesStrings.2,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_RemoteDemolition.generalRules.rulesStrings.3,subject_story->将战场变成了一个精心控制的环境，每一步都可能是最后一步,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.3,subject_story->将战场变成了一个精心控制的环境，每一步都可能是最后一步,VFED_RemoteDemolition.generalRules.rulesStrings.3,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_RemoteDemolition.generalRules.rulesStrings.4,subject_gerund->将惊喜元素提升为一种艺术形式,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFED_RemoteDemolition.generalRules.rulesStrings.4,subject_gerund->将惊喜元素提升为一种艺术形式,VFED_RemoteDemolition.generalRules.rulesStrings.4,ResearchProjectDef/ResearchProjectDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.0,operationName->手术 [AdjectiveAny] [NounAny],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.0,operationName->手术 [AdjectiveAny] [NounAny],VFED_OperationName.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.1,NounAny->[ConceptAny],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.1,NounAny->[ConceptAny],VFED_OperationName.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.2,NounAny->[ColorAny],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.2,NounAny->[ColorAny],VFED_OperationName.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.3,NounAny->[Vegetable],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.3,NounAny->[Vegetable],VFED_OperationName.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.4,NounAny->[Game],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.4,NounAny->[Game],VFED_OperationName.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.5,NounAny->[AnimalAny],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.5,NounAny->[AnimalAny],VFED_OperationName.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.6,NounAny->[Weapon],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.6,NounAny->[Weapon],VFED_OperationName.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.7,NounAny->[TerrainFeature],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.7,NounAny->[TerrainFeature],VFED_OperationName.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.8,NounAny->[NaturalObject],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.8,NounAny->[NaturalObject],VFED_OperationName.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.9,NounAny->[TreeType],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.9,NounAny->[TreeType],VFED_OperationName.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.10,NounAny->[Enemy],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.10,NounAny->[Enemy],VFED_OperationName.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.11,NounAny->[Apparel],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.11,NounAny->[Apparel],VFED_OperationName.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.12,NounAny->[Gore],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.12,NounAny->[Gore],VFED_OperationName.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.13,NounAny->[BodyPart],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.13,NounAny->[BodyPart],VFED_OperationName.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.14,ColorAny->[Color],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.14,ColorAny->[Color],VFED_OperationName.rulePack.rulesStrings.14,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.15,ColorAny->[ColorBadass],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.15,ColorAny->[ColorBadass],VFED_OperationName.rulePack.rulesStrings.15,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.16,AnimalAny->[Animal],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.16,AnimalAny->[Animal],VFED_OperationName.rulePack.rulesStrings.16,RulePackDef/RulePackDef.xml,def
 VFED_OperationName.rulePack.rulesStrings.17,AnimalAny->[AnimalBadass],li,RulePackDef/RulePackDef.xml,def
+VFED_OperationName.rulePack.rulesStrings.17,AnimalAny->[AnimalBadass],VFED_OperationName.rulePack.rulesStrings.17,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.0,plotName(nobleTitle==Knight)->无情的骑士,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.0,plotName(nobleTitle==Knight)->无情的骑士,VFED_PlotName.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.1,plotName(nobleTitle==Praetor)->小执政官,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.1,plotName(nobleTitle==Praetor)->小执政官,VFED_PlotName.rulePack.rulesStrings.1,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.2,plotName(nobleTitle==Baron)->偏执男爵,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.2,plotName(nobleTitle==Baron)->偏执男爵,VFED_PlotName.rulePack.rulesStrings.2,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.3,plotName(nobleTitle==Count)->弯曲计数,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.3,plotName(nobleTitle==Count)->弯曲计数,VFED_PlotName.rulePack.rulesStrings.3,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.4,plotName(nobleTitle==VFEE_Archcount)->滥用拱计数,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.4,plotName(nobleTitle==VFEE_Archcount)->滥用拱计数,VFED_PlotName.rulePack.rulesStrings.4,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.5,plotName(nobleTitle==VFEE_Marquess)->好战侯爵,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.5,plotName(nobleTitle==VFEE_Marquess)->好战侯爵,VFED_PlotName.rulePack.rulesStrings.5,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.6,plotName(nobleTitle==Duke)->堕落公爵,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.6,plotName(nobleTitle==Duke)->堕落公爵,VFED_PlotName.rulePack.rulesStrings.6,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.7,plotName(nobleTitle==VFEE_Archduke)->傲慢大公,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.7,plotName(nobleTitle==VFEE_Archduke)->傲慢大公,VFED_PlotName.rulePack.rulesStrings.7,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.8,plotName(nobleTitle==Consul)->损坏的consul,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.8,plotName(nobleTitle==Consul)->损坏的consul,VFED_PlotName.rulePack.rulesStrings.8,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.9,plotName(nobleTitle==VFEE_Magister)->恶意魔导师,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.9,plotName(nobleTitle==VFEE_Magister)->恶意魔导师,VFED_PlotName.rulePack.rulesStrings.9,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.10,plotName(nobleTitle==VFEE_Despot)->疯狂暴君,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.10,plotName(nobleTitle==VFEE_Despot)->疯狂暴君,VFED_PlotName.rulePack.rulesStrings.10,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.11,plotName(nobleTitle==Stellarch)->令人作呕的星辰,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.11,plotName(nobleTitle==Stellarch)->令人作呕的星辰,VFED_PlotName.rulePack.rulesStrings.11,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.12,plotName(nobleTitle==VFEE_HighStellarch)->令人发指的高星,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.12,plotName(nobleTitle==VFEE_HighStellarch)->令人发指的高星,VFED_PlotName.rulePack.rulesStrings.12,RulePackDef/RulePackDef.xml,def
 VFED_PlotName.rulePack.rulesStrings.13,plotName(nobleTitle==Emperor)->以自我为中心的皇帝,li,RulePackDef/RulePackDef.xml,def
+VFED_PlotName.rulePack.rulesStrings.13,plotName(nobleTitle==Emperor)->以自我为中心的皇帝,VFED_PlotName.rulePack.rulesStrings.13,RulePackDef/RulePackDef.xml,def

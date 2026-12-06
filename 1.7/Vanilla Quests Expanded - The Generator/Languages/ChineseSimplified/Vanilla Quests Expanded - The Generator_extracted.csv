@@ -1,6 +1,409 @@
 key,text,tag,file,type
+VQE_AbandonedARC.questContentRules.rulesStrings.0,allObjectsStudiedMessage->所有对象均已研究。您已经收集了信息，现在可以离开了。,VQE_AbandonedARC.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questContentRules.rulesStrings.1,halfOfObjectsDestroyedMessage->一半以上的研究数据已丢失。,VQE_AbandonedARC.questContentRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.0,"questDescription->根据在旧原型站点上提取的数据，我们设法找到了[adj]工业综合体的位置，[arcName]的建设仍在此处继续进行。这个庞大的设施曾经熙熙攘攘，挤满了不断突破技术界限的工程师和科学家，但现在它却寂静无声，随着时间的流逝而消失。
+
+该站点包含 [siteDetails]，但现在是 [siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+成功完成本次探险[questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.1,"questDescription->来自原型站点的数据揭示了 [adj] 工业场的坐标，[arcName] 在那里由 [inventor_nameFull] 及其团队进一步开发。该设施占地广阔，生锈的框架和摇摇欲坠的墙壁暗示着它昔日的辉煌。
+
+建筑群内有[siteDetails]，但在进行任何有意义的研究之前必须处理[siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+正在解决此任务 [questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.2,"questDescription->通过分析原型数据，我们确定了 [adj] 施工场地的位置，该施工场地将作为 [arcName] 项目的下一步。这个曾经是工业雄心的灯塔，现在是创新的墓地，其机械在露天下腐烂。
+
+在里面，你会发现[siteDetails]，但它是[siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+您在这里所做的努力[questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.3,"questDescription->从旧原型中检索到的数据引导我们找到了一个 [adj] 工业综合体，它对于推进 [arcName] 项目至关重要。该设施曾经是一个繁荣的技术发展中心，现在已成为废墟，其大厅仅随风回响。
+
+遗迹中有[siteDetails]，但该建筑群已变成[siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+完成此任务[questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.4,adj->被遗忘,VQE_AbandonedARC.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.5,adj->古代,VQE_AbandonedARC.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.6,adj->废弃,VQE_AbandonedARC.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.7,adj->蔓延,VQE_AbandonedARC.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.8,adj->已腐烂,VQE_AbandonedARC.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.9,adj->杂草丛生,VQE_AbandonedARC.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.10,adj->毁了,VQE_AbandonedARC.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.11,adj->工业,VQE_AbandonedARC.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.12,adj->已放弃,VQE_AbandonedARC.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.13,arcName->ARC,VQE_AbandonedARC.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.14,arcName->发电机,VQE_AbandonedARC.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.15,arcName->机器,VQE_AbandonedARC.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.16,arcName->核心,VQE_AbandonedARC.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.17,arcName->电源,VQE_AbandonedARC.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.18,arcName->设备,VQE_AbandonedARC.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.19,arcName->神器,VQE_AbandonedARC.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.20,siteDetails->古代机械和未完成的发电机组件,VQE_AbandonedARC.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.21,siteDetails->关键研究笔记和大型发电机组件,VQE_AbandonedARC.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.22,siteDetails->宝贵的原理图和工业设备,VQE_AbandonedARC.questDescriptionRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.23,siteDetails->研究数据和原型机械,VQE_AbandonedARC.questDescriptionRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.24,siteDetails->复杂设备和实验发电机蓝图,VQE_AbandonedARC.questDescriptionRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.25,siteDetails->废弃的工业机器和研究档案,VQE_AbandonedARC.questDescriptionRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.26,siteDetails->基本研究笔记和独特的生成器部件,VQE_AbandonedARC.questDescriptionRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.27,siteThreat->[Number]搜捕行动的所在地[AnimalPlural],VQE_AbandonedARC.questDescriptionRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.28,siteThreat->因[Number]搜捕而泛滥[AnimalPlural],VQE_AbandonedARC.questDescriptionRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.29,siteThreat->居住着一群[AnimalPlural],VQE_AbandonedARC.questDescriptionRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.30,siteThreat->被[Number]侵略性的[AnimalPlural]守护,VQE_AbandonedARC.questDescriptionRules.rulesStrings.30,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.31,siteThreat->被[Number]敌对势力[AnimalPlural]占领,VQE_AbandonedARC.questDescriptionRules.rulesStrings.31,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.32,studyWarning->需要仔细检查该区域才能发现有价值的信息。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.32,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.33,studyWarning->您必须仔细研究古代机器和发电机组件。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.33,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.34,studyWarning->要获得见解，您需要彻底研究研究笔记和生成器部件。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.34,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.35,studyWarning->彻底调查是从网站检索有用数据的关键。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.35,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.36,studyWarning->此处的数据可能至关重要，因此必须尽一切努力彻底研究该区域。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.36,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.37,questFailWarning->如果超过一半的可研究机器和笔记被摧毁，任务就会失败。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.37,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.38,questFailWarning->对复合体造成过多损坏将导致失败。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.38,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.39,questFailWarning->销毁过多的研究材料将导致任务失败。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.39,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.40,questFailWarning->未能保留足够的可研究组件将结束任务。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.40,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.41,questFailWarning->注意你的行为；使命在于维护网站的完整性。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.41,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.42,questOutcome->可以引导我们到达实际的 ARC 位置。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.42,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.43,questOutcome->可能会发现真正的 ARC 站点。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.43,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.44,questOutcome->可能会向我们指出最终的 ARC 项目。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.44,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.45,questOutcome->应该会揭示寻找古代 ARC 的后续步骤。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.45,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.46,questOutcome->将使我们更接近揭开 ARC 的秘密。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.46,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.0,questName->[adj] [constructionName],VQE_AbandonedARC.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.1,adj->蔓延,VQE_AbandonedARC.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.2,adj->已放弃,VQE_AbandonedARC.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.3,adj->工业,VQE_AbandonedARC.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.4,adj->废弃,VQE_AbandonedARC.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.5,adj->古代,VQE_AbandonedARC.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.6,adj->被遗忘,VQE_AbandonedARC.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.7,adj->杂草丛生,VQE_AbandonedARC.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.8,adj->不完整,VQE_AbandonedARC.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.9,adj->巨大,VQE_AbandonedARC.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.10,adj->未完成,VQE_AbandonedARC.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.11,adj->破旧不堪,VQE_AbandonedARC.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.12,adj->远程,VQE_AbandonedARC.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.13,adj->神秘,VQE_AbandonedARC.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.14,adj->失败,VQE_AbandonedARC.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.15,adj->曾经的繁荣,VQE_AbandonedARC.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.16,constructionName->施工场地,VQE_AbandonedARC.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.17,constructionName->开发网站,VQE_AbandonedARC.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.18,constructionName->工业园区,VQE_AbandonedARC.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.19,constructionName->研讨会,VQE_AbandonedARC.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.20,constructionName->功率码,VQE_AbandonedARC.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.21,constructionName->生成器站点,VQE_AbandonedARC.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.22,constructionName->集合区,VQE_AbandonedARC.questNameRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.23,constructionName->测试设施,VQE_AbandonedARC.questNameRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.24,constructionName->工作村,VQE_AbandonedARC.questNameRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.25,constructionName->原型场,VQE_AbandonedARC.questNameRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.26,constructionName->工程中心,VQE_AbandonedARC.questNameRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.27,constructionName->施工设施,VQE_AbandonedARC.questNameRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.28,constructionName->ARC 设施,VQE_AbandonedARC.questNameRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.29,constructionName->能源项目现场,VQE_AbandonedARC.questNameRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questContentRules.rulesStrings.0,terminalStudiedMessage->终端已研究。您已经收集了信息，现在可以离开了。,VQE_AncientARC.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.0,"questDescription->您拥有 [discoveryDesc] 的 [adj] 村庄，[inventor_nameFull] 的 [arcName] 的最终原型可能已建成。村民 [villagerBehavior] 和地点 [villageCondition]。
+
+[arcDetails] 但是，[villagerWarnings]。如果 [trigger]，村民将 [villagerReaction]。
+
+[finalWarning]",VQE_AncientARC.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.1,discoveryDesc->已了解,VQE_AncientARC.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.2,discoveryDesc->发现,VQE_AncientARC.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.3,discoveryDesc->已找到位置,VQE_AncientARC.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.4,adj->被遗忘,VQE_AncientARC.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.5,adj->古代,VQE_AncientARC.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.6,adj->隐藏,VQE_AncientARC.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.7,adj->神秘,VQE_AncientARC.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.8,adj->已腐烂,VQE_AncientARC.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.9,adj->毁了,VQE_AncientARC.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.10,arcName->ARC,VQE_AncientARC.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.11,arcName->遗迹,VQE_AncientARC.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.12,arcName->神器,VQE_AncientARC.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.13,arcName->设备,VQE_AncientARC.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.14,arcName->核心,VQE_AncientARC.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.15,villagerBehavior->崇敬[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.16,villagerBehavior->崇拜[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.17,villagerBehavior->保护[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.18,villagerBehavior->尊敬 [arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.19,villagerBehavior->守护[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.20,villageCondition->显示出过去技术伟大的迹象,VQE_AncientARC.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.21,villageCondition->杂草丛生且摇摇欲坠,VQE_AncientARC.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.22,villageCondition->已经退化为原始简单,VQE_AncientARC.questDescriptionRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.23,villageCondition->早已从巅峰跌落,VQE_AncientARC.questDescriptionRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.24,villageCondition->带着时间和忽视的伤痕,VQE_AncientARC.questDescriptionRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.25,据说 arcDetails->[arcName] 为您的殖民地掌握着宝贵的秘密。,VQE_AncientARC.questDescriptionRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.26,arcDetails->研究 [arcName] 可以解锁重要知识。,VQE_AncientARC.questDescriptionRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.27,arcDetails->这个古老的[arcName]可能会揭示你自己建造一个的方法。,VQE_AncientARC.questDescriptionRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.28,villagerWarnings->小心不要激怒村民,VQE_AncientARC.questDescriptionRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.29,villagerWarnings->村民不会善待侵入者,VQE_AncientARC.questDescriptionRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.30,villagerWarnings->违反其神圣性可能会导致敌意,VQE_AncientARC.questDescriptionRules.rulesStrings.30,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.31,villagerWarnings->他们对外人可能缺乏耐心,VQE_AncientARC.questDescriptionRules.rulesStrings.31,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.32,trigger->您伤害任何人、与 [arcName] 互动或逾期逗留,VQE_AncientARC.questDescriptionRules.rulesStrings.32,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.33,villagerReaction->转而敌对并呼叫增援,VQE_AncientARC.questDescriptionRules.rulesStrings.33,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.34,villagerReaction->全力攻击,VQE_AncientARC.questDescriptionRules.rulesStrings.34,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.35,villagerReaction->不惜一切代价保卫家园,VQE_AncientARC.questDescriptionRules.rulesStrings.35,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.36,villagerReaction->进行暴力报复,VQE_AncientARC.questDescriptionRules.rulesStrings.36,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.37,finalWarning->如果爆发敌对行动，增援部队可能会很快抵达。,VQE_AncientARC.questDescriptionRules.rulesStrings.37,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.38,finalWarning->如果发生冲突，预计会遇到激烈的阻力。,VQE_AncientARC.questDescriptionRules.rulesStrings.38,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.39,finalWarning->不迅速采取行动可能会带来灾难。,VQE_AncientARC.questDescriptionRules.rulesStrings.39,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.40,finalWarning->准备好在被激怒时做出压倒性的反应。,VQE_AncientARC.questDescriptionRules.rulesStrings.40,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.0,questName->[adj] [arcName],VQE_AncientARC.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.1,adj->被遗忘,VQE_AncientARC.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.2,adj->古代,VQE_AncientARC.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.3,adj->神秘,VQE_AncientARC.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.4,adj->神圣,VQE_AncientARC.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.5,adj->隐藏,VQE_AncientARC.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.6,adj->被遗弃,VQE_AncientARC.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.7,adj->部落,VQE_AncientARC.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.8,adj->丢失,VQE_AncientARC.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.9,adj->杂草丛生,VQE_AncientARC.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.10,arcName(p=4)->ARC,VQE_AncientARC.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.11,arcName->结构,VQE_AncientARC.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.12,arcName->机器,VQE_AncientARC.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.13,arcName->遗迹,VQE_AncientARC.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.14,arcName->发电机,VQE_AncientARC.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.15,arcName->核心,VQE_AncientARC.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.16,arcName->神器,VQE_AncientARC.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.17,arcName->设备,VQE_AncientARC.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.18,arcName->来源,VQE_AncientARC.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群[siteFaction_pawnsPlural]占领了一个废弃的ARC发生器场地。该营地由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 发生器并回收有价值的 ARC 组件。 [asker_label] 也说 [sitePart0_description]。",VQE_ArcSite.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到信息称，[siteFaction_pawnsPlural] 从 [siteFaction_name] 接管了一个旧的 ARC 生成器站点。强盗们已经加固了他们的阵地，并利用该地点作为藏身之处。
+
+确保该地点的安全将使我们能够检查发电机中是否有任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为该地点可能戒备森严。此外，[sitePart0_description]。",VQE_ArcSite.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->该地点部分杂草丛生，许多原始结构因年久而摇摇欲坠,VQE_ArcSite.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->强盗用临时防御工事和陷阱加固了该地点,VQE_ArcSite.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->ARC 发生器明显损坏，但仍然保留着宝贵的废品,VQE_ArcSite.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该地点似乎是古老废墟和仓促建造的强盗营地的混合体,VQE_ArcSite.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.6,sitePart0_description->敌方巡逻队在周边巡逻,VQE_ArcSite.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗正在使用发电机为他们的粗暴行动提供动力,VQE_ArcSite.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.0,questName->[adj] [arcName],VQE_ArcSite.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.1,adj->已放弃,VQE_ArcSite.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.2,adj->废弃,VQE_ArcSite.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.3,adj->被遗弃,VQE_ArcSite.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.4,adj->毁了,VQE_ArcSite.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.5,adj->远程,VQE_ArcSite.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.6,adj->荒凉,VQE_ArcSite.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.7,adj->被遗忘,VQE_ArcSite.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.8,adj->隐藏,VQE_ArcSite.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.9,adj->强盗控制,VQE_ArcSite.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.10,adj->敌人,VQE_ArcSite.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.11,adj->藏身处,VQE_ArcSite.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.12,adj->超限,VQE_ArcSite.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.13,adj->危险,VQE_ArcSite.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.14,arcName->ARC 生成器站点,VQE_ArcSite.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.15,arcName->电力设施,VQE_ArcSite.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.16,arcName->发电机站,VQE_ArcSite.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.17,arcName->工业核心,VQE_ArcSite.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.18,arcName->能量遗迹,VQE_ArcSite.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.19,arcName->电力废墟,VQE_ArcSite.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.20,arcName->ARC 遗址,VQE_ArcSite.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.21,arcName->原型生成器,VQE_ArcSite.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameFull]、[asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已控制了一个废弃的 ARC 地热站点。该营地由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。确保该地点的安全将使我们能够研究地热 ARC 并回收有价值的组件以供将来使用。此外，[sitePart0_description]。",VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到信息称，[siteFaction_name] 的 [siteFaction_pawnsPlural] 已占领 ARC 旧地热站点。强盗已经加固了自己的阵地，并利用该地点控制周边地区。
+
+确保该地点的安全将使我们能够研究地热 ARC 并提取有用的成分。该地点可能防守严密，因此请做好抵抗的准备。此外，[sitePart0_description]。",VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->该场地部分杂草丛生，原始机械的残余物散落在各处,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->匪徒用简陋的路障和岗哨加固了该地区,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->地热 ARC 看起来严重磨损，但完好无损，足以抢救部件,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该设施的基础设施仍然完好，但有明显磨损的迹象,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.6,在该地区发现了sitePart0_description->敌对巡逻队，确保没有人能够不受挑战,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗似乎正在利用 ARC 来为他们的行动提供动力,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.0,questName->[adj] [arcType] [siteType],VQE_GeothermalArcSite.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.1,adj->被扣押,VQE_GeothermalArcSite.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.2,adj->已放弃,VQE_GeothermalArcSite.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.3,adj->守护,VQE_GeothermalArcSite.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.4,adj->古代,VQE_GeothermalArcSite.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.5,adj->超限,VQE_GeothermalArcSite.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.6,adj->已被占用,VQE_GeothermalArcSite.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.7,adj->有争议,VQE_GeothermalArcSite.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.8,adj->毁了,VQE_GeothermalArcSite.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.9,adj->被遗忘,VQE_GeothermalArcSite.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.10,adj->隐藏,VQE_GeothermalArcSite.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.11,arcType->地热 ARC,VQE_GeothermalArcSite.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.12,arcType->ARC 发生器,VQE_GeothermalArcSite.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.13,arcType->地热核心,VQE_GeothermalArcSite.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.14,arcType->ARC 站,VQE_GeothermalArcSite.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.15,arcType->能量核心,VQE_GeothermalArcSite.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.16,arcType->电源,VQE_GeothermalArcSite.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.17,arcType->地热发电厂,VQE_GeothermalArcSite.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.18,siteType->网站,VQE_GeothermalArcSite.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.19,siteType->设施,VQE_GeothermalArcSite.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.20,siteType->前哨站,VQE_GeothermalArcSite.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.21,siteType->复杂,VQE_GeothermalArcSite.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.22,siteType->营地,VQE_GeothermalArcSite.questNameRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.23,siteType->站,VQE_GeothermalArcSite.questNameRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.0,"questDescription->[dataDiscovery]揭示了[adj]地下[structureType]的位置，其中[inventor_nameFull]处于加密睡眠状态。这段旅程将非常艰苦，因为该地点受到[coldSnapDesc]的影响，使该地区陷入不自然的低温。 
+
+在碉堡内，一些[turretDefense]仍然守卫着内部，由古老的[arcName]提供动力。 ARC 无法研究，但可以解构 [arcComponents]。然而，你的首要任务是到达棺材并释放发明者。为极端寒冷或严重风险做好准备 [hypothermiaDanger]。",VQE_InventorShelter.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.1,"questDescription->恢复的数据向我们指出了一个深埋在遭受[coldSnapDesc]影响的区域下方的[adj]掩体。正是在这里，ARC 项目背后的传奇人物 [inventor_nameFull] 被密封在加密睡眠中。 
+
+该地区的气温正降至危险的低点，在您接近时会立即面临 [hypothermiaDanger] 的风险。在内部，[turretDefense] 仍然活跃，由杂草丛生的 [arcName] 提供动力。 ARC 可以被解构 [arcComponents]，但真正的奖励是释放发明者并将他们带回您的殖民地。",VQE_InventorShelter.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.2,"questDescription->我们已经确定了 [adj] [structureType] 的位置，其中 [inventor_nameFull] 已保存在加密睡眠棺材中。该地点周围的区域受到[coldSnapDesc]的诅咒，气温骤降到致命的极端。 
+
+地堡本身容纳了一些[turretDefense]，由杂草丛生的[arcName]提供动力。虽然无法研究 ARC，但可以将其抢救为 [arcComponents]。当你试图找回这位传奇发明家时，请做好应对冰冻和低温的准备。",VQE_InventorShelter.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.3,dataDiscovery->古代原理图,VQE_InventorShelter.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.4,dataDiscovery->解码传输,VQE_InventorShelter.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.5,dataDiscovery->恢复的坐标,VQE_InventorShelter.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.6,dataDiscovery->存档数据日志,VQE_InventorShelter.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.7,adj->被遗忘,VQE_InventorShelter.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.8,adj->古代,VQE_InventorShelter.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.9,adj->隐藏,VQE_InventorShelter.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.10,adj->已密封,VQE_InventorShelter.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.11,adj->已放弃,VQE_InventorShelter.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.12,adj->杂草丛生,VQE_InventorShelter.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.13,adj->神秘,VQE_InventorShelter.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.14,adj->远程,VQE_InventorShelter.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.15,structureType->碉堡,VQE_InventorShelter.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.16,structureType->金库,VQE_InventorShelter.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.17,structureType->庇护所,VQE_InventorShelter.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.18,structureType->室,VQE_InventorShelter.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.19,structureType->地穴,VQE_InventorShelter.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.20,structureType->设施,VQE_InventorShelter.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.21,coldSnapDesc->n 不自然的冷潮,VQE_InventorShelter.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.22,coldSnapDesc-> 奇怪的冰冻异常,VQE_InventorShelter.questDescriptionRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.23,coldSnapDesc->无法解释的冷锋,VQE_InventorShelter.questDescriptionRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.24,coldSnapDesc->神秘的深度冷冻,VQE_InventorShelter.questDescriptionRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.25,coldSnapDesc-> 气温骤降,VQE_InventorShelter.questDescriptionRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.26,coldSnapDesc->致命的霜冻异常,VQE_InventorShelter.questDescriptionRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.27,turretDefense->不活跃的炮塔偶尔会发出火花,VQE_InventorShelter.questDescriptionRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.28,turretDefense->一些老化的安全炮塔,VQE_InventorShelter.questDescriptionRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.29,turretDefense->古老但仍然致命的自动炮塔,VQE_InventorShelter.questDescriptionRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.30,turretDefense->零星发挥作用的防御系统,VQE_InventorShelter.questDescriptionRules.rulesStrings.30,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.31,turretDefense->一些摇摇欲坠但仍在运行的炮塔,VQE_InventorShelter.questDescriptionRules.rulesStrings.31,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.32,arcComponents->稀有 ARC 组件,VQE_InventorShelter.questDescriptionRules.rulesStrings.32,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.33,arcComponents->宝贵的技术抢救,VQE_InventorShelter.questDescriptionRules.rulesStrings.33,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.34,arcComponents->必要的 ARC 回收零件,VQE_InventorShelter.questDescriptionRules.rulesStrings.34,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.35,arcComponents->高级生成器片段,VQE_InventorShelter.questDescriptionRules.rulesStrings.35,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.36,hypothermiaDanger->冻伤和体温过低,VQE_InventorShelter.questDescriptionRules.rulesStrings.36,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.37,hypothermiaDanger->快速发生的体温过低,VQE_InventorShelter.questDescriptionRules.rulesStrings.37,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.38,hypothermiaDanger->危及生命的寒冷暴露,VQE_InventorShelter.questDescriptionRules.rulesStrings.38,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.39,hypothermiaDanger->冻伤和疲惫,VQE_InventorShelter.questDescriptionRules.rulesStrings.39,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.40,hypothermiaDanger->严重冻伤或死亡,VQE_InventorShelter.questDescriptionRules.rulesStrings.40,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.41,arcName->ARC 发生器,VQE_InventorShelter.questDescriptionRules.rulesStrings.41,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.0,questName->[Inventor_LastName] 的 [adj] [structureType],VQE_InventorShelter.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.1,adj->被遗忘,VQE_InventorShelter.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.2,adj->古代,VQE_InventorShelter.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.3,adj->隐藏,VQE_InventorShelter.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.4,adj->abandoned,VQE_InventorShelter.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.5,adj->已密封,VQE_InventorShelter.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.6,adj->神秘,VQE_InventorShelter.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.7,adj->远程,VQE_InventorShelter.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.8,adj->丢失,VQE_InventorShelter.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.9,adj->秘密,VQE_InventorShelter.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.10,adj->被遗弃,VQE_InventorShelter.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.11,structureType->碉堡,VQE_InventorShelter.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.12,structureType->金库,VQE_InventorShelter.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.13,structureType->地穴,VQE_InventorShelter.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.14,structureType->坟墓,VQE_InventorShelter.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.15,structureType->室,VQE_InventorShelter.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.16,structureType->庇护所,VQE_InventorShelter.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.17,structureType->设施,VQE_InventorShelter.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.18,structureType->避难所,VQE_InventorShelter.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已经控制了一个废弃的 ARC 核外壳站点。该营地目前由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 核外壳并回收有价值的 ARC 组件。 [asker_label] 还提到了 [sitePart0_description]。 [sitePart1_description]",VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到情报，一个废弃的 ARC 核外壳站点已被来自 [siteFaction_name] 的 [siteFaction_pawnsPlural] 占领。强盗们已经加固了自己的阵地，并利用该地点作为藏身处。
+
+确保该地点的安全将使我们能够检查 ARC 核外壳，以获取任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为土匪可能已经建立了重要的防御设施。此外，[sitePart0_description]。 [sitePart1_description]",VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->ARC 核外壳被过度生长所包围，其大部分结构显示出腐烂的迹象,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->土匪在该地区设置了临时障碍和陷阱，严密设防,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->外壳看起来部分完好，有望进行有价值的打捞,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该地点是古代工业废墟和摇摇欲坠的强盗营地的混合体,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6,sitePart0_description->被发现有敌对巡逻队守卫周边,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗正在使用 ARC 外壳为其简陋的机械和武器提供动力,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8,sitePart1_description->整个区域都被有毒尘埃覆盖，如果没有适当的设备，长时间暴露在危险之中,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9,sitePart1_description->该地点上空残留着一层厚厚的有毒尘埃，对任何试图接近的人造成了额外的危险,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10,sitePart1_description->ARC 外壳旧反应堆产生的有毒尘埃污染了该地区，造成了严重的环境危险,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11,sitePart1_description->该地点被有毒尘埃覆盖，在没有防护装备的情况下生存极其困难,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12,sitePart1_description->危险的尘埃笼罩该地区，残酷地提醒人们 ARC 不稳定的核过去,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.0,questName->[adj] [nuclearArcName],VQE_NuclearArcSite.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.1,adj->已放弃,VQE_NuclearArcSite.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.2,adj->毁了,VQE_NuclearArcSite.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.3,adj->被强盗占领,VQE_NuclearArcSite.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.4,adj->被遗忘,VQE_NuclearArcSite.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.5,adj->废弃,VQE_NuclearArcSite.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.6,adj->古代,VQE_NuclearArcSite.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.7,adj->超限,VQE_NuclearArcSite.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.8,adj->被亵渎,VQE_NuclearArcSite.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.9,adj->危险,VQE_NuclearArcSite.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.10,adj->隐藏,VQE_NuclearArcSite.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.11,nuclearArcName->核 ARC 站点,VQE_NuclearArcSite.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.12,nuclearArcName->ARC 外壳,VQE_NuclearArcSite.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.13,nuclearArcName->反应堆遗迹,VQE_NuclearArcSite.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.14,nuclearArcName->ARC 遗址,VQE_NuclearArcSite.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.15,nuclearArcName->发电机遗迹,VQE_NuclearArcSite.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.16,nuclearArcName->反应堆核心,VQE_NuclearArcSite.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.17,nuclearArcName->动力外壳,VQE_NuclearArcSite.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.18,nuclearArcName->能量库,VQE_NuclearArcSite.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.19,nuclearArcName->被遗忘的反应堆,VQE_NuclearArcSite.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.20,nuclearArcName->生成器站点,VQE_NuclearArcSite.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questContentRules.rulesStrings.0,terminalStudiedMessage->终端已研究。您已经收集了信息，现在可以离开了。,VQE_PrototypeARC.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameDef]、[asker_faction_leaderTitle] 告诉我们一个古老的建筑工地，[inventor_nameFull] 曾经在那里建造大型原型发电机。该站点显得废弃而孤立，周围环绕着一个长期被遗忘的项目的遗迹。
+
+[terminalDetails]访问此站点可能会提供[potentialRewards]。 [journeyDetails] [finalDetails]",VQE_PrototypeARC.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==True)->我们发现了一个古老的建筑工地，[inventor_nameFull] 正在那里建造一台大型原型发电机。该地点位于偏远地区，周围环绕着未完成项目的废墟。
+
+[terminalDetails]探索该地点可能会产生[potentialRewards]。 [journeyDetails] [finalDetails]",VQE_PrototypeARC.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.2,terminalDetails->有一个仍在运行的终端，其中包含[inventor_nameFull]工作的研究笔记和示意图。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.3,terminalDetails->活动终端保存关键数据日志和发电机构造的实验见解。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.4,terminalDetails->该网站包含一个据传拥有设计蓝图和能源研究突破的终端。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.5,terminalDetails->古老的系统仍然发出微弱的嗡嗡声，让我们可以一睹[inventor_nameFull]雄心勃勃的原型。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.6,terminalDetails->损坏的终端可能仍保留 ARC 原型上的数据，但其状况不确定。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.7,potentialRewards->稀有组件、先进研究数据和宝贵资源,VQE_PrototypeARC.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.8,potentialRewards->基本材料、发电机原理图和先进技术见解,VQE_PrototypeARC.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.9,potentialRewards->宝贵的知识、独特的建筑材料和稀有的文物,VQE_PrototypeARC.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.10,potentialRewards->关键研究突破和大量可回收材料,VQE_PrototypeARC.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.11,potentialRewards->稀有战利品和潜在突破性的能源研究,VQE_PrototypeARC.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.12,journeyDetails->地点较远，需要仔细做好行程准备。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.13,journeyDetails->距现场较远，使得这次探险充满挑战，但可能会有所收获。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.14,journeyDetails->前往该站点需要大量时间和资源。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.15,journeyDetails->前往这个偏远地点的旅程可能很危险，但值得付出努力。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.16,journeyDetails->其偏远位置表明几乎没有直接威胁，但补给将是关键。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.17,finalDetails->虽然预计不会有危险，但旅程本身会给毫无准备的殖民者带来风险。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.18,finalDetails->该网站似乎被遗弃了，但建议小心谨慎——它的孤立可能隐藏着意想不到的挑战。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.19,finalDetails->该地区似乎无人居住，但其年代久远可能导致导航和生存变得困难。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.20,finalDetails->做好最坏的打算，同时抱最好的希望——机会往往伴随着风险。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.21,finalDetails->隔离可以提供安全性，但如果出现问题，也几乎没有出错的余地。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.0,questName->[adj] [prototypeName],VQE_PrototypeARC.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.1,adj->未完成,VQE_PrototypeARC.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.2,adj->已放弃,VQE_PrototypeARC.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.3,adj->实验性,VQE_PrototypeARC.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.4,adj->古代,VQE_PrototypeARC.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.5,adj->被遗忘,VQE_PrototypeARC.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.6,adj->废弃,VQE_PrototypeARC.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.7,adj->失败,VQE_PrototypeARC.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.8,adj->未经证实,VQE_PrototypeARC.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.9,adj->神秘,VQE_PrototypeARC.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.10,adj->部分完成,VQE_PrototypeARC.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.11,adj->不完整,VQE_PrototypeARC.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.12,adj->早期阶段,VQE_PrototypeARC.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.13,adj->隐藏,VQE_PrototypeARC.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.14,prototypeName->原型,VQE_PrototypeARC.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.15,prototypeName->实验,VQE_PrototypeARC.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.16,prototypeName->设计,VQE_PrototypeARC.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.17,prototypeName->项目,VQE_PrototypeARC.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.18,prototypeName->动力核心,VQE_PrototypeARC.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.19,prototypeName->机器,VQE_PrototypeARC.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.20,prototypeName->概念,VQE_PrototypeARC.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.21,prototypeName->generator,VQE_PrototypeARC.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.22,prototypeName->能源,VQE_PrototypeARC.questNameRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.23,prototypeName->设备,VQE_PrototypeARC.questNameRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.24,prototypeName->创作,VQE_PrototypeARC.questNameRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.25,prototypeName->神器,VQE_PrototypeARC.questNameRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.26,prototypeName->测试站点,VQE_PrototypeARC.questNameRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.27,prototypeName->框架,VQE_PrototypeARC.questNameRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorFemaleNames.rulePack.rulesStrings.0,r_first_name->[InventorNameFirstFemale],VQE_InventorFemaleNames.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VQE_InventorLastNames.rulePack.rulesStrings.0,r_last_name->[InventorNameLast],VQE_InventorLastNames.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
+VQE_InventorMaleNames.rulePack.rulesStrings.0,r_first_name->[InventorNameFirstMale],VQE_InventorMaleNames.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VQE_AbandonedARC.questContentRules.rulesStrings.0,allObjectsStudiedMessage->所有对象均已研究。您已经收集了信息，现在可以离开了。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questContentRules.rulesStrings.0,allObjectsStudiedMessage->所有对象均已研究。您已经收集了信息，现在可以离开了。,VQE_AbandonedARC.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questContentRules.rulesStrings.1,halfOfObjectsDestroyedMessage->一半以上的研究数据已丢失。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questContentRules.rulesStrings.1,halfOfObjectsDestroyedMessage->一半以上的研究数据已丢失。,VQE_AbandonedARC.questContentRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.0,"questDescription->根据在旧原型站点上提取的数据，我们设法找到了[adj]工业综合体的位置，[arcName]的建设仍在此处继续进行。这个庞大的设施曾经熙熙攘攘，挤满了不断突破技术界限的工程师和科学家，但现在它却寂静无声，随着时间的流逝而消失。
 
 该站点包含 [siteDetails]，但现在是 [siteThreat]。
@@ -8,6 +411,13 @@ VQE_AbandonedARC.questDescriptionRules.rulesStrings.0,"questDescription->根据�
 [studyWarning] [questFailWarning]
 
 成功完成本次探险[questOutcome]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.0,"questDescription->根据在旧原型站点上提取的数据，我们设法找到了[adj]工业综合体的位置，[arcName]的建设仍在此处继续进行。这个庞大的设施曾经熙熙攘攘，挤满了不断突破技术界限的工程师和科学家，但现在它却寂静无声，随着时间的流逝而消失。
+
+该站点包含 [siteDetails]，但现在是 [siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+成功完成本次探险[questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.1,"questDescription->来自原型站点的数据揭示了 [adj] 工业场的坐标，[arcName] 在那里由 [inventor_nameFull] 及其团队进一步开发。该设施占地广阔，生锈的框架和摇摇欲坠的墙壁暗示着它昔日的辉煌。
 
 建筑群内有[siteDetails]，但在进行任何有意义的研究之前必须处理[siteThreat]。
@@ -15,6 +425,13 @@ VQE_AbandonedARC.questDescriptionRules.rulesStrings.1,"questDescription->来自�
 [studyWarning] [questFailWarning]
 
 正在解决此任务 [questOutcome]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.1,"questDescription->来自原型站点的数据揭示了 [adj] 工业场的坐标，[arcName] 在那里由 [inventor_nameFull] 及其团队进一步开发。该设施占地广阔，生锈的框架和摇摇欲坠的墙壁暗示着它昔日的辉煌。
+
+建筑群内有[siteDetails]，但在进行任何有意义的研究之前必须处理[siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+正在解决此任务 [questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.2,"questDescription->通过分析原型数据，我们确定了 [adj] 施工场地的位置，该施工场地将作为 [arcName] 项目的下一步。这个曾经是工业雄心的灯塔，现在是创新的墓地，其机械在露天下腐烂。
 
 在里面，你会发现[siteDetails]，但它是[siteThreat]。
@@ -22,6 +439,13 @@ VQE_AbandonedARC.questDescriptionRules.rulesStrings.2,"questDescription->通过�
 [studyWarning] [questFailWarning]
 
 您在这里所做的努力[questOutcome]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.2,"questDescription->通过分析原型数据，我们确定了 [adj] 施工场地的位置，该施工场地将作为 [arcName] 项目的下一步。这个曾经是工业雄心的灯塔，现在是创新的墓地，其机械在露天下腐烂。
+
+在里面，你会发现[siteDetails]，但它是[siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+您在这里所做的努力[questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.3,"questDescription->从旧原型中检索到的数据引导我们找到了一个 [adj] 工业综合体，它对于推进 [arcName] 项目至关重要。该设施曾经是一个繁荣的技术发展中心，现在已成为废墟，其大厅仅随风回响。
 
 遗迹中有[siteDetails]，但该建筑群已变成[siteThreat]。
@@ -29,374 +453,752 @@ VQE_AbandonedARC.questDescriptionRules.rulesStrings.3,"questDescription->从旧�
 [studyWarning] [questFailWarning]
 
 完成此任务[questOutcome]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.3,"questDescription->从旧原型中检索到的数据引导我们找到了一个 [adj] 工业综合体，它对于推进 [arcName] 项目至关重要。该设施曾经是一个繁荣的技术发展中心，现在已成为废墟，其大厅仅随风回响。
+
+遗迹中有[siteDetails]，但该建筑群已变成[siteThreat]。
+
+[studyWarning] [questFailWarning]
+
+完成此任务[questOutcome]。",VQE_AbandonedARC.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.4,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.4,adj->被遗忘,VQE_AbandonedARC.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.5,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.5,adj->古代,VQE_AbandonedARC.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.6,adj->废弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.6,adj->废弃,VQE_AbandonedARC.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.7,adj->蔓延,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.7,adj->蔓延,VQE_AbandonedARC.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.8,adj->已腐烂,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.8,adj->已腐烂,VQE_AbandonedARC.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.9,adj->杂草丛生,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.9,adj->杂草丛生,VQE_AbandonedARC.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.10,adj->毁了,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.10,adj->毁了,VQE_AbandonedARC.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.11,adj->工业,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.11,adj->工业,VQE_AbandonedARC.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.12,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.12,adj->已放弃,VQE_AbandonedARC.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.13,arcName->ARC,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.13,arcName->ARC,VQE_AbandonedARC.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.14,arcName->发电机,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.14,arcName->发电机,VQE_AbandonedARC.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.15,arcName->机器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.15,arcName->机器,VQE_AbandonedARC.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.16,arcName->核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.16,arcName->核心,VQE_AbandonedARC.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.17,arcName->电源,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.17,arcName->电源,VQE_AbandonedARC.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.18,arcName->设备,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.18,arcName->设备,VQE_AbandonedARC.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.19,arcName->神器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.19,arcName->神器,VQE_AbandonedARC.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.20,siteDetails->古代机械和未完成的发电机组件,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.20,siteDetails->古代机械和未完成的发电机组件,VQE_AbandonedARC.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.21,siteDetails->关键研究笔记和大型发电机组件,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.21,siteDetails->关键研究笔记和大型发电机组件,VQE_AbandonedARC.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.22,siteDetails->宝贵的原理图和工业设备,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.22,siteDetails->宝贵的原理图和工业设备,VQE_AbandonedARC.questDescriptionRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.23,siteDetails->研究数据和原型机械,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.23,siteDetails->研究数据和原型机械,VQE_AbandonedARC.questDescriptionRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.24,siteDetails->复杂设备和实验发电机蓝图,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.24,siteDetails->复杂设备和实验发电机蓝图,VQE_AbandonedARC.questDescriptionRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.25,siteDetails->废弃的工业机器和研究档案,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.25,siteDetails->废弃的工业机器和研究档案,VQE_AbandonedARC.questDescriptionRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.26,siteDetails->基本研究笔记和独特的生成器部件,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.26,siteDetails->基本研究笔记和独特的生成器部件,VQE_AbandonedARC.questDescriptionRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.27,siteThreat->[Number]搜捕行动的所在地[AnimalPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.27,siteThreat->[Number]搜捕行动的所在地[AnimalPlural],VQE_AbandonedARC.questDescriptionRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.28,siteThreat->因[Number]搜捕而泛滥[AnimalPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.28,siteThreat->因[Number]搜捕而泛滥[AnimalPlural],VQE_AbandonedARC.questDescriptionRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.29,siteThreat->居住着一群[AnimalPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.29,siteThreat->居住着一群[AnimalPlural],VQE_AbandonedARC.questDescriptionRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.30,siteThreat->被[Number]侵略性的[AnimalPlural]守护,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.30,siteThreat->被[Number]侵略性的[AnimalPlural]守护,VQE_AbandonedARC.questDescriptionRules.rulesStrings.30,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.31,siteThreat->被[Number]敌对势力[AnimalPlural]占领,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.31,siteThreat->被[Number]敌对势力[AnimalPlural]占领,VQE_AbandonedARC.questDescriptionRules.rulesStrings.31,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.32,studyWarning->需要仔细检查该区域才能发现有价值的信息。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.32,studyWarning->需要仔细检查该区域才能发现有价值的信息。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.32,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.33,studyWarning->您必须仔细研究古代机器和发电机组件。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.33,studyWarning->您必须仔细研究古代机器和发电机组件。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.33,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.34,studyWarning->要获得见解，您需要彻底研究研究笔记和生成器部件。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.34,studyWarning->要获得见解，您需要彻底研究研究笔记和生成器部件。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.34,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.35,studyWarning->彻底调查是从网站检索有用数据的关键。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.35,studyWarning->彻底调查是从网站检索有用数据的关键。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.35,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.36,studyWarning->此处的数据可能至关重要，因此必须尽一切努力彻底研究该区域。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.36,studyWarning->此处的数据可能至关重要，因此必须尽一切努力彻底研究该区域。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.36,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.37,questFailWarning->如果超过一半的可研究机器和笔记被摧毁，任务就会失败。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.37,questFailWarning->如果超过一半的可研究机器和笔记被摧毁，任务就会失败。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.37,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.38,questFailWarning->对复合体造成过多损坏将导致失败。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.38,questFailWarning->对复合体造成过多损坏将导致失败。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.38,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.39,questFailWarning->销毁过多的研究材料将导致任务失败。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.39,questFailWarning->销毁过多的研究材料将导致任务失败。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.39,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.40,questFailWarning->未能保留足够的可研究组件将结束任务。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.40,questFailWarning->未能保留足够的可研究组件将结束任务。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.40,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.41,questFailWarning->注意你的行为；使命在于维护网站的完整性。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.41,questFailWarning->注意你的行为；使命在于维护网站的完整性。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.41,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.42,questOutcome->可以引导我们到达实际的 ARC 位置。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.42,questOutcome->可以引导我们到达实际的 ARC 位置。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.42,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.43,questOutcome->可能会发现真正的 ARC 站点。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.43,questOutcome->可能会发现真正的 ARC 站点。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.43,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.44,questOutcome->可能会向我们指出最终的 ARC 项目。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.44,questOutcome->可能会向我们指出最终的 ARC 项目。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.44,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.45,questOutcome->应该会揭示寻找古代 ARC 的后续步骤。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.45,questOutcome->应该会揭示寻找古代 ARC 的后续步骤。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.45,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questDescriptionRules.rulesStrings.46,questOutcome->将使我们更接近揭开 ARC 的秘密。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questDescriptionRules.rulesStrings.46,questOutcome->将使我们更接近揭开 ARC 的秘密。,VQE_AbandonedARC.questDescriptionRules.rulesStrings.46,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.0,questName->[adj] [constructionName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.0,questName->[adj] [constructionName],VQE_AbandonedARC.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.1,adj->蔓延,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.1,adj->蔓延,VQE_AbandonedARC.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.2,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.2,adj->已放弃,VQE_AbandonedARC.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.3,adj->工业,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.3,adj->工业,VQE_AbandonedARC.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.4,adj->废弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.4,adj->废弃,VQE_AbandonedARC.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.5,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.5,adj->古代,VQE_AbandonedARC.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.6,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.6,adj->被遗忘,VQE_AbandonedARC.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.7,adj->杂草丛生,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.7,adj->杂草丛生,VQE_AbandonedARC.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.8,adj->不完整,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.8,adj->不完整,VQE_AbandonedARC.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.9,adj->巨大,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.9,adj->巨大,VQE_AbandonedARC.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.10,adj->未完成,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.10,adj->未完成,VQE_AbandonedARC.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.11,adj->破旧不堪,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.11,adj->破旧不堪,VQE_AbandonedARC.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.12,adj->远程,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.12,adj->远程,VQE_AbandonedARC.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.13,adj->神秘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.13,adj->神秘,VQE_AbandonedARC.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.14,adj->失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.14,adj->失败,VQE_AbandonedARC.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.15,adj->曾经的繁荣,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.15,adj->曾经的繁荣,VQE_AbandonedARC.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.16,constructionName->施工场地,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.16,constructionName->施工场地,VQE_AbandonedARC.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.17,constructionName->开发网站,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.17,constructionName->开发网站,VQE_AbandonedARC.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.18,constructionName->工业园区,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.18,constructionName->工业园区,VQE_AbandonedARC.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.19,constructionName->研讨会,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.19,constructionName->研讨会,VQE_AbandonedARC.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.20,constructionName->功率码,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.20,constructionName->功率码,VQE_AbandonedARC.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.21,constructionName->生成器站点,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.21,constructionName->生成器站点,VQE_AbandonedARC.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.22,constructionName->集合区,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.22,constructionName->集合区,VQE_AbandonedARC.questNameRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.23,constructionName->测试设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.23,constructionName->测试设施,VQE_AbandonedARC.questNameRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.24,constructionName->工作村,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.24,constructionName->工作村,VQE_AbandonedARC.questNameRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.25,constructionName->原型场,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.25,constructionName->原型场,VQE_AbandonedARC.questNameRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.26,constructionName->工程中心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.26,constructionName->工程中心,VQE_AbandonedARC.questNameRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.27,constructionName->施工设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.27,constructionName->施工设施,VQE_AbandonedARC.questNameRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.28,constructionName->ARC 设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.28,constructionName->ARC 设施,VQE_AbandonedARC.questNameRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AbandonedARC.questNameRules.rulesStrings.29,constructionName->能源项目现场,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AbandonedARC.questNameRules.rulesStrings.29,constructionName->能源项目现场,VQE_AbandonedARC.questNameRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questContentRules.rulesStrings.0,terminalStudiedMessage->终端已研究。您已经收集了信息，现在可以离开了。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questContentRules.rulesStrings.0,terminalStudiedMessage->终端已研究。您已经收集了信息，现在可以离开了。,VQE_AncientARC.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.0,"questDescription->您拥有 [discoveryDesc] 的 [adj] 村庄，[inventor_nameFull] 的 [arcName] 的最终原型可能已建成。村民 [villagerBehavior] 和地点 [villageCondition]。
 
 [arcDetails] 但是，[villagerWarnings]。如果 [trigger]，村民将 [villagerReaction]。
 
 [finalWarning]",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.0,"questDescription->您拥有 [discoveryDesc] 的 [adj] 村庄，[inventor_nameFull] 的 [arcName] 的最终原型可能已建成。村民 [villagerBehavior] 和地点 [villageCondition]。
+
+[arcDetails] 但是，[villagerWarnings]。如果 [trigger]，村民将 [villagerReaction]。
+
+[finalWarning]",VQE_AncientARC.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.1,discoveryDesc->已了解,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.1,discoveryDesc->已了解,VQE_AncientARC.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.2,discoveryDesc->发现,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.2,discoveryDesc->发现,VQE_AncientARC.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.3,discoveryDesc->已找到位置,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.3,discoveryDesc->已找到位置,VQE_AncientARC.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.4,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.4,adj->被遗忘,VQE_AncientARC.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.5,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.5,adj->古代,VQE_AncientARC.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.6,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.6,adj->隐藏,VQE_AncientARC.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.7,adj->神秘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.7,adj->神秘,VQE_AncientARC.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.8,adj->已腐烂,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.8,adj->已腐烂,VQE_AncientARC.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.9,adj->毁了,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.9,adj->毁了,VQE_AncientARC.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.10,arcName->ARC,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.10,arcName->ARC,VQE_AncientARC.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.11,arcName->遗迹,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.11,arcName->遗迹,VQE_AncientARC.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.12,arcName->神器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.12,arcName->神器,VQE_AncientARC.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.13,arcName->设备,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.13,arcName->设备,VQE_AncientARC.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.14,arcName->核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.14,arcName->核心,VQE_AncientARC.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.15,villagerBehavior->崇敬[arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.15,villagerBehavior->崇敬[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.16,villagerBehavior->崇拜[arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.16,villagerBehavior->崇拜[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.17,villagerBehavior->保护[arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.17,villagerBehavior->保护[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.18,villagerBehavior->尊敬 [arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.18,villagerBehavior->尊敬 [arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.19,villagerBehavior->守护[arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.19,villagerBehavior->守护[arcName],VQE_AncientARC.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.20,villageCondition->显示出过去技术伟大的迹象,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.20,villageCondition->显示出过去技术伟大的迹象,VQE_AncientARC.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.21,villageCondition->杂草丛生且摇摇欲坠,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.21,villageCondition->杂草丛生且摇摇欲坠,VQE_AncientARC.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.22,villageCondition->已经退化为原始简单,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.22,villageCondition->已经退化为原始简单,VQE_AncientARC.questDescriptionRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.23,villageCondition->早已从巅峰跌落,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.23,villageCondition->早已从巅峰跌落,VQE_AncientARC.questDescriptionRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.24,villageCondition->带着时间和忽视的伤痕,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.24,villageCondition->带着时间和忽视的伤痕,VQE_AncientARC.questDescriptionRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.25,据说 arcDetails->[arcName] 为您的殖民地掌握着宝贵的秘密。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.25,据说 arcDetails->[arcName] 为您的殖民地掌握着宝贵的秘密。,VQE_AncientARC.questDescriptionRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.26,arcDetails->研究 [arcName] 可以解锁重要知识。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.26,arcDetails->研究 [arcName] 可以解锁重要知识。,VQE_AncientARC.questDescriptionRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.27,arcDetails->这个古老的[arcName]可能会揭示你自己建造一个的方法。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.27,arcDetails->这个古老的[arcName]可能会揭示你自己建造一个的方法。,VQE_AncientARC.questDescriptionRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.28,villagerWarnings->小心不要激怒村民,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.28,villagerWarnings->小心不要激怒村民,VQE_AncientARC.questDescriptionRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.29,villagerWarnings->村民不会善待侵入者,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.29,villagerWarnings->村民不会善待侵入者,VQE_AncientARC.questDescriptionRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.30,villagerWarnings->违反其神圣性可能会导致敌意,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.30,villagerWarnings->违反其神圣性可能会导致敌意,VQE_AncientARC.questDescriptionRules.rulesStrings.30,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.31,villagerWarnings->他们对外人可能缺乏耐心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.31,villagerWarnings->他们对外人可能缺乏耐心,VQE_AncientARC.questDescriptionRules.rulesStrings.31,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.32,trigger->您伤害任何人、与 [arcName] 互动或逾期逗留,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.32,trigger->您伤害任何人、与 [arcName] 互动或逾期逗留,VQE_AncientARC.questDescriptionRules.rulesStrings.32,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.33,villagerReaction->转而敌对并呼叫增援,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.33,villagerReaction->转而敌对并呼叫增援,VQE_AncientARC.questDescriptionRules.rulesStrings.33,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.34,villagerReaction->全力攻击,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.34,villagerReaction->全力攻击,VQE_AncientARC.questDescriptionRules.rulesStrings.34,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.35,villagerReaction->不惜一切代价保卫家园,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.35,villagerReaction->不惜一切代价保卫家园,VQE_AncientARC.questDescriptionRules.rulesStrings.35,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.36,villagerReaction->进行暴力报复,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.36,villagerReaction->进行暴力报复,VQE_AncientARC.questDescriptionRules.rulesStrings.36,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.37,finalWarning->如果爆发敌对行动，增援部队可能会很快抵达。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.37,finalWarning->如果爆发敌对行动，增援部队可能会很快抵达。,VQE_AncientARC.questDescriptionRules.rulesStrings.37,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.38,finalWarning->如果发生冲突，预计会遇到激烈的阻力。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.38,finalWarning->如果发生冲突，预计会遇到激烈的阻力。,VQE_AncientARC.questDescriptionRules.rulesStrings.38,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.39,finalWarning->不迅速采取行动可能会带来灾难。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.39,finalWarning->不迅速采取行动可能会带来灾难。,VQE_AncientARC.questDescriptionRules.rulesStrings.39,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questDescriptionRules.rulesStrings.40,finalWarning->准备好在被激怒时做出压倒性的反应。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questDescriptionRules.rulesStrings.40,finalWarning->准备好在被激怒时做出压倒性的反应。,VQE_AncientARC.questDescriptionRules.rulesStrings.40,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.0,questName->[adj] [arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.0,questName->[adj] [arcName],VQE_AncientARC.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.1,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.1,adj->被遗忘,VQE_AncientARC.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.2,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.2,adj->古代,VQE_AncientARC.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.3,adj->神秘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.3,adj->神秘,VQE_AncientARC.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.4,adj->神圣,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.4,adj->神圣,VQE_AncientARC.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.5,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.5,adj->隐藏,VQE_AncientARC.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.6,adj->被遗弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.6,adj->被遗弃,VQE_AncientARC.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.7,adj->部落,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.7,adj->部落,VQE_AncientARC.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.8,adj->丢失,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.8,adj->丢失,VQE_AncientARC.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.9,adj->杂草丛生,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.9,adj->杂草丛生,VQE_AncientARC.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.10,arcName(p=4)->ARC,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.10,arcName(p=4)->ARC,VQE_AncientARC.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.11,arcName->结构,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.11,arcName->结构,VQE_AncientARC.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.12,arcName->机器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.12,arcName->机器,VQE_AncientARC.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.13,arcName->遗迹,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.13,arcName->遗迹,VQE_AncientARC.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.14,arcName->发电机,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.14,arcName->发电机,VQE_AncientARC.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.15,arcName->核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.15,arcName->核心,VQE_AncientARC.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.16,arcName->神器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.16,arcName->神器,VQE_AncientARC.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.17,arcName->设备,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.17,arcName->设备,VQE_AncientARC.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_AncientARC.questNameRules.rulesStrings.18,arcName->来源,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_AncientARC.questNameRules.rulesStrings.18,arcName->来源,VQE_AncientARC.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群[siteFaction_pawnsPlural]占领了一个废弃的ARC发生器场地。该营地由[siteFaction_name]控制。
 
 [asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 发生器并回收有价值的 ARC 组件。 [asker_label] 也说 [sitePart0_description]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群[siteFaction_pawnsPlural]占领了一个废弃的ARC发生器场地。该营地由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 发生器并回收有价值的 ARC 组件。 [asker_label] 也说 [sitePart0_description]。",VQE_ArcSite.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到信息称，[siteFaction_pawnsPlural] 从 [siteFaction_name] 接管了一个旧的 ARC 生成器站点。强盗们已经加固了他们的阵地，并利用该地点作为藏身之处。
 
 确保该地点的安全将使我们能够检查发电机中是否有任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为该地点可能戒备森严。此外，[sitePart0_description]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到信息称，[siteFaction_pawnsPlural] 从 [siteFaction_name] 接管了一个旧的 ARC 生成器站点。强盗们已经加固了他们的阵地，并利用该地点作为藏身之处。
+
+确保该地点的安全将使我们能够检查发电机中是否有任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为该地点可能戒备森严。此外，[sitePart0_description]。",VQE_ArcSite.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->该地点部分杂草丛生，许多原始结构因年久而摇摇欲坠,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->该地点部分杂草丛生，许多原始结构因年久而摇摇欲坠,VQE_ArcSite.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->强盗用临时防御工事和陷阱加固了该地点,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->强盗用临时防御工事和陷阱加固了该地点,VQE_ArcSite.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->ARC 发生器明显损坏，但仍然保留着宝贵的废品,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->ARC 发生器明显损坏，但仍然保留着宝贵的废品,VQE_ArcSite.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该地点似乎是古老废墟和仓促建造的强盗营地的混合体,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该地点似乎是古老废墟和仓促建造的强盗营地的混合体,VQE_ArcSite.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.6,sitePart0_description->敌方巡逻队在周边巡逻,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.6,sitePart0_description->敌方巡逻队在周边巡逻,VQE_ArcSite.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗正在使用发电机为他们的粗暴行动提供动力,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗正在使用发电机为他们的粗暴行动提供动力,VQE_ArcSite.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.0,questName->[adj] [arcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.0,questName->[adj] [arcName],VQE_ArcSite.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.1,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.1,adj->已放弃,VQE_ArcSite.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.2,adj->废弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.2,adj->废弃,VQE_ArcSite.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.3,adj->被遗弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.3,adj->被遗弃,VQE_ArcSite.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.4,adj->毁了,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.4,adj->毁了,VQE_ArcSite.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.5,adj->远程,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.5,adj->远程,VQE_ArcSite.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.6,adj->荒凉,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.6,adj->荒凉,VQE_ArcSite.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.7,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.7,adj->被遗忘,VQE_ArcSite.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.8,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.8,adj->隐藏,VQE_ArcSite.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.9,adj->强盗控制,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.9,adj->强盗控制,VQE_ArcSite.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.10,adj->敌人,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.10,adj->敌人,VQE_ArcSite.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.11,adj->藏身处,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.11,adj->藏身处,VQE_ArcSite.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.12,adj->超限,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.12,adj->超限,VQE_ArcSite.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.13,adj->危险,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.13,adj->危险,VQE_ArcSite.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.14,arcName->ARC 生成器站点,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.14,arcName->ARC 生成器站点,VQE_ArcSite.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.15,arcName->电力设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.15,arcName->电力设施,VQE_ArcSite.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.16,arcName->发电机站,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.16,arcName->发电机站,VQE_ArcSite.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.17,arcName->工业核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.17,arcName->工业核心,VQE_ArcSite.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.18,arcName->能量遗迹,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.18,arcName->能量遗迹,VQE_ArcSite.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.19,arcName->电力废墟,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.19,arcName->电力废墟,VQE_ArcSite.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.20,arcName->ARC 遗址,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.20,arcName->ARC 遗址,VQE_ArcSite.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_ArcSite.questNameRules.rulesStrings.21,arcName->原型生成器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_ArcSite.questNameRules.rulesStrings.21,arcName->原型生成器,VQE_ArcSite.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameFull]、[asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已控制了一个废弃的 ARC 地热站点。该营地由[siteFaction_name]控制。
 
 [asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。确保该地点的安全将使我们能够研究地热 ARC 并回收有价值的组件以供将来使用。此外，[sitePart0_description]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameFull]、[asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已控制了一个废弃的 ARC 地热站点。该营地由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。确保该地点的安全将使我们能够研究地热 ARC 并回收有价值的组件以供将来使用。此外，[sitePart0_description]。",VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到信息称，[siteFaction_name] 的 [siteFaction_pawnsPlural] 已占领 ARC 旧地热站点。强盗已经加固了自己的阵地，并利用该地点控制周边地区。
 
 确保该地点的安全将使我们能够研究地热 ARC 并提取有用的成分。该地点可能防守严密，因此请做好抵抗的准备。此外，[sitePart0_description]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到信息称，[siteFaction_name] 的 [siteFaction_pawnsPlural] 已占领 ARC 旧地热站点。强盗已经加固了自己的阵地，并利用该地点控制周边地区。
+
+确保该地点的安全将使我们能够研究地热 ARC 并提取有用的成分。该地点可能防守严密，因此请做好抵抗的准备。此外，[sitePart0_description]。",VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->该场地部分杂草丛生，原始机械的残余物散落在各处,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->该场地部分杂草丛生，原始机械的残余物散落在各处,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->匪徒用简陋的路障和岗哨加固了该地区,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->匪徒用简陋的路障和岗哨加固了该地区,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->地热 ARC 看起来严重磨损，但完好无损，足以抢救部件,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->地热 ARC 看起来严重磨损，但完好无损，足以抢救部件,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该设施的基础设施仍然完好，但有明显磨损的迹象,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该设施的基础设施仍然完好，但有明显磨损的迹象,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.6,在该地区发现了sitePart0_description->敌对巡逻队，确保没有人能够不受挑战,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.6,在该地区发现了sitePart0_description->敌对巡逻队，确保没有人能够不受挑战,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗似乎正在利用 ARC 来为他们的行动提供动力,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗似乎正在利用 ARC 来为他们的行动提供动力,VQE_GeothermalArcSite.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.0,questName->[adj] [arcType] [siteType],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.0,questName->[adj] [arcType] [siteType],VQE_GeothermalArcSite.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.1,adj->被扣押,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.1,adj->被扣押,VQE_GeothermalArcSite.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.2,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.2,adj->已放弃,VQE_GeothermalArcSite.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.3,adj->守护,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.3,adj->守护,VQE_GeothermalArcSite.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.4,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.4,adj->古代,VQE_GeothermalArcSite.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.5,adj->超限,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.5,adj->超限,VQE_GeothermalArcSite.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.6,adj->已被占用,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.6,adj->已被占用,VQE_GeothermalArcSite.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.7,adj->有争议,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.7,adj->有争议,VQE_GeothermalArcSite.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.8,adj->毁了,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.8,adj->毁了,VQE_GeothermalArcSite.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.9,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.9,adj->被遗忘,VQE_GeothermalArcSite.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.10,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.10,adj->隐藏,VQE_GeothermalArcSite.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.11,arcType->地热 ARC,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.11,arcType->地热 ARC,VQE_GeothermalArcSite.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.12,arcType->ARC 发生器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.12,arcType->ARC 发生器,VQE_GeothermalArcSite.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.13,arcType->地热核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.13,arcType->地热核心,VQE_GeothermalArcSite.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.14,arcType->ARC 站,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.14,arcType->ARC 站,VQE_GeothermalArcSite.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.15,arcType->能量核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.15,arcType->能量核心,VQE_GeothermalArcSite.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.16,arcType->电源,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.16,arcType->电源,VQE_GeothermalArcSite.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.17,arcType->地热发电厂,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.17,arcType->地热发电厂,VQE_GeothermalArcSite.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.18,siteType->网站,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.18,siteType->网站,VQE_GeothermalArcSite.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.19,siteType->设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.19,siteType->设施,VQE_GeothermalArcSite.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.20,siteType->前哨站,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.20,siteType->前哨站,VQE_GeothermalArcSite.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.21,siteType->复杂,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.21,siteType->复杂,VQE_GeothermalArcSite.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.22,siteType->营地,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.22,siteType->营地,VQE_GeothermalArcSite.questNameRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
 VQE_GeothermalArcSite.questNameRules.rulesStrings.23,siteType->站,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_GeothermalArcSite.questNameRules.rulesStrings.23,siteType->站,VQE_GeothermalArcSite.questNameRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.0,"questDescription->[dataDiscovery]揭示了[adj]地下[structureType]的位置，其中[inventor_nameFull]处于加密睡眠状态。这段旅程将非常艰苦，因为该地点受到[coldSnapDesc]的影响，使该地区陷入不自然的低温。 
 
 在碉堡内，一些[turretDefense]仍然守卫着内部，由古老的[arcName]提供动力。 ARC 无法研究，但可以解构 [arcComponents]。然而，你的首要任务是到达棺材并释放发明者。为极端寒冷或严重风险做好准备 [hypothermiaDanger]。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.0,"questDescription->[dataDiscovery]揭示了[adj]地下[structureType]的位置，其中[inventor_nameFull]处于加密睡眠状态。这段旅程将非常艰苦，因为该地点受到[coldSnapDesc]的影响，使该地区陷入不自然的低温。 
+
+在碉堡内，一些[turretDefense]仍然守卫着内部，由古老的[arcName]提供动力。 ARC 无法研究，但可以解构 [arcComponents]。然而，你的首要任务是到达棺材并释放发明者。为极端寒冷或严重风险做好准备 [hypothermiaDanger]。",VQE_InventorShelter.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.1,"questDescription->恢复的数据向我们指出了一个深埋在遭受[coldSnapDesc]影响的区域下方的[adj]掩体。正是在这里，ARC 项目背后的传奇人物 [inventor_nameFull] 被密封在加密睡眠中。 
 
 该地区的气温正降至危险的低点，在您接近时会立即面临 [hypothermiaDanger] 的风险。在内部，[turretDefense] 仍然活跃，由杂草丛生的 [arcName] 提供动力。 ARC 可以被解构 [arcComponents]，但真正的奖励是释放发明者并将他们带回您的殖民地。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.1,"questDescription->恢复的数据向我们指出了一个深埋在遭受[coldSnapDesc]影响的区域下方的[adj]掩体。正是在这里，ARC 项目背后的传奇人物 [inventor_nameFull] 被密封在加密睡眠中。 
+
+该地区的气温正降至危险的低点，在您接近时会立即面临 [hypothermiaDanger] 的风险。在内部，[turretDefense] 仍然活跃，由杂草丛生的 [arcName] 提供动力。 ARC 可以被解构 [arcComponents]，但真正的奖励是释放发明者并将他们带回您的殖民地。",VQE_InventorShelter.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.2,"questDescription->我们已经确定了 [adj] [structureType] 的位置，其中 [inventor_nameFull] 已保存在加密睡眠棺材中。该地点周围的区域受到[coldSnapDesc]的诅咒，气温骤降到致命的极端。 
 
 地堡本身容纳了一些[turretDefense]，由杂草丛生的[arcName]提供动力。虽然无法研究 ARC，但可以将其抢救为 [arcComponents]。当你试图找回这位传奇发明家时，请做好应对冰冻和低温的准备。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.2,"questDescription->我们已经确定了 [adj] [structureType] 的位置，其中 [inventor_nameFull] 已保存在加密睡眠棺材中。该地点周围的区域受到[coldSnapDesc]的诅咒，气温骤降到致命的极端。 
+
+地堡本身容纳了一些[turretDefense]，由杂草丛生的[arcName]提供动力。虽然无法研究 ARC，但可以将其抢救为 [arcComponents]。当你试图找回这位传奇发明家时，请做好应对冰冻和低温的准备。",VQE_InventorShelter.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.3,dataDiscovery->古代原理图,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.3,dataDiscovery->古代原理图,VQE_InventorShelter.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.4,dataDiscovery->解码传输,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.4,dataDiscovery->解码传输,VQE_InventorShelter.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.5,dataDiscovery->恢复的坐标,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.5,dataDiscovery->恢复的坐标,VQE_InventorShelter.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.6,dataDiscovery->存档数据日志,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.6,dataDiscovery->存档数据日志,VQE_InventorShelter.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.7,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.7,adj->被遗忘,VQE_InventorShelter.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.8,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.8,adj->古代,VQE_InventorShelter.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.9,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.9,adj->隐藏,VQE_InventorShelter.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.10,adj->已密封,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.10,adj->已密封,VQE_InventorShelter.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.11,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.11,adj->已放弃,VQE_InventorShelter.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.12,adj->杂草丛生,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.12,adj->杂草丛生,VQE_InventorShelter.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.13,adj->神秘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.13,adj->神秘,VQE_InventorShelter.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.14,adj->远程,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.14,adj->远程,VQE_InventorShelter.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.15,structureType->碉堡,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.15,structureType->碉堡,VQE_InventorShelter.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.16,structureType->金库,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.16,structureType->金库,VQE_InventorShelter.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.17,structureType->庇护所,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.17,structureType->庇护所,VQE_InventorShelter.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.18,structureType->室,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.18,structureType->室,VQE_InventorShelter.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.19,structureType->地穴,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.19,structureType->地穴,VQE_InventorShelter.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.20,structureType->设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.20,structureType->设施,VQE_InventorShelter.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.21,coldSnapDesc->n 不自然的冷潮,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.21,coldSnapDesc->n 不自然的冷潮,VQE_InventorShelter.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.22,coldSnapDesc-> 奇怪的冰冻异常,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.22,coldSnapDesc-> 奇怪的冰冻异常,VQE_InventorShelter.questDescriptionRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.23,coldSnapDesc->无法解释的冷锋,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.23,coldSnapDesc->无法解释的冷锋,VQE_InventorShelter.questDescriptionRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.24,coldSnapDesc->神秘的深度冷冻,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.24,coldSnapDesc->神秘的深度冷冻,VQE_InventorShelter.questDescriptionRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.25,coldSnapDesc-> 气温骤降,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.25,coldSnapDesc-> 气温骤降,VQE_InventorShelter.questDescriptionRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.26,coldSnapDesc->致命的霜冻异常,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.26,coldSnapDesc->致命的霜冻异常,VQE_InventorShelter.questDescriptionRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.27,turretDefense->不活跃的炮塔偶尔会发出火花,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.27,turretDefense->不活跃的炮塔偶尔会发出火花,VQE_InventorShelter.questDescriptionRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.28,turretDefense->一些老化的安全炮塔,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.28,turretDefense->一些老化的安全炮塔,VQE_InventorShelter.questDescriptionRules.rulesStrings.28,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.29,turretDefense->古老但仍然致命的自动炮塔,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.29,turretDefense->古老但仍然致命的自动炮塔,VQE_InventorShelter.questDescriptionRules.rulesStrings.29,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.30,turretDefense->零星发挥作用的防御系统,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.30,turretDefense->零星发挥作用的防御系统,VQE_InventorShelter.questDescriptionRules.rulesStrings.30,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.31,turretDefense->一些摇摇欲坠但仍在运行的炮塔,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.31,turretDefense->一些摇摇欲坠但仍在运行的炮塔,VQE_InventorShelter.questDescriptionRules.rulesStrings.31,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.32,arcComponents->稀有 ARC 组件,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.32,arcComponents->稀有 ARC 组件,VQE_InventorShelter.questDescriptionRules.rulesStrings.32,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.33,arcComponents->宝贵的技术抢救,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.33,arcComponents->宝贵的技术抢救,VQE_InventorShelter.questDescriptionRules.rulesStrings.33,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.34,arcComponents->必要的 ARC 回收零件,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.34,arcComponents->必要的 ARC 回收零件,VQE_InventorShelter.questDescriptionRules.rulesStrings.34,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.35,arcComponents->高级生成器片段,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.35,arcComponents->高级生成器片段,VQE_InventorShelter.questDescriptionRules.rulesStrings.35,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.36,hypothermiaDanger->冻伤和体温过低,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.36,hypothermiaDanger->冻伤和体温过低,VQE_InventorShelter.questDescriptionRules.rulesStrings.36,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.37,hypothermiaDanger->快速发生的体温过低,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.37,hypothermiaDanger->快速发生的体温过低,VQE_InventorShelter.questDescriptionRules.rulesStrings.37,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.38,hypothermiaDanger->危及生命的寒冷暴露,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.38,hypothermiaDanger->危及生命的寒冷暴露,VQE_InventorShelter.questDescriptionRules.rulesStrings.38,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.39,hypothermiaDanger->冻伤和疲惫,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.39,hypothermiaDanger->冻伤和疲惫,VQE_InventorShelter.questDescriptionRules.rulesStrings.39,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.40,hypothermiaDanger->严重冻伤或死亡,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.40,hypothermiaDanger->严重冻伤或死亡,VQE_InventorShelter.questDescriptionRules.rulesStrings.40,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questDescriptionRules.rulesStrings.41,arcName->ARC 发生器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questDescriptionRules.rulesStrings.41,arcName->ARC 发生器,VQE_InventorShelter.questDescriptionRules.rulesStrings.41,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.0,questName->[Inventor_LastName] 的 [adj] [structureType],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.0,questName->[Inventor_LastName] 的 [adj] [structureType],VQE_InventorShelter.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.1,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.1,adj->被遗忘,VQE_InventorShelter.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.2,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.2,adj->古代,VQE_InventorShelter.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.3,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.3,adj->隐藏,VQE_InventorShelter.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.4,adj->abandoned,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.4,adj->abandoned,VQE_InventorShelter.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.5,adj->已密封,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.5,adj->已密封,VQE_InventorShelter.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.6,adj->神秘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.6,adj->神秘,VQE_InventorShelter.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.7,adj->远程,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.7,adj->远程,VQE_InventorShelter.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.8,adj->丢失,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.8,adj->丢失,VQE_InventorShelter.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.9,adj->秘密,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.9,adj->秘密,VQE_InventorShelter.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.10,adj->被遗弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.10,adj->被遗弃,VQE_InventorShelter.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.11,structureType->碉堡,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.11,structureType->碉堡,VQE_InventorShelter.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.12,structureType->金库,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.12,structureType->金库,VQE_InventorShelter.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.13,structureType->地穴,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.13,structureType->地穴,VQE_InventorShelter.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.14,structureType->坟墓,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.14,structureType->坟墓,VQE_InventorShelter.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.15,structureType->室,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.15,structureType->室,VQE_InventorShelter.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.16,structureType->庇护所,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.16,structureType->庇护所,VQE_InventorShelter.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.17,structureType->设施,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.17,structureType->设施,VQE_InventorShelter.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorShelter.questNameRules.rulesStrings.18,structureType->避难所,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_InventorShelter.questNameRules.rulesStrings.18,structureType->避难所,VQE_InventorShelter.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已经控制了一个废弃的 ARC 核外壳站点。该营地目前由[siteFaction_name]控制。
 
 [asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 核外壳并回收有价值的 ARC 组件。 [asker_label] 还提到了 [sitePart0_description]。 [sitePart1_description]",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已经控制了一个废弃的 ARC 核外壳站点。该营地目前由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 核外壳并回收有价值的 ARC 组件。 [asker_label] 还提到了 [sitePart0_description]。 [sitePart1_description]",VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到情报，一个废弃的 ARC 核外壳站点已被来自 [siteFaction_name] 的 [siteFaction_pawnsPlural] 占领。强盗们已经加固了自己的阵地，并利用该地点作为藏身处。
 
 确保该地点的安全将使我们能够检查 ARC 核外壳，以获取任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为土匪可能已经建立了重要的防御设施。此外，[sitePart0_description]。 [sitePart1_description]",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->我们收到情报，一个废弃的 ARC 核外壳站点已被来自 [siteFaction_name] 的 [siteFaction_pawnsPlural] 占领。强盗们已经加固了自己的阵地，并利用该地点作为藏身处。
+
+确保该地点的安全将使我们能够检查 ARC 核外壳，以获取任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为土匪可能已经建立了重要的防御设施。此外，[sitePart0_description]。 [sitePart1_description]",VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->ARC 核外壳被过度生长所包围，其大部分结构显示出腐烂的迹象,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2,sitePart0_description->ARC 核外壳被过度生长所包围，其大部分结构显示出腐烂的迹象,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->土匪在该地区设置了临时障碍和陷阱，严密设防,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3,sitePart0_description->土匪在该地区设置了临时障碍和陷阱，严密设防,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->外壳看起来部分完好，有望进行有价值的打捞,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4,sitePart0_description->外壳看起来部分完好，有望进行有价值的打捞,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该地点是古代工业废墟和摇摇欲坠的强盗营地的混合体,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5,sitePart0_description->该地点是古代工业废墟和摇摇欲坠的强盗营地的混合体,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6,sitePart0_description->被发现有敌对巡逻队守卫周边,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6,sitePart0_description->被发现有敌对巡逻队守卫周边,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗正在使用 ARC 外壳为其简陋的机械和武器提供动力,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7,sitePart0_description->强盗正在使用 ARC 外壳为其简陋的机械和武器提供动力,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8,sitePart1_description->整个区域都被有毒尘埃覆盖，如果没有适当的设备，长时间暴露在危险之中,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8,sitePart1_description->整个区域都被有毒尘埃覆盖，如果没有适当的设备，长时间暴露在危险之中,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9,sitePart1_description->该地点上空残留着一层厚厚的有毒尘埃，对任何试图接近的人造成了额外的危险,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9,sitePart1_description->该地点上空残留着一层厚厚的有毒尘埃，对任何试图接近的人造成了额外的危险,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10,sitePart1_description->ARC 外壳旧反应堆产生的有毒尘埃污染了该地区，造成了严重的环境危险,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10,sitePart1_description->ARC 外壳旧反应堆产生的有毒尘埃污染了该地区，造成了严重的环境危险,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11,sitePart1_description->该地点被有毒尘埃覆盖，在没有防护装备的情况下生存极其困难,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11,sitePart1_description->该地点被有毒尘埃覆盖，在没有防护装备的情况下生存极其困难,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12,sitePart1_description->危险的尘埃笼罩该地区，残酷地提醒人们 ARC 不稳定的核过去,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12,sitePart1_description->危险的尘埃笼罩该地区，残酷地提醒人们 ARC 不稳定的核过去,VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.0,questName->[adj] [nuclearArcName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.0,questName->[adj] [nuclearArcName],VQE_NuclearArcSite.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.1,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.1,adj->已放弃,VQE_NuclearArcSite.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.2,adj->毁了,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.2,adj->毁了,VQE_NuclearArcSite.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.3,adj->被强盗占领,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.3,adj->被强盗占领,VQE_NuclearArcSite.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.4,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.4,adj->被遗忘,VQE_NuclearArcSite.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.5,adj->废弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.5,adj->废弃,VQE_NuclearArcSite.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.6,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.6,adj->古代,VQE_NuclearArcSite.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.7,adj->超限,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.7,adj->超限,VQE_NuclearArcSite.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.8,adj->被亵渎,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.8,adj->被亵渎,VQE_NuclearArcSite.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.9,adj->危险,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.9,adj->危险,VQE_NuclearArcSite.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.10,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.10,adj->隐藏,VQE_NuclearArcSite.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.11,nuclearArcName->核 ARC 站点,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.11,nuclearArcName->核 ARC 站点,VQE_NuclearArcSite.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.12,nuclearArcName->ARC 外壳,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.12,nuclearArcName->ARC 外壳,VQE_NuclearArcSite.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.13,nuclearArcName->反应堆遗迹,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.13,nuclearArcName->反应堆遗迹,VQE_NuclearArcSite.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.14,nuclearArcName->ARC 遗址,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.14,nuclearArcName->ARC 遗址,VQE_NuclearArcSite.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.15,nuclearArcName->发电机遗迹,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.15,nuclearArcName->发电机遗迹,VQE_NuclearArcSite.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.16,nuclearArcName->反应堆核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.16,nuclearArcName->反应堆核心,VQE_NuclearArcSite.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.17,nuclearArcName->动力外壳,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.17,nuclearArcName->动力外壳,VQE_NuclearArcSite.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.18,nuclearArcName->能量库,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.18,nuclearArcName->能量库,VQE_NuclearArcSite.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.19,nuclearArcName->被遗忘的反应堆,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.19,nuclearArcName->被遗忘的反应堆,VQE_NuclearArcSite.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_NuclearArcSite.questNameRules.rulesStrings.20,nuclearArcName->生成器站点,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_NuclearArcSite.questNameRules.rulesStrings.20,nuclearArcName->生成器站点,VQE_NuclearArcSite.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questContentRules.rulesStrings.0,terminalStudiedMessage->终端已研究。您已经收集了信息，现在可以离开了。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questContentRules.rulesStrings.0,terminalStudiedMessage->终端已研究。您已经收集了信息，现在可以离开了。,VQE_PrototypeARC.questContentRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameDef]、[asker_faction_leaderTitle] 告诉我们一个古老的建筑工地，[inventor_nameFull] 曾经在那里建造大型原型发电机。该站点显得废弃而孤立，周围环绕着一个长期被遗忘的项目的遗迹。
 
 [terminalDetails]访问此站点可能会提供[potentialRewards]。 [journeyDetails] [finalDetails]",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameDef]、[asker_faction_leaderTitle] 告诉我们一个古老的建筑工地，[inventor_nameFull] 曾经在那里建造大型原型发电机。该站点显得废弃而孤立，周围环绕着一个长期被遗忘的项目的遗迹。
+
+[terminalDetails]访问此站点可能会提供[potentialRewards]。 [journeyDetails] [finalDetails]",VQE_PrototypeARC.questDescriptionRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==True)->我们发现了一个古老的建筑工地，[inventor_nameFull] 正在那里建造一台大型原型发电机。该地点位于偏远地区，周围环绕着未完成项目的废墟。
 
 [terminalDetails]探索该地点可能会产生[potentialRewards]。 [journeyDetails] [finalDetails]",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==True)->我们发现了一个古老的建筑工地，[inventor_nameFull] 正在那里建造一台大型原型发电机。该地点位于偏远地区，周围环绕着未完成项目的废墟。
+
+[terminalDetails]探索该地点可能会产生[potentialRewards]。 [journeyDetails] [finalDetails]",VQE_PrototypeARC.questDescriptionRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.2,terminalDetails->有一个仍在运行的终端，其中包含[inventor_nameFull]工作的研究笔记和示意图。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.2,terminalDetails->有一个仍在运行的终端，其中包含[inventor_nameFull]工作的研究笔记和示意图。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.3,terminalDetails->活动终端保存关键数据日志和发电机构造的实验见解。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.3,terminalDetails->活动终端保存关键数据日志和发电机构造的实验见解。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.4,terminalDetails->该网站包含一个据传拥有设计蓝图和能源研究突破的终端。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.4,terminalDetails->该网站包含一个据传拥有设计蓝图和能源研究突破的终端。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.5,terminalDetails->古老的系统仍然发出微弱的嗡嗡声，让我们可以一睹[inventor_nameFull]雄心勃勃的原型。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.5,terminalDetails->古老的系统仍然发出微弱的嗡嗡声，让我们可以一睹[inventor_nameFull]雄心勃勃的原型。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.6,terminalDetails->损坏的终端可能仍保留 ARC 原型上的数据，但其状况不确定。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.6,terminalDetails->损坏的终端可能仍保留 ARC 原型上的数据，但其状况不确定。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.7,potentialRewards->稀有组件、先进研究数据和宝贵资源,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.7,potentialRewards->稀有组件、先进研究数据和宝贵资源,VQE_PrototypeARC.questDescriptionRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.8,potentialRewards->基本材料、发电机原理图和先进技术见解,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.8,potentialRewards->基本材料、发电机原理图和先进技术见解,VQE_PrototypeARC.questDescriptionRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.9,potentialRewards->宝贵的知识、独特的建筑材料和稀有的文物,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.9,potentialRewards->宝贵的知识、独特的建筑材料和稀有的文物,VQE_PrototypeARC.questDescriptionRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.10,potentialRewards->关键研究突破和大量可回收材料,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.10,potentialRewards->关键研究突破和大量可回收材料,VQE_PrototypeARC.questDescriptionRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.11,potentialRewards->稀有战利品和潜在突破性的能源研究,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.11,potentialRewards->稀有战利品和潜在突破性的能源研究,VQE_PrototypeARC.questDescriptionRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.12,journeyDetails->地点较远，需要仔细做好行程准备。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.12,journeyDetails->地点较远，需要仔细做好行程准备。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.13,journeyDetails->距现场较远，使得这次探险充满挑战，但可能会有所收获。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.13,journeyDetails->距现场较远，使得这次探险充满挑战，但可能会有所收获。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.14,journeyDetails->前往该站点需要大量时间和资源。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.14,journeyDetails->前往该站点需要大量时间和资源。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.15,journeyDetails->前往这个偏远地点的旅程可能很危险，但值得付出努力。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.15,journeyDetails->前往这个偏远地点的旅程可能很危险，但值得付出努力。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.16,journeyDetails->其偏远位置表明几乎没有直接威胁，但补给将是关键。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.16,journeyDetails->其偏远位置表明几乎没有直接威胁，但补给将是关键。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.17,finalDetails->虽然预计不会有危险，但旅程本身会给毫无准备的殖民者带来风险。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.17,finalDetails->虽然预计不会有危险，但旅程本身会给毫无准备的殖民者带来风险。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.18,finalDetails->该网站似乎被遗弃了，但建议小心谨慎——它的孤立可能隐藏着意想不到的挑战。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.18,finalDetails->该网站似乎被遗弃了，但建议小心谨慎——它的孤立可能隐藏着意想不到的挑战。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.19,finalDetails->该地区似乎无人居住，但其年代久远可能导致导航和生存变得困难。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.19,finalDetails->该地区似乎无人居住，但其年代久远可能导致导航和生存变得困难。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.20,finalDetails->做好最坏的打算，同时抱最好的希望——机会往往伴随着风险。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.20,finalDetails->做好最坏的打算，同时抱最好的希望——机会往往伴随着风险。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questDescriptionRules.rulesStrings.21,finalDetails->隔离可以提供安全性，但如果出现问题，也几乎没有出错的余地。,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questDescriptionRules.rulesStrings.21,finalDetails->隔离可以提供安全性，但如果出现问题，也几乎没有出错的余地。,VQE_PrototypeARC.questDescriptionRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.0,questName->[adj] [prototypeName],li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.0,questName->[adj] [prototypeName],VQE_PrototypeARC.questNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.1,adj->未完成,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.1,adj->未完成,VQE_PrototypeARC.questNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.2,adj->已放弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.2,adj->已放弃,VQE_PrototypeARC.questNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.3,adj->实验性,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.3,adj->实验性,VQE_PrototypeARC.questNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.4,adj->古代,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.4,adj->古代,VQE_PrototypeARC.questNameRules.rulesStrings.4,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.5,adj->被遗忘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.5,adj->被遗忘,VQE_PrototypeARC.questNameRules.rulesStrings.5,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.6,adj->废弃,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.6,adj->废弃,VQE_PrototypeARC.questNameRules.rulesStrings.6,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.7,adj->失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.7,adj->失败,VQE_PrototypeARC.questNameRules.rulesStrings.7,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.8,adj->未经证实,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.8,adj->未经证实,VQE_PrototypeARC.questNameRules.rulesStrings.8,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.9,adj->神秘,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.9,adj->神秘,VQE_PrototypeARC.questNameRules.rulesStrings.9,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.10,adj->部分完成,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.10,adj->部分完成,VQE_PrototypeARC.questNameRules.rulesStrings.10,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.11,adj->不完整,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.11,adj->不完整,VQE_PrototypeARC.questNameRules.rulesStrings.11,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.12,adj->早期阶段,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.12,adj->早期阶段,VQE_PrototypeARC.questNameRules.rulesStrings.12,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.13,adj->隐藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.13,adj->隐藏,VQE_PrototypeARC.questNameRules.rulesStrings.13,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.14,prototypeName->原型,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.14,prototypeName->原型,VQE_PrototypeARC.questNameRules.rulesStrings.14,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.15,prototypeName->实验,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.15,prototypeName->实验,VQE_PrototypeARC.questNameRules.rulesStrings.15,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.16,prototypeName->设计,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.16,prototypeName->设计,VQE_PrototypeARC.questNameRules.rulesStrings.16,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.17,prototypeName->项目,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.17,prototypeName->项目,VQE_PrototypeARC.questNameRules.rulesStrings.17,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.18,prototypeName->动力核心,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.18,prototypeName->动力核心,VQE_PrototypeARC.questNameRules.rulesStrings.18,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.19,prototypeName->机器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.19,prototypeName->机器,VQE_PrototypeARC.questNameRules.rulesStrings.19,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.20,prototypeName->概念,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.20,prototypeName->概念,VQE_PrototypeARC.questNameRules.rulesStrings.20,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.21,prototypeName->generator,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.21,prototypeName->generator,VQE_PrototypeARC.questNameRules.rulesStrings.21,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.22,prototypeName->能源,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.22,prototypeName->能源,VQE_PrototypeARC.questNameRules.rulesStrings.22,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.23,prototypeName->设备,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.23,prototypeName->设备,VQE_PrototypeARC.questNameRules.rulesStrings.23,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.24,prototypeName->创作,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.24,prototypeName->创作,VQE_PrototypeARC.questNameRules.rulesStrings.24,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.25,prototypeName->神器,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.25,prototypeName->神器,VQE_PrototypeARC.questNameRules.rulesStrings.25,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.26,prototypeName->测试站点,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.26,prototypeName->测试站点,VQE_PrototypeARC.questNameRules.rulesStrings.26,QuestScriptDef/QuestScriptDef.xml,def
 VQE_PrototypeARC.questNameRules.rulesStrings.27,prototypeName->框架,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_PrototypeARC.questNameRules.rulesStrings.27,prototypeName->框架,VQE_PrototypeARC.questNameRules.rulesStrings.27,QuestScriptDef/QuestScriptDef.xml,def
 VQE_InventorFemaleNames.rulePack.rulesStrings.0,r_first_name->[InventorNameFirstFemale],li,RulePackDef/RulePackDef.xml,def
+VQE_InventorFemaleNames.rulePack.rulesStrings.0,r_first_name->[InventorNameFirstFemale],VQE_InventorFemaleNames.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VQE_InventorLastNames.rulePack.rulesStrings.0,r_last_name->[InventorNameLast],li,RulePackDef/RulePackDef.xml,def
+VQE_InventorLastNames.rulePack.rulesStrings.0,r_last_name->[InventorNameLast],VQE_InventorLastNames.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
 VQE_InventorMaleNames.rulePack.rulesStrings.0,r_first_name->[InventorNameFirstMale],li,RulePackDef/RulePackDef.xml,def
+VQE_InventorMaleNames.rulePack.rulesStrings.0,r_first_name->[InventorNameFirstMale],VQE_InventorMaleNames.rulePack.rulesStrings.0,RulePackDef/RulePackDef.xml,def
