@@ -1,0 +1,10 @@
+key,text,tag,file,type
+VRE_Intro_Phytokin.questDescriptionRules.rulesStrings.0,questDescription->[asker_nameFull]是一个强大的树人种，她正在附近向你发起请求。她因提供了错误的情报而被[enemyFaction_name]驱逐并正被一支搜查队追捕中。[enemyFaction_pawnsPlural]的搜查队由以下人员组成：\n\n[raid/raidPawnKinds]\n\n[asker_nameFull]希望你能在[map_definite]保护她的安全。如果你同意请求，她将会马上到达，但你需要打败紧随她而来的的搜查队。\n\n树人种是以植物为基础的异种人，她们强调和谐与互助。她们仅依靠阳光生存的能力和对所有植物都有异常亲和力，特别适合帮助那些新建立不久的殖民地或者表现不佳的工业化农场。,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.0,questName->[adjAny]树人种,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.1,adjAny->惊恐的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.2,adjAny->逃跑的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.3,adjAny->孤零零的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.4,adjAny->中埋伏的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_NamePhytokin.rulePack.rulesStrings.0,r_name->[firstName] [lastName],li,RulePackDef/RulePackDef.xml,def
+VRE_NamePhytokin.rulePack.rulesStrings.1,firstName->[namePhytokin],li,RulePackDef/RulePackDef.xml,def
+VRE_NamePhytokin.rulePack.rulesStrings.2,lastName->[namePhytokin],li,RulePackDef/RulePackDef.xml,def
