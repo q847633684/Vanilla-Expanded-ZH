@@ -1,0 +1,8 @@
+key,text,tag,file,type
+VREA_Quest_AndroidJoins.questDescriptionRules.rulesStrings.0,questDescription->附近一位名叫[asker_nameFull]的觉醒人形向我们发出了求救信号。她说自己正被来自[enemyFaction_name]的人形猎手追杀！\n\n觉醒人形是由经历了强烈情感刺激后产生人格与自我意识的基础人形“进化”而来的。虽然他们是合成体，但从行为与外表来看几乎与人类无异。觉醒人形不必睡眠与进食，且免疫疾病、感染与中毒，但需要保持舒适以及足够的私人空间。为了满足自身的追求与爱好，他们甚至还会试着努力融入到人类社会之中。然而许多人类无法容忍觉醒人形享有与自己同等的权利与地位，更喜欢将他们当作工具与仆从看待。\n\n[asker_nameFull]祈求得到保护并想加入位于[map_definite]的殖民地。\n\n警告：如果接受请求，[asker_nameFull]会立即到达，但你将要对抗追杀[asker_pronoun]的[enemyFaction_pawnsPlural]。其队伍组成为：\n\n[raid/raidPawnKinds]\n\n人形是被制造出来的合成体。他们是钢铁之躯，以中性胺为“血液”，人格次生核心令其能像人类一样工作，但同时又免去了各种麻烦的身心需求。人形不需要睡眠和进食，且免疫疾病、感染与中毒,li,QuestScriptDef/QuestScriptDef.xml,def
+VREA_Quest_AndroidJoins.questNameRules.rulesStrings.0,questName->[adjAny]人形,li,QuestScriptDef/QuestScriptDef.xml,def
+VREA_Quest_AndroidJoins.questNameRules.rulesStrings.1,adjAny->被猎杀的,li,QuestScriptDef/QuestScriptDef.xml,def
+VREA_Quest_AndroidJoins.questNameRules.rulesStrings.2,adjAny->被追捕的,li,QuestScriptDef/QuestScriptDef.xml,def
+VREA_Quest_AndroidJoins.questNameRules.rulesStrings.3,adjAny->在逃,li,QuestScriptDef/QuestScriptDef.xml,def
+VREA_Quest_AndroidJoins.questNameRules.rulesStrings.4,adjAny->遇袭的,li,QuestScriptDef/QuestScriptDef.xml,def
+VREA_AndroidTypeNameMaker.rulePack.rulesStrings.0,r_name->[Letter][Letter]-[Digit][Digit]-[TotalComplexityNumber],li,RulePackDef/RulePackDef.xml,def

@@ -1,0 +1,162 @@
+key,text,tag,file,type
+VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameFull]、[asker_faction_leaderTitle] 已通知我们，在您所在位置附近设立了一个属于 [siteFaction_name] 的攻城营。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==true)->你发现有一个属于[siteFaction_name]的攻城营，设立在你的位置附近。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings.0,questName->[siteFaction_name]的围攻营地,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings.0,"questDescription->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 请求我们帮助，以对抗 [siteFaction_name]。
+
+来自 [askerFaction_name] 的一小股部队正在与更大的 [siteFaction_pawnsPlural] 群体交战。友军抵达后会立即进攻，但如果没有我们的帮助，他们获胜的机会很小。
+
+这是加强我们与[askerFaction_name]联系的机会。然而，敌军力量庞大，这场战斗并非没有风险。
+
+
+盟军包括：
+[FriendlyUnitList]
+
+
+敌人来自[siteFaction_name]:
+[EnemyUnitList]",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.0,questName->[askerFaction_name]请求援助,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.1,questName->[askerFaction_name] 的 [skirmish],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.2,questName->在战斗中援助 [askerFaction_name],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.3,questName->[askerFaction_name] 与 [enemy_faction_name] 冲突,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.4,questName->[askerFaction_name]的战斗,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.5,questName->争夺[askerFaction_name],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.6,questName->[askerFaction_name]的战斗号召,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.7,questName->捍卫[askerFaction_name],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.8,questName->支持[askerFaction_name],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.9,questName->[askerFaction_name]的小冲突,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.10,skirmish->小冲突,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.11,skirmish->战斗,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.12,skirmish->冲突,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.13,skirmish->冲突,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEM2_Alchemy.generalRules.rulesStrings.0,subject->炼金术研究,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Alchemy.generalRules.rulesStrings.1,subject_story->解开了嬗变的奥秘并调制出了强效的灵丹妙药,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Alchemy.generalRules.rulesStrings.2,subject_story->发现了一种稀有草药，据说可以永葆青春,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Alchemy.generalRules.rulesStrings.3,subject_story->成为令人畏惧的投毒者，将致命的啤酒卖给最高出价者,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Alchemy.generalRules.rulesStrings.4,subject_gerund->酿造炼金草稿,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Beekeeping.generalRules.rulesStrings.0,subject->养蜂业,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Beekeeping.generalRules.rulesStrings.1,subject_story->研究了蜜蜂复杂的社会结构,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Beekeeping.generalRules.rulesStrings.2,subject_story->培育了巨大的养蜂场，为贵族提供最好的蜂蜜,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Beekeeping.generalRules.rulesStrings.3,subject_story->完善了蜂蜜酒酿造艺术，成为著名的酿酒师,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Beekeeping.generalRules.rulesStrings.4,subject_gerund->照料蜂箱,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_ComplexWorkshops.generalRules.rulesStrings.0,subject->先进工艺,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_ComplexWorkshops.generalRules.rulesStrings.1,subject_story->精湛的锻造技术，品质无与伦比的制作工具,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_ComplexWorkshops.generalRules.rulesStrings.2,subject_story->推出了彻底改变生产的机械创新,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_ComplexWorkshops.generalRules.rulesStrings.3,subject_story->组建了强大的公会，控制了杰作商品的流通,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_ComplexWorkshops.generalRules.rulesStrings.4,subject_gerund->提高车间效率,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Heraldry.generalRules.rulesStrings.0,subject->纹章传统,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Heraldry.generalRules.rulesStrings.1,subject_story->设计的横幅让敌人心中充满恐惧或敬畏,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Heraldry.generalRules.rulesStrings.2,subject_story->精心制作的家族徽章，用织物和石材永垂不朽,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Heraldry.generalRules.rulesStrings.3,subject_story->领导建造了一座装饰着贵族徽章的宏伟大厅,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Heraldry.generalRules.rulesStrings.4,subject_gerund->设计纹章符号,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Matchlocks.generalRules.rulesStrings.0,subject->早期枪支,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Matchlocks.generalRules.rulesStrings.1,subject_story->完善了火绳枪的艺术，带来了火药战争的时代,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Matchlocks.generalRules.rulesStrings.2,subject_story->为雇佣兵提供毁灭性的远程武器,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Matchlocks.generalRules.rulesStrings.3,subject_story->在战场上释放火与雷，改变战争永远,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Matchlocks.generalRules.rulesStrings.4,subject_gerund->制作火绳枪,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_MedievalArchitecture.generalRules.rulesStrings.0,subject->中世纪建筑,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_MedievalArchitecture.generalRules.rulesStrings.1,subject_story->监督了高耸的城堡和繁华的城镇的建设,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_MedievalArchitecture.generalRules.rulesStrings.2,subject_story->精心设计的宏伟大教堂，中世纪工艺的奇迹,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_MedievalArchitecture.generalRules.rulesStrings.3,subject_story->为秘密计划开发了秘密通道和防御工事,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_MedievalArchitecture.generalRules.rulesStrings.4,subject_gerund->设计中世纪建筑,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Wine.generalRules.rulesStrings.0,subject->葡萄栽培,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Wine.generalRules.rulesStrings.1,subject_story->在阳光明媚的山坡上建立了一个繁茂的葡萄园,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Wine.generalRules.rulesStrings.2,subject_story->试验发酵技术，酿造精美的年份酒,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Wine.generalRules.rulesStrings.3,subject_story->因酒商狂欢王朝而声名狼藉,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEM2_Wine.generalRules.rulesStrings.4,subject_gerund->种植葡萄并发酵葡萄酒,li,ResearchProjectDef/ResearchProjectDef.xml,def
+ArtDescription_Hearth.rulePack.rulesStrings.0,physical_description_root->炉膛上刻有[depiction]的[image]。 [desc_sentence_group],li,RulePackDef/RulePackDef.xml,def
+ArtDescription_Hearth.rulePack.rulesStrings.1,physical_description_root->炉膛具有[depiction] [image]。 [desc_sentence_group],li,RulePackDef/RulePackDef.xml,def
+ArtDescription_Hearth.rulePack.rulesStrings.2,physical_description_root->炉膛上刻有[depiction]的[image]。 [desc_sentence_group],li,RulePackDef/RulePackDef.xml,def
+ArtDescription_Hearth.rulePack.rulesStrings.3,physical_description_root->此壁炉上的雕刻 [depicts] [image]。 [desc_sentence_group],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_Clan.rulePack.rulesStrings.0,cultureLeaderTitle->[cultureLeaderNoun],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_Clan.rulePack.rulesStrings.1,r_leaderTitle(p=1)->[cultureLeaderNoun],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_Clan.rulePack.rulesStrings.2,cultureLeaderNoun->领主,li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_Kingdom.rulePack.rulesStrings.0,cultureLeaderTitle->[cultureLeaderNoun],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_Kingdom.rulePack.rulesStrings.1,r_leaderTitle(p=1)->[cultureLeaderNoun],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_Kingdom.rulePack.rulesStrings.2,cultureLeaderNoun->国王,li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_MerchantGuild.rulePack.rulesStrings.0,cultureLeaderTitle->[cultureLeaderNoun],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_MerchantGuild.rulePack.rulesStrings.1,r_leaderTitle(p=1)->[cultureLeaderNoun],li,RulePackDef/RulePackDef.xml,def
+VFEM2_LeaderTitleMaker_MerchantGuild.rulePack.rulesStrings.2,cultureLeaderNoun->公会会长,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.0,name->[syl][end],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.1,name->[syl]'[end],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.2,syl->[NorseNames],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.3,end->阿布雷,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.4,end->tro,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.5,end->牛,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.6,end->布林,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.7,end->白,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.8,end->半身像,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.9,end->巨大,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.10,end->varg,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.11,end->vix,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.12,end->tor,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.13,end->撕裂,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.14,end->剪切,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.15,end->洛普,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.16,end->oze,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.17,end->喷嘴,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.18,end->闩锁,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.19,end->锁定,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.20,end->刻录,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.21,end->灼烧,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.22,end->柄,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.23,end->受伤,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.24,end->瓦什,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.25,end->狼,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.26,end->呜呜,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.27,end->热,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.28,end->第三,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerDeityVikings.rulePack.rulesStrings.29,end->那个,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerFactionMedieval.rulePack.rulesStrings.0,r_name(p=0.35)->[PlaceOutlander],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerFactionMedieval.rulePack.rulesStrings.1,r_name->[PlaceOutlander] 的 [political_union_medieval],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerFactionMedieval.rulePack.rulesStrings.2,r_name->[PlaceOutlander] [political_union_medieval],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerFactionViking.rulePack.rulesStrings.0,r_name->[AnimalNordic] 氏族,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerFactionViking.rulePack.rulesStrings.1,r_name->[Color] [AnimalNordic] 氏族,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerFactionViking.rulePack.rulesStrings.2,r_name->[NorseNames] 的氏族,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonMedieval.rulePack.rulesStrings.0,r_name(p=2)->[Medieval_First_Male] [Medieval_Last],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonMedievalFemale.rulePack.rulesStrings.0,r_name(p=2)->[Medieval_First_Female] [Medieval_Last],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonViking.rulePack.rulesStrings.0,r_name(p=2)->[NorseNames] [NorseNames]儿子,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonViking.rulePack.rulesStrings.1,r_name->[NorseNames] [NorseNames]伯格,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonViking.rulePack.rulesStrings.2,r_name->[NorseNames]“[AnimalBadass]杀手”[NorseNames]儿子,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonViking.rulePack.rulesStrings.3,r_name->[NorseNames]“[Color][Animal]”[NorseNames]儿子,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonViking.rulePack.rulesStrings.4,r_name->[NorseNames] [NorseNames]-儿子,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerPersonViking.rulePack.rulesStrings.5,r_name->[NorseNames] [NorseNames][Animal] 部落的儿子,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementMedieval.rulePack.rulesStrings.0,r_name(p=4)->[PlaceOutlander] [medievalSettlementEnd],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementMedieval.rulePack.rulesStrings.1,r_name->[AnimalBadass] 的 [medievalSettlementEnd]-在-[TerrainFeature],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementMedieval.rulePack.rulesStrings.2,r_name->[AnimalBadass] 的 [medievalSettlementEnd]--[TerrainFeature],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.0,r_name->[townname_wordgen],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.1,townname_wordgen(p=2)->[SylE][SylE],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.2,townname_wordgen(p=2)->[SylE][SylE][SylE],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.3,townname_wordgen(p=2)->[SylE][townendevil],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.4,townname_wordgen(p=2)->[SylE][SylE][townendevil],li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.5,townendevil->巨大,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.6,townendevil->varg,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.7,townendevil->vix,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.8,townendevil->tor,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.9,townendevil->撕裂,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.10,townendevil->剪切,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.11,townendevil->洛普,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.12,townendevil->oze,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.13,townendevil->喷嘴,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.14,townendevil->闩锁,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.15,townendevil->锁定,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.16,townendevil->刻录,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.17,townendevil->灼烧,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.18,townendevil->柄,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.19,townendevil->受伤,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.20,townendevil->瓦什,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.21,townendevil->狼,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.22,townendevil->呜呜,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.23,townendevil->热,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.24,townendevil->第三,li,RulePackDef/RulePackDef.xml,def
+VFEM2_NamerSettlementViking.rulePack.rulesStrings.25,townendevil->那个,li,RulePackDef/RulePackDef.xml,def

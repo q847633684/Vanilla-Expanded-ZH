@@ -1,0 +1,54 @@
+key,text,tag,file,type
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->赏金：[nameFull] [nickname],Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->生死通缉：[nickname],Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->[nickname]的强盗,Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,"questDescription->[asker_nameFull]、[asker_faction_name] 的 [asker_faction_leaderTitle] 向我们致敬。显然，臭名昭著的 [siteFaction_name] 的 [criminal_nameFull] 就藏在我们附近。
+
+[asker_nameDef] 要求我们将 [nickname] 带到他们的一个定居点，以获取一大笔 [bounty] 银子，如果活着的话，银子是双倍的。他们躲在一个安全屋里，而且可能有人看守。
+
+如果我们清理掉他们的营地，[allRewardsDescriptions]",Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+DrunkMuffalos.label,喝醉的野牛,DrunkMuffalos.label,IncidentDef/IncidentDef.xml,def
+DrunkMuffalosLTS.label,喝醉的野牛,DrunkMuffalosLTS.label,IncidentDef/IncidentDef.xml,def
+FillChemshineBarrel.reportString,填充目标A.,FillChemshineBarrel.reportString,JobDef/JobDef.xml,def
+TakeChemshineOutOfChemshineBarrel.reportString,从 TargetA 中取出 chemshine。,TakeChemshineOutOfChemshineBarrel.reportString,JobDef/JobDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->赏金：[nameFull] [nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->赏金：[nameFull] [nickname],Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->生死通缉：[nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->生死通缉：[nickname],Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->[nickname]的强盗,li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->[nickname]的强盗,Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,"questDescription->[asker_nameFull]、[asker_faction_name] 的 [asker_faction_leaderTitle] 向我们致敬。显然，臭名昭著的 [siteFaction_name] 的 [criminal_nameFull] 就藏在我们附近。
+
+[asker_nameDef] 要求我们将 [nickname] 带到他们的一个定居点，以获取一大笔 [bounty] 银子，如果活着的话，银子是双倍的。他们躲在一个安全屋里，而且可能有人看守。
+
+如果我们清理掉他们的营地，[allRewardsDescriptions]",li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,"questDescription->[asker_nameFull]、[asker_faction_name] 的 [asker_faction_leaderTitle] 向我们致敬。显然，臭名昭著的 [siteFaction_name] 的 [criminal_nameFull] 就藏在我们附近。
+
+[asker_nameDef] 要求我们将 [nickname] 带到他们的一个定居点，以获取一大笔 [bounty] 银子，如果活着的话，银子是双倍的。他们躲在一个安全屋里，而且可能有人看守。
+
+如果我们清理掉他们的营地，[allRewardsDescriptions]",Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.11.node.nodes.0.label,任务已过期：[resolvedQuestName],Settlers_Wanted.root.nodes.11.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.11.node.nodes.0.text,[criminal_nameFull] 听说他们的立场受到损害，因此决定离开该地区。任务 [resolvedQuestName] 已过期。,Settlers_Wanted.root.nodes.11.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.12.node.nodes.0.label,任务失败：[resolvedQuestName],Settlers_Wanted.root.nodes.12.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.12.node.nodes.0.text,强盗们已经收拾行装继续前行。,Settlers_Wanted.root.nodes.12.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription->[asker_nameFull]、[asker_faction_leaderTitle] 向我们发送了一条消息。显然，[siteFaction_pawnsPlural]正在和他们的野兽一起休息，然后继续他们的旅程。
+ 
+[asker_nameDef]给了我们他们的位置，如果我们愿意，我们可以去攻击他们。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.0,questName->[raid]商队,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.1,questName->[asker_nameDef]的[raid]商队机会,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.2,raid->袭击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.3,raid->攻击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.4,raid->伏击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->悬赏：[nameFull][nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->通缉[nickname]：不论死活,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->缉拿[nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.3,questDescription->[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]呼叫了我们。看起来，[siteFaction_name]臭名昭著的[criminal_nameFull]正躲在我们附近。\n\n[asker_nameDef]要求我们将[nickname]带至他们的一个定居点。作为报酬，他们会支付赏金[bounty]银，如果目标活着则翻倍。[nickname]躲在一个安全屋里，且可能有护卫存在。\n\n如果我们能成功摧毁[nickname]的藏身处，[allRewardsDescriptions],li,QuestScriptDef/QuestScriptDef.xml,def
+NamerFactionBandits.rulePack.rulesStrings.0,r_name->[Color][TerrainFeature]窝点,li,RulePackDef/RulePackDef.xml,def
+NamerFactionSettler.rulePack.rulesStrings.0,r_name->[Color][TerrainFeature]拓荒团,li,RulePackDef/RulePackDef.xml,def
+NamerWantedNickname.rulePack.rulesStrings.0,defaultWantedNick->[wantedNoun][wantedAdj],li,RulePackDef/RulePackDef.xml,def
+FillChemshineBarrel.gerund,填充,FillChemshineBarrel.gerund,WorkGiverDef/WorkGiverDef.xml,def
+FillChemshineBarrel.label,填充Chemshine桶,FillChemshineBarrel.label,WorkGiverDef/WorkGiverDef.xml,def
+FillChemshineBarrel.verb,充满,FillChemshineBarrel.verb,WorkGiverDef/WorkGiverDef.xml,def
+TakeChemshineOutOfChemshineBarrel.gerund,从中获取化学光泽,TakeChemshineOutOfChemshineBarrel.gerund,WorkGiverDef/WorkGiverDef.xml,def
+TakeChemshineOutOfChemshineBarrel.label,从 chemshine 桶中取出 chemshine,TakeChemshineOutOfChemshineBarrel.label,WorkGiverDef/WorkGiverDef.xml,def
+TakeChemshineOutOfChemshineBarrel.verb,服用化学光,TakeChemshineOutOfChemshineBarrel.verb,WorkGiverDef/WorkGiverDef.xml,def

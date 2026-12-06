@@ -1,0 +1,276 @@
+key,text,tag,file,type
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.0,r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] [talkedabout] [THIRDPARTY_nameDef].,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.1,r_logentry->[INITIATOR_nameDef] [talkedabout] [THIRDPARTY_nameDef] 和 [RECIPIENT_nameDef].,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.2,talkedabout(p=4)->聊过,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.3,talkedabout->分享了一句话,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.4,talkedabout->谈到,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.5,talkedabout->闲聊,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.6,talkedabout->谈到,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.7,talkedabout->开玩笑说,li,InteractionDef/InteractionDef.xml,def
+VFEE_RoyalGossip.logRulesInitiator.rulesStrings.8,talkedabout->打趣说,li,InteractionDef/InteractionDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.0,decidedToLeave->立即离开，不会深切地记住这次活动！,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.1,oneOfThe->您邀请参加艺术展的贵族之一,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.2,questOver->任务“[resolvedQuestName]”已结束。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.3,CeremonyFailedLetterLabel->艺术展览失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.4,CeremonyFailedLetterText->[asker_nameFull] 对您未能举办一次令人愉快的展览感到失望。 [asker_pronoun] 将与 [asker_possessive] 客人一起离开,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.5,CeremonyTimeoutLetterLabel->艺术展览失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.6,CeremonyTimeoutLetterText->[asker_nameFull] 已经厌倦了等待您开始展览。 [asker_pronoun] 将与 [asker_possessive] 客人一起离开。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.7,letterIntroArrested->你逮捕了{SUBJECT_definite}，[oneOfThe]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.8,lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] 被捕,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.9,lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.10,letterIntroDeath->{SUBJECT_definite}，[oneOfThe] 已死亡。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.11,lodgerDiedLeaveMapLetterLabel->[lodgersLabel] 死亡：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.12,lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.13,letterIntroViolated->{SUBJECT_definite}，[oneOfThe]，因手术违规。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.14,lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] 手术：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.15,lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.16,letterIntroKidnapped->{SUBJECT_definite}，[oneOfThe]，被绑架了。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.17,lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] 绑架：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.18,lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.19,letterIntroBanished->{SUBJECT_definite}，[oneOfThe]，已被驱逐。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.20,lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] 放逐：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.21,lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.22,ShuttleDestroyedIntro->{SUBJECT_definite}，已被销毁,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.23,ShuttleDestroyedLabel->航天飞机被毁：艺术展览取消,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.24,ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.25,raidArrivedLetterLabel->逃兵暗杀企图,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.26,raidArrivedLetterText->一群逃兵已经抵达，试图扰乱艺术展览并刺杀皇室\n\n[asker_nameFull] 不关心威胁并要求展览继续！  [asker_possessive] 希望你也保证他们的安全并与“农民”打交道。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.27,ArtExhibitSuccessLetterLabel->展览成功,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.28,ArtExhibitSuccessLetterText->班车已载着 [asker_nameFull] 和 [asker_possessive] 客人出发。总体而言，活动取得了成功，每个人都安全返回。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.29,"raidArrivedLetterText->一群逃兵抵达，试图扰乱艺术展览并暗杀皇室成员
+
+[asker_nameFull]不顾威胁并要求展览继续！  [asker_possessive] 希望你也能保证他们的安全并对付“农民”。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.30,ArtExhibitSuccessLetterLabel->展览成功,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questContentRules.rulesStrings.31,ArtExhibitSuccessLetterText->班车已载着 [asker_nameFull] 和 [asker_possessive] 位客人出发。总体来说，这次活动非常成功，大家都安全返回。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.0,lodgersLabel->高贵,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.1,lodgersLabelPlural->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.2,lodgersDef(nobleCount==1)->[lodgers0_nameDef],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.3,lodgersDef(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.4,joinerEnding->你将能够像指挥自己的殖民者一样指挥[lodgersDef]。[specialNeedsExplanation],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.5,他们的HisHer(nobleCount==1)->[lodgers0_possessive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.6,他们的HisHer(nobleCount>=2)->他们的,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.7,lodgersPronoun(nobleCount==1)->[lodgers0_pronoun],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.8,lodgersPronoun(nobleCount>=2)->他们,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.9,lodgersWasWere(nobleCount==1)->原为,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.10,lodgersWasWere(nobleCount>=2)->是,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.11,appreciateAppreciates(nobleCount==1)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.12,appreciateAppreciates(nobleCount>=2)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings.13,questDescription->[asker_nameFull]，[asker_faction_name] 的 [asker_royalTitleInCurrentFaction] 想要和其他一些贵族一起过来欣赏你们画廊中的艺术品。 [asker_pronoun] 请求 [colonyHost_nameFull] 主持该活动。这是一个传播贵族八卦以及与帝国贵族其他成员建立关系的绝佳机会。\n你的殖民地需要有一个画廊。如果画廊在任何时候被摧毁，艺术展览将被取消。\n[asker_nameFull] 已向您转发受邀参加展览的贵族名单，并将乘坐航天飞机到达：\n[noblesDetailList]\n\ n您需要确保客人在展览期间安全舒适。如果任何客人发生任何意外，艺术展将被取消。\n逃兵可能会利用这个机会发动暗杀。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questNameRules.rulesStrings.0,questName->[lodgerIndef] 想要一个艺术展览,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questNameRules.rulesStrings.1,lodgerIndef->皇家,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_ArtExhibit.questNameRules.rulesStrings.2,lodgerIndef->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings.0,rewardLetterLabel->Noble's Gift,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings.1,"rewardLetterText->[rewardGiver_nameDef] has contacted you. [rewardDelayTicks_duration] ago, you hosted a [outcome] art exhibit for [rewardGiver_possessive] \n\nSince then, [rewardGiver_pronoun] has gotten back home safe, and was so appreciative [rewardGiver_pronoun] wants to give you a personal gift. [rewardGiver_pronoun] is sending you the following via drop pod:\n\n[listOfRewards]",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedArtExhibitOutcome.questDescriptionAndNameRules.rulesStrings.0,questDescription->a delayed reward for art exhibit quest,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedArtExhibitOutcome.questNameRules.rulesStrings.0,questName->Art Exhibit delayed reward,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings.0,rewardLetterLabel->Noble's Gift,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings.1,"rewardLetterText->[rewardGiver_nameDef] has contacted you. [rewardDelayTicks_duration] ago, you hosted a [outcome] grand ball for [rewardGiver_possessive] \n\nSince then, [rewardGiver_pronoun] has gotten back home safe, and was so appreciative [rewardGiver_pronoun] wants to give you a personal gift. [rewardGiver_pronoun] is sending you the following via drop pod:\n\n[listOfRewards]",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedGrandBallOutcome.questDescriptionAndNameRules.rulesStrings.0,questDescription->a delayed reward for grand ball quest,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DelayedGrandBallOutcome.questNameRules.rulesStrings.0,questName->Grandball delayed reward,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questDescriptionRules.rulesStrings.0,questDescription-> [asker_nameFull]，[asker_faction_name] 的 [asker_royalTitleInCurrentFaction] 告诉我们 [colonyName] 附近有一个逃兵藏身处。\n逃兵是一群前帝国士兵和贵族，他们决定脱离大等级制度，适应破碎后的新生活。他们被视为头号公敌。\n显然，[siteFaction_pawnsPlural] 一直在袭击帝国车队。\n[asker_nameDef] 正计划对由 [enemiesCount] [enemiesLabel] 守卫的藏身处发动空袭。 [asker_pronoun] 希望你提供 [requiredPawnCount] 名士兵来执行攻击。\n\n[asker_pronoun] 将派一架航天飞机来接你的战士，将他们带到攻击地点，然后带他们回家。他们将在途中得到食物和医疗护理。\n\n攻击开始后，你必须在 [timeoutTime_duration] 内击败所有敌人和炮塔。\n\n[asker_nameDef] 将派遣 [alliesCount] 名私人卫兵并安置他们在你的指挥下。 [asker_pronoun] 如果他们被杀了也不会不高兴。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.0,questName->[强盗][营地],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.1,questName->[强盗] [营地],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.2,questName->[asker_nameDef] 和 [camp],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.3,camp->营,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.4,camp->前哨,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.5,camp->巢穴,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.6,camp->营地,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.7,bandit->土匪,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.8,bandit->袭击者,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.9,bandit->取缔,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.10,bandit->亡命之徒,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.11,bandit->逃亡者,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.12,bandit->掠夺者,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.13,bandit->强盗,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_DeserterHideout.questNameRules.rulesStrings.14,bandit->强盗,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.0,lastOrNot(nobleCount==1)->,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.1,lastOrNot(nobleCount>=2)->最后,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.2,lodgersLabelSingularOrPlural(nobleCount==1)->[lodgersLabel],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.3,lodgersLabelSingularOrPlural(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.4,decidedToLeave->立即离开，并且不会深切地记住此事件！,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.5,oneOfThe->您邀请参加盛大舞会的贵族之一,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.6,questOver->任务“[resolvedQuestName]”已结束。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.7,CeremonyFailedLetterLabel->GrandBall 失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.8,CeremonyFailedLetterText->[asker_nameFull] 对您未能举办一场愉快的舞会感到失望。 [asker_pronoun] 将与 [asker_possessive] 客人一起离开,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.9,CeremonyTimeoutLetterLabel->GrandBall 失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.10,CeremonyTimeoutLetterText->[asker_nameFull] 已经厌倦了等待您开始舞会。 [asker_pronoun] 将与 [asker_possessive] 位客人一起离开。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.11,letterIntroArrested->你逮捕了{SUBJECT_definite}，[oneOfThe]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.12,lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] 被捕,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.13,lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.14,letterIntroDeath->{SUBJECT_definite}，[oneOfThe] 已死亡。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.15,lodgerDiedLeaveMapLetterLabel->[lodgersLabel] 死亡：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.16,lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.17,letterIntroViolated->{SUBJECT_definite}，[oneOfThe]，因手术违规。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.18,lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] 手术：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.19,lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.20,letterIntroKidnapped->{SUBJECT_definite}，[oneOfThe]，被绑架了。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.21,lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] 被绑架：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.22,lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.23,letterIntroBanished->{SUBJECT_definite}，[oneOfThe]，已被驱逐。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.24,lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] 放逐：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.25,lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.26,ShuttleDestroyedIntro->{SUBJECT_definite}，已被销毁,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.27,ShuttleDestroyedLabel->航天飞机已损坏：球已取消,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.28,ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.29,raidArrivedLetterLabel->逃兵暗杀企图,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.30,raidArrivedLetterText->一群逃兵已抵达，试图扰乱盛大舞会并刺杀皇室成员\n\n[asker_nameFull] 不关心威胁并要求舞会继续进行！  [asker_possessive] 希望你也保证他们的安全并对付“农民”。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.31,BallSuccessLetterLetterLabel->GrandBall 成功,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.32,BallSuccessLetterText->班车已载着 [asker_nameFull] 和 [asker_possessive] 客人出发。总体而言，活动取得了成功，每个人都安全返回。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.33,lodgersLeavingLetterLabel->[lodgersLabelSingularOrPlural] 保持健康,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.34,lodgersLeavingLetterText->[asker_nameFull] 感谢您邀请他们在 [map_definite] 住宿 [questDurationTicks_duration]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questContentRules.rulesStrings.35,BallSuccessLetterText->班车已载着 [asker_nameFull] 和 [asker_possessive] 位客人出发。总体来说，这次活动非常成功，大家都安全返回。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.0,lodgersLabel->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.1,lodgersLabelPlural->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.2,lodgersDef(nobleCount==1)->[lodgers0_nameDef],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.3,lodgersDef(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.4,joinerEnding->你将能够像指挥自己的殖民者一样指挥[lodgersDef]。[specialNeedsExplanation],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.5,他们的HisHer(nobleCount==1)->[lodgers0_possessive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.6,他们的HisHer(nobleCount>=2)->他们的,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.7,lodgersPronoun(nobleCount==1)->[lodgers0_pronoun],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.8,lodgersPronoun(nobleCount>=2)->他们,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.9,lodgersWasWere(nobleCount==1)->原为,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.10,lodgersWasWere(nobleCount>=2)->是,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.11,appreciateAppreciates(nobleCount==1)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.12,appreciateAppreciates(nobleCount>=2)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings.13,questDescription->[asker_nameFull]，[asker_faction_name] 的 [asker_royalTitleInCurrentFaction] 希望您组织一场盛大的舞会。这是一个传播贵族八卦以及与帝国贵族其他成员建立关系的绝佳机会。\n你的殖民地需要有一个舞厅。如果舞厅在任何时候被摧毁或其中的乐器无法使用，盛大舞会将被取消\n[asker_nameFull]已向您转发受邀参加舞会的贵族名单，并将乘坐航天飞机抵达：\n [noblesDetailList]\n\n您需要确保客人在舞会期间安全舒适。如果任何客人发生任何意外，盛大的舞会将被取消。 \n逃兵可能会利用这个机会发动暗杀企图。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questNameRules.rulesStrings.0,questName->[lodgerIndef] 想要一个盛大的球,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questNameRules.rulesStrings.1,lodgerIndef->皇家,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_GrandBall.questNameRules.rulesStrings.2,lodgerIndef->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.0,lastOrNot(nobleCount==1)->,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.1,lastOrNot(nobleCount>=2)->最后,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.2,lodgersLabelSingularOrPlural(nobleCount==1)->[lodgersLabel],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.3,lodgersLabelSingularOrPlural(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.4,decidedToLeave->[othersWillNotAccept] 和 {PAWNSALIVECOUNT_multiple ？有：已}决定离开。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.5,othersWillNotAccept->{PAWNSALIVECOUNT_multiple ？其他人是：最后[lodgersLabel]是}不愿意接受这个,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.6,oneOfThe->您邀请与您同住的贵族之一,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.7,questOver->任务“[resolvedQuestName]”已结束。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.8,letterIntroArrested->你逮捕了 {SUBJECT_definite}，[oneOfThe]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.9,lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] 被捕：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.10,lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.11,letterIntroDeath->{SUBJECT_definite}，[oneOfThe] 已死亡。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.12,lodgerDiedLeaveMapLetterLabel->[lodgersLabel] 死亡：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.13,lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.14,letterIntroViolated->{SUBJECT_definite}，[oneOfThe]，因手术违规。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.15,lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] 手术：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.16,lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.17,letterIntroKidnapped->{SUBJECT_definite}，[oneOfThe]，被绑架。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.18,lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] 被绑架：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.19,lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.20,letterIntroBanished->{SUBJECT_definite}，[oneOfThe]，已被驱逐。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.21,lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] 放逐：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.22,lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.23,ShuttleDestroyedIntro->{SUBJECT_definite}，已被销毁,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.24,ShuttleDestroyedLabel->[lodgersLabel] 班车损坏：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.25,ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.26,letterIntroBadMood->{SUBJECT_definite}，您负责保护并保持快乐的 [oneOfThe]，已经长时间低于 [lodgersMoodThreshold] 的最低情绪。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.27,nobleUnhappyLetterLabel->[lodgersLabel] 不高兴,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.28,nobleUnhappyLetterText->[letterIntroBadMood]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.29,lodgerLeftNotAllHealthyLetterLabel->[lodgersLabel]：未经处理,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.30,lodgerLeftNotAllHealthyLetterText->[lodgersLabel] 带着受伤离开了地图，并且不会为他们的访问留下美好的回忆,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.31,LetterLabelShuttleArrived->班车到达,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.32,LetterTextShuttleArrived->航天飞机已抵达接载 [asker_nameFull] 和他们的球场,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.33,lodgersLeavingLetterLabel->[lodgersLabelSingularOrPlural] 保持健康,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.34,lodgersLeavingLetterText->[asker_nameFull] 感谢您邀请他们在 [map_definite] 住宿 [questDurationTicks_duration]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.35,LetterTextShuttleArrived->航天飞机已抵达接载 [asker_nameFull] 和他们的球场,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.36,lodgersLeavingLetterLabel->[lodgersLabelSingularOrPlural] 保持健康,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questContentRules.rulesStrings.37,lodgersLeavingLetterText->[asker_nameFull]感谢您邀请他们为了这些[questDurationTicks_duration]入住[map_definite]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.0,lodgersLabel->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.1,lodgersLabelPlural->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.2,lodgersDef(nobleCount==1)->[lodgers0_nameDef],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.3,lodgersDef(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.4,joinerEnding->你将能够像指挥自己的殖民者一样指挥[lodgersDef]。[specialNeedsExplanation],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.5,"specialNeedsExplanation(asker_royalInCurrentFaction==True,priority=1)-> 您需要满足 [lodgersLabelPlural] 可能有的任何特殊皇室需求。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.6,specialNeedsExplanation->,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.7,他们的HisHer(nobleCount==1)->[lodgers0_possessive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.8,他们的HisHer(nobleCount>=2)->他们的,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.9,lodgersPronoun(nobleCount==1)->[lodgers0_pronoun],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.10,lodgersPronoun(nobleCount>=2)->他们,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.11,lodgersWasWere(nobleCount==1)->原为,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.12,lodgersWasWere(nobleCount>=2)->是,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.13,appreciateAppreciates(nobleCount==1)->赞赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.14,appreciateAppreciates(nobleCount>=2)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.15,questDescription->[asker_nameFull]，[asker_faction_name] 的 [asker_royalTitleInCurrentFaction] 想要进行例行访问。邀请[asker_possessive]，满足[asker_possessive]皇室需求[shuttleDelayTicks_duration]，你将获得大量荣誉。在他们访问期间，您必须将他们的情绪保持在 [lodgersMoodThreshold_percent] 以上。这意味着提供皇家津贴，比如豪华的卧室。\n[asker_royalTitleInCurrentFaction] 将带来两名 [asker_possessive] 私人警卫并将他们置于你的指挥之下。你必须安置这些守卫，但如果他们被杀或不高兴，[asker_royalTitleInCurrentFaction] 不会抱怨。\n你必须将访客留在 [map_definite]，而不是把他们送到其他地方。如果您失败了此任务或迁移，您与 [asker_nameFull] 的关系将会恶化，并且您将失去荣誉。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.16,questDescription(nobleCount>=2)->[asker_nameFull]，[asker_faction_name] 的 [asker_royalTitleInCurrentFaction] 想要执行例行访问。邀请[asker_possessive]和[nobleCountLessOne]贵族的[asker_possessive]宫廷，并在[shuttleDelayTicks_duration]内满足他们的皇室需求，你将获得大量荣誉。在他们访问期间，您必须将他们的情绪保持在 [lodgersMoodThreshold_percent] 以上。这意味着提供皇家津贴，比如豪华的卧室。\n[asker_nameFull] 将带来他的两名私人卫兵，并将他们置于你的指挥之下。你必须安置这些守卫，但如果他们被杀或不高兴，[asker_royalTitleInCurrentFaction] 不会抱怨。\n你必须将访客留在 [map_definite]，而不是把他们送到其他地方。如果您失败了此任务或迁移，您与 [asker_nameFull] 的关系将会恶化，并且您将失去荣誉。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.17,allyAllies(lodgersCountMinusOne==1)->ally,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings.18,allyAllies(lodgersCountMinusOne>=2)->盟友,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.0,questName(sameQuestsCount==0)->[asker_nameDef] 访问,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.1,questName->托管 [lodgerIndef],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.2,questName->[lodgerIndef] 访问,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.3,lodgerIndef(nobleCount==1)->皇家,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.4,lodgerIndef(nobleCount==1)->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.5,lodgerIndef(nobleCount>=2)->皇家,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_NobleVisit.questNameRules.rulesStrings.6,lodgerIndef(nobleCount>=2)->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.0,lastOrNot(nobleCount==1)->,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.1,lastOrNot(nobleCount>=2)->最后,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.2,lodgersLabelSingularOrPlural(nobleCount==1)->[lodgersLabel],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.3,lodgersLabelSingularOrPlural(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.4,decidedToLeave->立即离开，不会深切地记住这一事件！,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.5,oneOfThe->参加游行的贵族之一,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.6,questOver->任务“[resolvedQuestName]”已结束。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.7,CeremonyFailedLetterLabel->游行失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.8,CeremonyFailedLetterText->[asker_nameFull] 对您未能打造一次愉快的游行感到失望。 [asker_pronoun] 将与 [asker_possessive] 客人一起离开,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.9,CeremonyTimeoutLetterLabel->游行失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.10,CeremonyTimeoutLetterText->[asker_nameFull] 已经厌倦了等待您开始游行。 [asker_pronoun] 将与 [asker_possessive] 位客人一起离开。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.11,letterIntroArrested->你逮捕了{SUBJECT_definite}，[oneOfThe]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.12,lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] 被捕,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.13,lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.14,letterIntroDeath->{SUBJECT_definite}，[oneOfThe] 已死亡。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.15,lodgerDiedLeaveMapLetterLabel->[lodgersLabel] 死亡：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.16,lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.17,letterIntroViolated->{SUBJECT_definite}，[oneOfThe]，因手术违规。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.18,lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] 手术：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.19,lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.20,letterIntroKidnapped->{SUBJECT_definite}，[oneOfThe]，被绑架了。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.21,lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] 绑架：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.22,lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.23,letterIntroBanished->{SUBJECT_definite}，[oneOfThe]，已被驱逐。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.24,lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] 驱逐：出发,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.25,lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.26,ShuttleDestroyedIntro->{SUBJECT_definite}，已被销毁,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.27,ShuttleDestroyedLabel->航天飞机被毁：游行失败,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.28,ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.29,raidArrivedLetterLabel->逃兵暗杀企图,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.30,raidArrivedLetterText->一群逃兵已抵达，试图扰乱游行并刺杀[stellarch_nameFull]\n\n游行不得以任何理由中断！,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.31,ParadeSuccessLetterLetterLabel->游行成功,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.32,ParadeSuccessLetterText->航天飞机已准备好与所有以 [stellarch_nameFull] 上升的乘客一起出发。它将按照您的命令出发！,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.33,lodgersLeavingLetterLabel->[lodgersLabelSingularOrPlural] 保持健康,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.34,lodgersLeavingLetterText->[asker_nameFull] 感谢您邀请他们在 [map_definite] 住宿 [questDurationTicks_duration]。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questContentRules.rulesStrings.35,ParadeSuccessLetterText->航天飞机已准备好与所有乘坐 [stellarch_nameFull] 上升的乘客一起出发。它将按照您的命令出发！,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.0,lodgersLabel->高贵,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.1,lodgersLabelPlural->贵族,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.2,lodgersDef(nobleCount==1)->[lodgers0_nameDef],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.3,lodgersDef(nobleCount>=2)->[lodgersLabelPlural],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.4,theirHisHer(nobleCount==1)->[lodgers0_possessive],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.5,他们的他她(nobleCount>=2)->他们的,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.6,lodgersPronoun(nobleCount==1)->[lodgers0_pronoun],li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.7,lodgersPronoun(nobleCount>=2)->他们,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.8,lodgersWasWere(nobleCount==1)->原为,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.9,lodgersWasWere(nobleCount>=2)->是,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.10,appreciateAppreciates(nobleCount==1)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.11,appreciateAppreciates(nobleCount>=2)->欣赏,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questDescriptionAndNameRules.rulesStrings.12,questDescription->[stellarch_nameFull] 已经达到了他们从边缘世界表面所能达到的顶峰。为了在宏伟的等级制度中取得进一步的进步并成为皇帝 [emperor_nameFull] 的左膀右臂，[stellarch_nameFull] 需要参加传统的升天游行，之后他们将乘坐航天飞机出发并加入皇帝的行列。\n如此规模的游行势必会引起逃兵的注意。\n接受此任务后，你将有5天的时间准备阅兵。考虑加强防御并制定应急计划，因为很难说游行队伍将向哪个方向移动。无论何时，你都必须确保游行队伍免受伤害。\n留意 [stellarch_nameFull] 的任何竞争对手或敌人，因为他们可能会认为现在是采取行动并为自己夺取权力的好时机。\n航天飞机将带着最高级别的贵族参加游行。您将负责为活动提供安全保障。游行开始后，它将在地图上缓慢移动12小时，之后包括[stellarch_nameFull]在内的所有人将登上航天飞机并出发。,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Parade.questNameRules.rulesStrings.0,questName->群星飞升,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Permit_CallAbsolver.questDescriptionAndNameRules.rulesStrings.0,任务名称->开脱,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Permit_CallAbsolver.questDescriptionAndNameRules.rulesStrings.1,任务描述->,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Permit_CallTechfriar.questDescriptionAndNameRules.rulesStrings.0,questName->Techfriar,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_Permit_CallTechfriar.questDescriptionAndNameRules.rulesStrings.1,questDescription->,li,QuestScriptDef/QuestScriptDef.xml,def
+VFEE_JanissaryGear.generalRules.rulesStrings.0,subject->精英战争工程,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_JanissaryGear.generalRules.rulesStrings.1,subject_story->设计的盔甲融合了古代武士传统与现代防御技术的巅峰,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_JanissaryGear.generalRules.rulesStrings.2,subject_story->为侦察兵配备扭转秘密行动潮流的装备,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_JanissaryGear.generalRules.rulesStrings.3,subject_story->创造了一批因其英勇和无与伦比的装备而令人畏惧的战士遗产,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_JanissaryGear.generalRules.rulesStrings.4,subject_gerund->打造 军事 服装的未来,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_NobleDecorations.generalRules.rulesStrings.0,subject->贵族优雅,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_NobleDecorations.generalRules.rulesStrings.1,subject_story->为国王和王后设计的居住空间,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_NobleDecorations.generalRules.rulesStrings.2,subject_story->为贵族的严酷生活带来美丽和奢华,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_NobleDecorations.generalRules.rulesStrings.3,subject_story->树立了延续几个世纪的奢华装饰标准,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_NobleDecorations.generalRules.rulesStrings.4,subject_gerund->将内饰提升至皇家标准,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_PipeOrgans.generalRules.rulesStrings.0,subject->音乐掌握,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_PipeOrgans.generalRules.rulesStrings.1,subject_story->精心制作的乐器在大教堂和音乐厅中回响,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_PipeOrgans.generalRules.rulesStrings.2,subject_story->将古代传说与现代声学相结合，创造出一首声音交响乐,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_PipeOrgans.generalRules.rulesStrings.3,subject_story->发明了一种模仿神的声音的管风琴,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_PipeOrgans.generalRules.rulesStrings.4,subject_gerund->协调工艺与艺术,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_StellicThrone.generalRules.rulesStrings.0,subject->富丽堂皇的工艺,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_StellicThrone.generalRules.rulesStrings.1,subject_story->用一颗陨落的星辰之心铸造了王座，象征着永恒的统治,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_StellicThrone.generalRules.rulesStrings.2,subject_story->精心打造的不仅仅是一个座位，更是一份遗产，确保即使在统治者缺席的情况下也能感受到统治者的存在,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_StellicThrone.generalRules.rulesStrings.3,subject_story->将锻造艺术与天体材料相结合，创造了一个值得传奇的王座,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFEE_StellicThrone.generalRules.rulesStrings.4,subject_gerund->创造贵族权力的顶峰,li,ResearchProjectDef/ResearchProjectDef.xml,def

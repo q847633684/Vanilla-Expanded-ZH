@@ -1,0 +1,590 @@
+key,text,tag,file,type
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.0,"questDescription->一架节日无人机在轨道上被发现，载有一批礼物。 You've acquired the means to redirect it, causing it to crash at [map_definite].
+
+When it crashes, the aerodrone will eject numerous presents into the air, scattering them across the area.在它们丢失或毁坏之前快速收集它们。 [raidsDescription]
+
+无人机的残骸将在 [destroyDelayTicks_duration] 中自毁，不留任何痕迹。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.1,"questDescription->一架满载礼物的快乐无人机已在轨道上被发现。使用正确的代码，您可以将其重定向到 [map_definite] 处坠毁。
+
+撞击后，无人机会将珍贵的礼物散布到整个区域。在它们被其他人占领或摧毁之前迅速收集它们。 [raidsDescription]
+
+请注意，无人机的残骸将在 [destroyDelayTicks_duration] 中自毁。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.2,"questDescription->一架载有一批礼物的节日送货无人机已被发现。您可以使用特殊代码强制它在 [map_definite] 处崩溃。
+
+当它崩溃时，大量礼物会如雨点般落到该区域，等待收集。在危险到来之前尽可能保护更多人。 [raidsDescription]
+
+无人机残骸将在 [destroyDelayTicks_duration] 中自行消失。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.3,"questDescription->您截获了一架装满礼物的假日无人机发出的信号。将其重定向到 [map_definite] 处坠毁，并领取碰撞时弹出的分散礼物的赏金。 [raidsDescription]
+
+快点，因为无人机的残骸将在 [destroyDelayTicks_duration] 中自毁，不会留下任何痕迹。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.4,"questDescription->一架载满节日礼物的轨道飞行器已被发现。使用您的代码，您可以使其在 [map_definite] 处坠毁，向空中释放大量礼物。快速收集它们并为潜在的麻烦做好准备。 [raidsDescription]
+
+无人机残骸将在 [destroyDelayTicks_duration] 中自我毁灭。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.5,"raidsDescription(allowViolence==true)->
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 将 [droneDetectionMethod]。他们会尝试夺取礼物，大约每隔 [raidIntervalAvg_duration] 就会派出攻击者。在他们到达之前，您将有一个短暂的时间来保护该地区并保卫您的货物。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.6,raidsDescription(allowViolence==false)->,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.7,droneDetectionMethod(enemyFactionNeolithic==true)->在无人机下降过程中发现它,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.8,droneDetectionMethod(enemyFactionNeolithic==false)->检测无人机的能量特征,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.9,droneDetectionMethod(enemyFactionNeolithic==true)->在下降过程中发现节日无人机,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.10,droneDetectionMethod(enemyFactionNeolithic==false)->检测节日无人机的独特能量特征,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.11,"raidsDescription(allowViolence==true)->
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 将 [droneDetectionMethod]。他们会尝试夺取礼物，大约每隔 [raidIntervalAvg_duration] 就会派出攻击者。利用他们到来之前的时间来加强你的防御并获得礼物。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.12,"raidsDescription(allowViolence==true)->
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 肯定会 [droneDetectionMethod]。他们大约每隔 [raidIntervalAvg_duration] 就会发起一次攻击，试图夺取战利品。准备好保卫你的战利品。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.13,"raidsDescription(allowViolence==true)->
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 将 [droneDetectionMethod]。由于确信无人机的价值，他们大约会每隔 [raidIntervalAvg_duration] 发起攻击。准备好保护礼物不被他们抓到。",li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questDescriptionRules.rulesStrings.14,raidsDescription(allowViolence==false)->,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.0,questName->[santaAdj] [aerodrone] 重定向,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.1,questName->[aerodrone] [cargo] 拦截,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.2,questName->[santaAdj] [cargo] 崩溃,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.3,santaAdj->节日,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.4,santaAdj->快乐,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.5,santaAdj->假期,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.6,santaAdj->充满礼物,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.7,aerodrone->无人机,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.8,aerodrone->送货无人机,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.9,aerodrone->礼品船,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.10,aerodrone->雪橇车,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.11,cargo->货物,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.12,cargo->呈现,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.13,cargo->礼物,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_SantaAerodrone.questNameRules.rulesStrings.14,cargo->宝藏,li,QuestScriptDef/QuestScriptDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.0,desc->[toy_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.1,toy_description_group->[metaltoy_clause]。 [play_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.2,toy_description_group->[metaltoy_clause][toy_conjunction]。 [metaltoy_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.3,toy_description_group->[metaltoy_clause][toy_conjunction]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.4,toy_description_group->[metaltoy_extra_clause]。 [play_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.5,玩具_conjunction(p=6)->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.6,toy_conjunction->反映出怀旧之情,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.7,toy_conjunction->精准闪烁,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.8,toy_conjunction->工艺精湛,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.9,toy_conjunction->凸显其永恒的吸引力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.10,toy_conjunction->暗示着不为人知的旅程,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.11,toy_conjunction->带着俏皮的优雅,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.12,toy_conjunction->邀请探索,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.13,toy_conjunction->唤起一种惊奇感,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.14,metaltoy_clause->这个玩具的表面是[metal_texture]和[metal_markings],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.15,metaltoy_clause->其边缘为 [edge_quality]，混合到 [form_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.16,metaltoy_clause->此 玩具 的金属饰面为 [finish_quality]，因此为 [visual_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.17,金属中的metaltoy_clause->微小[imperfections]使这个玩具感觉[emotive_descriptor],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.18,metaltoy_clause->玩具的平衡感[balance_descriptor]，令人鼓舞[action_descriptor],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.19,当这个 玩具 移动时，metaltoy_clause->[sound_effect] 会发出回声，增添其魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.20,metaltoy_clause->这个玩具的设计既是[design_quality]又是[emotional_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.21,metaltoy_extra_clause->微妙的[use_quality]标记其表面,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.22,metaltoy_extra_clause->边缘经过 [time_effect] 抛光,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.23,metaltoy_extra_clause->形状暗示 [vague_inspiration],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.24,metaltoy_extra_clause->微弱的[color_descriptor]光泽反射光线,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.25,metaltoy_extra_clause->其精度具有 [abstract_concept] 的意义,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.26,metaltoy_extra_clause->玩具 辐射 [emotive_descriptor] 能量,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.27,metaltoy_extra_clause->小凹痕讲述了 [implied_history] 的故事,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.28,metal_texture->光滑冰凉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.29,metal_texture->有点粗糙,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.30,metal_texture->打磨得闪闪发亮,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.31,metal_texture->磨损且无光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.32,metal_texture->光滑如玻璃，带有微弱的波纹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.33,metal_texture->有精致的凹槽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.34,metal_texture->有轻微的麻子和瑕疵,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.35,metal_texture->抛光至镜面般的光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.36,metal_texture->蚀刻有尖锐、复杂的图案,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.37,metal_texture->饰有无数双手的不均匀磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.38,metal_texture->布满微小的变色斑点,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.39,metal_texture->因多年的运动而留下微妙的痕迹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.40,metal_markings->刻有精美的细节,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.41,metal_markings->有条纹划痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.42,metal_markings->在比赛中磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.43,metal_markings->显露出岁月痕迹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.44,edge_quality->清晰明确,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.45,edge_quality->略呈圆形,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.46,edge_quality->流畅、精确,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.47,edge_quality->锋利且精细的锥形,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.48,edge_quality->圆形但角度精确,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.49,edge_quality->柔和弯曲且流畅,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.50,edge_quality->采用厚边加固,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.51,edge_quality->雕刻成充满活力和大胆的形式,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.52,edge_quality->几何形状完美，具有尖锐的交叉点,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.53,edge_quality->平衡且对称，几乎符合建筑风格,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.54,edge_quality->柔和曲线和硬线的混合,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.55,form_quality->时尚且精简,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.56,form_quality->几何和角度,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.57,form_quality->紧凑且平衡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.58,finish_quality->闪亮且反光,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.59,finish_quality->笔刷细腻,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.60,finish_quality->风化且暗淡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.61,finish_quality->原始无瑕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.62,finish_quality->经过精心抛光，捕捉每一缕光芒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.63,finish_quality->柔和哑光，赋予它神秘的魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.64,finish_quality->柔和地散发着微妙的光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.65,finish_quality->随着时间的推移，会呈现出柔和的光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.66,finish_quality->闪烁着闪亮的金属色调,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.67,finish_quality->磨砂拉丝饰面,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.68,finish_quality->变暗并带有烟熏铜绿,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.69,finish_quality->充满活力，带有抛光黄铜的温暖,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.70,visual_tone->金属光芒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.71,visual_tone->柔和的光芒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.72,visual_tone->引人注目的光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.73,visual_tone->微妙的铜绿,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.74,imperfections->微小的刻痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.75,imperfections->微小凹痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.76,imperfections->轻微变色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.77,imperfections->细划痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.78,imperfections->讲述游戏故事的微小划痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.79,imperfections->微小的凹痕表明有摔倒的历史,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.80,imperfections->其表面有微弱的磨损，赋予其特色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.81,imperfections->氧化斑点暗示着年龄,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.82,imperfections->其形状几乎难以察觉的晃动,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.83,imperfections->轻微变形，仿佛很久以前就被热软化了,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.84,imperfections->重复处理造成的软边,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.85,imperfections->不均匀的色彩增加了深度和吸引力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.86,emotive_descriptor->迷人,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.87,emotive_descriptor->怀旧,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.88,emotive_descriptor->强大,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.89,emotive_descriptor->永恒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.90,balance_descriptor->精确加权,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.91,balance_descriptor->有点不平衡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.92,balance_descriptor->出乎意料地稳定,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.93,action_descriptor->小心处理,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.94,action_descriptor->俏皮的滚动,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.95,action_descriptor->好奇的检查,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.96,sound_effect->微弱的叮当声,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.97,sound_effect->金属脉冲,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.98,sound_effect->轻微的嘎嘎声,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.99,design_quality->极简主义,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.100,design_quality->工业,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.101,design_quality->错综复杂,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.102,emotional_tone->好玩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.103,emotional_tone->富有想象力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.104,emotional_tone->未来派,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.105,use_quality->温和磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.106,use_quality->经常玩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.107,use_quality->小心保存,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.108,time_effect->数十年的享受,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.109,time_effect->使用年限,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.110,time_effect->无数的冒险,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.111,vague_inspiration->飞行梦想,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.112,vague_inspiration->机械精度,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.113,vague_inspiration->遥远的未来,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.114,color_descriptor->银,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.115,color_descriptor->金色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.116,color_descriptor->青铜,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.117,color_descriptor->钢灰色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.118,abstract_concept->想象力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.119,abstract_concept->探索,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.120,abstract_concept->独创性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.121,abstract_concept->进度,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.122,implied_history->冒险之旅,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.123,implied_history->安静的游戏时间,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.124,implied_history->被遗忘的梦想,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.125,implied_history->工匠的巧手,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.126,play_description_group->[metaltoy_play_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.127,play_description_group->[metaltoy_play_clause][play_conjunction][metaltoy_play_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.128,play_description_group->[metaltoy_play_clause][play_conjunction]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.129,play_description_group->[metaltoy_play_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.130,play_description_group->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.131,metaltoy_play_clause->它可以沿着其 [surface_feature] 滚动，创建 [motion_effect],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.132,metaltoy_play_clause->平衡感觉[balance_descriptor]和[action_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.133,metaltoy_play_clause->移动部件与 [sound_effect] 一起发出咔嗒声,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.134,metaltoy_play_clause->它邀请[action_type]，鼓励[play_style],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.135,metaltoy_play_clause->its compact design is ideal for [imaginative_theme],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.136,metaltoy_play_clause->转动时会产生 [sound_effect]，并添加 [play_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.137,metaltoy_play_extra_clause->其耐用性允许 [unexpected_use],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.138,metaltoy_play_extra_clause->玩具可以承受[action_setting]，增强游戏性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.139,metaltoy_play_extra_clause->其精确的结构让人感觉[tactile_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.140,metaltoy_play_extra_clause->它的移动方式暗示着 [vague_inspiration],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.141,metaltoy_play_extra_clause->它鼓励[skill_testing]，奖励创造力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Metal.rulePack.rulesStrings.142,metaltoy_play_extra_clause->播放时发出的声音是[sound_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.0,desc->[plushie_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.1,plushie_description_group->[plushie_clause]。 [play_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.2,plushie_description_group->[plushie_clause][toy_conjunction]。 [plushie_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.3,plushie_description_group->[plushie_clause][toy_conjunction]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.4,plushie_description_group->[plushie_extra_clause]。 [play_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.5,玩具_conjunction(p=6)->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.6,toy_conjunction->带来舒适感,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.7,toy_conjunction->具有不可抗拒的魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.8,toy_conjunction->邀请无尽的拥抱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.9,toy_conjunction->具有舒缓的柔软度,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.10,toy_conjunction->带回童年记忆,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.11,toy_conjunction->带着触摸的奇思妙想,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.12,toy_conjunction->带着俏皮的温暖,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.13,toy_conjunction->闪耀着想象力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.14,plushie_clause->玩具 的表面为 [plush_texture] 和 [plush_markings],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.15,plushie_clause->这个玩具的接缝是[seam_quality]，固定在一起[stuffing_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.16,plushie_clause->这个 玩具 的面料摸起来 [fabric_quality]，赋予它 [visual_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.17,plushie_clause->小 [imperfections] 添加到其 [emotive_descriptor] 字符,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.18,plushie_clause->这个玩具的重量刚好足以感觉[balance_descriptor],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.19,plushie_clause->[scent_descriptor]挥之不去，增强魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.20,plushie_clause->这个玩具的设计既是[design_quality]又是[emotional_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.21,plushie_extra_clause->微妙的[use_quality]标记其面料,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.22,plushie_extra_clause->边缘因[time_effect]而略有磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.23,plushie_extra_clause->形状暗示 [vague_inspiration],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.24,plushie_extra_clause->淡淡的[color_descriptor]色调使其外观变得柔和,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.25,plushie_extra_clause->它散发出一种[abstract_concept]的感觉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.26,plushie_extra_clause->微小的缝线讲述了 [implied_history] 的故事,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.27,plushie_extra_clause->柔软度携带 [emotive_descriptor] 能量,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.28,plush_texture->天鹅绒般柔软,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.29,plush_texture->轻微磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.30,plush_texture->光滑蓬松,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.31,plush_texture->零散且不均匀,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.32,plush_markings->带有柔和的条纹图案,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.33,plush_markings->点缀着俏皮的斑点,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.34,plush_markings->因拥抱而有些地方褪色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.35,plush_markings->带有微弱的玩耍痕迹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.36,plush_texture->如丝般光滑，具有柔和的光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.37,plush_texture->细腻模糊，像一朵温暖的云,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.38,plush_texture->不完整，充满爱和关怀的迹象,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.39,plush_texture->柔软如新纺的棉花,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.40,plush_texture->因无数次拥抱而变得轻微缠结,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.41,plush_markings->点缀着微弱的图案,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.42,plush_markings->边缘有细小的磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.43,plush_markings->饰有褪色刺绣,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.44,plush_markings->显示小而不规则的磨损点,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.45,plush_markings->decorated with whimsical stitching,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.46,seam_quality->缝合整齐,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.47,seam_quality->轻微磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.48,seam_quality->增强耐用性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.49,seam_quality->精致的手工缝制,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.50,stuffing_quality->light and airy,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.51,stuffing_quality->firm but soft,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.52,stuffing_quality->slightly uneven,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.53,stuffing_quality->plush and dense,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.54,seam_quality->用有趣的彩色线缝制,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.55,seam_quality->整齐地隐藏在织物内,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.56,seam_quality->通过重叠层进行加固,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.57,seam_quality->松散排列，但坚固,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.58,stuffing_quality->轻盈而有弹性，非常适合拥抱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.59,stuffing_quality->毛绒且略显柔软,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.60,stuffing_quality->密集且牢固地包装,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.61,stuffing_quality->柔软，有轻微的弹性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.62,stuffing_quality->参差不齐但可爱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.63,fabric_quality->柔软舒适,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.64,fabric_quality->光滑且具有柔和的光泽,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.65,fabric_quality->精致诱人,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.66,fabric_quality->有点粗俗但很可爱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.67,visual_tone->温暖柔和的光芒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.68,visual_tone->充满活力的色彩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.69,visual_tone->柔和、舒适的色调,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.70,visual_tone->欢快的图案,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.71,fabric_quality->温暖而模糊的触摸,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.72,fabric_quality->稍显粗糙但舒适,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.73,fabric_quality->光滑，带有俏皮的脊线,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.74,fabric_quality->细腻，质感柔和,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.75,visual_tone->平静柔和的光芒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.76,visual_tone->俏皮、充满活力的调色板,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.77,visual_tone->温柔、朴实的色调,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.78,visual_tone->欢快舒缓的色彩组合,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.79,visual_tone->明亮、对比鲜明的色调拼凑而成,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.80,imperfections->细小的松动线,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.81,imperfections->褪色补丁,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.82,imperfections->轻微不匹配的接缝,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.83,imperfections->形状稍不均匀,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.84,emotive_descriptor->可爱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.85,emotive_descriptor->令人拥抱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.86,emotive_descriptor->好玩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.87,emotive_descriptor->怀旧,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.88,imperfections->沿接缝拖尾的线头松散,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.89,imperfections->因频繁使用而导致部分略微扁平,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.90,imperfections->微小的磨损补丁露出了填充物,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.91,imperfections->不匹配的缝线增添了个性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.92,imperfections->弯曲的接缝赋予其个性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.93,emotive_descriptor->暖心,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.94,emotive_descriptor->可爱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.95,emotive_descriptor->紧贴,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.96,emotive_descriptor->无辜,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.97,emotive_descriptor->令人愉快,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.98,scent_descriptor->薰衣草香味,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.99,scent_descriptor->棉花气味,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.100,scent_descriptor->织物柔软剂的味道,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.101,scent_descriptor->温和、甜美的香气,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.102,balance_descriptor->非常令人安慰,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.103,balance_descriptor->轻柔加权,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.104,balance_descriptor->轻盈而稳定,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.105,balance_descriptor->微妙的平衡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.106,scent_descriptor->洋甘菊的味道,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.107,scent_descriptor->微量婴儿爽身粉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.108,scent_descriptor->新清洁的床单,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.109,scent_descriptor->温暖的香草香气,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.110,balance_descriptor->重量轻，可以随身携带,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.111,balance_descriptor->在中心稍微加权,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.112,balance_descriptor->完美平衡地拥抱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.113,balance_descriptor->重量刚好足以保持原位,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.114,design_quality->简单而吸引人,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.115,design_quality->迷人而复杂,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.116,design_quality->异想天开且富有创意,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.117,design_quality->童心纯真,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.118,use_quality->无数拥抱带来的温柔磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.119,use_quality->小冒险留下的微弱痕迹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.120,use_quality->爱与关怀的迹象,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.121,use_quality->长期所有权的微妙痕迹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.122,design_quality->精心打造复杂的细节,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.123,design_quality->设计简单但有吸引力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.124,design_quality->俏皮的不对称，增添魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.125,design_quality->精心缝制,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.126,use_quality->因多年温柔的拥抱而变得柔和,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.127,use_quality->带有微弱的小冒险痕迹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.128,use_quality->因无数次顽皮的挤压而显得有些磨损,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.129,use_quality->表现出成为忠实伙伴的迹象,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.130,time_effect->多年的珍贵游戏经历,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.131,time_effect->世代相传的爱情,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.132,time_effect->无数的安静时刻,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.133,vague_inspiration->纯真的梦想,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.134,vague_inspiration->俏皮的想象力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.135,vague_inspiration->小事中的安慰,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.136,color_descriptor->玫瑰粉色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.137,color_descriptor->柔和的奶油色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.138,color_descriptor->淡蓝色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.139,color_descriptor->柔和的薰衣草色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.140,abstract_concept->舒适,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.141,abstract_concept->安全,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.142,abstract_concept->好玩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.143,abstract_concept->爱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.144,time_effect->作为令人安慰的存在度过的日子,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.145,time_effect->多年的珍贵陪伴,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.146,time_effect->每个线程中保存的记忆,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.147,time_effect->无尽的宁静睡眠之夜,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.148,vague_inspiration->温柔呵护和安全,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.149,vague_inspiration->魔法世界冒险梦想,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.150,vague_inspiration->小手讲述的富有想象力的故事,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.151,color_descriptor->温暖的金米色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.152,color_descriptor->俏皮的薄荷绿,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.153,color_descriptor->充满活力的阳光黄,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.154,color_descriptor->柔和的紫丁香色调,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.155,abstract_concept->陪伴,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.156,abstract_concept->纯真,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.157,abstract_concept->喜悦,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.158,abstract_concept->温暖,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.159,implied_history->孩子的珍贵朋友,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.160,implied_history->无尽的睡前故事,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.161,implied_history->小手紧紧地抓着它,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.162,implied_history->下午安静地小睡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.163,implied_history->雨天的舒适之源,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.164,implied_history->无数睡前故事的安静见证者,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.165,implied_history->孤独时刻坚定的朋友,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.166,implied_history->许多冒险中的忠实伙伴,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.167,play_description_group->[plushie_play_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.168,play_description_group->[plushie_play_clause][play_conjunction][plushie_play_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.169,play_description_group->[plushie_play_clause][play_conjunction]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.170,play_description_group->[plushie_play_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.171,play_description_group->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.172,plushie_play_clause->它会带来无尽的拥抱，感觉[tactile_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.173,plushie_play_clause->其柔软的重量非常适合[pretend_play],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.174,plushie_play_clause->拥抱它的感觉[hug_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.175,plushie_play_clause->其松软的四肢激发灵感[imaginative_theme],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.176,plushie_play_clause->其形状非常适合[interactive_action],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.177,plushie_play_clause->其织物通过 [fabric_reaction] 响应 触摸,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.178,plushie_play_clause->其松软的手臂非常适合戏剧性的手势,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.179,plushie_play_clause->其柔软的重量使其成为茶会的理想选择,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.180,plushie_play_clause->挤压它会带来令人愉悦的松软感觉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.181,plushie_play_clause->它的形式激发了狂野的故事和有趣的场景,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.182,plushie_play_clause->尺寸完美，适合随身携带,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.183,plushie_play_clause->其纹理引发无尽的触觉探索,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.184,plushie_play_extra_clause->其令人安慰的存在鼓励[collaborative_play],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.185,plushie_play_extra_clause->其柔软度带来奖励 [skill_testing],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.186,plushie_play_extra_clause->[play_interaction] 时感到温暖和欢迎,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.187,plushie_play_extra_clause->其设计火花[creative_play],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.188,plushie_play_extra_clause->它培养了一种[playful_emotion]的感觉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.189,plushie_play_extra_clause->其拼接暗示 [implied_story],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.190,plushie_play_extra_clause->在小组讲故事时大放异彩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.191,plushie_play_extra_clause->它成为假装救援任务中的英雄,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.192,plushie_play_extra_clause->它的存在激发了与朋友一起进行创造性的游戏,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.193,plushie_play_extra_clause->其深受喜爱的特性使其成为游戏中的核心人物,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.194,plushie_play_extra_clause->其柔软性有助于在玩耍时平静和舒缓,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Plushie.rulePack.rulesStrings.195,plushie_play_extra_clause->其设计暗示了无尽的富有想象力的用途,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.0,desc->[toy_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.1,toy_description_group->[woodtoy_clause]。 [play_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.2,toy_description_group->[woodtoy_clause][toy_conjunction]。 [woodtoy_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.3,toy_description_group->[woodtoy_clause][toy_conjunction]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.4,toy_description_group->[woodtoy_extra_clause]。 [play_description_group],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.5,玩具_conjunction(p=6)->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.6,toy_conjunction->增添一丝触摸怀旧之情,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.7,toy_conjunction->凸显工艺,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.8,toy_conjunction->简约的感觉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.9,toy_conjunction->赋予它质朴的魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.10,toy_conjunction->揭示一个不为人知的故事,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.11,toy_conjunction->暗示时间的流逝,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.12,toy_conjunction->同时激发想象力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.13,toy_conjunction->带着永恒的气息,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.14,toy_conjunction->唤起一种惊奇感,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.15,woodtoy_clause->这个玩具的表面是[surface_texture]和[surface_markings],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.16,woodtoy_clause->其边缘为 [edge_quality]，混合到 [form_quality],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.17,woodtoy_clause->木纹延伸 [grain_quality]，给出此 玩具 [visual_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.18,木头中的woodtoy_clause->小[imperfections]使这个玩具感觉[emotive_descriptor],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.19,woodtoy_clause->玩具 的平衡感觉 [balance_descriptor]，诱人 [action_descriptor],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.20,woodtoy_clause->[smell_descriptor] 徘徊在木头上，增添了它的魅力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.21,woodtoy_clause->这个玩具的设计既是[design_quality]又是[emotional_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.22,woodtoy_extra_clause->[use_quality] 的微妙痕迹标记其表面,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.23,woodtoy_extra_clause->边缘被[time_effect]平滑,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.24,woodtoy_extra_clause->形状暗示 [vague_inspiration],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.25,在颗粒中可以看到woodtoy_extra_clause->微弱的[color_descriptor]色调,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.26,woodtoy_extra_clause->形式的简单性带有[abstract_concept]的感觉,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.27,woodtoy_extra_clause->玩具 辐射 [emotive_descriptor] 能量,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.28,woodtoy_extra_clause->微弱的标记讲述了 [implied_history] 的故事,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.29,surface_texture->平滑,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.30,surface_texture->粗糙,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.31,surface_texture->已打磨,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.32,surface_texture->稍微不均匀,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.33,surface_markings->布满微弱的划痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.34,surface_markings->蚀刻有微妙的线条,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.35,surface_markings->展现温柔的穿着,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.36,surface_markings->带有微小瑕疵的条纹,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.37,edge_quality->柔软圆润,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.38,edge_quality->稍微不均匀,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.39,edge_quality->仔细定义,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.40,form_quality->有机且流畅,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.41,form_quality->精确而有棱角,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.42,form_quality->简单而优雅,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.43,grain_quality->笔直且均匀,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.44,grain_quality->扭曲而复杂,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.45,grain_quality->微妙而微弱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.46,grain_quality->粗体且明显,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.47,visual_tone->温暖的光芒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.48,visual_tone->冷色调,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.49,visual_tone->深度感,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.50,visual_tone->自然简约,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.51,imperfections->结,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.52,imperfections->裂缝,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.53,imperfections->凹痕,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.54,emotive_descriptor->迷人,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.55,emotive_descriptor->谦虚,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.56,emotive_descriptor->居住,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.57,emotive_descriptor->真实,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.58,balance_descriptor->完全均匀,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.59,balance_descriptor->稍微偏离中心,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.60,balance_descriptor->出乎意料地稳定,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.61,action_descriptor->温柔的玩耍,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.62,action_descriptor->好奇的探索,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.63,action_descriptor->小心处理,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.64,smell_descriptor->木香,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.65,smell_descriptor->泥土气息,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.66,smell_descriptor->有点甜气味,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.67,design_quality->极简主义,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.68,design_quality->直观,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.69,design_quality->平衡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.70,emotional_tone->好玩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.71,emotional_tone->怀旧,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.72,emotional_tone->周到,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.73,use_quality->温和处理,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.74,use_quality->经常玩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.75,use_quality->关爱,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.76,time_effect->磨损的双手,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.77,time_effect->多年的享受,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.78,time_effect->无数回忆,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.79,vague_inspiration->儿时的梦想,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.80,vague_inspiration->自然的简单,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.81,vague_inspiration->想象力的发挥,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.82,color_descriptor->金色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.83,color_descriptor->蜂蜜般的,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.84,color_descriptor->微红色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.85,color_descriptor->灰灰色,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.86,abstract_concept->喜悦,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.87,abstract_concept->纯真,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.88,abstract_concept->想知道,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.89,abstract_concept->舒适,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.90,implied_history->过去几代人,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.91,implied_history->安静的夜晚,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.92,implied_history->久违的日子,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.93,implied_history->有趣的冒险,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.94,play_description_group->[woodtoy_play_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.95,play_description_group->[woodtoy_play_clause][play_conjunction][woodtoy_play_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.96,play_description_group->[woodtoy_play_clause][play_conjunction]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.97,play_description_group->[woodtoy_play_extra_clause]。,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.98,play_description_group->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.99,play_conjunction(p=6)->,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.100,play_conjunction->激发新想法，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.101,play_conjunction->拥有无限的可能性，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.102,play_conjunction->带来更具想象力的游戏，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.103,play_conjunction->揭示隐藏用途，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.104,play_conjunction->以令人惊讶的简单性，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.105,play_conjunction->增添发现感，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.106,play_conjunction->让每个时刻变得特别，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.107,play_conjunction->以意想不到的方式带来喜悦，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.108,play_conjunction->对小胜利感到高兴，,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.109,woodtoy_play_clause->它可以在其 [surface_feature] 上旋转，创建 [spin_effect],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.110,woodtoy_play_clause->堆叠其各个部分感觉 [stacking_descriptor] 和 [action_tone],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.111,woodtoy_play_clause->将其滚动到地板上会产生 [rolling_effect],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.112,woodtoy_play_clause->它邀请[action_type]，鼓励[play_style],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.113,woodtoy_play_clause->可以平衡[balance_location]，展示[skill_descriptor],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.114,woodtoy_play_clause->各部分以一种让人感觉[connection_quality]的方式相互连锁,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.115,woodtoy_play_clause->其移动部件允许 [movement_style],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.116,woodtoy_play_clause->非常适合[pretend_play]，鼓舞人心[imaginative_theme],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.117,woodtoy_play_clause->当 [sound_trigger] 时，它会产生令人满意的 [sound_effect],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.118,woodtoy_play_clause->其简单的设计鼓励[creative_use],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.119,woodtoy_play_extra_clause->其灵活性允许 [unexpected_use],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.120,woodtoy_play_extra_clause->玩具 与 [alternative_use] 完美配合,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.121,woodtoy_play_extra_clause->[interactive_action]使用它很有趣，尤其是[action_setting],li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.122,woodtoy_play_extra_clause->[material_quality] 的触感为游戏增添了色彩,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.123,woodtoy_play_extra_clause->它对 [play_interaction] 的反应方式令人着迷,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.124,woodtoy_play_extra_clause->它邀请[collaborative_play]，加强联系,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.125,woodtoy_play_extra_clause->每件作品都像是为 [specific_action] 制作的,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.126,woodtoy_play_extra_clause->玩具奖励[skill_testing]，创造成就感,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.127,surface_feature->光滑底座,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.128,surface_feature->圆底,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.129,surface_feature->平面,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.130,surface_feature->弯曲边缘,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.131,spin_effect->令人着迷的旋转,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.132,spin_effect->不均匀的摆动,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.133,spin_effect->有节奏的舞蹈,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.134,stacking_descriptor->稳定,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.135,stacking_descriptor->具有挑战性,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.136,stacking_descriptor->令人兴奋,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.137,action_tone->冷静,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.138,action_tone->精力充沛,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.139,rolling_effect->令人满意的拨浪鼓,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.140,rolling_effect->平滑滑动,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.141,rolling_effect->轻轻一击,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.142,action_type->小动作,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.143,action_type->小心精确,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.144,action_type->快速动作,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.145,play_style->集中注意力,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.146,play_style->自发的乐趣,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.147,play_style->集体游戏,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.148,balance_location->在一侧边缘,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.149,balance_location->在其中心点,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.150,balance_location->处于危险的角度,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.151,skill_descriptor->精细控制,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.152,skill_descriptor->有趣的实验,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.153,connection_quality->无缝,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.154,connection_quality->安全且灵活,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.155,connection_quality->宽松但富有创意,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.156,movement_style->轻柔的动作,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.157,movement_style->平滑旋转,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.158,movement_style->令人满意的点击次数,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.159,pretend_play->小型冒险,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.160,pretend_play->有趣的比赛,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.161,pretend_play->一次想象的旅程,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.162,imaginative_theme->无尽的探索,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.163,imaginative_theme->狂野的故事讲述,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.164,sound_effect->咔哒声,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.165,sound_effect->砰,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.166,sound_effect->点击,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.167,sound_trigger->一起点击,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.168,sound_trigger->一路走来,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.169,sound_trigger->卡入到位,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.170,creative_use->新的游戏方式,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.171,creative_use->无尽的即兴创作,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.172,unexpected_use->平衡行为,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.173,unexpected_use->一个微小的构建块,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.174,unexpected_use->节奏乐器,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.175,alternative_use->一个简单的谜题,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.176,alternative_use->展示件,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.177,interactive_action->点击,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.178,interactive_action->滚动,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.179,interactive_action->旋转,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.180,interactive_action->堆栈,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.181,action_setting->在桌面上,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.182,action_setting->在光滑的地板上,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.183,action_setting->在沙盒中,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.184,material_quality->光滑木材,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.185,material_quality->纹理颗粒,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.186,play_interaction->轻轻推动,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.187,play_interaction->强力翻滚,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.188,play_interaction->小心堆叠,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.189,collaborative_play->共享创意,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.190,collaborative_play->友好竞赛,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.191,specific_action->完美平衡,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.192,specific_action->复杂的堆叠,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.193,skill_testing->敏捷,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.194,skill_testing->焦点,li,RulePackDef/RulePackDef.xml,def
+VCE_ToyDescriptionRoot_Wooden.rulePack.rulesStrings.195,skill_testing->想象力,li,RulePackDef/RulePackDef.xml,def

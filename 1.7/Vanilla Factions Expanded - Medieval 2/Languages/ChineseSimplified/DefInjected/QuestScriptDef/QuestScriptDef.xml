@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings>[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我们透露了一条消息。看起来，旅途中的[siteFaction_pawnsPlural]与他们的驮运动物正在我们附近的某处停歇。\n[asker_nameDef]告诉了我们这支商队的落脚处，或许可以打他们一个措手不及。<!--EN: questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has informed us about a siege camp belonging to [siteFaction_name], set up near your location. They seem to be gathering numbers and will imminently attack your colony at [map_definite].\nIf you choose to attack preemptively, you will only need to face:\n[ListOfEnemies]\n\nIf you wait, they are bound to increase their numbers and will eventually attack you with a much larger force:\n[ListOfPotentialEnemies]--><li>[asker_faction_name] 的 questDescription(asker_factionLeader==True)-&gt;[asker_nameFull]、[asker_faction_leaderTitle] 已通知我们，在您所在位置附近设立了一个属于 [siteFaction_name] 的攻城营。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]</li><!--EN: questDescription(askerIsNull==true)->You have found out that there is a siege camp belonging to [siteFaction_name], set up near your location. They seem to be gathering numbers and will imminently attack your colony at [map_definite].\nIf you choose to attack preemptively, you will only need to face:\n[ListOfEnemies]\n\nIf you wait, they are bound to increase their numbers and will eventually attack you with a much larger force:\n[ListOfPotentialEnemies]--><li>questDescription(askerIsNull==true)-&gt;你发现有一个属于[siteFaction_name]的攻城营，设立在你的位置附近。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]</li></VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings>
+  <VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings>
+    <!--EN: questName->[siteFaction_name]'s siege camp-->
+    <li>questName-&gt;[siteFaction_name]的围攻营地</li>
+  </VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings>
+  <VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings>[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我们透露了一条消息。看起来，旅途中的[siteFaction_pawnsPlural]与他们的驮运动物正在我们附近的某处停歇。\n[asker_nameDef]告诉了我们这支商队的落脚处，或许可以打他们一个措手不及。<!--EN: questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has requested our help in a skirmish against [siteFaction_name].
+\nA small force from [askerFaction_name] is engaging a larger group of [siteFaction_pawnsPlural]. The friendlies will attack immediately upon arrival, but their chances of victory without our help are slim.
+\nThis is an opportunity to strengthen our bond with [askerFaction_name]. However, the enemy force is significant, and this battle will not be without risk.
+\n\nAllied forces include:\n[FriendlyUnitList]
+\n\nEnemies from [siteFaction_name]:\n[EnemyUnitList]--><li>questDescription-&gt;[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 请求我们帮助，以对抗 [siteFaction_name]。
+
+来自 [askerFaction_name] 的一小股部队正在与更大的 [siteFaction_pawnsPlural] 群体交战。友军抵达后会立即进攻，但如果没有我们的帮助，他们获胜的机会很小。
+
+这是加强我们与[askerFaction_name]联系的机会。然而，敌军力量庞大，这场战斗并非没有风险。
+
+
+盟军包括：
+[FriendlyUnitList]
+
+
+敌人来自[siteFaction_name]:
+[EnemyUnitList]</li></VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings>
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings>
+    <!--EN: questName->[askerFaction_name] requests aid-->
+    <li>questName-&gt;[askerFaction_name]请求援助</li>
+    <!--EN: questName->[askerFaction_name]'s [skirmish]-->
+    <li>questName-&gt;[askerFaction_name] 的 [skirmish]</li>
+    <!--EN: questName->Aid [askerFaction_name] in battle-->
+    <li>questName-&gt;在战斗中援助 [askerFaction_name]</li>
+    <!--EN: questName->[askerFaction_name] clashes with [enemy_faction_name]-->
+    <li>questName-&gt;[askerFaction_name] 与 [enemy_faction_name] 冲突</li>
+    <!--EN: questName->[askerFaction_name]'s fight-->
+    <li>questName-&gt;[askerFaction_name]的战斗</li>
+    <!--EN: questName->Battle for [askerFaction_name]-->
+    <li>questName-&gt;争夺[askerFaction_name]</li>
+    <!--EN: questName->[askerFaction_name]'s call to arms-->
+    <li>questName-&gt;[askerFaction_name]的战斗号召</li>
+    <!--EN: questName->Defend [askerFaction_name]-->
+    <li>questName-&gt;捍卫[askerFaction_name]</li>
+    <!--EN: questName->Support [askerFaction_name]-->
+    <li>questName-&gt;支持[askerFaction_name]</li>
+    <!--EN: questName->[askerFaction_name]'s Skirmish-->
+    <li>questName-&gt;[askerFaction_name]的小冲突</li>
+    <!--EN: skirmish->Skirmish-->
+    <li>skirmish-&gt;小冲突</li>
+    <!--EN: skirmish->Battle-->
+    <li>skirmish-&gt;战斗</li>
+    <!--EN: skirmish->Clash-->
+    <li>skirmish-&gt;冲突</li>
+    <!--EN: skirmish->Conflict-->
+    <li>skirmish-&gt;冲突</li>
+  </VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: [asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameFull]、[asker_faction_leaderTitle] 已通知我们，在您所在位置附近设立了一个属于 [siteFaction_name] 的攻城营。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]-->
+  <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0>[asker_faction_name] 的 questDescription(asker_factionLeader==True)-&gt;[asker_nameFull]、[asker_faction_leaderTitle] 已通知我们，在您所在位置附近设立了一个属于 [siteFaction_name] 的攻城营。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]</VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questDescription(askerIsNull==true)->你发现有一个属于[siteFaction_name]的攻城营，设立在你的位置附近。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]-->
+  <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.1>questDescription(askerIsNull==true)-&gt;你发现有一个属于[siteFaction_name]的攻城营，设立在你的位置附近。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
+如果您选择先发制人，您只需要面对：
+[ListOfEnemies]
+
+如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
+[ListOfPotentialEnemies]</VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.1>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[siteFaction_name]的围攻营地-->
+  <VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings.0>questName-&gt;[siteFaction_name]的围攻营地</VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings.0>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questDescription->[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 请求我们帮助，以对抗 [siteFaction_name]。
+
+来自 [askerFaction_name] 的一小股部队正在与更大的 [siteFaction_pawnsPlural] 群体交战。友军抵达后会立即进攻，但如果没有我们的帮助，他们获胜的机会很小。
+
+这是加强我们与[askerFaction_name]联系的机会。然而，敌军力量庞大，这场战斗并非没有风险。
+
+
+盟军包括：
+[FriendlyUnitList]
+
+
+敌人来自[siteFaction_name]:
+[EnemyUnitList]-->
+  <VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings.0>questDescription-&gt;[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 请求我们帮助，以对抗 [siteFaction_name]。
+
+来自 [askerFaction_name] 的一小股部队正在与更大的 [siteFaction_pawnsPlural] 群体交战。友军抵达后会立即进攻，但如果没有我们的帮助，他们获胜的机会很小。
+
+这是加强我们与[askerFaction_name]联系的机会。然而，敌军力量庞大，这场战斗并非没有风险。
+
+
+盟军包括：
+[FriendlyUnitList]
+
+
+敌人来自[siteFaction_name]:
+[EnemyUnitList]</VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings.0>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[askerFaction_name]请求援助-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.0>questName-&gt;[askerFaction_name]请求援助</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.0>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[askerFaction_name] 的 [skirmish]-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.1>questName-&gt;[askerFaction_name] 的 [skirmish]</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.1>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: skirmish->小冲突-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.10>skirmish-&gt;小冲突</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.10>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: skirmish->战斗-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.11>skirmish-&gt;战斗</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.11>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: skirmish->冲突-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.12>skirmish-&gt;冲突</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.12>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: skirmish->冲突-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.13>skirmish-&gt;冲突</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.13>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->在战斗中援助 [askerFaction_name]-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.2>questName-&gt;在战斗中援助 [askerFaction_name]</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.2>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[askerFaction_name] 与 [enemy_faction_name] 冲突-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.3>questName-&gt;[askerFaction_name] 与 [enemy_faction_name] 冲突</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.3>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[askerFaction_name]的战斗-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.4>questName-&gt;[askerFaction_name]的战斗</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.4>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->争夺[askerFaction_name]-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.5>questName-&gt;争夺[askerFaction_name]</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.5>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[askerFaction_name]的战斗号召-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.6>questName-&gt;[askerFaction_name]的战斗号召</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.6>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->捍卫[askerFaction_name]-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.7>questName-&gt;捍卫[askerFaction_name]</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.7>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->支持[askerFaction_name]-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.8>questName-&gt;支持[askerFaction_name]</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.8>
+  <!--未识别字段，谨慎删除-->
+  <!--EN: questName->[askerFaction_name]的小冲突-->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.9>questName-&gt;[askerFaction_name]的小冲突</VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings.9>
+</LanguageData>
