@@ -1,0 +1,17 @@
+key,text,tag,file,type
+VFEFactory_MakeCannedMeat.label,Make canned meat,label,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedMeat.description,"Safely store raw meat in a steel can. Canning extends its shelf life almost indefinitely. 20 cans will be produced per every nutrition consumed, so 20 meat plus one steel will output 20 cans.",description,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedProduce.label,Make canned produce,label,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedProduce.description,"Safely store vegetables in a steel can. Canning food extends its shelf life almost indefinitely. 20 cans will be produced per every nutrition consumed, so for example 20 corn plus one steel will output 20 cans.",description,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedFruit.label,Make canned fruit,label,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedFruit.description,"Safely store fruit in a steel can. Canning food extends its shelf life almost indefinitely. Preserved fruit can be used in the production of desserts. 20 cans will be produced per every nutrition consumed, so for example 20 apples plus one steel will output 20 cans.",description,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedEggs.label,Make canned eggs,label,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedEggs.description,"Safely store boiled eggs in a steel can. Canning food extends its shelf life almost indefinitely. 20 cans will be produced per every nutrition consumed, so for example 4 chicken eggs and one steel will output 20 cans.",description,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedSoup.label,Make canned soup,label,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedSoup.description,Safely store pre-cooked soup in steel cans. Canning food extends its shelf life almost indefinitely. Canned soup does not carry the benefits of being fine or lavish.,description,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedFish.label,Make canned fish,label,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_MakeCannedFish.description,"Safely store fish in a steel can. Canning food extends its shelf life almost indefinitely. 20 cans will be produced per every nutrition consumed, so for example 4 salmon and one steel will output 20 cans.",description,PipeSystem.ProcessDef/ProcessDefs_AutoCannery.xml,def
+VFEFactory_AutomatedCannery.label,automated cannery,label,ThingDef/Buildings_Factories_VCE.xml,def
+VFEFactory_AutomatedCannery.description,"An automated industrial preserving system for the mass production of canned goods from various raw ingredients, requiring no manual labor.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories_VCE.xml,def
+VCE_CannedSoup.label,canned soup,label,ThingDef/Items_Food_VCE.xml,def
+VCE_CannedSoup.description,Soup sealed and secured in a steel can effectively extending shelf life indefinitely.,description,ThingDef/Items_Food_VCE.xml,def

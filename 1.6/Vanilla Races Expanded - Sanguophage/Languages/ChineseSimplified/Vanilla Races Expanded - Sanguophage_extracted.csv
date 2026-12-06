@@ -1,197 +1,343 @@
 key,text,tag,file,type
-VRE_Animal,Animal,VRE_Animal,Misc_Gameplay.xml,keyed
-VRE_Corpse,Corpse,VRE_Corpse,Misc_Gameplay.xml,keyed
-VRE_Sanguophage,Sanguophage,VRE_Sanguophage,Misc_Gameplay.xml,keyed
-VRE_ExtractHemogenAnimal,Extract hemogen (animal) from {0},VRE_ExtractHemogenAnimal,Misc_Gameplay.xml,keyed
-VRE_ExtractHemogenCorpse,Extract hemogen (corpse) from {0},VRE_ExtractHemogenCorpse,Misc_Gameplay.xml,keyed
-VRE_ExtractHemogenSanguophage,Extract hemogen (sanguophage) from {0},VRE_ExtractHemogenSanguophage,Misc_Gameplay.xml,keyed
-VRE_MessageCantUseOnNonSanguophage,The sanguofeed ability can only be used on hemogenic people,VRE_MessageCantUseOnNonSanguophage,Misc_Gameplay.xml,keyed
-VRE_MessageCantUseOnDrainedSanguophage,The sanguofeed ability can't be used on Sanguophages completely drained of hemogen,VRE_MessageCantUseOnDrainedSanguophage,Misc_Gameplay.xml,keyed
-VRE_NoHeart,Can only be used on targets with a heart,VRE_NoHeart,Misc_Gameplay.xml,keyed
-VRE_HemogenValve,Switches hemogen flow on/off.,VRE_HemogenValve,Misc_Gameplay.xml,keyed
-VRE_HemogenValveDesc,Switches hemogen flow on/off. A pawn will come open/close the valve.,VRE_HemogenValveDesc,Misc_Gameplay.xml,keyed
-VRE_Ability,Ability: {0},VRE_Ability,Misc_Gameplay.xml,keyed
-VRE_DefaultAbility,Choose ability,VRE_DefaultAbility,Misc_Gameplay.xml,keyed
-VRE_CarryToDraincasket,Carry {0} to draincasket,VRE_CarryToDraincasket,Misc_Gameplay.xml,keyed
-VRE_EnterDraincasket,Enter draincasket,VRE_EnterDraincasket,Misc_Gameplay.xml,keyed
-VRE_CommandDraincasketEject,Eject occupant,VRE_CommandDraincasketEject,Misc_Gameplay.xml,keyed
-VRE_CommandDraincasketEjectDesc,Eject occupant from this draincasket. This will interrupt the hemogen extraction and leave the occupant dizzy due to the bloodloss.,VRE_CommandDraincasketEjectDesc,Misc_Gameplay.xml,keyed
-VRE_CommandDraincasketEjectFailEmpty,"Can't eject occupant, since draincasket is empty",VRE_CommandDraincasketEjectFailEmpty,Misc_Gameplay.xml,keyed
-VRE_DraincasketAmount,Draincasket hemogen production (per day),VRE_DraincasketAmount,Misc_Gameplay.xml,keyed
-VRE_DraincasketAmountTooltip,"Sets the amount of hemogen packs the draincaskets will produce per day. By default, it is 2 hemogen packs per day.",VRE_DraincasketAmountTooltip,Misc_Gameplay.xml,keyed
-VRE_Reset,Reset,VRE_Reset,Misc_Gameplay.xml,keyed
-VRE_NoAnomalies,Cannot be used on Revenant or Nociospheres,VRE_NoAnomalies,Misc_Gameplay.xml,keyed
-VRE_DraincasketAmountFromMetabolism,Daily hemogen production: {0} packs,VRE_DraincasketAmountFromMetabolism,Misc_Gameplay.xml,keyed
-VRE_DraincasketOccupantDying,Occupant dying from starvation in {0},VRE_DraincasketOccupantDying,Misc_Gameplay.xml,keyed
-VRE_DraincasketInVacuum_OccupantDying,Occupant dying from vacuum exposure,VRE_DraincasketInVacuum_OccupantDying,Misc_Gameplay.xml,keyed
-VRE_AnimalFeed.label,animalfeed,label,AbilityDef/AbilityDef.xml,def
-VRE_AnimalFeed.description,"Bite the target animal and extract hemogen directly from their blood. The animal will lose blood and will be horrified by the interaction, which can result in it lashing out. A fast-acting coagulant will seal the wound to prevent bleeding.\n\nCan only target animals.",description,AbilityDef/AbilityDef.xml,def
-VRE_CorpseFeed.label,corpsefeed,label,AbilityDef/AbilityDef.xml,def
-VRE_CorpseFeed.description,Bite the target corpse and extract hemogen directly from their blood. The corpse will lose any remaining blood.\n\nCan only target human corpses.,description,AbilityDef/AbilityDef.xml,def
-VRE_SanguoFeed.label,sanguofeed,label,AbilityDef/AbilityDef.xml,def
-VRE_SanguoFeed.description,"Bite the target and extract hemogen directly from their blood. The target will lose blood and will be insulted by the interaction, but will be otherwise unharmed. A fast-acting coagulant will seal the wound to prevent bleeding.\n\nCan only target hemogenic humans.",description,AbilityDef/AbilityDef.xml,def
-VRE_Ecstasy.label,ecstasy,label,AbilityDef/AbilityDef.xml,def
-VRE_Ecstasy.description,"Grant a target a feeling of extreme ecstasy for a brief duration, which makes them fall head over heels with the caster.",description,AbilityDef/AbilityDef.xml,def
-VRE_HeartCrush.label,heart crush,label,AbilityDef/AbilityDef.xml,def
-VRE_HeartCrush.description,"Rip out the heart of an enemy in close proximity, instantly killing them and covering the area in blood. Will only work on creatures with body size of 2 or lower. Bigger creatures will still be heavily damaged.",description,AbilityDef/AbilityDef.xml,def
-VRE_FilterInfection.label,filter infection,label,AbilityDef/AbilityDef.xml,def
-VRE_FilterInfection.description,Lay hands on a target and help the target battle their infections. Works on animals or humans.,description,AbilityDef/AbilityDef.xml,def
-VRE_Hemosmosis.label,hemosmosis,label,AbilityDef/AbilityDef.xml,def
-VRE_Hemosmosis.description,Suck blood filth from the area around the sanguophage and turn it into hemogen.,description,AbilityDef/AbilityDef.xml,def
-VRE_Resurrect.label,resurrect,label,AbilityDef/AbilityDef.xml,def
-VRE_Resurrect.description,"Use archites in the bloodstream to infuse a corpse's body with new life, repairing degenerated cell structures and kickstarting vital functions. The older and worse-preserved the corpse is, the more likely it is that they will come back with memory loss or health conditions. This ability seems to exhaust the archites somehow, so it can only be used very rarely.",description,AbilityDef/AbilityDef.xml,def
-VRE_ToxicCloud.label,toxic cloud,label,AbilityDef/AbilityDef.xml,def
-VRE_ToxicCloud.description,Excrete a thick toxic smoke from special organic reservoirs in the lungs. Tox gas is deadly to almost every creature.,description,AbilityDef/AbilityDef.xml,def
-VRE_ViscuousGoo.label,viscuous goo,label,AbilityDef/AbilityDef.xml,def
-VRE_ViscuousGoo.description,Eject a projectile that explodes on impact and creates a large amount of filth that greatly slows down people trying to move through it.,description,AbilityDef/AbilityDef.xml,def
-VRE_Coagulate_SingleUse.label,coagulate,label,AbilityDef/AbilityDef.xml,def
-VRE_Coagulate_SingleUse.description,Use special glands in the wrists to quickly tend someone's wounds.,description,AbilityDef/AbilityDef.xml,def
-VRE_PiercingSpine_SingleUse.label,piercing spine,label,AbilityDef/AbilityDef.xml,def
-VRE_PiercingSpine_SingleUse.description,"Use a hemogenic chemical reaction to launch a bony spine at the target. The spine exits through the skin from an opening between the collarbones. Given the method of launch, it is surprisingly easy to aim.",description,AbilityDef/AbilityDef.xml,def
-VRE_AcidSpray_SingleUse.label,acid spray,label,AbilityDef/AbilityDef.xml,def
-VRE_AcidSpray_SingleUse.description,Spray a sticky acid substance from glands in the neck up through the mouth and all over the target area. The acid will stick to targets and burn them.,description,AbilityDef/AbilityDef.xml,def
-VRE_ToxicCloud_SingleUse.label,toxic cloud,label,AbilityDef/AbilityDef.xml,def
-VRE_ToxicCloud_SingleUse.description,Excrete a thick toxic smoke from special organic reservoirs in the lungs. Tox gas is deadly to almost every creature.,description,AbilityDef/AbilityDef.xml,def
-VRE_FilterInfection_SingleUse.label,filter infection,label,AbilityDef/AbilityDef.xml,def
-VRE_FilterInfection_SingleUse.description,Lay hands on a target and help the target battle their infections. Works on animals or humans.,description,AbilityDef/AbilityDef.xml,def
-VRE_Ecstasy_SingleUse.label,ecstasy,label,AbilityDef/AbilityDef.xml,def
-VRE_Ecstasy_SingleUse.description,"Grant a target a feeling of extreme ecstasy for a brief duration, which makes them fall head over heels with the caster.",description,AbilityDef/AbilityDef.xml,def
-VRE_Hemosmosis_SingleUse.label,hemosmosis,label,AbilityDef/AbilityDef.xml,def
-VRE_Hemosmosis_SingleUse.description,Suck blood filth from the area around the sanguophage and turn it into hemogen.,description,AbilityDef/AbilityDef.xml,def
-VRE_ViscuousGoo_SingleUse.label,viscuous goo,label,AbilityDef/AbilityDef.xml,def
-VRE_ViscuousGoo_SingleUse.description,Eject a projectile that explodes on impact and creates a large amount of filth that greatly slows down people trying to move through it.,description,AbilityDef/AbilityDef.xml,def
-VRE_HeartCrush_SingleUse.label,heart crush,label,AbilityDef/AbilityDef.xml,def
-VRE_HeartCrush_SingleUse.description,"Rip out the heart of an enemy in close proximity, instantly killing them and covering the area in blood. Will only work on creatures with body size of 2 or lower. Bigger creatures will still be heavily damaged.",description,AbilityDef/AbilityDef.xml,def
-VRE_Ecstasy.label,ecstasy,label,GeneDef/GeneDef.xml,def
-VRE_Ecstasy.description,"Carriers of this gene can psychically connect with the target briefly, granting them a sense of ecstasy and making them fall in love with the caster.",description,GeneDef/GeneDef.xml,def
-VRE_FilterInfection.label,filter infection,label,GeneDef/GeneDef.xml,def
-VRE_FilterInfection.description,Carriers of this gene have special glands in their mouths that allow them to filter infected blood from the clean blood.,description,GeneDef/GeneDef.xml,def
-VRE_Hemosmosis.label,hemosmosis,label,GeneDef/GeneDef.xml,def
-VRE_Hemosmosis.description,"Carriers of this gene are able to drain blood from their environment, provided there is blood to be drained there.",description,GeneDef/GeneDef.xml,def
-VRE_ToxicCloud.label,toxic cloud,label,GeneDef/GeneDef.xml,def
-VRE_ToxicCloud.description,Carriers of this gene are able to excrete a thick toxic smoke from special organic reservoirs in their lungs. Tox gas is deadly to almost every creature.,description,GeneDef/GeneDef.xml,def
-VRE_HeartCrush.label,heart crush,label,GeneDef/GeneDef.xml,def
-VRE_HeartCrush.description,Carriers of this gene have special adrenaline glands that allow them to find the beating heart of the opponent and rip it out in a mad fury.,description,GeneDef/GeneDef.xml,def
-VRE_ViscuousGoo.label,viscuous goo,label,GeneDef/GeneDef.xml,def
-VRE_ViscuousGoo.description,Carriers grow glands in the neck that generate and store a thick goo. They can spit it over long distances and cover several people in a viscous goo that will slow them down.,description,GeneDef/GeneDef.xml,def
-VRE_Resurrect.label,resurrect,label,GeneDef/GeneDef.xml,def
-VRE_Resurrect.description,"Carriers have a reserve of unique resurrector archites which can infuse a corpse, rebuild degenerated tissue and kickstart the vital processes. This brings the dead back to life - though possibly with health issues. This can only be done very rarely, and comes at a steep hemogen cost.",description,GeneDef/GeneDef.xml,def
-VRE_SanguineHair.label,sanguine haired,label,GeneDef/GeneDef.xml,def
-VRE_SanguineHair.description,Carriers of this gene have their hair naturally styled into elder sanguine hairstyles.,description,GeneDef/GeneDef.xml,def
-VRE_BatEars.label,bat ears,label,GeneDef/GeneDef.xml,def
-VRE_BatEars.description,Carriers of this gene have bat-like ears.,description,GeneDef/GeneDef.xml,def
-VRE_UpperBatEars.label,chiropteric ears,label,GeneDef/GeneDef.xml,def
-VRE_UpperBatEars.description,Carriers of this gene have pointy bat-like ears.,description,GeneDef/GeneDef.xml,def
-VRE_Talons.label,talons,label,GeneDef/GeneDef.xml,def
-VRE_Talons.description,"Carriers of this gene have hands that partially resemble talons. This reduces their ability to manipulate objects, but allows them to perform special attacks in melee combat.",description,GeneDef/GeneDef.xml,def
-VRE_LowHemogenDrain.label,low hemogen drain,label,GeneDef/GeneDef.xml,def
-VRE_LowHemogenDrain.description,Carriers lose an additional 4 hemogen per day from biological entropy.,description,GeneDef/GeneDef.xml,def
-VRE_ExtremeHemogenDrain.label,extreme hemogen drain,label,GeneDef/GeneDef.xml,def
-VRE_ExtremeHemogenDrain.description,Carriers lose an additional 12 hemogen per day from biological entropy.,description,GeneDef/GeneDef.xml,def
-VRE_BatNose.label,bat nose,label,GeneDef/GeneDef.xml,def
-VRE_BatNose.description,Carriers of this gene have bat-like leaf nose.,description,GeneDef/GeneDef.xml,def
-VRE_AnimalFeeder.label,animalfeeder,label,GeneDef/GeneDef.xml,def
-VRE_AnimalFeeder.description,"Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from fresh warm blood. They can bite any animal, suck the blood, and gain hemogen directly. This can sometimes make the animal attack the gene carrier.",description,GeneDef/GeneDef.xml,def
-VRE_CorpseFeeder.label,corpsefeeder,label,GeneDef/GeneDef.xml,def
-VRE_CorpseFeeder.description,"Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from cold, rotting blood. They can bite any human corpse, suck the blood, and gain hemogen directly.",description,GeneDef/GeneDef.xml,def
-VRE_SanguoFeeder.label,sanguofeeder,label,GeneDef/GeneDef.xml,def
-VRE_SanguoFeeder.description,"Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from fresh warm blood of other sanguophages. They can bite an unresisting sanguophage, suck the blood, and gain hemogen directly.",description,GeneDef/GeneDef.xml,def
-VRE_Sensitivity_Dangerous.label,dangerous UV sensitivity,label,GeneDef/GeneDef.xml,def
-VRE_Sensitivity_Dangerous.description,Carriers of this gene have biological compounds in their skin that react dangerously to UV radiation. They are extremely sensitive to sunlight.,description,GeneDef/GeneDef.xml,def
-VRE_Strigoi.label,strigoi,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Strigoi.description,"The Strigoi were born out of a catastrophic experiment gone awry. A brilliant scientist sought to create the ultimate soldier by merging the DNA of humans and a now-extinct bat-like creature known as the Desmodus. In pursuit of immortality and power, scientist infused these hybrid beings with archites, rendering them deathless and ageless. The Strigoi possess a terrifying visage, with features reminiscent of both humans and bats. Their bodies are covered in a layer of viscous fluid that enhances their ability to heal from any injury, rendering them immune to disease and poison. In battle, the Strigoi are formidable opponents, using their massive talons to tear their enemies apart with ruthless efficiency.\n\nOver the millennia, the Strigoi have been both feared and hunted for their unnatural abilities and the threat they pose to the balance of power in the universe. They have been forced to live in the shadows, hiding from those who would destroy them, yet ever seeking to expand their influence and further their own mysterious agenda.\n\nSome believe that the Strigoi are nothing more than myths and legends, while others whisper of secret cabals of Strigoi controlling entire civilizations from behind the scenes. There are tales of Strigoi orchestrating brutal blood feuds in the darkest corners of the distant planets, or lurking within the shadows of massive space stations, manipulating events to suit their inscrutable purposes.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Strigoi.descriptionShort,"Strigoi are ageless, deathless super-humans powered by archotech-created archites in the bloodstream. They are viscous and resemble a half-human half-bat hybrid. They can heal any injury, and never suffer from disease or poison. In combat, they use their huge talons to rip their prey to pieces. The price is that strigoi sanguophages must consume hemogen derived from either human blood or animal blood to survive, and they must periodically deathrest for long periods. They lose their hemogen supply quickly due to high entropy, and need to replenish it regularly to sustain themselves. They're easily destroyed by fire, and suffer extreme penalties in UV light.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_Ekkimian.label,ekkimian,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Ekkimian.description,"In the darkest reaches of the universe, the Ekkimian vampires were birthed from the twisted ambitions of a rogue scientist named Dr. Mortis. Obsessed with the concept of death and resurrection, Dr. Mortis sought to create a new breed of immortals by fusing archites with the DNA of humans and a mysterious, long-extinct species that thrived on consuming the dead. The Ekkimian vampires, as they came to be known, are grotesque and horrifying in appearance. Resembling desiccated corpses more than living beings, their monstrous visages instill terror in all who lay eyes upon them. Despite their hideous appearance, the Ekkimian vampires possess incredible regenerative abilities, healing any injury and remaining immune to disease and poison.\n\nEkkimian vampires must consume hemogen derived exclusively from human corpses to survive. This morbid requirement has led them to lurk in the shadows, scavenging the remains of fallen warriors and feeding on the aftermath of battles. Like other sanguophages, they must periodically enter deathrest to recover their strength and replenish their hemogen reserves.\n\nThere are whispered tales of entire planets falling under the sway of Ekkimian vampire lords, who feed on the corpses of their enemies and rule with an iron, undead fist. Fearful of the day when these monstrous beings might rise up and unleash their full power, the inhabitants of the colonized planets must remain ever vigilant, lest they become mere fodder for the insatiable hunger of the Ekkimians.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Ekkimian.descriptionShort,"Ekkimian are ageless, deathless super-humans powered by archotech-created archites in the bloodstream. They are extremely ugly and resemble dessicated corpses more than humans. They can heal any injury, and never suffer from disease or poison. In combat, they can excrete toxic clouds around themselves, and rapidly regenerate any wounds at the cost of hemogen. The price is that ekkimian sanguophages must consume hemogen derived from human corpses and only corpses, and they must periodically deathrest for long periods. They're easily destroyed by fire, and slowed down by UV light.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_Bruxa.label,bruxa,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Bruxa.description,"In the complex tapestry of the universe, the Bruxas emerged as a unique and alluring subxenotype of sanguophage. Created by an enigmatic archotech entity seeking to weave together beauty and power, the Bruxas were gifted with unparalleled grace and charm. Designed as the ultimate companions to other sanguophages, the Bruxas were engineered with the unique ability to bond with their brethren and feed on their blood, bestowing mutual benefits upon both parties.\n\nThe Bruxas are ageless and deathless, their bodies imbued with archotech-created archites that grant them extraordinary abilities. Possessing an ethereal beauty, they are irresistibly captivating to those who cross their paths. In addition to their regenerative powers, which allow them to heal any injury and remain immune to disease and poison, Bruxas have the remarkable ability to filter infections from the bloodstream of other humans, purifying their blood and filling them with an overwhelming sense of ecstasy in the process.\n\nThroughout the ages, the Bruxas have been both feared and revered for their beguiling beauty and potent abilities. Often serving as confidants and companions to powerful individuals, including sanguophage lords, they have been known to wield considerable influence in the shadow societies. Their unique ability to bond with other humans has led to the formation of secret alliances and networks, further solidifying their power and influence.\n\nIn the vast expanse of the universe, the Bruxas remain an enigma - seductive and mysterious, their true intentions hidden behind a veil of allure and grace. Those who encounter a Bruxa must tread carefully, for while their touch may bring unimaginable pleasure, it may also lead to a fate more treacherous than one could ever imagine.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Bruxa.descriptionShort,"Bruxas are ageless, deathless super-humans powered by archotech-created archites in the bloodstream. They are extremely beautiful, and almost always bond with other sanguophages. Unlike other subxenotypes of that species, bruxas are capable of feeding on sanguophage blood, providing them with great benefits. They can heal any injury, and never suffer from disease or poison. They can filter infection out of the bloodstream of other humans, as well as fill them with a sense of strong ecstasy. The price is that bruxa must sometimes consume hemogen - either human or sanguophage, and they must periodically deathrest for long periods. They're easily destroyed by fire, and slowed down by UV light.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_SanguineHairArmand.label,armand,label,HairDef/HairDef.xml,def
-VRE_SanguineHairBianca.label,bianca,label,HairDef/HairDef.xml,def
-VRE_SanguineHairClaude.label,claude,label,HairDef/HairDef.xml,def
-VRE_SanguineHairGabriella.label,gabriella,label,HairDef/HairDef.xml,def
-VRE_SanguineHairMona.label,mona,label,HairDef/HairDef.xml,def
-VRE_SanguineHairPandora.label,pandora,label,HairDef/HairDef.xml,def
-VRE_SanguineHairSebastian.label,sebastian,label,HairDef/HairDef.xml,def
-VRE_SanguineHairSeth.label,seth,label,HairDef/HairDef.xml,def
-VRE_Sanguophage.label,sanguophage,label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
-VRE_Sensitivity_Dangerous_Hediff.label,dangerous UV sensitivity,label,HediffDef/HediffDef.xml,def
-VRE_Sensitivity_Dangerous_Hediff.description,This is a hidden hediff that modifies the pawn's Sight depending on sunlight.,description,HediffDef/HediffDef.xml,def
-VRE_ConsumedAnimalHemogen.label,consumed animal hemogen,label,HediffDef/HediffDef.xml,def
-VRE_ConsumedAnimalHemogen.description,"Animal hemogen increases regeneration and combat capabilities of the user, but greatly decreases the capability to communicate with others.",description,HediffDef/HediffDef.xml,def
-VRE_ConsumedCorpseHemogen.label,consumed corpse hemogen,label,HediffDef/HediffDef.xml,def
-VRE_ConsumedCorpseHemogen.description,"Corpse hemogen greatly weakens the carrier of this hemogen type, but increases consciousness and blood filtration significantly.",description,HediffDef/HediffDef.xml,def
-VRE_ConsumedSanguophageHemogen.label,consumed sanguophage hemogen,label,HediffDef/HediffDef.xml,def
-VRE_ConsumedSanguophageHemogen.description,Sanguophage hemogen gives the carrier a powerful boost to all capacities.,description,HediffDef/HediffDef.xml,def
-VRE_SharpTalons.label,sharp talons,label,HediffDef/HediffDef.xml,def
-VRE_SharpTalons.description,Sharp talons which can be used in melee combat.,description,HediffDef/HediffDef.xml,def
-VRE_SharpTalons.comps.0.tools.0.label,talons,label,HediffDef/HediffDef.xml,def
-VRE_DraincasketSickness.label,draincasket sickness,label,HediffDef/HediffDef.xml,def
-VRE_DraincasketSickness.description,"After-effects of using a draincasket. Symptoms of draincasket sickness typically include localized pain, swelling, and redness at the site of the draincasket tubes' connection. Victims may experience increasing fatigue, weakness, and a general feeling of malaise.",description,HediffDef/HediffDef.xml,def
-VRE_DraincasketSickness.descriptionShort,"After-effects of using a draincasket. Victims may experience increasing fatigue, weakness, and a general feeling of malaise.",descriptionShort,HediffDef/HediffDef.xml,def
-VRE_SolidifiedHemogen.label,solidified hemogen,label,HediffDef/HediffDef.xml,def
-VRE_SolidifiedHemogen.description,Armor is enhanced because this person used a hemogen solidifier while deathresting. This effect lasts until the next deathrest.,description,HediffDef/HediffDef.xml,def
-VRE_HemogenAmplifiedWeak.label,"hemogen amplified, weak",label,HediffDef/HediffDef.xml,def
-VRE_HemogenAmplifiedWeak.description,All hemogen gains are multiplied up because this person used a small hemogen amplifier while deathresting. This effect lasts until the next deathrest.,description,HediffDef/HediffDef.xml,def
-VRE_BloodMoon.label,blood moon,label,IncidentDef/IncidentDef.xml,def
-VRE_BloodMoon.letterLabel,Blood Moon,letterLabel,IncidentDef/IncidentDef.xml,def
-VRE_BloodMoonCondition.label,blood moon,label,GameConditionDef/GameConditionDef.xml,def
-VRE_BloodMoonCondition.description,"One of the moons of this planet has orbited into the rimworld’s umbra, making sanguophages go mad with hunger.",description,GameConditionDef/GameConditionDef.xml,def
-VRE_BloodMoonCondition.endMessage,The blood moon has ended.,endMessage,GameConditionDef/GameConditionDef.xml,def
-VRE_BloodMoonCondition.letterText,"One of the moons of this planet has orbited into the rimworld’s umbra, blocking all direct sunlight from illuminating the moon’s surface. This resulted in the moon taking on a crimson color - a phenomena known as the blood moon.\n\nDuring this time, sanguophage mechanites will go into overdrive, driving hemogen-starved bloodfeeders out of their caves. Any bloodfeeder sanguophage with less than half hemogen supply gone will enter the hemohunter mental state. Hemogen will drain significantly quicker during blood moon.",letterText,GameConditionDef/GameConditionDef.xml,def
-VRE_ExtractHemogenAnimal.reportString,extracting hemogen (animal) from TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_ExtractHemogenCorpse.reportString,extracting hemogen (corpse) from TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_DrinkHemogenCorpse.reportString,drinking hemogen (corpse) from TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_ExtractHemogenSanguophage.reportString,extracting hemogen (sanguophage) from TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_HemohunterJob.reportString,forcefully extracting hemogen from TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_CarryToDraincasket.reportString,carrying TargetA to draincasket.,reportString,JobDef/JobDef.xml,def
-VRE_EnterDraincasket.reportString,entering draincasket.,reportString,JobDef/JobDef.xml,def
-VRE_RefuelDraincasket.reportString,refueling TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_Hemohunter.label,hemohunter,label,MentalStateDef/MentalStateDef.xml,def
-VRE_Hemohunter.beginLetter,"{0} has become a hemohunter! \n\n[PAWN_pronoun] will drain hemogen off of anyone [PAWN_pronoun] sees, until their hemogen rises to a safe level.",beginLetter,MentalStateDef/MentalStateDef.xml,def
-VRE_Hemohunter.recoveryMessage,{0}'s hemohunter state has come to an end.,recoveryMessage,MentalStateDef/MentalStateDef.xml,def
-VRE_Hemohunter.baseInspectLine,Mental state: Hemohunter,baseInspectLine,MentalStateDef/MentalStateDef.xml,def
-VRE_HemogenPipe.label,hemogen pipe,label,ThingDef/ThingDef.xml,def
-VRE_HemogenPipe.description,"A pipe that’s used to transport hemogen between taps, drains, vats and hemogen-fueled structures.",description,ThingDef/ThingDef.xml,def
-VRE_UndergroundHemogenPipe.label,hidden hemogen pipe,label,ThingDef/ThingDef.xml,def
-VRE_UndergroundHemogenPipe.description,"Hidden steel pipes designed to transport hemogen between taps, drains, vats and hemogen-fueled structures.",description,ThingDef/ThingDef.xml,def
-VRE_HemogenValve.label,hemogen valve,label,ThingDef/ThingDef.xml,def
-VRE_HemogenValve.description,Switches hemogen flow on/off.,description,ThingDef/ThingDef.xml,def
-VRE_HemogenVat.label,hemogen vat,label,ThingDef/ThingDef.xml,def
-VRE_HemogenVat.description,An industrial liquid storage vat meant for storing hemogen delivered via hemogen pipe network. Vats can be designated to be siphoned for usable hemogen as needed.,description,ThingDef/ThingDef.xml,def
-VRE_HemogenTap.label,hemogen tap,label,ThingDef/ThingDef.xml,def
-VRE_HemogenTap.description,A hopper-like storage basin meant to dispense hemogen for later use.,description,ThingDef/ThingDef.xml,def
-VRE_HemogenDrain.label,hemogen drain,label,ThingDef/ThingDef.xml,def
-VRE_HemogenDrain.description,"A hopper-like storage basin meant to input hemogen into the network, filling up connected vats.",description,ThingDef/ThingDef.xml,def
-VRE_Draincasket.label,draincasket,label,ThingDef/ThingDef.xml,def
-VRE_Draincasket.description,"A sinister contraption designed to extract hemogen from an individual while maintaining their life force at the barest minimum. This dark and foreboding casket houses its occupant in a twilight state of existence with their body slowly drained of precious hemogen. Bound to their Draincasket, the occupant's survival depends on being fed regularly, as they can still starve to death.\n\nProduces hemogen packs a day as long as the occupant has food and the casket is connected to a hemogen network. The amount of hemogen packs depends on the occupant's hunger rate - someone with a worse metabolic efficiency will produce more hemogen packs while using proportionally more nutrition to do so. If deprived of food, the casket will eventually kill its occupant.",description,ThingDef/ThingDef.xml,def
-VRE_InvocationMatrix.label,invocation matrix,label,ThingDef/ThingDef.xml,def
-VRE_InvocationMatrix.description,"A sophisticated device that infuses deathresting people with rare and potent sanguophage abilities, tapping into the very essence of their vampiric nature. Employing a complex system of blood conduits and essence resonators, the matrix connects to a deathrest casket and channels the life force of its occupant to unlock hidden potential within their bloodline. As the person slumbers in their deathrest state, the Invocation Matrix bestows upon them a selected, unique power. This building requires a constant supply of hemogen to operate.",description,ThingDef/ThingDef.xml,def
-VRE_HemodynamicAccelerator.label,hemodynamic accelerator,label,ThingDef/ThingDef.xml,def
-VRE_HemodynamicAccelerator.description,"An advanced device designed to expedite the deathrest process at the cost of blood consumption. By connecting with a deathresting person, this apparatus employs intricate blood analysis and potent sanguine stimulants to maximize the efficiency of the deathrest casket. As it hastens the character's recovery, the Hemodynamic Accelerator demands a continuous supply of hemogen to fuel its powerful operation. To function, it must be connected to a deathrest casket, ensuring the swift rejuvenation of its occupant.",description,ThingDef/ThingDef.xml,def
-VRE_HemogenSolidifier.label,hemogen solidifier,label,ThingDef/ThingDef.xml,def
-VRE_HemogenSolidifier.description,"A device specifically engineered to enhance the durability of deathresting characters by manipulating the molecular structure of their skin. Utilizing an array of bioresonant projectors and blood-based nano-agents, the solidifier targets the hemogen within the character's body, fortifying and thickening skin molecules. As the deathresting individual slumbers, the Hemogen Solidifier weaves a dense, protective layer around them, rendering their skin more resilient and damage-resistant. The device must be connected to a deathrest casket to operate, ensuring its occupant emerges from their rest with an augmented defensive capacity.",description,ThingDef/ThingDef.xml,def
-VRE_SmallHemogenAmplifier.label,small hemogen amplifier,label,ThingDef/ThingDef.xml,def
-VRE_SmallHemogenAmplifier.description,"This device leaves a deathrester in a hemogen-amplified state so they gain slightly more hemogen from any hemogen source. Using a gland probe and blood analyzer, it links with a deathresting person, stimulating hemogen glands into a more active state. It must be connected to a deathrest casket to function. This building needs to consume hemogen to function.",description,ThingDef/ThingDef.xml,def
-VRE_SmallHemopump.label,small hemopump,label,ThingDef/ThingDef.xml,def
-VRE_SmallHemopump.description,"This small, blood-refining pump increases the amount of hemogen a deathresting person can store in their body. It must be connected to a deathrest casket to function. This building needs to consume hemogen to function.",description,ThingDef/ThingDef.xml,def
-VRE_HemogenPack_Animal.label,hemogen pack (animal),label,ThingDef/ThingDef.xml,def
-VRE_HemogenPack_Animal.description,"Animal hemogen. Increases regeneration and combat capabilities of the user, but greatly decreases the capability to communicate with others.",description,ThingDef/ThingDef.xml,def
-VRE_HemogenPack_Corpse.label,hemogen pack (corpse),label,ThingDef/ThingDef.xml,def
-VRE_HemogenPack_Corpse.description,"Tainted, rotting hemogen from a cadaver. Greatly weakens the carrier of this hemogen type, but increases the blood filtration significantly.",description,ThingDef/ThingDef.xml,def
-VRE_HemogenPack_Sanguophage.label,hemogen pack (sanguophage),label,ThingDef/ThingDef.xml,def
-VRE_HemogenPack_Sanguophage.description,"Pure, thick hemogen of another bloodfeeder. The most rare of all hemogens, it gives the carrier a powerful boost to all capacities.",description,ThingDef/ThingDef.xml,def
-VRE_FilthGoo.label,viscuous goo,label,ThingDef/ThingDef.xml,def
-VRE_Proj_Goo.label,goo,label,ThingDef/ThingDef.xml,def
-VRE_Ecstasy.stages.0.label,sanguophage ecstasy,label,ThoughtDef/ThoughtDef.xml,def
-VRE_EcstasyMood.stages.0.label,sanguophage ecstasy,label,ThoughtDef/ThoughtDef.xml,def
-VRE_EcstasyMood.stages.0.description,"I can’t believe how I’m feeling, it’s amazing, it’s wonderful!",description,ThoughtDef/ThoughtDef.xml,def
-VRE_FedOnDiablerie_Social.stages.0.label,fed on by other sanguophage,label,ThoughtDef/ThoughtDef.xml,def
-VRE_FedOn.stages.0.label,fed on by {0},label,ThoughtDef/ThoughtDef.xml,def
-VRE_FedOn.stages.0.description,"The ultimate crime, I was fed on by another sanguophage!",description,ThoughtDef/ThoughtDef.xml,def
-VRE_SunlightSensitivity_Dangerous.stages.0.label,sunlight sensitivity,label,ThoughtDef/ThoughtDef.xml,def
-VRE_SunlightSensitivity_Dangerous.stages.0.description,I can't even see anything in the light. My whole skin feels like it's going to burst into flames!,description,ThoughtDef/ThoughtDef.xml,def
-VRE_RefuelDraincaskets.label,refueling draincaskets,label,WorkGiverDef/WorkGiverDef.xml,def
-VRE_RefuelDraincaskets.verb,refuel,verb,WorkGiverDef/WorkGiverDef.xml,def
-VRE_RefuelDraincaskets.gerund,refueling,gerund,WorkGiverDef/WorkGiverDef.xml,def
+VRE_AnimalFeed.label,汲血（动物）,label,AbilityDef/Abilities.xml,def
+VRE_AnimalFeed.description,啃咬目标动物，从血液里获取血原质。动物会失去血液并对此感到惊恐，可能会引起它的剧烈挣扎。同时会分泌一种能够防止伤口出血的速效凝血剂。\n\n只能以动物为目标。,description,AbilityDef/Abilities.xml,def
+VRE_CorpseFeed.label,汲血（尸体）,label,AbilityDef/Abilities.xml,def
+VRE_CorpseFeed.description,啃咬目标尸体，从血液里获取血原质。尸体会失去血液。\n\n只能以人类尸体为目标。,description,AbilityDef/Abilities.xml,def
+VRE_SanguoFeed.label,汲血（血族）,label,AbilityDef/Abilities.xml,def
+VRE_SanguoFeed.description,啃咬目标，从血液里获取血原质。目标会失去血液并因此感到被羞辱，除此之外不会受到其他伤害。同时会分泌一种能够防止伤口出血的速效凝血剂。\n\n只能以血族为目标。,description,AbilityDef/Abilities.xml,def
+VRE_Ecstasy.label,魅惑,label,AbilityDef/Abilities.xml,def
+VRE_Ecstasy.description,这种基因的携带者可以与一个目标建立暂时性的心灵链接。目标将会体验到妙不可言的愉悦感，并深深地爱上携带者。,description,AbilityDef/Abilities.xml,def
+VRE_HeartCrush.label,心脏粉碎,label,AbilityDef/Abilities.xml,def
+VRE_HeartCrush.description,这种基因的携带者有着特殊的肾上腺素腺体，这使他们能精准定位到对手跳动的心脏，并在狂怒状态下将其粉碎。,description,AbilityDef/Abilities.xml,def
+VRE_FilterInfection.label,感染滤净,label,AbilityDef/Abilities.xml,def
+VRE_FilterInfection.description,这种基因的携带者嘴里有着特殊的腺体，这使他们能从干净的血液中过滤被感染的血液。,description,AbilityDef/Abilities.xml,def
+VRE_Hemosmosis.label,污血转化,label,AbilityDef/Abilities.xml,def
+VRE_Hemosmosis.description,这种基因的携带者能将环境中的污血转化并为己所用。,description,AbilityDef/Abilities.xml,def
+VRE_Resurrect.label,复活,label,AbilityDef/Abilities.xml,def
+VRE_Resurrect.description,这种基因的携带者有着独特的复活能力，能够将血液中的超凡微械注入尸体使其得新生命，修复退化的细胞结构并让器官快速恢复运转。死亡时间越久、尸体保存越差，复活后就越有可能失忆和带有健康问题。这种能力非常罕见，并且需要消耗大量的血原质。,description,AbilityDef/Abilities.xml,def
+VRE_ToxicCloud.label,毒气释放,label,AbilityDef/Abilities.xml,def
+VRE_ToxicCloud.description,这种基因的携带者能够主动释放肺部特殊储存器官内的毒气。毒雾几乎对所有生物都是致命的。,description,AbilityDef/Abilities.xml,def
+VRE_ViscuousGoo.label,粘液喷吐,label,AbilityDef/Abilities.xml,def
+VRE_ViscuousGoo.description,这种基因的携带者在脖子上长有用以生成并存储粘液的腺体，他们可以将粘液喷洒到一片区域，沾染上的敌人速度减慢。,description,AbilityDef/Abilities.xml,def
+VRE_Coagulate_SingleUse.label,伤口凝结,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_Coagulate_SingleUse.description,使用手腕上的特殊腺体快速包扎伤者的伤口。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_PiercingSpine_SingleUse.label,脊刺,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_PiercingSpine_SingleUse.description,向目标发射用血原质反应生成的骨刺。骨刺从胸部的筒形开口处射出。由于发射方式，瞄准异常简单。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_AcidSpray_SingleUse.label,酸液喷吐,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_AcidSpray_SingleUse.description,从颈部的腺体喷出粘稠的酸性物质，通过嘴巴向外喷出。酸性物质附着的目标会被灼烧。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_ToxicCloud_SingleUse.label,毒气释放,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_ToxicCloud_SingleUse.description,主动释放肺部特殊储存器官内的毒气，对作用范围内的所有生物造成中毒效果。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_FilterInfection_SingleUse.label,感染滤净,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_FilterInfection_SingleUse.description,为目标过滤血液，助其对抗感染。可对人类或动物使用。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_Ecstasy_SingleUse.label,魅惑,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_Ecstasy_SingleUse.description,与目标建立暂时性的心灵链接。目标将会体验到妙不可言的愉悦感，并深深地爱上施术者。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_Hemosmosis_SingleUse.label,污血转化,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_Hemosmosis_SingleUse.description,从目标周围吸取污血，并将其转化为血原质。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_ViscuousGoo_SingleUse.label,粘液喷吐,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_ViscuousGoo_SingleUse.description,向目标处喷吐粘液弹，命中时会发生爆炸并产生大量粘液，经过的目标会被减速。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_HeartCrush_SingleUse.label,心脏粉碎,label,AbilityDef/Abilities_SingleUse.xml,def
+VRE_HeartCrush_SingleUse.description,近距离粉碎目标的心脏，并以其鲜血染红周围区域。,description,AbilityDef/Abilities_SingleUse.xml,def
+VRE_Ecstasy.label,魅惑,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_Ecstasy.description,这种基因的携带者可以与一个目标建立暂时性的心灵链接。目标将会体验到妙不可言的愉悦感，并深深地爱上携带者。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_FilterInfection.label,感染滤净,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_FilterInfection.description,这种基因的携带者嘴里有着特殊的腺体，这使他们能从干净的血液中过滤被感染的血液。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_Hemosmosis.label,污血转化,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_Hemosmosis.description,这种基因的携带者能将环境中的污血转化并为己所用。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_ToxicCloud.label,毒气释放,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_ToxicCloud.description,这种基因的携带者能够主动释放肺部特殊储存器官内的毒气。毒雾几乎对所有生物都是致命的。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_HeartCrush.label,心脏粉碎,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_HeartCrush.description,这种基因的携带者有着特殊的肾上腺素腺体，这使他们能精准定位到对手跳动的心脏，并在狂怒状态下将其粉碎。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_ViscuousGoo.label,粘液喷吐,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_ViscuousGoo.description,这种基因的携带者在脖子上长有用以生成并存储粘液的腺体，他们可以将粘液喷洒到一片区域，沾染上的敌人速度减慢。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_Resurrect.label,复活,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_Resurrect.description,这种基因的携带者有着独特的复活能力，能够将血液中的超凡微械注入尸体使其得新生命，修复退化的细胞结构并让器官快速恢复运转。死亡时间越久、尸体保存越差，复活后就越有可能失忆和带有健康问题。这种能力非常罕见，并且需要消耗大量的血原质。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_SanguineHair.label,血族发,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_SanguineHair.description,这种基因携带者的头发会自然地变成古老的血族发型。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_BatEars.label,蝙蝠耳,label,GeneDef/GeneDefs_Ears.xml,def
+VRE_BatEars.description,这种基因的携带者有着蝙蝠一样的耳朵。,description,GeneDef/GeneDefs_Ears.xml,def
+VRE_UpperBatEars.label,蝙蝠尖耳,label,GeneDef/GeneDefs_Ears.xml,def
+VRE_UpperBatEars.description,这种基因的携带者有着蝙蝠一样的尖耳朵。,description,GeneDef/GeneDefs_Ears.xml,def
+VRE_Talons.label,撕裂利爪,label,GeneDef/GeneDefs_Hands.xml,def
+VRE_Talons.description,这种基因的携带者双手变成了能撕裂敌人的利爪，这虽然会对操作能力造成些许影响，但这让他们在近战中能够使用特殊攻击。,description,GeneDef/GeneDefs_Hands.xml,def
+VRE_LowHemogenDrain.label,血原缓散,label,GeneDef/GeneDefs_Hemogen.xml,def
+VRE_LowHemogenDrain.description,这种基因的携带者的生物熵每天会额外损失4血原质。,description,GeneDef/GeneDefs_Hemogen.xml,def
+VRE_ExtremeHemogenDrain.label,血原速散,label,GeneDef/GeneDefs_Hemogen.xml,def
+VRE_ExtremeHemogenDrain.description,这种基因的携带者的生物熵每天会额外损失12血原质。,description,GeneDef/GeneDefs_Hemogen.xml,def
+VRE_BatNose.label,蝙蝠鼻子,label,GeneDef/GeneDefs_Noses.xml,def
+VRE_BatNose.description,这种基因的携带者有着蝙蝠一样的叶状鼻子。,description,GeneDef/GeneDefs_Noses.xml,def
+VRE_AnimalFeeder.label,动物汲血,label,GeneDef/GeneDefs_SanguophageFeeding.xml,def
+VRE_AnimalFeeder.description,这种基因的携带者有着可伸缩的小尖牙，口腔上部长有一个器官，可以从新鲜、温热的血液中提取血原质。他们可以啃咬任何动物，从中吸食血液获得血原质。有时会引起动物反抗、攻击基因携带者。,description,GeneDef/GeneDefs_SanguophageFeeding.xml,def
+VRE_CorpseFeeder.label,尸体汲血,label,GeneDef/GeneDefs_SanguophageFeeding.xml,def
+VRE_CorpseFeeder.description,这种基因的携带者有着可伸缩的小尖牙，口腔上部长有一个器官，可以从冰冷、腐烂的血液中提取血原质。他们可以啃咬人类的尸体，从中吸食血液获得血原质。,description,GeneDef/GeneDefs_SanguophageFeeding.xml,def
+VRE_SanguoFeeder.label,血族汲血,label,GeneDef/GeneDefs_SanguophageFeeding.xml,def
+VRE_SanguoFeeder.description,这种基因的携带者有着可伸缩的小尖牙，口腔上部长有一个器官，可以从其它血族新鲜、温热的血液中提取血原质。他们可以啃咬无法反抗的血族，从中吸食血液获得血原质。,description,GeneDef/GeneDefs_SanguophageFeeding.xml,def
+VRE_Sensitivity_Dangerous.label,日光超敏,label,GeneDef/GeneDefs_UVSensitivity.xml,def
+VRE_Sensitivity_Dangerous.description,这种基因的携带者皮肤中有着对紫外线产生危险反应的生物质。使得他们对日光极度敏感。,description,GeneDef/GeneDefs_UVSensitivity.xml,def
+VRE_Strigoi.label,妖蝠种,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Strigoi.description,为了创造出完美的终极战士，某名智力超群的科学家将人类DNA和灭绝生物吸血蝙蝠的DNA结合培养，并试图借助超凡微械的力量使其成为长生不死的强大存在。虽然这场糟糕的实验最终引发了一系列灾难性事故，但也意外造就了如今的妖蝠种。妖蝠种全身覆有一层古怪的黏液，其外表凶恶狰狞，看起来就像是把人类与蝙蝠简单杂糅一样诡异。他们能自愈任何伤势，永不会受疾病和毒素困扰。在战斗中能发射致命的脊刺和治愈同伴，也可以直接用利爪将敌人开膛破肚。一个妖蝠种可以将自己的异种胚芽植入到另一个人身上来创造一个新的妖蝠种。\n\n妖蝠种必须频繁摄入人类或动物血液中的血原质和定期陷入为时不短的死眠。他们怕火，而且会被紫外线所严重弱化。\n\n千年以来，妖蝠种常常会因自身的超能力和对宇宙的力量平衡有威胁而被人类社会畏惧与猎杀，被逼无奈的他们只得隐匿行踪苟且偷生。但为了达成一脉的神秘夙愿，妖蝠种又一直在暗中扩大自身势力。\n\n有些人觉得妖蝠种仅仅是活跃于神话与传说中的虚构存在，而另一些人则对“妖蝠种秘密结社是整个文明的幕后支配者”这一阴谋论深信不疑。据传言称，是他们躲在偏远星球最隐蔽的角落里策动并加剧了各方势力间的不休死斗；又或是藏身于巨型空间站中，通过将万事玩弄于股掌间来实现不可告人的目的。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Strigoi.descriptionShort,妖蝠种是在超凡智能所造超凡微械的加持下保持长生不死的超人类。他们全身覆有古怪的黏液，外表凶恶狰狞，看起来像是半人半蝠的混种，但能自愈任何伤势，永不会受疾病和毒素困扰。在战斗中能发射致命的脊刺和治愈同伴，也可以直接用利爪将敌人开膛破肚。而代价就是必须频繁摄入人类或动物的血原质和定期陷入为时不短的死眠。他们怕火，而且会被紫外线所严重弱化。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_Ekkimian.label,尸食种,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Ekkimian.description,在宇宙最隐秘的黑暗角落中，胸怀扭曲野心的疯狂科学家莫提斯博士把对死亡与复生的研究推进到极致，通过将超凡微械、人类DNA及某种灭绝已久的神秘生物的DNA相结合，创造出了全新的不死异种——尸食种。尸食种的外表骇人恐怖，目睹其容貌者无不心生惧意。与其说他们是生物，看起来倒更像干尸。他们能自愈任何伤势，永不会受疾病和毒素困扰。一个尸食种可以将自己的异种胚芽植入到另一个人身上来创造一个新的尸食种。\n\n与其他血族略有不同，尸食种必须定时摄入人类尸体血液中的血原质和陷入为时不短的死眠。这种病态的需求使他们选择暗中潜伏，像秃鹫一样在战争残留的尸山血海上大快朵颐。他们怕火，而且会被紫外线所弱化。\n\n传说尸食种君主支配了众多星球，他们将敌人的尸体当作养料，并施以长生不死的铁腕统治。这些怪物崛起并爆发全力的日子或许终将到来，为了避免成为他们的盘中餐，各星球的殖民者理应居安思危、常备不懈。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Ekkimian.descriptionShort,尸食种是在超凡智能所造超凡微械的加持下保持长生不死的超人类。他们貌如干尸且丑陋无比，但能自愈任何伤势，永不会受疾病和毒素困扰。在战斗中能够释放毒气、喷射减速黏液以及治愈同伴。而代价就是必须定时摄入人类尸体的血原质和陷入为时不短的死眠。他们怕火，而且会被紫外线所弱化。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_Bruxa.label,魅血种,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Bruxa.description,在宇宙这个森罗万象的大舞台中，一脉不凡的血族分支正悄然兴起。神秘的超凡智能将美貌与力量交织结合，造就了气质风度堪称惊世绝伦的魅血种。作为其他血族的完美伴侣，魅血种能通过与同胞建立心灵纽带，再从他们身上汲取血原质的奇特能力来达到互利双赢。\n\n由于体内遍布着超凡智能所造的超凡微械，魅血种可以保持长生不死，且能使出远超常人的本领。他们空灵俊美的容颜有着摄人心魄的魔力，几乎任何人都会被迷得神魂颠倒。他们能自愈任何伤势，永不会受疾病和毒素困扰。他们还能为病患滤净血液，助其对抗感染。一个魅血种可以将自己的异种胚芽植入到另一个人身上来创造一个新的魅血种。\n\n魅血种必须定时摄入人类或血族血液中的血原质和陷入为时不短的死眠。他们怕火，而且会被紫外线所弱化。\n\n自有记载以来，魅血种就因超凡的美貌和能力而令人望而生畏。他们常常会充当心腹或伴侣这样的角色，侍于血族君主等身居高位者左右，也因而在幕后的影子社会中占有举足轻重的地位。他们仰仗心灵纽带与人建立紧密关系，从而催生出众多不为人知的秘密联盟和社交网，进一步强化了自身权势。\n\n对于许多人来说，魅血种的存在如同其他血族一样本身就谜团重重，其隐于绝世美貌与气质背后的真实目的更是难以知晓。与魅血种邂逅时一定要保持万分谨慎，或许与他们接触能体验到妙不可言的愉悦感，但同样存在令自己万劫不复的可能。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Bruxa.descriptionShort,魅血种是在超凡智能所造超凡微械的加持下保持长生不死的超人类。他们非常美丽聪慧，能自愈任何伤势，永不会受疾病和毒素困扰。虽不善战斗，但可以治愈同伴。作为其他血族的完美伴侣，魅血种能通过与同胞建立心灵纽带，再从他们身上汲取血原质的奇特能力来达到互利双赢。他们空灵俊美的容颜有着摄人心魄的魔力，几乎任何人都会被迷得神魂颠倒。他们也能为他人滤净血液，助其对抗感染，而代价就是必须定时摄入人类或血族的血原质和陷入为时不短的死眠。他们怕火，而且会被紫外线所弱化。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_SanguineHairArmand.label,阿曼德,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairBianca.label,比安卡,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairClaude.label,克劳德,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairGabriella.label,加布瑞拉,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairMona.label,蒙娜,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairPandora.label,潘朵拉,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairSebastian.label,塞巴斯蒂安,label,HairDef/HairsGeneral.xml,def
+VRE_SanguineHairSeth.label,塞思,label,HairDef/HairsGeneral.xml,def
+VRE_Sanguophage.label,血族,label,StyleItemCategoryDef/StyleItemCategoryDefs.xml,def
+VRE_Sensitivity_Dangerous_Hediff.label,日光超敏,label,HediffDef/Hediffs.xml,def
+VRE_Sensitivity_Dangerous_Hediff.description,这是一个隐藏的hediff，可以根据阳光来修改角色的视野。,description,HediffDef/Hediffs.xml,def
+VRE_ConsumedAnimalHemogen.label,享用血原质（动物）,label,HediffDef/Hediffs.xml,def
+VRE_ConsumedAnimalHemogen.description,血原质（动物）提升了使用者的回复与战斗能力，但大幅度降低了社交能力。,description,HediffDef/Hediffs.xml,def
+VRE_ConsumedCorpseHemogen.label,享用血原质（尸体）,label,HediffDef/Hediffs.xml,def
+VRE_ConsumedCorpseHemogen.description,血原质（尸体）大幅度降低了使用者的能力，但显著加快了血液过滤速度。,description,HediffDef/Hediffs.xml,def
+VRE_ConsumedSanguophageHemogen.label,享用血原质（血族）,label,HediffDef/Hediffs.xml,def
+VRE_ConsumedSanguophageHemogen.description,血原质（血族）大幅度提升了使用者所有能力。,description,HediffDef/Hediffs.xml,def
+VRE_SharpTalons.label,撕裂利爪,label,HediffDef/Hediffs.xml,def
+VRE_SharpTalons.description,锋利的爪子，可用于近身战斗。,description,HediffDef/Hediffs.xml,def
+VRE_SharpTalons.comps.0.tools.0.label,爪子,label,HediffDef/Hediffs.xml,def
+VRE_DraincasketSickness.label,汲取舱后遗症,label,HediffDef/Hediffs.xml,def
+VRE_DraincasketSickness.description,使用血原汲取舱造成的后遗症，其典型症状包括局部疼痛、肿胀和连接处的红肿。患者可能会感到越来越疲劳、虚弱和全身不适。,description,HediffDef/Hediffs.xml,def
+VRE_DraincasketSickness.descriptionShort,使用血原汲取舱造成的后遗症。患者可能会感到越来越疲劳、虚弱和全身不适。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_SolidifiedHemogen.label,血原强化,label,HediffDef/Hediffs_Deathrest.xml,def
+VRE_SolidifiedHemogen.description,此人在死眠时使用了血原强化仪，防护能力得到提升。这种状态将一直持续到下一次死眠。,description,HediffDef/Hediffs_Deathrest.xml,def
+VRE_HemogenAmplifiedWeak.label,血原增幅（弱）,label,HediffDef/Hediffs_Deathrest.xml,def
+VRE_HemogenAmplifiedWeak.description,此人在死眠时使用了小型血原增幅器，摄取的所有血原质都会增倍。这种状态将一直持续到下一次死眠。,description,HediffDef/Hediffs_Deathrest.xml,def
+VRE_BloodMoon.label,血月,label,IncidentDef/Incidents_Map_Misc.xml,def
+VRE_BloodMoon.letterLabel,血月,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VRE_BloodMoonCondition.label,血月,label,GameConditionDef/Incidents_Map_Misc.xml,def
+VRE_BloodMoonCondition.description,这颗星球的卫月已运行至边缘世界的本影区域，任何血原质储备不足一半的血族都会进入猎血者状态。,description,GameConditionDef/Incidents_Map_Misc.xml,def
+VRE_BloodMoonCondition.endMessage,血月已结束。,endMessage,GameConditionDef/Incidents_Map_Misc.xml,def
+VRE_BloodMoonCondition.letterText,这颗星球的卫月已运行至边缘世界的本影区域，阻挡了所有直接照射到卫月表面的阳光。这导致卫月呈现出骇人的深红色——一种被称为血月的现象。\n\n血月发生期间，血族体内的超凡微械将开始超速运转，这会使血原质的流失速度明显加快，且任何血原质储备不足一半的血族都会进入猎血者状态。处于此状态下的血族会吸干目光所及之处所有目标的血液，直到自己的血原质储备恢复到安全水平。,letterText,GameConditionDef/Incidents_Map_Misc.xml,def
+VRE_ExtractHemogenAnimal.reportString,正在从TargetA提取血原质（动物）。,reportString,JobDef/Jobs_Work.xml,def
+VRE_ExtractHemogenCorpse.reportString,正在从TargetA提取血原质（尸体）。,reportString,JobDef/Jobs_Work.xml,def
+VRE_DrinkHemogenCorpse.reportString,正在从TargetA提取血原质（动物）。,reportString,JobDef/Jobs_Work.xml,def
+VRE_ExtractHemogenSanguophage.reportString,正在从TargetA提取血原质（血族）。,reportString,JobDef/Jobs_Work.xml,def
+VRE_HemohunterJob.reportString,正在全力从TargetA提取血原质。,reportString,JobDef/Jobs_Work.xml,def
+VRE_CarryToDraincasket.reportString,将TargetA带至血原汲取舱。,reportString,JobDef/Jobs_Work.xml,def
+VRE_EnterDraincasket.reportString,进入血原汲取舱。,reportString,JobDef/Jobs_Work.xml,def
+VRE_RefuelDraincasket.reportString,装填TargetA。,reportString,JobDef/Jobs_Work.xml,def
+VRE_Hemohunter.label,猎血者,label,MentalStateDef/MentalStates_Mood.xml,def
+VRE_Hemohunter.beginLetter,{0}已进入猎血者状态！\n\n[PAWN_pronoun]会吸干目光所及之处所有目标的血液，直到自己的血原质储备恢复到安全水平。,beginLetter,MentalStateDef/MentalStates_Mood.xml,def
+VRE_Hemohunter.recoveryMessage,{0}已从猎血者状态中恢复过来。,recoveryMessage,MentalStateDef/MentalStates_Mood.xml,def
+VRE_Hemohunter.baseInspectLine,精神状态：猎血者,baseInspectLine,MentalStateDef/MentalStates_Mood.xml,def
+VRE_HemogenPipe.label,血原管道,label,ThingDef/BloodNet.xml,def
+VRE_HemogenPipe.description,沉重结实的镶金钢制管道，可以将血原质输送贮存罐或其他需要血原质才能运作的装置中。,description,ThingDef/BloodNet.xml,def
+VRE_UndergroundHemogenPipe.label,地下血原管道,label,ThingDef/BloodNet.xml,def
+VRE_UndergroundHemogenPipe.description,沉重结实的镶金钢制管道，可以将血原质输送贮存罐或其他需要血原质才能运作的装置中。这种管道因埋藏在地下而不会被看见，但是造价要比普通管道更高。,description,ThingDef/BloodNet.xml,def
+VRE_HemogenValve.label,血原阀门,label,ThingDef/BloodNet.xml,def
+VRE_HemogenValve.description,连通/断开血原管道，决定血原质是否能够通过。,description,ThingDef/BloodNet.xml,def
+VRE_HemogenVat.label,血原贮存罐,label,ThingDef/BloodNet.xml,def
+VRE_HemogenVat.description,能将由管道输送的血原质存储起来的工业贮存罐。,description,ThingDef/BloodNet.xml,def
+VRE_HemogenTap.label,血原排出口,label,ThingDef/BloodNet.xml,def
+VRE_HemogenTap.description,可以将管道网络中的血原质装包排出的漏斗状装置。,description,ThingDef/BloodNet.xml,def
+VRE_HemogenDrain.label,血原排入口,label,ThingDef/BloodNet.xml,def
+VRE_HemogenDrain.description,可以将包装的血原质排入管道网络中的漏斗状装置。,description,ThingDef/BloodNet.xml,def
+VRE_Draincasket.label,血原汲取舱,label,ThingDef/BloodNet.xml,def
+VRE_Draincasket.description,用于从人类身上汲取血原质，并以最低限度为其维生的邪恶装置。只要能定期装填食物，且保持与血原管道网络相连接，它就会以每天2包的效率产出血原质。如果食物不足且迟迟得不到补充，血原汲取舱将在大约两天后杀死其内部的使用者。\n\n如果你安装了原版营养膏扩展，血原汲取舱会自动从其管道网络中补充营养（当然，管道网络中需要储有至少1份以上的营养膏才行）。,description,ThingDef/BloodNet.xml,def
+VRE_InvocationMatrix.label,赋能矩阵,label,ThingDef/Buildings_Deathrest.xml,def
+VRE_InvocationMatrix.description,该装置能够赋予死眠者强大且稀有的血族能力，挖掘出他们血族天性的本质。矩阵采用了一个复杂的血液管道和本质共振器系统，与死眠棺材进行连接，并引导死眠者的生命力来解锁血脉中隐藏的潜能。当死眠者在死眠状态下沉睡时，矩阵会赋予他们一种可选择的独特能力。\n\n这种设备需要持续供应血原质才能正常运作。,description,ThingDef/Buildings_Deathrest.xml,def
+VRE_HemodynamicAccelerator.label,血原动力加速器,label,ThingDef/Buildings_Deathrest.xml,def
+VRE_HemodynamicAccelerator.description,该装置以血液为动力加速死眠过程。可以与死眠者连接，使用更复杂的血液分析和强效的血液兴奋剂来增强死眠棺材的效果。由于血动力加速器加速了角色恢复速度，因此需要不断补充血原质作为其运行能源。\n\n这种设备必须连接至死眠棺材才能发挥功能，确保死眠者能够快速恢复。,description,ThingDef/Buildings_Deathrest.xml,def
+VRE_HemogenSolidifier.label,血原强化仪,label,ThingDef/Buildings_Deathrest.xml,def
+VRE_HemogenSolidifier.description,该装置通过操纵死眠者皮肤的分子结构来提高皮肤强度。血原质强化仪采用了生物传感投影仪和基于血液的纳米试剂，针对人物体内的血原质进行强化和增强皮肤分子。当死眠者沉睡时，血原质强化仪会在周围形成一层紧密的保护层，使其皮肤更有弹性，增强防御能力。\n\n这种设备必须连接至死眠棺材才能发挥功能，确保死眠者在死眠时增强防御能力。,description,ThingDef/Buildings_Deathrest.xml,def
+VRE_SmallHemogenAmplifier.label,小型血原增幅器,label,ThingDef/Buildings_Deathrest.xml,def
+VRE_SmallHemogenAmplifier.description,该装置使死眠者处于血原质增幅状态，因此他们能从任何来源里获取稍微多一点的血原质。装置配备有腺体探针和血液分析仪，当与死眠者链接时，会刺激体内的血原质进入活跃的状态。必须连接至死眠棺材才能发挥功能。\n\n这种设备需要消耗血原质才能正常运作。,description,ThingDef/Buildings_Deathrest.xml,def
+VRE_SmallHemopump.label,小型血液提纯泵,label,ThingDef/Buildings_Deathrest.xml,def
+VRE_SmallHemopump.description,这种小型设备能提高死眠者的血原质最大储存上限。必须连接至死眠棺材才能发挥功能。\n\n这种设备需要消耗血原质才能正常运作。,description,ThingDef/Buildings_Deathrest.xml,def
+VRE_HemogenPack_Animal.label,血原包（动物）,label,ThingDef/Items_Food.xml,def
+VRE_HemogenPack_Animal.description,来自动物的血原质，能够增加使用者的回复与战斗能力，但大幅度降低社交能力。,description,ThingDef/Items_Food.xml,def
+VRE_HemogenPack_Corpse.label,血原包（尸体）,label,ThingDef/Items_Food.xml,def
+VRE_HemogenPack_Corpse.description,来自尸体上污秽、腐烂的血原质。大幅度降低使用者的能力，但显著加快了血液过滤速度。,description,ThingDef/Items_Food.xml,def
+VRE_HemogenPack_Sanguophage.label,血原包（血族）,label,ThingDef/Items_Food.xml,def
+VRE_HemogenPack_Sanguophage.description,来自其他血族的纯净血原质。是所有血原质中最罕见的，能大幅度提升使用者的所有能力。,description,ThingDef/Items_Food.xml,def
+VRE_FilthGoo.label,粘液,label,ThingDef/Filth_Various.xml,def
+VRE_Proj_Goo.label,粘液,label,ThingDef/Projectiles.xml,def
+VRE_Ecstasy.stages.0.label,血族魅惑,label,ThoughtDef/Thoughts_Memory_Abilities.xml,def
+VRE_EcstasyMood.stages.0.label,血族魅惑,label,ThoughtDef/Thoughts_Memory_Abilities.xml,def
+VRE_EcstasyMood.stages.0.description,这份愉悦感真是妙不可言，太棒了，太爽了！,description,ThoughtDef/Thoughts_Memory_Abilities.xml,def
+VRE_FedOnDiablerie_Social.stages.0.label,被其他血族汲血,label,ThoughtDef/Thoughts_Memory_Social.xml,def
+VRE_FedOn.stages.0.label,被{0}汲血,label,ThoughtDef/Thoughts_Memory_Special.xml,def
+VRE_FedOn.stages.0.description,无法饶恕！我被其他血族汲血了！,description,ThoughtDef/Thoughts_Memory_Special.xml,def
+VRE_SunlightSensitivity_Dangerous.stages.0.label,日光超敏,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_SunlightSensitivity_Dangerous.stages.0.description,在日光下我什么都看不到，我的皮肤都快烧起来了！,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_RefuelDraincaskets.label,装填血原汲取舱,label,WorkGiverDef/WorkGivers.xml,def
+VRE_RefuelDraincaskets.verb,装填,verb,WorkGiverDef/WorkGivers.xml,def
+VRE_RefuelDraincaskets.gerund,装填,gerund,WorkGiverDef/WorkGivers.xml,def
+VRE_AcidSpray_SingleUse.description,从颈部的腺体喷出粘稠的酸性物质，通过嘴巴向外喷出。酸性物质附着的目标会被灼烧。,VRE_AcidSpray_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_AcidSpray_SingleUse.label,酸液喷吐,VRE_AcidSpray_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_AnimalFeed.description,啃咬目标动物，从血液里获取血原质。动物会失去血液并对此感到惊恐，可能会引起它的剧烈挣扎。同时会分泌一种能够防止伤口出血的速效凝血剂。\n\n只能以动物为目标。,VRE_AnimalFeed.description,AbilityDef/AbilityDef.xml,def
+VRE_AnimalFeed.label,汲血（动物）,VRE_AnimalFeed.label,AbilityDef/AbilityDef.xml,def
+VRE_Coagulate_SingleUse.description,使用手腕上的特殊腺体快速包扎伤者的伤口。,VRE_Coagulate_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_Coagulate_SingleUse.label,伤口凝结,VRE_Coagulate_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_CorpseFeed.description,啃咬目标尸体，从血液里获取血原质。尸体会失去血液。\n\n只能以人类尸体为目标。,VRE_CorpseFeed.description,AbilityDef/AbilityDef.xml,def
+VRE_CorpseFeed.label,汲血（尸体）,VRE_CorpseFeed.label,AbilityDef/AbilityDef.xml,def
+VRE_Ecstasy.description,这种基因的携带者可以与一个目标建立暂时性的心灵链接。目标将会体验到妙不可言的愉悦感，并深深地爱上携带者。,VRE_Ecstasy.description,AbilityDef/AbilityDef.xml,def
+VRE_Ecstasy.label,魅惑,VRE_Ecstasy.label,AbilityDef/AbilityDef.xml,def
+VRE_Ecstasy_SingleUse.description,与目标建立暂时性的心灵链接。目标将会体验到妙不可言的愉悦感，并深深地爱上施术者。,VRE_Ecstasy_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_Ecstasy_SingleUse.label,魅惑,VRE_Ecstasy_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_FilterInfection.description,这种基因的携带者嘴里有着特殊的腺体，这使他们能从干净的血液中过滤被感染的血液。,VRE_FilterInfection.description,AbilityDef/AbilityDef.xml,def
+VRE_FilterInfection.label,感染滤净,VRE_FilterInfection.label,AbilityDef/AbilityDef.xml,def
+VRE_FilterInfection_SingleUse.description,为目标过滤血液，助其对抗感染。可对人类或动物使用。,VRE_FilterInfection_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_FilterInfection_SingleUse.label,感染滤净,VRE_FilterInfection_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_HeartCrush.description,这种基因的携带者有着特殊的肾上腺素腺体，这使他们能精准定位到对手跳动的心脏，并在狂怒状态下将其粉碎。,VRE_HeartCrush.description,AbilityDef/AbilityDef.xml,def
+VRE_HeartCrush.label,心脏粉碎,VRE_HeartCrush.label,AbilityDef/AbilityDef.xml,def
+VRE_HeartCrush_SingleUse.description,近距离粉碎目标的心脏，并以其鲜血染红周围区域。,VRE_HeartCrush_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_HeartCrush_SingleUse.label,心脏粉碎,VRE_HeartCrush_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_Hemosmosis.description,这种基因的携带者能将环境中的污血转化并为己所用。,VRE_Hemosmosis.description,AbilityDef/AbilityDef.xml,def
+VRE_Hemosmosis.label,污血转化,VRE_Hemosmosis.label,AbilityDef/AbilityDef.xml,def
+VRE_Hemosmosis_SingleUse.description,从目标周围吸取污血，并将其转化为血原质。,VRE_Hemosmosis_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_Hemosmosis_SingleUse.label,污血转化,VRE_Hemosmosis_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_PiercingSpine_SingleUse.description,向目标发射用血原质反应生成的骨刺。骨刺从胸部的筒形开口处射出。由于发射方式，瞄准异常简单。,VRE_PiercingSpine_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_PiercingSpine_SingleUse.label,脊刺,VRE_PiercingSpine_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_Resurrect.description,这种基因的携带者有着独特的复活能力，能够将血液中的超凡微械注入尸体使其得新生命，修复退化的细胞结构并让器官快速恢复运转。死亡时间越久、尸体保存越差，复活后就越有可能失忆和带有健康问题。这种能力非常罕见，并且需要消耗大量的血原质。,VRE_Resurrect.description,AbilityDef/AbilityDef.xml,def
+VRE_Resurrect.label,复活,VRE_Resurrect.label,AbilityDef/AbilityDef.xml,def
+VRE_SanguoFeed.description,啃咬目标，从血液里获取血原质。目标会失去血液并因此感到被羞辱，除此之外不会受到其他伤害。同时会分泌一种能够防止伤口出血的速效凝血剂。\n\n只能以血族为目标。,VRE_SanguoFeed.description,AbilityDef/AbilityDef.xml,def
+VRE_SanguoFeed.label,汲血（血族）,VRE_SanguoFeed.label,AbilityDef/AbilityDef.xml,def
+VRE_ToxicCloud.description,这种基因的携带者能够主动释放肺部特殊储存器官内的毒气。毒雾几乎对所有生物都是致命的。,VRE_ToxicCloud.description,AbilityDef/AbilityDef.xml,def
+VRE_ToxicCloud.label,毒气释放,VRE_ToxicCloud.label,AbilityDef/AbilityDef.xml,def
+VRE_ToxicCloud_SingleUse.description,主动释放肺部特殊储存器官内的毒气，对作用范围内的所有生物造成中毒效果。,VRE_ToxicCloud_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_ToxicCloud_SingleUse.label,毒气释放,VRE_ToxicCloud_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_ViscuousGoo.description,这种基因的携带者在脖子上长有用以生成并存储粘液的腺体，他们可以将粘液喷洒到一片区域，沾染上的敌人速度减慢。,VRE_ViscuousGoo.description,AbilityDef/AbilityDef.xml,def
+VRE_ViscuousGoo.label,粘液喷吐,VRE_ViscuousGoo.label,AbilityDef/AbilityDef.xml,def
+VRE_ViscuousGoo_SingleUse.description,向目标处喷吐粘液弹，命中时会发生爆炸并产生大量粘液，经过的目标会被减速。,VRE_ViscuousGoo_SingleUse.description,AbilityDef/AbilityDef.xml,def
+VRE_ViscuousGoo_SingleUse.label,粘液喷吐,VRE_ViscuousGoo_SingleUse.label,AbilityDef/AbilityDef.xml,def
+VRE_BloodMoonCondition.description,这颗星球的卫月已运行至边缘世界的本影区域，任何血原质储备不足一半的血族都会进入猎血者状态。,VRE_BloodMoonCondition.description,GameConditionDef/GameConditionDef.xml,def
+VRE_BloodMoonCondition.endMessage,血月已结束。,VRE_BloodMoonCondition.endMessage,GameConditionDef/GameConditionDef.xml,def
+VRE_BloodMoonCondition.label,血月,VRE_BloodMoonCondition.label,GameConditionDef/GameConditionDef.xml,def
+VRE_BloodMoonCondition.letterText,这颗星球的卫月已运行至边缘世界的本影区域，阻挡了所有直接照射到卫月表面的阳光。这导致卫月呈现出骇人的深红色——一种被称为血月的现象。\n\n血月发生期间，血族体内的超凡微械将开始超速运转，这会使血原质的流失速度明显加快，且任何血原质储备不足一半的血族都会进入猎血者状态。处于此状态下的血族会吸干目光所及之处所有目标的血液，直到自己的血原质储备恢复到安全水平。,VRE_BloodMoonCondition.letterText,GameConditionDef/GameConditionDef.xml,def
+VRE_AnimalFeeder.description,这种基因的携带者有着可伸缩的小尖牙，口腔上部长有一个器官，可以从新鲜、温热的血液中提取血原质。他们可以啃咬任何动物，从中吸食血液获得血原质。有时会引起动物反抗、攻击基因携带者。,VRE_AnimalFeeder.description,GeneDef/GeneDef.xml,def
+VRE_AnimalFeeder.label,动物汲血,VRE_AnimalFeeder.label,GeneDef/GeneDef.xml,def
+VRE_BatEars.description,这种基因的携带者有着蝙蝠一样的耳朵。,VRE_BatEars.description,GeneDef/GeneDef.xml,def
+VRE_BatEars.label,蝙蝠耳,VRE_BatEars.label,GeneDef/GeneDef.xml,def
+VRE_BatNose.description,这种基因的携带者有着蝙蝠一样的叶状鼻子。,VRE_BatNose.description,GeneDef/GeneDef.xml,def
+VRE_BatNose.label,蝙蝠鼻子,VRE_BatNose.label,GeneDef/GeneDef.xml,def
+VRE_CorpseFeeder.description,这种基因的携带者有着可伸缩的小尖牙，口腔上部长有一个器官，可以从冰冷、腐烂的血液中提取血原质。他们可以啃咬人类的尸体，从中吸食血液获得血原质。,VRE_CorpseFeeder.description,GeneDef/GeneDef.xml,def
+VRE_CorpseFeeder.label,尸体汲血,VRE_CorpseFeeder.label,GeneDef/GeneDef.xml,def
+VRE_Ecstasy.description,这种基因的携带者可以与一个目标建立暂时性的心灵链接。目标将会体验到妙不可言的愉悦感，并深深地爱上携带者。,VRE_Ecstasy.description,GeneDef/GeneDef.xml,def
+VRE_Ecstasy.label,魅惑,VRE_Ecstasy.label,GeneDef/GeneDef.xml,def
+VRE_ExtremeHemogenDrain.description,这种基因的携带者的生物熵每天会额外损失12血原质。,VRE_ExtremeHemogenDrain.description,GeneDef/GeneDef.xml,def
+VRE_ExtremeHemogenDrain.label,血原速散,VRE_ExtremeHemogenDrain.label,GeneDef/GeneDef.xml,def
+VRE_FilterInfection.description,这种基因的携带者嘴里有着特殊的腺体，这使他们能从干净的血液中过滤被感染的血液。,VRE_FilterInfection.description,GeneDef/GeneDef.xml,def
+VRE_FilterInfection.label,感染滤净,VRE_FilterInfection.label,GeneDef/GeneDef.xml,def
+VRE_HeartCrush.description,这种基因的携带者有着特殊的肾上腺素腺体，这使他们能精准定位到对手跳动的心脏，并在狂怒状态下将其粉碎。,VRE_HeartCrush.description,GeneDef/GeneDef.xml,def
+VRE_HeartCrush.label,心脏粉碎,VRE_HeartCrush.label,GeneDef/GeneDef.xml,def
+VRE_Hemosmosis.description,这种基因的携带者能将环境中的污血转化并为己所用。,VRE_Hemosmosis.description,GeneDef/GeneDef.xml,def
+VRE_Hemosmosis.label,污血转化,VRE_Hemosmosis.label,GeneDef/GeneDef.xml,def
+VRE_LowHemogenDrain.description,这种基因的携带者的生物熵每天会额外损失4血原质。,VRE_LowHemogenDrain.description,GeneDef/GeneDef.xml,def
+VRE_LowHemogenDrain.label,血原缓散,VRE_LowHemogenDrain.label,GeneDef/GeneDef.xml,def
+VRE_Resurrect.description,这种基因的携带者有着独特的复活能力，能够将血液中的超凡微械注入尸体使其得新生命，修复退化的细胞结构并让器官快速恢复运转。死亡时间越久、尸体保存越差，复活后就越有可能失忆和带有健康问题。这种能力非常罕见，并且需要消耗大量的血原质。,VRE_Resurrect.description,GeneDef/GeneDef.xml,def
+VRE_Resurrect.label,复活,VRE_Resurrect.label,GeneDef/GeneDef.xml,def
+VRE_SanguineHair.description,这种基因携带者的头发会自然地变成古老的血族发型。,VRE_SanguineHair.description,GeneDef/GeneDef.xml,def
+VRE_SanguineHair.label,血族发,VRE_SanguineHair.label,GeneDef/GeneDef.xml,def
+VRE_SanguoFeeder.description,这种基因的携带者有着可伸缩的小尖牙，口腔上部长有一个器官，可以从其它血族新鲜、温热的血液中提取血原质。他们可以啃咬无法反抗的血族，从中吸食血液获得血原质。,VRE_SanguoFeeder.description,GeneDef/GeneDef.xml,def
+VRE_SanguoFeeder.label,血族汲血,VRE_SanguoFeeder.label,GeneDef/GeneDef.xml,def
+VRE_Sensitivity_Dangerous.description,这种基因的携带者皮肤中有着对紫外线产生危险反应的生物质。使得他们对日光极度敏感。,VRE_Sensitivity_Dangerous.description,GeneDef/GeneDef.xml,def
+VRE_Sensitivity_Dangerous.label,日光超敏,VRE_Sensitivity_Dangerous.label,GeneDef/GeneDef.xml,def
+VRE_Talons.description,这种基因的携带者双手变成了能撕裂敌人的利爪，这虽然会对操作能力造成些许影响，但这让他们在近战中能够使用特殊攻击。,VRE_Talons.description,GeneDef/GeneDef.xml,def
+VRE_Talons.label,撕裂利爪,VRE_Talons.label,GeneDef/GeneDef.xml,def
+VRE_ToxicCloud.description,这种基因的携带者能够主动释放肺部特殊储存器官内的毒气。毒雾几乎对所有生物都是致命的。,VRE_ToxicCloud.description,GeneDef/GeneDef.xml,def
+VRE_ToxicCloud.label,毒气释放,VRE_ToxicCloud.label,GeneDef/GeneDef.xml,def
+VRE_UpperBatEars.description,这种基因的携带者有着蝙蝠一样的尖耳朵。,VRE_UpperBatEars.description,GeneDef/GeneDef.xml,def
+VRE_UpperBatEars.label,蝙蝠尖耳,VRE_UpperBatEars.label,GeneDef/GeneDef.xml,def
+VRE_ViscuousGoo.description,这种基因的携带者在脖子上长有用以生成并存储粘液的腺体，他们可以将粘液喷洒到一片区域，沾染上的敌人速度减慢。,VRE_ViscuousGoo.description,GeneDef/GeneDef.xml,def
+VRE_ViscuousGoo.label,粘液喷吐,VRE_ViscuousGoo.label,GeneDef/GeneDef.xml,def
+VRE_SanguineHairArmand.label,阿曼德,VRE_SanguineHairArmand.label,HairDef/HairDef.xml,def
+VRE_SanguineHairBianca.label,比安卡,VRE_SanguineHairBianca.label,HairDef/HairDef.xml,def
+VRE_SanguineHairClaude.label,克劳德,VRE_SanguineHairClaude.label,HairDef/HairDef.xml,def
+VRE_SanguineHairGabriella.label,加布瑞拉,VRE_SanguineHairGabriella.label,HairDef/HairDef.xml,def
+VRE_SanguineHairMona.label,蒙娜,VRE_SanguineHairMona.label,HairDef/HairDef.xml,def
+VRE_SanguineHairPandora.label,潘朵拉,VRE_SanguineHairPandora.label,HairDef/HairDef.xml,def
+VRE_SanguineHairSebastian.label,塞巴斯蒂安,VRE_SanguineHairSebastian.label,HairDef/HairDef.xml,def
+VRE_SanguineHairSeth.label,塞思,VRE_SanguineHairSeth.label,HairDef/HairDef.xml,def
+VRE_ConsumedAnimalHemogen.description,血原质（动物）提升了使用者的回复与战斗能力，但大幅度降低了社交能力。,VRE_ConsumedAnimalHemogen.description,HediffDef/HediffDef.xml,def
+VRE_ConsumedAnimalHemogen.label,享用血原质（动物）,VRE_ConsumedAnimalHemogen.label,HediffDef/HediffDef.xml,def
+VRE_ConsumedCorpseHemogen.description,血原质（尸体）大幅度降低了使用者的能力，但显著加快了血液过滤速度。,VRE_ConsumedCorpseHemogen.description,HediffDef/HediffDef.xml,def
+VRE_ConsumedCorpseHemogen.label,享用血原质（尸体）,VRE_ConsumedCorpseHemogen.label,HediffDef/HediffDef.xml,def
+VRE_ConsumedSanguophageHemogen.description,血原质（血族）大幅度提升了使用者所有能力。,VRE_ConsumedSanguophageHemogen.description,HediffDef/HediffDef.xml,def
+VRE_ConsumedSanguophageHemogen.label,享用血原质（血族）,VRE_ConsumedSanguophageHemogen.label,HediffDef/HediffDef.xml,def
+VRE_DraincasketSickness.description,使用血原汲取舱造成的后遗症，其典型症状包括局部疼痛、肿胀和连接处的红肿。患者可能会感到越来越疲劳、虚弱和全身不适。,VRE_DraincasketSickness.description,HediffDef/HediffDef.xml,def
+VRE_DraincasketSickness.descriptionShort,使用血原汲取舱造成的后遗症。患者可能会感到越来越疲劳、虚弱和全身不适。,VRE_DraincasketSickness.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_DraincasketSickness.label,汲取舱后遗症,VRE_DraincasketSickness.label,HediffDef/HediffDef.xml,def
+VRE_HemogenAmplifiedWeak.description,此人在死眠时使用了小型血原增幅器，摄取的所有血原质都会增倍。这种状态将一直持续到下一次死眠。,VRE_HemogenAmplifiedWeak.description,HediffDef/HediffDef.xml,def
+VRE_HemogenAmplifiedWeak.label,血原增幅（弱）,VRE_HemogenAmplifiedWeak.label,HediffDef/HediffDef.xml,def
+VRE_Sensitivity_Dangerous_Hediff.description,这是一个隐藏的hediff，可以根据阳光来修改角色的视野。,VRE_Sensitivity_Dangerous_Hediff.description,HediffDef/HediffDef.xml,def
+VRE_Sensitivity_Dangerous_Hediff.label,日光超敏,VRE_Sensitivity_Dangerous_Hediff.label,HediffDef/HediffDef.xml,def
+VRE_SharpTalons.comps.0.tools.0.label,爪子,VRE_SharpTalons.comps.0.tools.0.label,HediffDef/HediffDef.xml,def
+VRE_SharpTalons.description,锋利的爪子，可用于近身战斗。,VRE_SharpTalons.description,HediffDef/HediffDef.xml,def
+VRE_SharpTalons.label,撕裂利爪,VRE_SharpTalons.label,HediffDef/HediffDef.xml,def
+VRE_SolidifiedHemogen.description,此人在死眠时使用了血原强化仪，防护能力得到提升。这种状态将一直持续到下一次死眠。,VRE_SolidifiedHemogen.description,HediffDef/HediffDef.xml,def
+VRE_SolidifiedHemogen.label,血原强化,VRE_SolidifiedHemogen.label,HediffDef/HediffDef.xml,def
+VRE_BloodMoon.label,血月,VRE_BloodMoon.label,IncidentDef/IncidentDef.xml,def
+VRE_BloodMoon.letterLabel,血月,VRE_BloodMoon.letterLabel,IncidentDef/IncidentDef.xml,def
+VRE_CarryToDraincasket.reportString,将TargetA带至血原汲取舱。,VRE_CarryToDraincasket.reportString,JobDef/JobDef.xml,def
+VRE_DrinkHemogenCorpse.reportString,正在从TargetA提取血原质（动物）。,VRE_DrinkHemogenCorpse.reportString,JobDef/JobDef.xml,def
+VRE_EnterDraincasket.reportString,进入血原汲取舱。,VRE_EnterDraincasket.reportString,JobDef/JobDef.xml,def
+VRE_ExtractHemogenAnimal.reportString,正在从TargetA提取血原质（动物）。,VRE_ExtractHemogenAnimal.reportString,JobDef/JobDef.xml,def
+VRE_ExtractHemogenCorpse.reportString,正在从TargetA提取血原质（尸体）。,VRE_ExtractHemogenCorpse.reportString,JobDef/JobDef.xml,def
+VRE_ExtractHemogenSanguophage.reportString,正在从TargetA提取血原质（血族）。,VRE_ExtractHemogenSanguophage.reportString,JobDef/JobDef.xml,def
+VRE_HemohunterJob.reportString,正在全力从TargetA提取血原质。,VRE_HemohunterJob.reportString,JobDef/JobDef.xml,def
+VRE_RefuelDraincasket.reportString,装填TargetA。,VRE_RefuelDraincasket.reportString,JobDef/JobDef.xml,def
+VRE_Hemohunter.baseInspectLine,精神状态：猎血者,VRE_Hemohunter.baseInspectLine,MentalStateDef/MentalStateDef.xml,def
+VRE_Hemohunter.beginLetter,{0}已进入猎血者状态！\n\n[PAWN_pronoun]会吸干目光所及之处所有目标的血液，直到自己的血原质储备恢复到安全水平。,VRE_Hemohunter.beginLetter,MentalStateDef/MentalStateDef.xml,def
+VRE_Hemohunter.label,猎血者,VRE_Hemohunter.label,MentalStateDef/MentalStateDef.xml,def
+VRE_Hemohunter.recoveryMessage,{0}已从猎血者状态中恢复过来。,VRE_Hemohunter.recoveryMessage,MentalStateDef/MentalStateDef.xml,def
+VRE_Sanguophage.label,血族,VRE_Sanguophage.label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
+VRE_Draincasket.description,用于从人类身上汲取血原质，并以最低限度为其维生的邪恶装置。只要能定期装填食物，且保持与血原管道网络相连接，它就会以每天2包的效率产出血原质。如果食物不足且迟迟得不到补充，血原汲取舱将在大约两天后杀死其内部的使用者。\n\n如果你安装了原版营养膏扩展，血原汲取舱会自动从其管道网络中补充营养（当然，管道网络中需要储有至少1份以上的营养膏才行）。,VRE_Draincasket.description,ThingDef/ThingDef.xml,def
+VRE_Draincasket.label,血原汲取舱,VRE_Draincasket.label,ThingDef/ThingDef.xml,def
+VRE_FilthGoo.label,粘液,VRE_FilthGoo.label,ThingDef/ThingDef.xml,def
+VRE_HemodynamicAccelerator.description,该装置以血液为动力加速死眠过程。可以与死眠者连接，使用更复杂的血液分析和强效的血液兴奋剂来增强死眠棺材的效果。由于血动力加速器加速了角色恢复速度，因此需要不断补充血原质作为其运行能源。\n\n这种设备必须连接至死眠棺材才能发挥功能，确保死眠者能够快速恢复。,VRE_HemodynamicAccelerator.description,ThingDef/ThingDef.xml,def
+VRE_HemodynamicAccelerator.label,血原动力加速器,VRE_HemodynamicAccelerator.label,ThingDef/ThingDef.xml,def
+VRE_HemogenDrain.description,可以将包装的血原质排入管道网络中的漏斗状装置。,VRE_HemogenDrain.description,ThingDef/ThingDef.xml,def
+VRE_HemogenDrain.label,血原排入口,VRE_HemogenDrain.label,ThingDef/ThingDef.xml,def
+VRE_HemogenPack_Animal.description,来自动物的血原质，能够增加使用者的回复与战斗能力，但大幅度降低社交能力。,VRE_HemogenPack_Animal.description,ThingDef/ThingDef.xml,def
+VRE_HemogenPack_Animal.label,血原包（动物）,VRE_HemogenPack_Animal.label,ThingDef/ThingDef.xml,def
+VRE_HemogenPack_Corpse.description,来自尸体上污秽、腐烂的血原质。大幅度降低使用者的能力，但显著加快了血液过滤速度。,VRE_HemogenPack_Corpse.description,ThingDef/ThingDef.xml,def
+VRE_HemogenPack_Corpse.label,血原包（尸体）,VRE_HemogenPack_Corpse.label,ThingDef/ThingDef.xml,def
+VRE_HemogenPack_Sanguophage.description,来自其他血族的纯净血原质。是所有血原质中最罕见的，能大幅度提升使用者的所有能力。,VRE_HemogenPack_Sanguophage.description,ThingDef/ThingDef.xml,def
+VRE_HemogenPack_Sanguophage.label,血原包（血族）,VRE_HemogenPack_Sanguophage.label,ThingDef/ThingDef.xml,def
+VRE_HemogenPipe.description,沉重结实的镶金钢制管道，可以将血原质输送贮存罐或其他需要血原质才能运作的装置中。,VRE_HemogenPipe.description,ThingDef/ThingDef.xml,def
+VRE_HemogenPipe.label,血原管道,VRE_HemogenPipe.label,ThingDef/ThingDef.xml,def
+VRE_HemogenSolidifier.description,该装置通过操纵死眠者皮肤的分子结构来提高皮肤强度。血原质强化仪采用了生物传感投影仪和基于血液的纳米试剂，针对人物体内的血原质进行强化和增强皮肤分子。当死眠者沉睡时，血原质强化仪会在周围形成一层紧密的保护层，使其皮肤更有弹性，增强防御能力。\n\n这种设备必须连接至死眠棺材才能发挥功能，确保死眠者在死眠时增强防御能力。,VRE_HemogenSolidifier.description,ThingDef/ThingDef.xml,def
+VRE_HemogenSolidifier.label,血原强化仪,VRE_HemogenSolidifier.label,ThingDef/ThingDef.xml,def
+VRE_HemogenTap.description,可以将管道网络中的血原质装包排出的漏斗状装置。,VRE_HemogenTap.description,ThingDef/ThingDef.xml,def
+VRE_HemogenTap.label,血原排出口,VRE_HemogenTap.label,ThingDef/ThingDef.xml,def
+VRE_HemogenValve.description,连通/断开血原管道，决定血原质是否能够通过。,VRE_HemogenValve.description,ThingDef/ThingDef.xml,def
+VRE_HemogenValve.label,血原阀门,VRE_HemogenValve.label,ThingDef/ThingDef.xml,def
+VRE_HemogenVat.description,能将由管道输送的血原质存储起来的工业贮存罐。,VRE_HemogenVat.description,ThingDef/ThingDef.xml,def
+VRE_HemogenVat.label,血原贮存罐,VRE_HemogenVat.label,ThingDef/ThingDef.xml,def
+VRE_InvocationMatrix.description,该装置能够赋予死眠者强大且稀有的血族能力，挖掘出他们血族天性的本质。矩阵采用了一个复杂的血液管道和本质共振器系统，与死眠棺材进行连接，并引导死眠者的生命力来解锁血脉中隐藏的潜能。当死眠者在死眠状态下沉睡时，矩阵会赋予他们一种可选择的独特能力。\n\n这种设备需要持续供应血原质才能正常运作。,VRE_InvocationMatrix.description,ThingDef/ThingDef.xml,def
+VRE_InvocationMatrix.label,赋能矩阵,VRE_InvocationMatrix.label,ThingDef/ThingDef.xml,def
+VRE_Proj_Goo.label,粘液,VRE_Proj_Goo.label,ThingDef/ThingDef.xml,def
+VRE_SmallHemogenAmplifier.description,该装置使死眠者处于血原质增幅状态，因此他们能从任何来源里获取稍微多一点的血原质。装置配备有腺体探针和血液分析仪，当与死眠者链接时，会刺激体内的血原质进入活跃的状态。必须连接至死眠棺材才能发挥功能。\n\n这种设备需要消耗血原质才能正常运作。,VRE_SmallHemogenAmplifier.description,ThingDef/ThingDef.xml,def
+VRE_SmallHemogenAmplifier.label,小型血原增幅器,VRE_SmallHemogenAmplifier.label,ThingDef/ThingDef.xml,def
+VRE_SmallHemopump.description,这种小型设备能提高死眠者的血原质最大储存上限。必须连接至死眠棺材才能发挥功能。\n\n这种设备需要消耗血原质才能正常运作。,VRE_SmallHemopump.description,ThingDef/ThingDef.xml,def
+VRE_SmallHemopump.label,小型血液提纯泵,VRE_SmallHemopump.label,ThingDef/ThingDef.xml,def
+VRE_UndergroundHemogenPipe.description,沉重结实的镶金钢制管道，可以将血原质输送贮存罐或其他需要血原质才能运作的装置中。这种管道因埋藏在地下而不会被看见，但是造价要比普通管道更高。,VRE_UndergroundHemogenPipe.description,ThingDef/ThingDef.xml,def
+VRE_UndergroundHemogenPipe.label,地下血原管道,VRE_UndergroundHemogenPipe.label,ThingDef/ThingDef.xml,def
+VRE_Ecstasy.stages.0.label,血族魅惑,VRE_Ecstasy.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_EcstasyMood.stages.0.description,这份愉悦感真是妙不可言，太棒了，太爽了！,VRE_EcstasyMood.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_EcstasyMood.stages.0.label,血族魅惑,VRE_EcstasyMood.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_FedOn.stages.0.description,无法饶恕！我被其他血族汲血了！,VRE_FedOn.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_FedOn.stages.0.label,被{0}汲血,VRE_FedOn.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_FedOnDiablerie_Social.stages.0.label,被其他血族汲血,VRE_FedOnDiablerie_Social.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_SunlightSensitivity_Dangerous.stages.0.description,在日光下我什么都看不到，我的皮肤都快烧起来了！,VRE_SunlightSensitivity_Dangerous.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_SunlightSensitivity_Dangerous.stages.0.label,日光超敏,VRE_SunlightSensitivity_Dangerous.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_RefuelDraincaskets.gerund,装填,VRE_RefuelDraincaskets.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VRE_RefuelDraincaskets.label,装填血原汲取舱,VRE_RefuelDraincaskets.label,WorkGiverDef/WorkGiverDef.xml,def
+VRE_RefuelDraincaskets.verb,装填,VRE_RefuelDraincaskets.verb,WorkGiverDef/WorkGiverDef.xml,def
+VRE_Bruxa.description,在宇宙这个森罗万象的大舞台中，一脉不凡的血族分支正悄然兴起。神秘的超凡智能将美貌与力量交织结合，造就了气质风度堪称惊世绝伦的魅血种。作为其他血族的完美伴侣，魅血种能通过与同胞建立心灵纽带，再从他们身上汲取血原质的奇特能力来达到互利双赢。\n\n由于体内遍布着超凡智能所造的超凡微械，魅血种可以保持长生不死，且能使出远超常人的本领。他们空灵俊美的容颜有着摄人心魄的魔力，几乎任何人都会被迷得神魂颠倒。他们能自愈任何伤势，永不会受疾病和毒素困扰。他们还能为病患滤净血液，助其对抗感染。一个魅血种可以将自己的异种胚芽植入到另一个人身上来创造一个新的魅血种。\n\n魅血种必须定时摄入人类或血族血液中的血原质和陷入为时不短的死眠。他们怕火，而且会被紫外线所弱化。\n\n自有记载以来，魅血种就因超凡的美貌和能力而令人望而生畏。他们常常会充当心腹或伴侣这样的角色，侍于血族君主等身居高位者左右，也因而在幕后的影子社会中占有举足轻重的地位。他们仰仗心灵纽带与人建立紧密关系，从而催生出众多不为人知的秘密联盟和社交网，进一步强化了自身权势。\n\n对于许多人来说，魅血种的存在如同其他血族一样本身就谜团重重，其隐于绝世美貌与气质背后的真实目的更是难以知晓。与魅血种邂逅时一定要保持万分谨慎，或许与他们接触能体验到妙不可言的愉悦感，但同样存在令自己万劫不复的可能。,VRE_Bruxa.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Bruxa.descriptionShort,魅血种是在超凡智能所造超凡微械的加持下保持长生不死的超人类。他们非常美丽聪慧，能自愈任何伤势，永不会受疾病和毒素困扰。虽不善战斗，但可以治愈同伴。作为其他血族的完美伴侣，魅血种能通过与同胞建立心灵纽带，再从他们身上汲取血原质的奇特能力来达到互利双赢。他们空灵俊美的容颜有着摄人心魄的魔力，几乎任何人都会被迷得神魂颠倒。他们也能为他人滤净血液，助其对抗感染，而代价就是必须定时摄入人类或血族的血原质和陷入为时不短的死眠。他们怕火，而且会被紫外线所弱化。,VRE_Bruxa.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Bruxa.label,魅血种,VRE_Bruxa.label,XenotypeDef/XenotypeDef.xml,def
+VRE_Ekkimian.description,在宇宙最隐秘的黑暗角落中，胸怀扭曲野心的疯狂科学家莫提斯博士把对死亡与复生的研究推进到极致，通过将超凡微械、人类DNA及某种灭绝已久的神秘生物的DNA相结合，创造出了全新的不死异种——尸食种。尸食种的外表骇人恐怖，目睹其容貌者无不心生惧意。与其说他们是生物，看起来倒更像干尸。他们能自愈任何伤势，永不会受疾病和毒素困扰。一个尸食种可以将自己的异种胚芽植入到另一个人身上来创造一个新的尸食种。\n\n与其他血族略有不同，尸食种必须定时摄入人类尸体血液中的血原质和陷入为时不短的死眠。这种病态的需求使他们选择暗中潜伏，像秃鹫一样在战争残留的尸山血海上大快朵颐。他们怕火，而且会被紫外线所弱化。\n\n传说尸食种君主支配了众多星球，他们将敌人的尸体当作养料，并施以长生不死的铁腕统治。这些怪物崛起并爆发全力的日子或许终将到来，为了避免成为他们的盘中餐，各星球的殖民者理应居安思危、常备不懈。,VRE_Ekkimian.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Ekkimian.descriptionShort,尸食种是在超凡智能所造超凡微械的加持下保持长生不死的超人类。他们貌如干尸且丑陋无比，但能自愈任何伤势，永不会受疾病和毒素困扰。在战斗中能够释放毒气、喷射减速黏液以及治愈同伴。而代价就是必须定时摄入人类尸体的血原质和陷入为时不短的死眠。他们怕火，而且会被紫外线所弱化。,VRE_Ekkimian.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Ekkimian.label,尸食种,VRE_Ekkimian.label,XenotypeDef/XenotypeDef.xml,def
+VRE_Strigoi.description,为了创造出完美的终极战士，某名智力超群的科学家将人类DNA和灭绝生物吸血蝙蝠的DNA结合培养，并试图借助超凡微械的力量使其成为长生不死的强大存在。虽然这场糟糕的实验最终引发了一系列灾难性事故，但也意外造就了如今的妖蝠种。妖蝠种全身覆有一层古怪的黏液，其外表凶恶狰狞，看起来就像是把人类与蝙蝠简单杂糅一样诡异。他们能自愈任何伤势，永不会受疾病和毒素困扰。在战斗中能发射致命的脊刺和治愈同伴，也可以直接用利爪将敌人开膛破肚。一个妖蝠种可以将自己的异种胚芽植入到另一个人身上来创造一个新的妖蝠种。\n\n妖蝠种必须频繁摄入人类或动物血液中的血原质和定期陷入为时不短的死眠。他们怕火，而且会被紫外线所严重弱化。\n\n千年以来，妖蝠种常常会因自身的超能力和对宇宙的力量平衡有威胁而被人类社会畏惧与猎杀，被逼无奈的他们只得隐匿行踪苟且偷生。但为了达成一脉的神秘夙愿，妖蝠种又一直在暗中扩大自身势力。\n\n有些人觉得妖蝠种仅仅是活跃于神话与传说中的虚构存在，而另一些人则对“妖蝠种秘密结社是整个文明的幕后支配者”这一阴谋论深信不疑。据传言称，是他们躲在偏远星球最隐蔽的角落里策动并加剧了各方势力间的不休死斗；又或是藏身于巨型空间站中，通过将万事玩弄于股掌间来实现不可告人的目的。,VRE_Strigoi.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Strigoi.descriptionShort,妖蝠种是在超凡智能所造超凡微械的加持下保持长生不死的超人类。他们全身覆有古怪的黏液，外表凶恶狰狞，看起来像是半人半蝠的混种，但能自愈任何伤势，永不会受疾病和毒素困扰。在战斗中能发射致命的脊刺和治愈同伴，也可以直接用利爪将敌人开膛破肚。而代价就是必须频繁摄入人类或动物的血原质和定期陷入为时不短的死眠。他们怕火，而且会被紫外线所严重弱化。,VRE_Strigoi.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Strigoi.label,妖蝠种,VRE_Strigoi.label,XenotypeDef/XenotypeDef.xml,def

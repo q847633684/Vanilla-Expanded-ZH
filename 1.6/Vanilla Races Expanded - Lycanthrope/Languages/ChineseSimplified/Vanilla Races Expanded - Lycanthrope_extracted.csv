@@ -1,148 +1,272 @@
 key,text,tag,file,type
-VRE_DisablePhotophobiaMessage,Disable photophobia message,VRE_DisablePhotophobiaMessage,Misc_Gameplay.xml,keyed
-VRE_DisablePhotophobiaMessage_Description,"By default, every time a pawn with the photophobia gene fless from light the game will generate a letter informing the player. This may be a bit too much if you have many pawns fleeing often, so you can disable it with this toggle. Bear in mind the pawns will still flee, you'll just NOT get informed.",VRE_DisablePhotophobiaMessage_Description,Misc_Gameplay.xml,keyed
-VRE_OnlyOnDaytime,This quest can only be accepted during daytime,VRE_OnlyOnDaytime,Misc_Gameplay.xml,keyed
-VRE_MessagePawnHasNoGermline,{0_labelShort} has no available endogenes to implant.,VRE_MessagePawnHasNoGermline,Misc_Gameplay.xml,keyed
-VRE_WarningPawnWillDieFromReimplanting,"Warning: {PAWN_nameDef}'s genes are currently regrowing. If {PAWN_pronoun} implants {PAWN_possessive} germline before {PAWN_possessive} genes are fully regrown, it will kill {PAWN_objective}.\n\nAre you sure you wish to continue?",VRE_WarningPawnWillDieFromReimplanting,Misc_Gameplay.xml,keyed
-VRE_LetterTextGenesImplanted,"{CASTER_nameDef} has implanted a copy of {CASTER_possessive} germline into {TARGET_nameDef}, passing all endogenes onto {TARGET_objective}.\n\n{TARGET_nameDef} will be in an endogermination coma for the next {COMADURATION} while {TARGET_possessive} body adjusts to the changes.\n\n{CASTER_nameDef} will suffer from gene loss shock for the next {SHOCKDURATION}. {CASTER_possessive} genes will also need to regrow. This process takes time. If {CASTER_nameDef} implants {CASTER_possessive} germline again before {CASTER_possessive} genes have regrown, {CASTER_pronoun} will die.",VRE_LetterTextGenesImplanted,Misc_Gameplay.xml,keyed
-VRE_ForceGermlineImplantation,Force germline implantation,VRE_ForceGermlineImplantation,Misc_Gameplay.xml,keyed
-VRE_ForceGermlineImplantationDesc,"Force this person to implant their germline into another individual using a special injector organ. If this person's genes are currently regrowing, they will die in the process.\n\nWhen implanted, a germline will overwrite the target's endogenes. Xenogenes will be unaffected.",VRE_ForceGermlineImplantationDesc,Misc_Gameplay.xml,keyed
-VRE_MessageAbsorbingGermlineWillAngerFaction,Absorbing {PAWN_nameDef}'s germline will anger {0}.,VRE_MessageAbsorbingGermlineWillAngerFaction,Misc_Gameplay.xml,keyed
-VRE_EndogeneLossShockPresent,{PAWN_nameDef} suffering from endogene loss shock,VRE_EndogeneLossShockPresent,Misc_Gameplay.xml,keyed
-VRE_MessageTargetMustBeDownedToForceReimplant,{PAWN_nameDef} must be downed before you can force {PAWN_objective} to reimplant {PAWN_possessive} germline.,VRE_MessageTargetMustBeDownedToForceReimplant,Misc_Gameplay.xml,keyed
-VRE_Morph.label,morph,label,AbilityDef/AbilityDef.xml,def
-VRE_Morph.description,Morph into a different xenotype.,description,AbilityDef/AbilityDef.xml,def
-VRE_WarHowl.label,war howl,label,AbilityDef/AbilityDef.xml,def
-VRE_WarHowl.description,Emit a loud war howl that increases stacking combat capabilities of allies nearby.,description,AbilityDef/AbilityDef.xml,def
-VRE_ReimplantGermline.label,implant genes,label,AbilityDef/AbilityDef.xml,def
-VRE_ReimplantGermline.description,"Implant this person's germline into a willing subject using a special injector organ. If this person's genes are currently regrowing, they will implant their germline and die in the process.\n\nWhen implanted, a germline will overwrite the target's germline. Xenogenes will be unaffected.",description,AbilityDef/AbilityDef.xml,def
-VRE_WolfmanBeards.label,wolfman,label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
-VRE_Allison.label,allison,label,BeardDef/BeardDef.xml,def
-VRE_Basset.label,basset,label,BeardDef/BeardDef.xml,def
-VRE_Bill.label,bill,label,BeardDef/BeardDef.xml,def
-VRE_Boswell.label,boswell,label,BeardDef/BeardDef.xml,def
-VRE_Hays.label,hays,label,BeardDef/BeardDef.xml,def
-VRE_Hickock.label,hickock,label,BeardDef/BeardDef.xml,def
-VRE_Holliday.label,holliday,label,BeardDef/BeardDef.xml,def
-VRE_Materson.label,materson,label,BeardDef/BeardDef.xml,def
-VRE_Morgan.label,morgan,label,BeardDef/BeardDef.xml,def
-VRE_Pat.label,pat,label,BeardDef/BeardDef.xml,def
-VRE_Virgil.label,virgil,label,BeardDef/BeardDef.xml,def
-VRE_WolfmenFaction.label,wolfmen,label,FactionDef/FactionDef.xml,def
-VRE_WolfmenFaction.pawnSingular,wolfman,pawnSingular,FactionDef/FactionDef.xml,def
-VRE_WolfmenFaction.pawnsPlural,wolfmen,pawnsPlural,FactionDef/FactionDef.xml,def
-VRE_WolfmenFaction.description,A wolfmen pack.,description,FactionDef/FactionDef.xml,def
-VRE_WolfmenFaction.leaderTitle,pack leader,leaderTitle,FactionDef/FactionDef.xml,def
-VRE_Morphs.label,morphs,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_MeleeDodge.label,melee dodge,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_WarHowl.label,warhowl,label,GeneDef/GeneDef.xml,def
-VRE_WarHowl.description,"Carriers of this gene can perform a wicked warhowl, using a powerful bellow and psychic connection to call on their allies to fight more aggressively.",description,GeneDef/GeneDef.xml,def
-VRE_GermlineReimplanter.label,germline reimplanter,label,GeneDef/GeneDef.xml,def
-VRE_GermlineReimplanter.description,"Carriers of this gene can implant a copy of their germline into another person through an injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Xenogenes will be unaffected.",description,GeneDef/GeneDef.xml,def
-VRE_ChestFur.label,chest fur,label,GeneDef/GeneDef.xml,def
-VRE_ChestFur.description,Carriers of this gene grow thick fur on their chest.,description,GeneDef/GeneDef.xml,def
-VRE_SpeechInability.label,speech inability,label,GeneDef/GeneDef.xml,def
-VRE_SpeechInability.description,Carriers of this gene lost the ability to understand and partake in the act of talking.,description,GeneDef/GeneDef.xml,def
-VRE_CanineEars.label,canine ears,label,GeneDef/GeneDef.xml,def
-VRE_CanineEars.description,Carriers of this gene will grow wolf-like ears.,description,GeneDef/GeneDef.xml,def
-VRE_CanineNose.label,canine nose,label,GeneDef/GeneDef.xml,def
-VRE_CanineNose.description,Carriers of this gene have wolf-like noses.,description,GeneDef/GeneDef.xml,def
-VRE_CanineTail.label,wolf tail,label,GeneDef/GeneDef.xml,def
-VRE_CanineTail.description,Carriers of this gene grow a wolf-like tail that helps them with movement slightly.,description,GeneDef/GeneDef.xml,def
-VRE_OnlySideburns.label,only sideburns,label,GeneDef/GeneDef.xml,def
-VRE_OnlySideburns.description,Male carriers of this gene experience rapid beard growth on the sides of their face.,description,GeneDef/GeneDef.xml,def
-VRE_SuperiorDarkVision.label,superior dark vision,label,GeneDef/GeneDef.xml,def
-VRE_SuperiorDarkVision.description,"Carriers of this gene see much better low light than well lit areas, and are unaffected by mood penalties related to darkness. They have a reflective layer behind the retina that amplifies their ability to see in the dark.",description,GeneDef/GeneDef.xml,def
-VRE_LightSensitivity.label,light sensitivity,label,GeneDef/GeneDef.xml,def
-VRE_LightSensitivity.description,Carriers of this gene have biological compounds in their eyes that react painfully to light photons. They are unusually sensitive to any light sources.,description,GeneDef/GeneDef.xml,def
-VRE_IntenseLightSensitivity.label,intense light sensitivity,label,GeneDef/GeneDef.xml,def
-VRE_IntenseLightSensitivity.description,Carriers of this gene have biological compounds in their eyes that react dangerously to light photons. They are intensely sensitive to any light sources.,description,GeneDef/GeneDef.xml,def
-VRE_ImprovedDodge.label,improved dodge,label,GeneDef/GeneDef.xml,def
-VRE_ImprovedDodge.description,"Carriers of this gene can dodge attacks more easily. Extra-capable in perception, they anticipate attacks before they happen.",description,GeneDef/GeneDef.xml,def
-VRE_SuperiorDodge.label,superior dodge,label,GeneDef/GeneDef.xml,def
-VRE_SuperiorDodge.description,"Carriers of this gene can dodge attacks very easily. Extra-capable in perception, they anticipate attacks before they happen.",description,GeneDef/GeneDef.xml,def
-VRE_DodgeDisabled.label,dodge disabled,label,GeneDef/GeneDef.xml,def
-VRE_DodgeDisabled.description,Carriers of this gene are incapable of dodging attacks. Lack of combat perception results in being hit by every swing - even the one that would miss.,description,GeneDef/GeneDef.xml,def
-VRE_Photophobia.label,photophobia,label,GeneDef/GeneDef.xml,def
-VRE_Photophobia.description,"Carriers of this gene have an intense fear of light. When any light source is close, there is a chance they will have a mental breakdown at any moment.",description,GeneDef/GeneDef.xml,def
-VRE_PackMentality.label,pack mentality,label,GeneDef/GeneDef.xml,def
-VRE_PackMentality.description,"Carriers of this gene are capable of forming tightly knit communities, and become happier the stronger their community is.",description,GeneDef/GeneDef.xml,def
-VRE_Territorial.label,territorial,label,GeneDef/GeneDef.xml,def
-VRE_Territorial.description,"Carriers of this gene are extremely territorial and will feel more calm in their own land, and at the same time increasingly uneasy as they leave it.",description,GeneDef/GeneDef.xml,def
-VRE_Morphs_NocturnalMorphing.label,nocturnal morphing,label,GeneDef/GeneDef.xml,def
-VRE_Morphs_NocturnalMorphing.description,Carriers of this gene undergo a morphing process every night. It cannot be stopped or prevented. They will only morph back come morning.,description,GeneDef/GeneDef.xml,def
-VRE_Morphs_AdulthoodMorphing.label,adulthood morphing,label,GeneDef/GeneDef.xml,def
-VRE_Morphs_AdulthoodMorphing.description,Carriers of this gene undergo a morphing process when reaching adulthood. It cannot be stopped or prevented. They will never morph back.,description,GeneDef/GeneDef.xml,def
-VRE_Morphs_SeasonalMorphing.label,seasonal morphing,label,GeneDef/GeneDef.xml,def
-VRE_Morphs_SeasonalMorphing.description,"Carriers of this gene undergo a morphing process on 1st of Septober, and then morph back on 1st of Aprimay.",description,GeneDef/GeneDef.xml,def
-VRE_Morphs_DamageMorphing.label,damage morphing,label,GeneDef/GeneDef.xml,def
-VRE_Morphs_DamageMorphing.description,"Carriers of this gene undergo a morphing process when badly wounded, and will only morph back when almost fully regenerated.",description,GeneDef/GeneDef.xml,def
-VRE_Morphs_RandomMorphing.label,random morphing,label,GeneDef/GeneDef.xml,def
-VRE_Morphs_RandomMorphing.description,"Carriers of this gene undergo a morphing process seemingly at random. Nobody knows what the morphing condition is, or whether it can be controlled in any way. Morphing will occur in random time intervals.",description,GeneDef/GeneDef.xml,def
-VRE_Nocturnal.label,nocturnal,label,GeneDef/GeneDef.xml,def
-VRE_Nocturnal.description,Carriers of this gene prefer to work at night. They are happier if awake at nights and unhappy if awake during the day.,description,GeneDef/GeneDef.xml,def
-VRE_MoveSpeed_ExtremelyQuick.label,extremely fast runner,label,GeneDef/GeneDef.xml,def
-VRE_MoveSpeed_ExtremelyQuick.description,Carriers of this gene have a special type of muscle-stimulating cell that allows them to move at superhuman speeds.,description,GeneDef/GeneDef.xml,def
-VRE_Morphs.label,morph: {0},label,VanillaRacesExpandedLycanthrope.MorphGeneTemplateDef/VanillaRacesExpandedLycanthrope.MorphGeneTemplateDef.xml,def
-VRE_Morphs.description,"Carriers of this gene have the extraordinary archite-powered ability to rapidly morph into a {0} xenotype at will. They will inherit all the genetic abilities and drawbacks of that xenotype, but they will be able to morph back at any time.",description,VanillaRacesExpandedLycanthrope.MorphGeneTemplateDef/VanillaRacesExpandedLycanthrope.MorphGeneTemplateDef.xml,def
-VRE_Wolfman.label,wolfman,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Wolfman.description,"A dubious xenogerm of debated origin, wolfmen/lycans have propagated unimpeded throughout colonized space to stake territorial claims and establish packs or larger clans. Their wolfman form has diminished nocturnal abilities, trading many advantages in exchange for being able to share their xenogerm with others.\n\nThere is no clear history established regarding the history of lycans, made especially murky as each new pack tends to fabricate their own origins. This has led to widely varying conspiracy theories, most of which at least partially involve sanguophages, especially due to similarities in their genes. The most prevalent one is that a sanguophage fell in love with an yttakin, later transforming them into one of their ilk, however there were complications as the newly-changed sanguophage was pregnant. The child was born but was abandoned by their parents, yet managed to survive living amongst stray dogs. Eventually they set out to make their own family, whether through blood or water, and to always consider that family comes first.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Wolfman.descriptionShort,"A dubious xenogerm of debated origin, wolfmen/lycans have propagated unimpeded throughout colonized space to stake territorial claims and establish packs or larger clans. Their wolfman form has diminished nocturnal abilities, trading many advantages in exchange for being able to share their xenogerm with others.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_Lycan.label,lycan,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Lycan.description,"A dubious xenogerm of debated origin, wolfmen/lycans have propagated unimpeded throughout colonized space to stake territorial claims and establish packs or larger clans. Their lycan form has nocturnal advantages, improved close combat effectiveness, supernatural speed and regeneration, and an invigorating howl that impedes speech which improves further as more pack members join in.\n\nThere is no clear history established regarding the history of lycans, made especially murky as each new pack tends to fabricate their own origins. This has led to widely varying conspiracy theories, most of which at least partially involve sanguophages, especially due to similarities in their genes. The most prevalent one is that a sanguophage fell in love with an yttakin, later transforming them into one of their ilk, however there were complications as the newly-changed sanguophage was pregnant. The child was born but was abandoned by their parents, yet managed to survive living amongst stray dogs. Eventually they set out to make their own family, whether through blood or water, and to always consider that family comes first.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Lycan.descriptionShort,"A dubious xenogerm of debated origin, wolfmen/lycans have propagated unimpeded throughout colonized space to stake territorial claims and establish packs or larger clans. Their lycan form has nocturnal advantages, improved close combat effectiveness, supernatural speed and regeneration, and an invigorating howl that impedes speech which improves further as more pack members join in.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_MoveSpeed_ExtremelyQuick.label,extremely quick,label,HediffDef/HediffDef.xml,def
-VRE_MoveSpeed_ExtremelyQuick.description,This person moves extremely quick. They will ignore terrain movement costs when moving.,description,HediffDef/HediffDef.xml,def
-VRE_WarHowlHediff.label,warhowl,label,HediffDef/HediffDef.xml,def
-VRE_WarHowlHediff.description,Increase to combat capabilities caused by the warhowl ability. Stacks up to 10 times and lasts 3 hours.,description,HediffDef/HediffDef.xml,def
-VRE_EndogerminationComa.label,endogermination coma,label,HediffDef/HediffDef.xml,def
-VRE_EndogerminationComa.description,"A germline was implanted in this person. The germline needs time to integrate itself into the host and modify the genes and chemistry of various tissues throughout the body. During this time, the person cannot safely wake up, so the germline keeps them in a coma.\n\nThe duration of this coma can be reduced by implanting a germline with better medical facilities and more skilled doctors.",description,HediffDef/HediffDef.xml,def
-VRE_EndogermLossShock.label,endogene loss shock,label,HediffDef/HediffDef.xml,def
-VRE_EndogermLossShock.description,"This person's endogenes were recently removed or expelled. This has destabilized the person's metabolism and hormones, leaving them temporarily weak and drowsy, with a weakened immune system.",description,HediffDef/HediffDef.xml,def
-VRE_AbsorbGermline.reportString,absorbing germline from TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_Photophobia.label,light terror,label,MentalBreakDef/MentalBreakDef.xml,def
-VRE_Photophobia.label,panic-fleeing light,label,MentalStateDef/MentalStateDef.xml,def
-VRE_Photophobia.beginLetterLabel,fleeing light,beginLetterLabel,MentalStateDef/MentalStateDef.xml,def
-VRE_Photophobia.beginLetter,{0} is fleeing the light.,beginLetter,MentalStateDef/MentalStateDef.xml,def
-VRE_Photophobia.recoveryMessage,{0} is no longer fleeing the light.,recoveryMessage,MentalStateDef/MentalStateDef.xml,def
-VRE_Photophobia.baseInspectLine,Mental state: Fleeing the light,baseInspectLine,MentalStateDef/MentalStateDef.xml,def
-VRE_PackMember.label,pack member,label,PawnRelationDef/PawnRelationDef.xml,def
-VRE_PackMember.labelFemale,pack member,labelFemale,PawnRelationDef/PawnRelationDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.0,questName->[shipAdjective] [shipNoun],li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.1,shipAdjective->wolfmen,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.2,shipAdjective->wolf,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.3,shipAdjective->lycan,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.4,shipAdjective->werewolf,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.5,shipAdjective->nocturnal,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.6,shipAdjective->howling,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.7,shipAdjective->furry,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.8,shipAdjective->canine,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.9,shipNoun->ship,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.10,shipNoun->shuttle,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.11,shipNoun->craft,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.12,shipNoun->hulk,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.13,shipNoun->crash,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questNameRules.rulesStrings.14,shipNoun->wreck,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questDescriptionRules.rulesStrings.0,"questDescription->You have intercepted a distress signal! A shuttle carrying a group of wolfmen refugees is having trouble with staying airborne. Their leader, alongside [WolfmenCount] other refugees is begging you to allow them to crash near [map_definite]. \n\nOnce the ship has crashed, wolfmen will try to regroup and venture on. They offer to transform one of your colonists into a wolfman if you allow them to crash near you. You can also use this opportunity to fight or arrest them. If you can capture any of them, you can force them to turn one of your colonists into a wolfman.\n\n[wolfmenInfo]",li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questDescriptionRules.rulesStrings.1,"wolfmenInfo->(*Gray)About wolfmen: Wolfmen have propagated unimpeded throughout colonized space to stake territorial claims and establish packs or larger clans. Their wolfman form has diminished nocturnal abilities, trading many advantages in exchange for being able to share their xenogerm with others. Their lycan form, on the other hand, has nocturnal advantages, improved close combat effectiveness, supernatural speed and regeneration, and an invigorating howl that impedes speech which improves further as more pack members join in.(/Gray)",li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questContentRules.rulesStrings.0,wolfmanShuttleCrashedLetterLabel->Crashed shuttle,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questContentRules.rulesStrings.1,wolfmanShuttleCrashedLetterText->A shuttle containing a wolfman leader and [WolfmenCount] wolfmen refugees has crashed nearby. They will exit the crashed craft and prepare to venture on.,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questContentRules.rulesStrings.2,reinforcementsArrivedLetterLabel->Wolfmen reinforcements,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questContentRules.rulesStrings.3,reinforcementsArrivedLetterText->Wolfmen are arriving in drop pods to reinforce the crashed refugees.,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questContentRules.rulesStrings.4,letterLabelBeggarsBetrayed->Betrayed refugees,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_WolfmenTransport.questContentRules.rulesStrings.5,letterTextBeggarsBetrayed->The wolfmen refugees are betrayed by your actions and will try to defend themselves.,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_LightSensitivity.stages.0.label,light sensitivity,label,ThoughtDef/ThoughtDef.xml,def
-VRE_LightSensitivity.stages.0.description,Light is unpleasant and hurts my eyes.,description,ThoughtDef/ThoughtDef.xml,def
-VRE_IntenseLightSensitivity.stages.0.label,light sensitivity,label,ThoughtDef/ThoughtDef.xml,def
-VRE_IntenseLightSensitivity.stages.0.description,"There is too much light here, it hurts!",description,ThoughtDef/ThoughtDef.xml,def
-VRE_Photophobia.stages.0.label,afraid of light,label,ThoughtDef/ThoughtDef.xml,def
-VRE_Photophobia.stages.0.description,The light makes me so nervous. It's like it burns me with its intensity!,description,ThoughtDef/ThoughtDef.xml,def
-PackMemberDied.stages.0.label,pack member {0} died,label,ThoughtDef/ThoughtDef.xml,def
-PackMemberDied.stages.0.description,My pack member died. The pack is weaker.,description,ThoughtDef/ThoughtDef.xml,def
-LostPackMember.stages.0.label,pack member {0} lost,label,ThoughtDef/ThoughtDef.xml,def
-LostPackMember.stages.0.description,We lost a valuable pack member. Can they survive without their pack?,description,ThoughtDef/ThoughtDef.xml,def
-KilledPackMember.stages.0.label,killed pack member,label,ThoughtDef/ThoughtDef.xml,def
-SoldPackMember.stages.0.label,pack member {0} sold,label,ThoughtDef/ThoughtDef.xml,def
-SoldPackMember.stages.0.description,We have just sold off a pack member. Can we really call ourselves a pack?,description,ThoughtDef/ThoughtDef.xml,def
-VRE_PackMentality.stages.0.label,pack mentality,label,ThoughtDef/ThoughtDef.xml,def
-VRE_PackMentality.stages.0.description,"Our pack grows stronger. The bigger the pack, the more comfortable we will feel.",description,ThoughtDef/ThoughtDef.xml,def
+VRE_Morph.label,变身,label,AbilityDef/Abilities.xml,def
+VRE_Morph.description,变身为另一异种。,description,AbilityDef/Abilities.xml,def
+VRE_WarHowl.label,激励战嚎,label,AbilityDef/Abilities.xml,def
+VRE_WarHowl.description,这种基因的携带者可以进行激励战嚎，用一种强大的嚎叫声发起灵能链接以强化附近同伴的战斗能力。,description,AbilityDef/Abilities.xml,def
+VRE_ReimplantGermline.label,植入基因,label,AbilityDef/Abilities.xml,def
+VRE_ReimplantGermline.description,使用特殊的注射器官，将含有自身系谱基因副本的胚芽植入目标体内。如果植入者的系谱基因仍处于重构状态，将会导致其死亡。\n\n植入后，系谱胚芽的基因会覆盖被植入者的系谱基因，而异种基因不受影响。,description,AbilityDef/Abilities.xml,def
+VRE_WolfmanBeards.label,化狼种,label,StyleItemCategoryDef/BeardDefs.xml,def
+VRE_Allison.label,阿里森,label,BeardDef/BeardDefs.xml,def
+VRE_Basset.label,巴塞特,label,BeardDef/BeardDefs.xml,def
+VRE_Bill.label,比尔,label,BeardDef/BeardDefs.xml,def
+VRE_Boswell.label,鲍斯威尔,label,BeardDef/BeardDefs.xml,def
+VRE_Hays.label,海斯,label,BeardDef/BeardDefs.xml,def
+VRE_Hickock.label,希科克,label,BeardDef/BeardDefs.xml,def
+VRE_Holliday.label,霍利迪,label,BeardDef/BeardDefs.xml,def
+VRE_Materson.label,马特森,label,BeardDef/BeardDefs.xml,def
+VRE_Morgan.label,摩根,label,BeardDef/BeardDefs.xml,def
+VRE_Pat.label,帕特,label,BeardDef/BeardDefs.xml,def
+VRE_Virgil.label,维吉尔,label,BeardDef/BeardDefs.xml,def
+VRE_WolfmenFaction.label,化狼种,label,FactionDef/Factions_Misc.xml,def
+VRE_WolfmenFaction.pawnSingular,化狼种,pawnSingular,FactionDef/Factions_Misc.xml,def
+VRE_WolfmenFaction.pawnsPlural,化狼种,pawnsPlural,FactionDef/Factions_Misc.xml,def
+VRE_WolfmenFaction.description,一支化狼种族群。,description,FactionDef/Factions_Misc.xml,def
+VRE_WolfmenFaction.leaderTitle,族群领袖,leaderTitle,FactionDef/Factions_Misc.xml,def
+VRE_Morphs.label,变身：{0},label,GeneCategoryDef/GeneCategoryDefs.xml,def
+VRE_MeleeDodge.label,近战闪避,label,GeneCategoryDef/GeneCategoryDefs.xml,def
+VRE_WarHowl.label,激励战嚎,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_WarHowl.description,这种基因的携带者可以进行激励战嚎，用一种强大的嚎叫声发起灵能链接以强化附近同伴的战斗能力。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_GermlineReimplanter.label,基因植入,label,GeneDef/GeneDefs_Abilities.xml,def
+VRE_GermlineReimplanter.description,这种基因的携带者长有一个特殊的器官，可用于将含有自身系谱基因副本的胚芽植入到目标体内。之后，植入者需要相当长的时间来重构失去的系谱基因，在此期间进行另一次植入将导致其死亡。,description,GeneDef/GeneDefs_Abilities.xml,def
+VRE_ChestFur.label,胸部毛发,label,GeneDef/GeneDefs_Bodies.xml,def
+VRE_ChestFur.description,这种基因的携带者胸部长满了浓密的毛发。,description,GeneDef/GeneDefs_Bodies.xml,def
+VRE_SpeechInability.label,语言退化,label,GeneDef/GeneDefs_Capacities.xml,def
+VRE_SpeechInability.description,这种基因的携带者失去了理解语言和沟通交流的能力。,description,GeneDef/GeneDefs_Capacities.xml,def
+VRE_CanineEars.label,狼耳,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_CanineEars.description,这种基因的携带者有着和狼一样的耳朵。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_CanineNose.label,狼鼻子,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_CanineNose.description,这种基因的携带者有着和狼一样的鼻子。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_CanineTail.label,狼尾巴,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_CanineTail.description,这种基因的携带者长出了和狼一样的尾巴，可小幅提高他们的移动速度。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_OnlySideburns.label,侧胡须,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_OnlySideburns.description,这种基因的男性携带者面部两侧会快速长出胡须。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_SuperiorDarkVision.label,卓越夜视,label,GeneDef/GeneDefs_Health.xml,def
+VRE_SuperiorDarkVision.description,这种基因的携带者在微光环境中的视力要比光亮环境中更好，且没有黑暗相关的心情减益。他们在视网膜后有一层反射膜以增强瞳孔收光强度。,description,GeneDef/GeneDefs_Health.xml,def
+VRE_LightSensitivity.label,光线敏感,label,GeneDef/GeneDefs_LightSensitivity.xml,def
+VRE_LightSensitivity.description,这种基因的携带者眼睛中有着对光子产生疼痛反应的生物质。使得他们对任何光线都比较敏感。,description,GeneDef/GeneDefs_LightSensitivity.xml,def
+VRE_IntenseLightSensitivity.label,光线过敏,label,GeneDef/GeneDefs_LightSensitivity.xml,def
+VRE_IntenseLightSensitivity.description,这种基因的携带者皮肤中有着对光子产生危险反应的生物质。使得他们对任何光线都非常敏感。,description,GeneDef/GeneDefs_LightSensitivity.xml,def
+VRE_ImprovedDodge.label,优秀闪避,label,GeneDef/GeneDefs_MeleeDodge.xml,def
+VRE_ImprovedDodge.description,这种基因的携带者可以较为轻松地闪避袭来的近战攻击。他们的感官敏锐度得到大幅强化，能在一定程度上预判敌人的动作。,description,GeneDef/GeneDefs_MeleeDodge.xml,def
+VRE_SuperiorDodge.label,卓越闪避,label,GeneDef/GeneDefs_MeleeDodge.xml,def
+VRE_SuperiorDodge.description,这种基因的携带者可以轻松地闪避袭来的近战攻击。他们的感官敏锐度得到大幅强化，能在一定程度上预判敌人的动作。,description,GeneDef/GeneDefs_MeleeDodge.xml,def
+VRE_DodgeDisabled.label,禁用闪避,label,GeneDef/GeneDefs_MeleeDodge.xml,def
+VRE_DodgeDisabled.description,这种基因的携带者无法闪避袭来的近战攻击。他们的感官敏锐度糟糕透顶，甚至会被敌人本该挥空的攻击打中。,description,GeneDef/GeneDefs_MeleeDodge.xml,def
+VRE_Photophobia.label,恐光症,label,GeneDef/GeneDefs_MentalState.xml,def
+VRE_Photophobia.description,这种基因的携带者会极度惧怕光线。携带者靠近光源时可能会迅速进入精神崩溃。,description,GeneDef/GeneDefs_MentalState.xml,def
+VRE_PackMentality.label,族群意识,label,GeneDef/GeneDefs_Miscellaneous.xml,def
+VRE_PackMentality.description,这种基因的携带者更倾向于形成关系紧密的族群团体。族群成员越多，他们就越开心。,description,GeneDef/GeneDefs_Miscellaneous.xml,def
+VRE_Territorial.label,领地眷恋,label,GeneDef/GeneDefs_Mood.xml,def
+VRE_Territorial.description,这种基因的携带者待在自己的领地内会更加安心，而远行离开时则会更加不安。,description,GeneDef/GeneDefs_Mood.xml,def
+VRE_Morphs_NocturnalMorphing.label,夜间变身,label,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_NocturnalMorphing.description,这种基因的携带者会在晚上6点变身为另一异种，且只有在早上6点才能变回来。,description,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_AdulthoodMorphing.label,成年变身,label,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_AdulthoodMorphing.description,这种基因的携带者会在成年时不可避免地永久变身为另一异种。,description,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_SeasonalMorphing.label,季象变身,label,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_SeasonalMorphing.description,这种基因的携带者会在荼象第1天变身为另一异种，且只有在翠象第1天才能变回来。,description,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_DamageMorphing.label,受伤变身,label,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_DamageMorphing.description,这种基因的携带者会因受伤严重而变身为另一异种，且只有在伤口几乎完全愈合时才能变回来。,description,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_RandomMorphing.label,随机变身,label,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Morphs_RandomMorphing.description,这种基因的携带者随时都有可能会变身为另一异种。,description,GeneDef/GeneDefs_MorphConditions.xml,def
+VRE_Nocturnal.label,夜猫子,label,GeneDef/GeneDefs_Sleep.xml,def
+VRE_Nocturnal.description,这种基因的携带者喜欢在夜间工作。他们在夜间（23时-6时）心情不错而白天（11时-18时）会有点低落。,description,GeneDef/GeneDefs_Sleep.xml,def
+VRE_MoveSpeed_ExtremelyQuick.label,蹑影追风,label,GeneDef/GeneDefs_Speed.xml,def
+VRE_MoveSpeed_ExtremelyQuick.description,这种基因的携带者体内有种可以刺激并活化肌肉的特殊细胞，使他们能以超人般的速度移动。,description,GeneDef/GeneDefs_Speed.xml,def
+VRE_Morphs.label,morph: {0},label,VanillaRacesExpandedLycanthrope.MorphGeneTemplateDef/MorphGeneTemplateDefs.xml,def
+VRE_Morphs.description,"Carriers of this gene have the extraordinary archite-powered ability to rapidly morph into a {0} xenotype at will. They will inherit all the genetic abilities and drawbacks of that xenotype, but they will be able to morph back at any time.",description,VanillaRacesExpandedLycanthrope.MorphGeneTemplateDef/MorphGeneTemplateDefs.xml,def
+VRE_Wolfman.label,化狼种（人形态）,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Wolfman.description,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于人形态（白天）的他们与智人种几乎无异，但可以同他人分享自己的系谱胚芽。\n\n由于每支新生的化狼种族群都喜欢编造属于自己的起源故事，他们背后的真实历史究竟如何已无从考证。五花八门的阴谋论自此而生，不过多数都不约而同地提到了血族——因为两者的基因存在相似性。目前流传最广的一种说法是：有位血族和一名毛绒种坠入爱河，并通过植入基因将其变成了自己的同类。然而这名毛绒种在转化时便已怀有身孕，胎儿因此患上了罕见的并发症。这个孩子虽然平安出生，但随后就被父母无情抛弃，是路过的流浪狗将他抚养成人。最终，命途多舛的他成功组建了自己的家庭，甚至还将一些有着相同遭遇或情投意合的人纳入其中。不过无论是否存在血缘关系，他都把自己的家人看得和生命一样重要。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Wolfman.descriptionShort,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于人形态（白天）的他们与智人种几乎无异，但可以同他人分享自己的系谱胚芽。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_Lycan.label,化狼种（狼形态）,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Lycan.description,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于狼形态（晚上）的他们不仅拥有更出色的近战能力、自愈能力与移动速度，还能使用战嚎来激励附近的同伴，不过代价则是会失去语言能力。激励战嚎的效果可通过多次叠加变得越来越强。\n\n由于每支新生的化狼种族群都喜欢编造属于自己的起源故事，他们背后的真实历史究竟如何已无从考证。五花八门的阴谋论自此而生，不过多数都不约而同地提到了血族——因为两者的基因存在相似性。目前流传最广的一种说法是：有位血族和一名毛绒种坠入爱河，并通过植入基因将其变成了自己的同类。然而这名毛绒种在转化时便已怀有身孕，胎儿因此患上了罕见的并发症。这个孩子虽然平安出生，但随后就被父母无情抛弃，是路过的流浪狗将他抚养成人。最终，命途多舛的他成功组建了自己的家庭，甚至还将一些有着相同遭遇或情投意合的人纳入其中。不过无论是否存在血缘关系，他都把自己的家人看得和生命一样重要。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Lycan.descriptionShort,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于狼形态（晚上）的他们不仅拥有更出色的近战能力、自愈能力与移动速度，还能使用战嚎来激励附近的同伴，不过代价则是会失去语言能力。激励战嚎的效果可通过多次叠加变得越来越强。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_MoveSpeed_ExtremelyQuick.label,蹑影追风,label,HediffDef/Hediffs_Health.xml,def
+VRE_MoveSpeed_ExtremelyQuick.description,这种基因的携带者体内有种可以刺激并活化肌肉的特殊细胞，使他们能以超人般的速度移动。,description,HediffDef/Hediffs_Health.xml,def
+VRE_WarHowlHediff.label,激励战嚎,label,HediffDef/Hediffs_Health.xml,def
+VRE_WarHowlHediff.description,激励战嚎赋予的战斗能力强化。此效果将持续3小时，且最多可叠加10次。,description,HediffDef/Hediffs_Health.xml,def
+VRE_EndogerminationComa.label,系谱胚芽昏迷,label,HediffDef/Hediffs_Health.xml,def
+VRE_EndogerminationComa.description,此人体内被植入了系谱胚芽。系谱胚芽需要一定时间才能融入宿主，并改变身体的基因和化学成分。由于系谱胚芽引起的昏迷，此人在此期间无法安全醒来。\n\n在良好的医疗设施与熟练的医生帮助下植入系谱胚芽，可以缩短昏迷时间。,description,HediffDef/Hediffs_Health.xml,def
+VRE_EndogermLossShock.label,基因缺失冲击,label,HediffDef/Hediffs_Health.xml,def
+VRE_EndogermLossShock.description,此人的系谱基因最近被移除或者排出，新陈代谢和激素分泌的稳定性遭到破坏，导致其免疫系统进入持续数天的衰弱状态，暂时会感到身体乏力和昏昏欲睡。,description,HediffDef/Hediffs_Health.xml,def
+VRE_AbsorbGermline.reportString,正在从TargetA处吸收系谱胚芽。,reportString,JobDef/Jobs_Misc.xml,def
+VRE_ReceiveGermline.reportString,receiving germline from TargetA.,reportString,JobDef/Jobs_Misc.xml,def
+VRE_Photophobia.label,恐光症,label,MentalBreakDef/MentalStates_Special.xml,def
+VRE_Photophobia.label,恐光症,label,MentalStateDef/MentalStates_Special.xml,def
+VRE_Photophobia.beginLetterLabel,逃离光源,beginLetterLabel,MentalStateDef/MentalStates_Special.xml,def
+VRE_Photophobia.beginLetter,{0}正在逃离光源。,beginLetter,MentalStateDef/MentalStates_Special.xml,def
+VRE_Photophobia.recoveryMessage,{0}不再逃离光源。,recoveryMessage,MentalStateDef/MentalStates_Special.xml,def
+VRE_Photophobia.baseInspectLine,精神状态：逃离光源,baseInspectLine,MentalStateDef/MentalStates_Special.xml,def
+VRE_PackMember.label,族群成员,label,PawnRelationDef/PawnRelations_Special.xml,def
+VRE_PackMember.labelFemale,族群成员,labelFemale,PawnRelationDef/PawnRelations_Special.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.0,questName->[shipAdjective][shipNoun],li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.1,shipAdjective->化狼,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.2,shipAdjective->狼人,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.3,shipAdjective->化狼种,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.4,shipAdjective->群狼,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.5,shipAdjective->夜行,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.6,shipAdjective->嚎叫,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.7,shipAdjective->勇狼,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.8,shipAdjective->犬狼,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.9,shipNoun->飞船,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.10,shipNoun->穿梭机,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.11,shipNoun->飞行器,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.12,shipNoun->坠毁,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.13,shipNoun->迫降,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.14,shipNoun->残骸,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questDescriptionRules.rulesStrings.0,questDescription->我们收到了一个求救信号！一艘载有1位化狼种领袖和[WolfmenCount]名化狼种难民的穿梭机在航行时出现故障。他们请求你允许他们迫降在[map_definite]附近。\n\n一旦飞船成功迫降，这些化狼种难民将会于原地稍作休整，随后继续踏上冒险旅途。当然，你也可以趁机背叛这些化狼种并攻击他们。如果你能抓住他们中的一员，就可以迫使其将你的一个殖民者变成化狼种。\n\n[wolfmenInfo],li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questDescriptionRules.rulesStrings.1,wolfmenInfo->(*Gray)关于化狼种：\n有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于人形态（白天）的他们与智人种几乎无异，但可以同他人分享自己的系谱胚芽。而处于狼形态（晚上）的他们不仅拥有更出色的近战能力、自愈能力与移动速度，还能使用战嚎来激励附近的同伴，不过代价则是会失去语言能力。激励战嚎的效果可通过多次叠加变得越来越强。(/Gray),li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.0,wolfmanShuttleCrashedLetterLabel->穿梭机坠毁,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.1,wolfmanShuttleCrashedLetterText->一艘载有1位化狼种领袖和[WolfmenCount]名化狼种难民的穿梭机坠毁在了附近。他们将于此处稍作休整，准备再次踏上冒险旅途。,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.2,reinforcementsArrivedLetterLabel->化狼种增援,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.3,reinforcementsArrivedLetterText->化狼种难民已呼叫了空投增援部队。,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.4,letterLabelBeggarsBetrayed->难民被背叛,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.5,letterTextBeggarsBetrayed->你的行为背叛了化狼种难民，他们现在会诉诸武力以保护自己。,li,QuestScriptDef/Script_LycanShip.xml,def
+VRE_LightSensitivity.stages.0.label,光线敏感,label,ThoughtDef/Thoughts_Light.xml,def
+VRE_LightSensitivity.stages.0.description,我不喜欢周围刺眼的光线。,description,ThoughtDef/Thoughts_Light.xml,def
+VRE_IntenseLightSensitivity.stages.0.label,光线过敏,label,ThoughtDef/Thoughts_Light.xml,def
+VRE_IntenseLightSensitivity.stages.0.description,这里太亮了！该死的光线让我的皮肤好痛！,description,ThoughtDef/Thoughts_Light.xml,def
+VRE_Photophobia.stages.0.label,恐光,label,ThoughtDef/Thoughts_Light.xml,def
+VRE_Photophobia.stages.0.description,周围的光线让我非常焦虑，就好像它把我烧着了一样！,description,ThoughtDef/Thoughts_Light.xml,def
+PackMemberDied.stages.0.label,族群成员{0}死亡,label,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+PackMemberDied.stages.0.description,我们中的一名族群成员死了，我们族群的实力也因此变弱了。,description,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+LostPackMember.stages.0.label,族群成员{0}失踪,label,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+LostPackMember.stages.0.description,我们中的一名重要的族群成员失踪了，不知何时才能再次重逢？,description,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+KilledPackMember.stages.0.label,杀了族群成员,label,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+SoldPackMember.stages.0.label,族群成员{0}被贩卖,label,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+SoldPackMember.stages.0.description,我们怎么能卖掉情同手足的族群成员？这种行为是对我们族群的玷污！,description,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+VRE_PackMentality.stages.0.label,族群意识,label,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+VRE_PackMentality.stages.0.description,我们的族群正日益壮大。族群成员越多，我们过的就越安心。,description,ThoughtDef/Thoughts_Pack_Mentality.xml,def
+VRE_Morph.description,变身为另一异种。,VRE_Morph.description,AbilityDef/AbilityDef.xml,def
+VRE_Morph.label,变身,VRE_Morph.label,AbilityDef/AbilityDef.xml,def
+VRE_ReimplantGermline.description,使用特殊的注射器官，将含有自身系谱基因副本的胚芽植入目标体内。如果植入者的系谱基因仍处于重构状态，将会导致其死亡。\n\n植入后，系谱胚芽的基因会覆盖被植入者的系谱基因，而异种基因不受影响。,VRE_ReimplantGermline.description,AbilityDef/AbilityDef.xml,def
+VRE_ReimplantGermline.label,植入基因,VRE_ReimplantGermline.label,AbilityDef/AbilityDef.xml,def
+VRE_WarHowl.description,这种基因的携带者可以进行激励战嚎，用一种强大的嚎叫声发起灵能链接以强化附近同伴的战斗能力。,VRE_WarHowl.description,AbilityDef/AbilityDef.xml,def
+VRE_WarHowl.label,激励战嚎,VRE_WarHowl.label,AbilityDef/AbilityDef.xml,def
+VRE_Allison.label,阿里森,VRE_Allison.label,BeardDef/BeardDef.xml,def
+VRE_Basset.label,巴塞特,VRE_Basset.label,BeardDef/BeardDef.xml,def
+VRE_Bill.label,比尔,VRE_Bill.label,BeardDef/BeardDef.xml,def
+VRE_Boswell.label,鲍斯威尔,VRE_Boswell.label,BeardDef/BeardDef.xml,def
+VRE_Hays.label,海斯,VRE_Hays.label,BeardDef/BeardDef.xml,def
+VRE_Hickock.label,希科克,VRE_Hickock.label,BeardDef/BeardDef.xml,def
+VRE_Holliday.label,霍利迪,VRE_Holliday.label,BeardDef/BeardDef.xml,def
+VRE_Materson.label,马特森,VRE_Materson.label,BeardDef/BeardDef.xml,def
+VRE_Morgan.label,摩根,VRE_Morgan.label,BeardDef/BeardDef.xml,def
+VRE_Pat.label,帕特,VRE_Pat.label,BeardDef/BeardDef.xml,def
+VRE_Virgil.label,维吉尔,VRE_Virgil.label,BeardDef/BeardDef.xml,def
+VRE_WolfmenFaction.description,一支化狼种族群。,VRE_WolfmenFaction.description,FactionDef/FactionDef.xml,def
+VRE_WolfmenFaction.label,化狼种,VRE_WolfmenFaction.label,FactionDef/FactionDef.xml,def
+VRE_WolfmenFaction.leaderTitle,族群领袖,VRE_WolfmenFaction.leaderTitle,FactionDef/FactionDef.xml,def
+VRE_WolfmenFaction.pawnSingular,化狼种,VRE_WolfmenFaction.pawnSingular,FactionDef/FactionDef.xml,def
+VRE_WolfmenFaction.pawnsPlural,化狼种,VRE_WolfmenFaction.pawnsPlural,FactionDef/FactionDef.xml,def
+VRE_MeleeDodge.label,近战闪避,VRE_MeleeDodge.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VRE_Morphs.label,变身：{0},VRE_Morphs.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VRE_CanineEars.description,这种基因的携带者有着和狼一样的耳朵。,VRE_CanineEars.description,GeneDef/GeneDef.xml,def
+VRE_CanineEars.label,狼耳,VRE_CanineEars.label,GeneDef/GeneDef.xml,def
+VRE_CanineNose.description,这种基因的携带者有着和狼一样的鼻子。,VRE_CanineNose.description,GeneDef/GeneDef.xml,def
+VRE_CanineNose.label,狼鼻子,VRE_CanineNose.label,GeneDef/GeneDef.xml,def
+VRE_CanineTail.description,这种基因的携带者长出了和狼一样的尾巴，可小幅提高他们的移动速度。,VRE_CanineTail.description,GeneDef/GeneDef.xml,def
+VRE_CanineTail.label,狼尾巴,VRE_CanineTail.label,GeneDef/GeneDef.xml,def
+VRE_ChestFur.description,这种基因的携带者胸部长满了浓密的毛发。,VRE_ChestFur.description,GeneDef/GeneDef.xml,def
+VRE_ChestFur.label,胸部毛发,VRE_ChestFur.label,GeneDef/GeneDef.xml,def
+VRE_DodgeDisabled.description,这种基因的携带者无法闪避袭来的近战攻击。他们的感官敏锐度糟糕透顶，甚至会被敌人本该挥空的攻击打中。,VRE_DodgeDisabled.description,GeneDef/GeneDef.xml,def
+VRE_DodgeDisabled.label,禁用闪避,VRE_DodgeDisabled.label,GeneDef/GeneDef.xml,def
+VRE_GermlineReimplanter.description,这种基因的携带者长有一个特殊的器官，可用于将含有自身系谱基因副本的胚芽植入到目标体内。之后，植入者需要相当长的时间来重构失去的系谱基因，在此期间进行另一次植入将导致其死亡。,VRE_GermlineReimplanter.description,GeneDef/GeneDef.xml,def
+VRE_GermlineReimplanter.label,基因植入,VRE_GermlineReimplanter.label,GeneDef/GeneDef.xml,def
+VRE_ImprovedDodge.description,这种基因的携带者可以较为轻松地闪避袭来的近战攻击。他们的感官敏锐度得到大幅强化，能在一定程度上预判敌人的动作。,VRE_ImprovedDodge.description,GeneDef/GeneDef.xml,def
+VRE_ImprovedDodge.label,优秀闪避,VRE_ImprovedDodge.label,GeneDef/GeneDef.xml,def
+VRE_IntenseLightSensitivity.description,这种基因的携带者皮肤中有着对光子产生危险反应的生物质。使得他们对任何光线都非常敏感。,VRE_IntenseLightSensitivity.description,GeneDef/GeneDef.xml,def
+VRE_IntenseLightSensitivity.label,光线过敏,VRE_IntenseLightSensitivity.label,GeneDef/GeneDef.xml,def
+VRE_LightSensitivity.description,这种基因的携带者眼睛中有着对光子产生疼痛反应的生物质。使得他们对任何光线都比较敏感。,VRE_LightSensitivity.description,GeneDef/GeneDef.xml,def
+VRE_LightSensitivity.label,光线敏感,VRE_LightSensitivity.label,GeneDef/GeneDef.xml,def
+VRE_Morphs_AdulthoodMorphing.description,这种基因的携带者会在成年时不可避免地永久变身为另一异种。,VRE_Morphs_AdulthoodMorphing.description,GeneDef/GeneDef.xml,def
+VRE_Morphs_AdulthoodMorphing.label,成年变身,VRE_Morphs_AdulthoodMorphing.label,GeneDef/GeneDef.xml,def
+VRE_Morphs_DamageMorphing.description,这种基因的携带者会因受伤严重而变身为另一异种，且只有在伤口几乎完全愈合时才能变回来。,VRE_Morphs_DamageMorphing.description,GeneDef/GeneDef.xml,def
+VRE_Morphs_DamageMorphing.label,受伤变身,VRE_Morphs_DamageMorphing.label,GeneDef/GeneDef.xml,def
+VRE_Morphs_NocturnalMorphing.description,这种基因的携带者会在晚上6点变身为另一异种，且只有在早上6点才能变回来。,VRE_Morphs_NocturnalMorphing.description,GeneDef/GeneDef.xml,def
+VRE_Morphs_NocturnalMorphing.label,夜间变身,VRE_Morphs_NocturnalMorphing.label,GeneDef/GeneDef.xml,def
+VRE_Morphs_RandomMorphing.description,这种基因的携带者随时都有可能会变身为另一异种。,VRE_Morphs_RandomMorphing.description,GeneDef/GeneDef.xml,def
+VRE_Morphs_RandomMorphing.label,随机变身,VRE_Morphs_RandomMorphing.label,GeneDef/GeneDef.xml,def
+VRE_Morphs_SeasonalMorphing.description,这种基因的携带者会在荼象第1天变身为另一异种，且只有在翠象第1天才能变回来。,VRE_Morphs_SeasonalMorphing.description,GeneDef/GeneDef.xml,def
+VRE_Morphs_SeasonalMorphing.label,季象变身,VRE_Morphs_SeasonalMorphing.label,GeneDef/GeneDef.xml,def
+VRE_MoveSpeed_ExtremelyQuick.description,这种基因的携带者体内有种可以刺激并活化肌肉的特殊细胞，使他们能以超人般的速度移动。,VRE_MoveSpeed_ExtremelyQuick.description,GeneDef/GeneDef.xml,def
+VRE_MoveSpeed_ExtremelyQuick.label,蹑影追风,VRE_MoveSpeed_ExtremelyQuick.label,GeneDef/GeneDef.xml,def
+VRE_Nocturnal.description,这种基因的携带者喜欢在夜间工作。他们在夜间（23时-6时）心情不错而白天（11时-18时）会有点低落。,VRE_Nocturnal.description,GeneDef/GeneDef.xml,def
+VRE_Nocturnal.label,夜猫子,VRE_Nocturnal.label,GeneDef/GeneDef.xml,def
+VRE_OnlySideburns.description,这种基因的男性携带者面部两侧会快速长出胡须。,VRE_OnlySideburns.description,GeneDef/GeneDef.xml,def
+VRE_OnlySideburns.label,侧胡须,VRE_OnlySideburns.label,GeneDef/GeneDef.xml,def
+VRE_PackMentality.description,这种基因的携带者更倾向于形成关系紧密的族群团体。族群成员越多，他们就越开心。,VRE_PackMentality.description,GeneDef/GeneDef.xml,def
+VRE_PackMentality.label,族群意识,VRE_PackMentality.label,GeneDef/GeneDef.xml,def
+VRE_Photophobia.description,这种基因的携带者会极度惧怕光线。携带者靠近光源时可能会迅速进入精神崩溃。,VRE_Photophobia.description,GeneDef/GeneDef.xml,def
+VRE_Photophobia.label,恐光症,VRE_Photophobia.label,GeneDef/GeneDef.xml,def
+VRE_SpeechInability.description,这种基因的携带者失去了理解语言和沟通交流的能力。,VRE_SpeechInability.description,GeneDef/GeneDef.xml,def
+VRE_SpeechInability.label,语言退化,VRE_SpeechInability.label,GeneDef/GeneDef.xml,def
+VRE_SuperiorDarkVision.description,这种基因的携带者在微光环境中的视力要比光亮环境中更好，且没有黑暗相关的心情减益。他们在视网膜后有一层反射膜以增强瞳孔收光强度。,VRE_SuperiorDarkVision.description,GeneDef/GeneDef.xml,def
+VRE_SuperiorDarkVision.label,卓越夜视,VRE_SuperiorDarkVision.label,GeneDef/GeneDef.xml,def
+VRE_SuperiorDodge.description,这种基因的携带者可以轻松地闪避袭来的近战攻击。他们的感官敏锐度得到大幅强化，能在一定程度上预判敌人的动作。,VRE_SuperiorDodge.description,GeneDef/GeneDef.xml,def
+VRE_SuperiorDodge.label,卓越闪避,VRE_SuperiorDodge.label,GeneDef/GeneDef.xml,def
+VRE_Territorial.description,这种基因的携带者待在自己的领地内会更加安心，而远行离开时则会更加不安。,VRE_Territorial.description,GeneDef/GeneDef.xml,def
+VRE_Territorial.label,领地眷恋,VRE_Territorial.label,GeneDef/GeneDef.xml,def
+VRE_WarHowl.description,这种基因的携带者可以进行激励战嚎，用一种强大的嚎叫声发起灵能链接以强化附近同伴的战斗能力。,VRE_WarHowl.description,GeneDef/GeneDef.xml,def
+VRE_WarHowl.label,激励战嚎,VRE_WarHowl.label,GeneDef/GeneDef.xml,def
+VRE_EndogermLossShock.description,此人的系谱基因最近被移除或者排出，新陈代谢和激素分泌的稳定性遭到破坏，导致其免疫系统进入持续数天的衰弱状态，暂时会感到身体乏力和昏昏欲睡。,VRE_EndogermLossShock.description,HediffDef/HediffDef.xml,def
+VRE_EndogermLossShock.label,基因缺失冲击,VRE_EndogermLossShock.label,HediffDef/HediffDef.xml,def
+VRE_EndogerminationComa.description,此人体内被植入了系谱胚芽。系谱胚芽需要一定时间才能融入宿主，并改变身体的基因和化学成分。由于系谱胚芽引起的昏迷，此人在此期间无法安全醒来。\n\n在良好的医疗设施与熟练的医生帮助下植入系谱胚芽，可以缩短昏迷时间。,VRE_EndogerminationComa.description,HediffDef/HediffDef.xml,def
+VRE_EndogerminationComa.label,系谱胚芽昏迷,VRE_EndogerminationComa.label,HediffDef/HediffDef.xml,def
+VRE_MoveSpeed_ExtremelyQuick.description,这种基因的携带者体内有种可以刺激并活化肌肉的特殊细胞，使他们能以超人般的速度移动。,VRE_MoveSpeed_ExtremelyQuick.description,HediffDef/HediffDef.xml,def
+VRE_MoveSpeed_ExtremelyQuick.label,蹑影追风,VRE_MoveSpeed_ExtremelyQuick.label,HediffDef/HediffDef.xml,def
+VRE_WarHowlHediff.description,激励战嚎赋予的战斗能力强化。此效果将持续3小时，且最多可叠加10次。,VRE_WarHowlHediff.description,HediffDef/HediffDef.xml,def
+VRE_WarHowlHediff.label,激励战嚎,VRE_WarHowlHediff.label,HediffDef/HediffDef.xml,def
+VRE_AbsorbGermline.reportString,正在从TargetA处吸收系谱胚芽。,VRE_AbsorbGermline.reportString,JobDef/JobDef.xml,def
+VRE_Photophobia.label,恐光症,VRE_Photophobia.label,MentalBreakDef/MentalBreakDef.xml,def
+VRE_Photophobia.baseInspectLine,精神状态：逃离光源,VRE_Photophobia.baseInspectLine,MentalStateDef/MentalStateDef.xml,def
+VRE_Photophobia.beginLetter,{0}正在逃离光源。,VRE_Photophobia.beginLetter,MentalStateDef/MentalStateDef.xml,def
+VRE_Photophobia.beginLetterLabel,逃离光源,VRE_Photophobia.beginLetterLabel,MentalStateDef/MentalStateDef.xml,def
+VRE_Photophobia.label,恐光症,VRE_Photophobia.label,MentalStateDef/MentalStateDef.xml,def
+VRE_Photophobia.recoveryMessage,{0}不再逃离光源。,VRE_Photophobia.recoveryMessage,MentalStateDef/MentalStateDef.xml,def
+VRE_PackMember.label,族群成员,VRE_PackMember.label,PawnRelationDef/PawnRelationDef.xml,def
+VRE_PackMember.labelFemale,族群成员,VRE_PackMember.labelFemale,PawnRelationDef/PawnRelationDef.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.0,wolfmanShuttleCrashedLetterLabel->穿梭机坠毁,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.1,wolfmanShuttleCrashedLetterText->一艘载有1位化狼种领袖和[WolfmenCount]名化狼种难民的穿梭机坠毁在了附近。他们将于此处稍作休整，准备再次踏上冒险旅途。,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.2,reinforcementsArrivedLetterLabel->化狼种增援,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.3,reinforcementsArrivedLetterText->化狼种难民已呼叫了空投增援部队。,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.4,letterLabelBeggarsBetrayed->难民被背叛,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questContentRules.rulesStrings.5,letterTextBeggarsBetrayed->你的行为背叛了化狼种难民，他们现在会诉诸武力以保护自己。,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questDescriptionRules.rulesStrings.0,questDescription->我们收到了一个求救信号！一艘载有1位化狼种领袖和[WolfmenCount]名化狼种难民的穿梭机在航行时出现故障。他们请求你允许他们迫降在[map_definite]附近。\n\n一旦飞船成功迫降，这些化狼种难民将会于原地稍作休整，随后继续踏上冒险旅途。当然，你也可以趁机背叛这些化狼种并攻击他们。如果你能抓住他们中的一员，就可以迫使其将你的一个殖民者变成化狼种。\n\n[wolfmenInfo],li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questDescriptionRules.rulesStrings.1,wolfmenInfo->(*Gray)关于化狼种：\n有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于人形态（白天）的他们与智人种几乎无异，但可以同他人分享自己的系谱胚芽。而处于狼形态（晚上）的他们不仅拥有更出色的近战能力、自愈能力与移动速度，还能使用战嚎来激励附近的同伴，不过代价则是会失去语言能力。激励战嚎的效果可通过多次叠加变得越来越强。(/Gray),li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.0,questName->[shipAdjective][shipNoun],li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.1,shipAdjective->化狼,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.2,shipAdjective->狼人,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.3,shipAdjective->化狼种,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.4,shipAdjective->群狼,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.5,shipAdjective->夜行,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.6,shipAdjective->嚎叫,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.7,shipAdjective->勇狼,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.8,shipAdjective->犬狼,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.9,shipNoun->飞船,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.10,shipNoun->穿梭机,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.11,shipNoun->飞行器,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.12,shipNoun->坠毁,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.13,shipNoun->迫降,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmenTransport.questNameRules.rulesStrings.14,shipNoun->残骸,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_WolfmanBeards.label,化狼种,VRE_WolfmanBeards.label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
+KilledPackMember.stages.0.label,杀了族群成员,KilledPackMember.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+LostPackMember.stages.0.description,我们中的一名重要的族群成员失踪了，不知何时才能再次重逢？,LostPackMember.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+LostPackMember.stages.0.label,族群成员{0}失踪,LostPackMember.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+PackMemberDied.stages.0.description,我们中的一名族群成员死了，我们族群的实力也因此变弱了。,PackMemberDied.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+PackMemberDied.stages.0.label,族群成员{0}死亡,PackMemberDied.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+SoldPackMember.stages.0.description,我们怎么能卖掉情同手足的族群成员？这种行为是对我们族群的玷污！,SoldPackMember.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+SoldPackMember.stages.0.label,族群成员{0}被贩卖,SoldPackMember.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_IntenseLightSensitivity.stages.0.description,这里太亮了！该死的光线让我的皮肤好痛！,VRE_IntenseLightSensitivity.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_IntenseLightSensitivity.stages.0.label,光线过敏,VRE_IntenseLightSensitivity.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_LightSensitivity.stages.0.description,我不喜欢周围刺眼的光线。,VRE_LightSensitivity.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_LightSensitivity.stages.0.label,光线敏感,VRE_LightSensitivity.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_PackMentality.stages.0.description,我们的族群正日益壮大。族群成员越多，我们过的就越安心。,VRE_PackMentality.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_PackMentality.stages.0.label,族群意识,VRE_PackMentality.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_Photophobia.stages.0.description,周围的光线让我非常焦虑，就好像它把我烧着了一样！,VRE_Photophobia.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_Photophobia.stages.0.label,恐光,VRE_Photophobia.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_Lycan.description,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于狼形态（晚上）的他们不仅拥有更出色的近战能力、自愈能力与移动速度，还能使用战嚎来激励附近的同伴，不过代价则是会失去语言能力。激励战嚎的效果可通过多次叠加变得越来越强。\n\n由于每支新生的化狼种族群都喜欢编造属于自己的起源故事，他们背后的真实历史究竟如何已无从考证。五花八门的阴谋论自此而生，不过多数都不约而同地提到了血族——因为两者的基因存在相似性。目前流传最广的一种说法是：有位血族和一名毛绒种坠入爱河，并通过植入基因将其变成了自己的同类。然而这名毛绒种在转化时便已怀有身孕，胎儿因此患上了罕见的并发症。这个孩子虽然平安出生，但随后就被父母无情抛弃，是路过的流浪狗将他抚养成人。最终，命途多舛的他成功组建了自己的家庭，甚至还将一些有着相同遭遇或情投意合的人纳入其中。不过无论是否存在血缘关系，他都把自己的家人看得和生命一样重要。,VRE_Lycan.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Lycan.descriptionShort,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于狼形态（晚上）的他们不仅拥有更出色的近战能力、自愈能力与移动速度，还能使用战嚎来激励附近的同伴，不过代价则是会失去语言能力。激励战嚎的效果可通过多次叠加变得越来越强。,VRE_Lycan.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Lycan.label,化狼种（狼形态）,VRE_Lycan.label,XenotypeDef/XenotypeDef.xml,def
+VRE_Wolfman.description,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于人形态（白天）的他们与智人种几乎无异，但可以同他人分享自己的系谱胚芽。\n\n由于每支新生的化狼种族群都喜欢编造属于自己的起源故事，他们背后的真实历史究竟如何已无从考证。五花八门的阴谋论自此而生，不过多数都不约而同地提到了血族——因为两者的基因存在相似性。目前流传最广的一种说法是：有位血族和一名毛绒种坠入爱河，并通过植入基因将其变成了自己的同类。然而这名毛绒种在转化时便已怀有身孕，胎儿因此患上了罕见的并发症。这个孩子虽然平安出生，但随后就被父母无情抛弃，是路过的流浪狗将他抚养成人。最终，命途多舛的他成功组建了自己的家庭，甚至还将一些有着相同遭遇或情投意合的人纳入其中。不过无论是否存在血缘关系，他都把自己的家人看得和生命一样重要。,VRE_Wolfman.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Wolfman.descriptionShort,有关化狼种的起源可谓众说纷纭，时至今日尚未有一个确切的定论。踪迹遍布各个殖民世界的他们在缺少制约因素的情况下肆意繁衍生息，并为扩张壮大族群而争抢地盘。化狼种的肉体会因昼夜更替而发生变化，处于人形态（白天）的他们与智人种几乎无异，但可以同他人分享自己的系谱胚芽。,VRE_Wolfman.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Wolfman.label,化狼种（人形态）,VRE_Wolfman.label,XenotypeDef/XenotypeDef.xml,def

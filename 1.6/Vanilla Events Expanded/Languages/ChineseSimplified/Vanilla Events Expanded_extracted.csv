@@ -1,228 +1,425 @@
 key,text,tag,file,type
-LetterLabelAnimalPodCrash,Animal transport pod crash,LetterLabelAnimalPodCrash,VEE_Incidents.xml,keyed
-AnimalPodCrash,"A crate with a {PAWN_kind} called {PAWN_nameDef} is crashing in a transport pod nearby. If it survives the crash it will be badly wounded.
+VEE_AnimalPodCrashLabel,Animal pod crash,VEE_AnimalPodCrashLabel,VEE_Incidents.xml,keyed
+VEE_AnimalPodCrashDesc,"A transport pod carrying a {PAWN_kind} called {PAWN_nameDef} is crashing nearby. If it survives the crash, it will be badly wounded.\n\nIf you tend to its wounds, it may decide to stick around.",VEE_AnimalPodCrashDesc,VEE_Incidents.xml,keyed
+VEE_AnimalPodCrashLabel_AceptedJoining,Rescued animal joined,VEE_AnimalPodCrashLabel_AceptedJoining,VEE_Incidents.xml,keyed
+VEE_AnimalPodCrashDesc_AceptedJoining,The animal you rescued is joining the colony.,VEE_AnimalPodCrashDesc_AceptedJoining,VEE_Incidents.xml,keyed
+VEE_AnimalPodCrashLabel_RefusedJoining,Rescued animal didn't join,VEE_AnimalPodCrashLabel_RefusedJoining,VEE_Incidents.xml,keyed
+VEE_AnimalPodCrashDesc_RefusedJoining,The animal you rescued isn't joining the colony.,VEE_AnimalPodCrashDesc_RefusedJoining,VEE_Incidents.xml,keyed
+VEE_TraitorLabel,Traitor: {PAWN_nameDef},VEE_TraitorLabel,VEE_Incidents.xml,keyed
+VEE_TraitorDesc,{PAWN_nameDef} has revealed {PAWN_possessive} true colors!\n\n{PAWN_pronoun} was an agent of {Hostile_FactionName} sent to infiltrate your colony. {PAWN_pronoun} has violently turned against you and is now attacking your settlement from the inside. You can subdue or kill {PAWN_objective}!,VEE_TraitorDesc,VEE_Incidents.xml,keyed
+VEE_TraitorGroupLabel,Raid (Visitors),VEE_TraitorGroupLabel,VEE_Incidents.xml,keyed
+VEE_TraitorGroupDesc,The visitors turned out to be a deceptive raid from {0}. They are attacking immediately.,VEE_TraitorGroupDesc,VEE_Incidents.xml,keyed
+VEE_OrbitalCrashLabel,Orbital ship crash,VEE_OrbitalCrashLabel,VEE_Incidents.xml,keyed
+VEE_OrbitalCrashDesc,"A massive orbital ship from {0} has suffered a catastrophic structural failure in orbit directly above your region!\n\nFor the next several hours, massive chunks of hull, volatile engine components, cargo bays, and escape pods will rain down across the area.\n\nKeep your colonists under roofs or carefully dodge the falling debris. Once the shower ends, there will be a lot of resources to salvage, and likely survivors to rescue from the wreckage.",VEE_OrbitalCrashDesc,VEE_Incidents.xml,keyed
+VEE_ShuttleCrashLabel,Shuttle crash,VEE_ShuttleCrashLabel,VEE_Incidents.xml,keyed
+VEE_ShuttleCrashDesc,"A heavily damaged shuttle is plummeting from the sky and will violently crash nearby.\n\nThe impact will scatter chemfuel and ignite a dangerous fire.\n\nCargo and passengers will be found among the wreckage.\n\nYou must act quickly if you want to rescue the survivors, salvage the cargo, and stop the fire from spreading out of control.",VEE_ShuttleCrashDesc,VEE_Incidents.xml,keyed
+VEE_EarthquakeLabel,Earthquake (magnitude {0}),VEE_EarthquakeLabel,VEE_Incidents.xml,keyed
+VEE_EarthquakeDesc,A magnitude {0} earthquake has struck the region!\n\nThe violent shaking has ruptured the ground and caused severe structural damage near the epicenter. Repairs may be required.,VEE_EarthquakeDesc,VEE_Incidents.xml,keyed
+VEE_WeaponCargoPodLabel,Cargo pods (weapon),VEE_WeaponCargoPodLabel,VEE_Incidents.xml,keyed
+VEE_WeaponCargoPodDesc,"You have detected a cargo pod landing nearby!\n\nIt seems to have carried some weapon, which you can retrieve from the wreckage.",VEE_WeaponCargoPodDesc,VEE_Incidents.xml,keyed
+VEE_ApparelCargoPodLabel,Cargo pods (apparel),VEE_ApparelCargoPodLabel,VEE_Incidents.xml,keyed
+VEE_ApparelCargoPodDesc,"You have detected a cluster of cargo pods landing nearby!\n\nThey seem to contain random apparel, which you can retrieve from the wreckage.",VEE_ApparelCargoPodDesc,VEE_Incidents.xml,keyed
+VEE_CaravanAnimalsWanderLabel,Caravan animals wander in,VEE_CaravanAnimalsWanderLabel,VEE_Incidents.xml,keyed
+VEE_CaravanAnimalsWanderDesc,"A small group of {0} has wandered into the area from the wilderness.\n\nThey appear to be the remnants of a lost or destroyed merchant caravan, as they are burdened with packs full of trading goods.\n\nYou can attempt to tame the animals to claim them and their cargo safely, or you can hunt them down to forcibly take the supplies.",VEE_CaravanAnimalsWanderDesc,VEE_Incidents.xml,keyed
+VEE_CropSproutLabel,Wild {0} sprout,VEE_CropSproutLabel,VEE_Incidents.xml,keyed
+VEE_CropSproutDesc,"A grove of wild {0} has sprouted nearby!\n\nIf you wait for the plants to grow, you'll be able to harvest them.",VEE_CropSproutDesc,VEE_Incidents.xml,keyed
+VEE_BattleAnimalsWanderLabel,Battle animals wander in,VEE_BattleAnimalsWanderLabel,VEE_Incidents.xml,keyed
+VEE_BattleAnimalsWanderDesc,"A small pack of {0} has wandered into the area from the wilderness.\n\nThey appear to be accustomed to human presence, and have immediately bonded with the colony. \n\nGiven their natural combat capabilities, they will make excellent defensive pets if you assign a handler to train them. Alternatively, if you cannot afford to feed them, they can be slaughtered for food.",VEE_BattleAnimalsWanderDesc,VEE_Incidents.xml,keyed
+VEE_WildMenWanderLabel,Wild men wander in,VEE_WildMenWanderLabel,VEE_Incidents.xml,keyed
+VEE_WildMenWanderDesc,"A small tribe of humans living among wild animals has wandered into the area.\n\nThey are primitive and hungry, and will actively forage for food, which includes eating your crops or raiding unsecured food stockpiles.\n\nYou can attempt to tame them one by one to add them to your colony, arrest them, or deal with them by force if they become too much of a nuisance.",VEE_WildMenWanderDesc,VEE_Incidents.xml,keyed
+VEE_HuntingPartyLabel,Hunting party,VEE_HuntingPartyLabel,VEE_Incidents.xml,keyed
+VEE_HuntingPartyDesc,"A small hunting party from {0} has entered the area.\n\nThey have come to hunt the local wildlife for meat and leather. They are peaceful and will not attack your colonists, but they may deplete the local game. Once each hunter bags an animal, they will pack up their kills and leave.",VEE_HuntingPartyDesc,VEE_Incidents.xml,keyed
+VEE_ManhunterSingleArrivalLabel,Manhunter: {0},VEE_ManhunterSingleArrivalLabel,VEE_Incidents.xml,keyed
+VEE_ManhunterSingleArrivalDesc,"A lone, scaria-infected {0} has entered the area from the wilderness.\n\nIt is entirely rabid and will aggressively attack any human it sees. Keep your colonists inside or draft them to deal with the threat.\n\nBecause of the disease, it will likely die on its own in a few days.",VEE_ManhunterSingleArrivalDesc,VEE_Incidents.xml,keyed
+VEE_CrashlandedLabel,Crashlanded,VEE_CrashlandedLabel,VEE_Incidents.xml,keyed
+VEE_CrashlandedDesc,"Three escape pods have slammed into the ground nearby. \n\nThree survivors have emerged from the wreckage, looking dazed and lost. They appear to have barely escaped a ship being torn apart in orbit. They will likely rest here to recover from cryptosleep sickness before moving on.",VEE_CrashlandedDesc,VEE_Incidents.xml,keyed
+VEE_CrashlandedChoiceLabel,Survivors offer to join,VEE_CrashlandedChoiceLabel,VEE_Incidents.xml,keyed
+VEE_CrashlandedChoiceText,"The crashlanded survivors have noticed your colony's struggling numbers. Realizing that survival on the rim is nearly impossible alone, they have offered to join your settlement, bringing their pet and supplies with them.\n\nDo you accept their offer?",VEE_CrashlandedChoiceText,VEE_Incidents.xml,keyed
+VEE_CrashlandedLeaving,Crashlanding survivors are packing their things and leaving.,VEE_CrashlandedLeaving,VEE_Incidents.xml,keyed
+VEE_WhiteoutRefugees,Desperate refugees,VEE_WhiteoutRefugees,VEE_Incidents.xml,keyed
+VEE_WhiteoutRefugeesText,"A small group of {0} freezing survivors has appeared at the edge of your settlement.\n\nThey are severely hypothermic and starving due to the ongoing whiteout. They are begging you to open your doors and share your warmth and food.\n\nBe warned: they have the wild look of desperate people. If you turn them away to freeze in the snow, they will likely try to take your shelter by force.\n\nWill you accept them?",VEE_WhiteoutRefugeesText,VEE_Incidents.xml,keyed
+VEE_WhiteoutRefugees_Accepted,The refugees are grateful for your mercy and have joined the colony to recover from their ordeal.,VEE_WhiteoutRefugees_Accepted,VEE_Incidents.xml,keyed
+VEE_WhiteoutRefugees_Rejected,"The refugees have turned on you! Betrayed and desperate, they have sworn to take your shelter by force.\n\nThey are attacking immediately.",VEE_WhiteoutRefugees_Rejected,VEE_Incidents.xml,keyed
+VEE_Young,Young,VEE_Young,VEE_Incidents.xml,keyed
+VEE_Elder,Elder,VEE_Elder,VEE_Incidents.xml,keyed
+VEE_Male,Male,VEE_Male,VEE_Incidents.xml,keyed
+VEE_Female,Female,VEE_Female,VEE_Incidents.xml,keyed
+VEE_CurrentStage,Current stage: {0}. Stage has been active for {1},VEE_CurrentStage,VEE_Incidents.xml,keyed
+VEE_ResetSettings,Reset Settings,VEE_ResetSettings,VEE_Settings.xml,keyed
+VEE_NeedToBeIngame,You need to be ingame to end game conditions,VEE_NeedToBeIngame,VEE_Settings.xml,keyed
+VEE_StopWorldCondition,Stop world condition...,VEE_StopWorldCondition,VEE_Settings.xml,keyed
+VEE_StopMapCondition,Stop map condition...,VEE_StopMapCondition,VEE_Settings.xml,keyed
+VEE_HideHazeVisualEffects,Hide haze visual effects,VEE_HideHazeVisualEffects,VEE_Settings.xml,keyed
+VEE_HideHazeVisualEffectsDesc,"Remove the haze visual effect that appears with the ""Scorch"" purple event. This only affects the visual effect.",VEE_HideHazeVisualEffectsDesc,VEE_Settings.xml,keyed
+ADJLabel,获救动物不加入,ADJLabel,VEE_Incidents.xml,keyed
+ADJLetter,你救助的动物未加入殖民地。,ADJLetter,VEE_Incidents.xml,keyed
+AJLabel,获救动物加入,AJLabel,VEE_Incidents.xml,keyed
+AJLetter,你救助的动物加入殖民地了。,AJLetter,VEE_Incidents.xml,keyed
+AnimalPodCrash,一个运输舱在附近坠毁了，里面载有名叫{PAWN_nameDef}的{PAWN_kind}。\n\n即使在撞击后活了下来，它也会受重伤。如果你救援，它可能会加入，也可能回归野生状态。,AnimalPodCrash,VEE_Incidents.xml,keyed
+BAWI,一群被遗弃或迷路的{0}游荡到本地区。\n\n它们似乎习惯与人类相处，并且加入了殖民地。,BAWI,VEE_Incidents.xml,keyed
+BAWILabel,游荡的战兽,BAWILabel,VEE_Incidents.xml,keyed
+CAWI,一群被遗弃或迷路的{PAWN_kind}游荡到本地区。\n\n他们似乎曾属于某个商队，而且仍然随身携带贵重物品。如果你驯服或杀死它们，就可以得到这些物品。否则，它们将在几天后离开。,CAWI,VEE_Incidents.xml,keyed
+CAWILabel,游荡的驮运动物,CAWILabel,VEE_Incidents.xml,keyed
+CPA,你侦测到了一组货舱在附近坠毁了。\n\n你或许能在残骸中找到不少有用的东西。,CPA,VEE_Incidents.xml,keyed
+CPALabel,货舱坠毁（装备）,CPALabel,VEE_Incidents.xml,keyed
+CPW,你侦测到了一组货舱在附近坠毁了。\n\n你或许能在残骸中找到不少有用的东西。,CPW,VEE_Incidents.xml,keyed
+CPWLabel,货舱坠毁（武器）,CPWLabel,VEE_Incidents.xml,keyed
+CS1,一大片,CS1,VEE_Incidents.xml,keyed
+CS2,在附近发芽了。如果静待它们长至成熟，便可以收获大量的食物！\n\n如果未及时收获，这些作物将会缓慢枯萎。,CS2,VEE_Incidents.xml,keyed
+CSLabel,作物萌芽,CSLabel,VEE_Incidents.xml,keyed
+Earthquake,这颗星球的自然地壳运动引发了小规模的局部地震。这可能会导致屋顶倒塌且部分建筑受损。,Earthquake,VEE_Incidents.xml,keyed
+EarthquakeLabel,局部地震,EarthquakeLabel,VEE_Incidents.xml,keyed
+HP,一群来自{0}的猎人正经过这个地区。他们会在这里狩猎逗留数小时，然后继续前进。,HP,VEE_Incidents.xml,keyed
+HPLabel,狩猎小队,HPLabel,VEE_Incidents.xml,keyed
+LetterLabelAnimalPodCrash,动物运输舱坠毁,LetterLabelAnimalPodCrash,VEE_Incidents.xml,keyed
+ShuttleCrash,一艘穿梭机在附近坠毁了。即使有幸存者在撞击后活了下来，也会受重伤。你或许能在残骸中找到不少有用的东西。\n\n幸存者们不属于任何派系。你可以救援他们并希望其加入，或是为了招募或奴役而俘虏他们。,ShuttleCrash,VEE_Incidents.xml,keyed
+ShuttleCrashLabel,穿梭机坠毁,ShuttleCrashLabel,VEE_Incidents.xml,keyed
+SpaceBattle,数支舰队正在此星球的上空激战。流弹和碎片残骸可能会坠落至此地区，并引发大规模的火灾。,SpaceBattle,VEE_Incidents.xml,keyed
+SpaceBattleLabel,太空战,SpaceBattleLabel,VEE_Incidents.xml,keyed
+Traitor,之前加入你殖民地的{PAWN_nameDef}，实际上是敌对派系{PAWN_factionName}的卧底！你可以为了招募或奴役而俘虏{PAWN_factionName}。,Traitor,VEE_Incidents.xml,keyed
+TraitorLabel,背叛者！,TraitorLabel,VEE_Incidents.xml,keyed
+WMWI,一支处于前石器时代的小型野人部落游荡到本地区，你可以试着驯服他们。,WMWI,VEE_Incidents.xml,keyed
+WMWILabel,游荡的野人,WMWILabel,VEE_Incidents.xml,keyed
+APCBaseC,动物运输舱坠毁,APCBaseC,VEE_Settings.xml,keyed
+BAWIBaseC,游荡的战兽,BAWIBaseC,VEE_Settings.xml,keyed
+BCS,打开事件基础触发率设置,BCS,VEE_Settings.xml,keyed
+BReset,重设,BReset,VEE_Settings.xml,keyed
+CAWIBaseC,游荡的驮运动物,CAWIBaseC,VEE_Settings.xml,keyed
+CEBC,<color=cyan><b>更改事件的基础触发率（设置为0以禁用）：</b></color>,CEBC,VEE_Settings.xml,keyed
+CPABaseC,货舱坠毁（装备）,CPABaseC,VEE_Settings.xml,keyed
+CPWBaseC,货舱坠毁（武器）,CPWBaseC,VEE_Settings.xml,keyed
+CSBaseC,作物萌芽,CSBaseC,VEE_Settings.xml,keyed
+DBaseC,旱灾,DBaseC,VEE_Settings.xml,keyed
+EBaseC,局部地震,EBaseC,VEE_Settings.xml,keyed
+ETPE,触发的最小天数：,ETPE,VEE_Settings.xml,keyed
+GCMReset,终止当前地图上的所有异常状态,GCMReset,VEE_Settings.xml,keyed
+GCMResetOBO,终止当前地图上的异常状态...,GCMResetOBO,VEE_Settings.xml,keyed
+GCWReset,终止星球上的所有异常状态,GCWReset,VEE_Settings.xml,keyed
+GCWResetOBO,终止星球上的异常状态...,GCWResetOBO,VEE_Settings.xml,keyed
+GWBaseC,气候变暖,GWBaseC,VEE_Settings.xml,keyed
+HPBaseC,狩猎聚会,HPBaseC,VEE_Settings.xml,keyed
+HSBaseC,雹灾,HSBaseC,VEE_Settings.xml,keyed
+IABaseC,冰河时代,IABaseC,VEE_Settings.xml,keyed
+LNBaseC,无尽长夜,LNBaseC,VEE_Settings.xml,keyed
+MSBaseC,陨石雨,MSBaseC,VEE_Settings.xml,keyed
+MinTPE,再次触发的最小天数：,MinTPE,VEE_Settings.xml,keyed
+NeedToBeIngame,只能在存档内终止异常状态,NeedToBeIngame,VEE_Settings.xml,keyed
+PBBaseC,灵爆,PBBaseC,VEE_Settings.xml,keyed
+PES,<color=cyan><b>紫色事件设置：</b></color>,PES,VEE_Settings.xml,keyed
+PRBaseC,灵能雾雨,PRBaseC,VEE_Settings.xml,keyed
+SCBaseC,穿梭机坠毁,SCBaseC,VEE_Settings.xml,keyed
+SCat,原版活动扩展,SCat,VEE_Settings.xml,keyed
+SPBaseC,太空战,SPBaseC,VEE_Settings.xml,keyed
+WJTBaseC,流浪者加入,WJTBaseC,VEE_Settings.xml,keyed
+WMWIBaseC,游荡的野人,WMWIBaseC,VEE_Settings.xml,keyed
+VEE_Whiteout.label,whiteout,label,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.description,"A catastrophic global deep freeze that plunges the planet into extreme cold, halting all human travel and trade while forcing the world to survive an extended, dangerous winter.",description,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.endMessage,The whiteout is ending.,endMessage,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.0.letterLabel,the frost,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.0.letterText,"Atmospheric temperatures are steadily dropping across the planet.\n\nThis is not a standard cold snap. You predict a catastrophic deep freeze is approaching, eventually leading to a complete whiteout. You have a short window to stockpile fuel, harvest your remaining crops, and build heaters before the true cold sets in.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.1.letterLabel,the deep freeze,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.1.letterText,"The cold has deepened drastically.\n\nWildlife is fleeing the region, and the flora is dying off. Ensure your colony stays indoors and that your power grid can handle the immense strain of constant heating. The worst is still yet to come.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.2.letterLabel,the whiteout,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.2.letterText,"The whiteout has arrived.\n\nTemperatures have plummeted to unsurvivable levels. Human travel across the planet is now entirely unadvised; you will receive no trade caravans or human raids. However, the bitter cold does not bother mechanoids.\n\nIf you persevere, the freeze will eventually break.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.3.letterLabel,the thaw,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Whiteout.modExtensions.0.stages.3.letterText,"The skies are finally clearing and the bitter cold is beginning to recede.\n\nThe whiteout is ending. Temperatures will slowly return to normal over the next quadrum, and life will eventually return.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.label,Scorch,label,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.description,"A catastrophic global heatwave that plunges the planet into extreme heat, halting all outdoor farming and travel while forcing the world to survive an extended, dangerous summer.",description,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.endMessage,The scorch is ending,endMessage,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.0.letterLabel,the swelter,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.0.letterText,"The planet's atmosphere is beginning to trap immense amounts of solar radiation, bathing the region in an unnatural, oppressive heat.\n\nTravellers warn that this is just the beginning of a massive thermal event. Temperatures will continue to rise drastically. You have a short window to secure your food supply, build coolers, and tailor protective headgear for your colonists before the sun becomes deadly.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.1.letterLabel,the scorch,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.1.letterText,"The heat has reached dangerous levels, and rain clouds have vanished completely.\n\nOutdoor crops are struggling to grow in the baked earth. Furthermore, the intense UV radiation is causing sun sickness for anyone caught outside without a hat. This sickness makes victims extremely susceptible to heatstroke. Keep your colonists under roofs or ensure they are wearing headgear.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.2.letterLabel,the inferno,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.2.letterText,"The heat has peaked into a catastrophic inferno. \n\nA thick, sweltering haze has settled over the area, and outdoor plant growth has completely halted. Worse yet, the superheated atmosphere is generating massive dry thunderstorms. Expect frequent lightning strikes and devastating wildfires.\n\nStay indoors, keep the coolers running, and wait for the rain to come back.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.3.letterLabel,the relief,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Scorch.modExtensions.0.stages.3.letterText,"The oppressive haze is finally lifting, and the sun's glare seems less deadly today.\n\nThe scorch is ending. Temperatures will slowly return to normal over the coming days, and rain clouds will soon return.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.label,long night,label,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.description,"A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.",description,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.endMessage,The long night is ending,endMessage,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.0.letterLabel,the penumbra,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.0.letterText,"A space entity of unimaginable size has made first contact with a local star, resulting in the beginning of a long lasting eclipse.\n\nThe daylight is beginning to dim, casting a vast penumbra over the planet. Solar output and temperatures will continue to drop as the eclipse deepens. Prepare your power grids and indoor agriculture before the true darkness arrives.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.1.letterLabel,the umbra,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.1.letterText,"The celestial entity has begun to cross the center of the sun.\n\nThe planet has been plunged into a deep, freezing twilight. Solar generators are now struggling to produce power, and surface flora is dying. Rely on artificial lights and indoor heating to survive the coming black.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.2.letterLabel,the totality,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.2.letterText,"The sun has been completely blotted out. \n\nTotality has been achieved, and an endless, freezing night has fallen across the world. The celestial entity is emitting a heavy cosmic resonance. Your colonists will tire much faster than normal, and their psychic sensitivity has been dangerously amplified.\n\nThe animals became a lot more aggressive. Guard your brightly lit base against the nocturnal predators and subterranean insectoids.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.3.letterLabel,the emergence,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.3.letterText,"A brilliant flash of light has pierced the horizon!\n\nThe cosmic entity is finally shifting away from the sun's center. Totality has ended. The absolute darkness has broken into twilight. Your solar panels will begin generating power once again, and plants will resume growth as the temperature increases.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.4.letterLabel,the restoration,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_LongNight.modExtensions.0.stages.4.letterText,"The celestial object is making its final pass across the sun.\n\nThe long night is ending. Over the coming days, the remaining shadows will clear, temperatures will normalize, and the planet will fully awaken from the dark.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.label,psychic bloom,label,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.description,"A dimensional rift tears through the sky, blanketing the world in a perpetual purple aurora while alien seedlings sprout and mutate local flora into psychic lotuses, forcing the world to manage rapidly growing, otherworldly vegetation and intensifying psychic pressure.",description,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.endMessage,The psychic bloom is ending,endMessage,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.0.letterLabel,the seeding,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.0.letterText,"The veil between our reality and somewhere else is wearing dangerously thin.\n\nA tear in the dimensional fabric has ignited a permanent, unnatural purple aurora across the sky. Where the psychic energy bleeds through to the surface, bizarre, alien seedlings are manifesting in the soil. While they are harmless for now, they do not belong in this dimension. You may want to uproot them before they anchor themselves to our reality.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.1.letterLabel,the bloom,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.1.letterText,"The dimensional overlap is widening. The seedlings have matured into psychic lotuses, and they are actively terraforming our world to match their own.\n\nThe lotuses are mutating nearby flora into vibrant, otherworldly variants, and the ambient psychic sensitivity of everyone in the region has doubled.\n\nBeware the weather, as clouds from the other side are bleeding through. Psychic rain can have devastating effects on anyone caught outside, as time behaves differently in its home dimension.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.2.letterLabel,the superbloom,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.2.letterText,"The boundary between realities has completely collapsed!\n\nThe otherworldly flora has entered a catastrophic superbloom, spreading at an uncontrollable rate. Worse, the psychic lotuses are acting as conduits for the crushing psychic weight of an entirely different universe. The intensity of this maddening drone is directly tied to how many lotuses are anchoring the rift to your map.\n\nYou must sever their connection by cutting down the lotuses immediately, or the sheer psychic pressure of another dimension will drive your colonists insane.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.3.letterLabel,the withering,letterLabel,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_PsychicBloom.modExtensions.0.stages.3.letterText,"Reality has violently reasserted itself.\n\nThe dimensional rift has snapped shut. Cut off from the psychic energy of their home universe, the superbloom has instantly collapsed into a hideous, withered wasteland. The maddening drone is gone, but the dead flora will take years to decay naturally. You will need to burn or chop away these wilted plants to make room for your crops to return.\n\nPsychic Rain remains a lingering threat until the sky fully heals and the aurora dissipates.",letterText,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+PsychicRain.label,灵能雾雨,label,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+PsychicRain.description,一个危险的灵能实体正在引发亚原子扰动，使大气层的粒子也产生共振。一场似乎永无尽头的超自然雾雨已经开始，时间结构被打乱。任何不在屋顶下的人类和动物都会加速衰老。这场全球范围的气候异常将持续至少一个季度，至多数年。,description,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+PsychicRain.endMessage,灵能雾雨结束了。,endMessage,GameConditionDef/GameConditionDefs_PurpleEvents.xml,def
+VEE_Drought.label,Drought,label,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_Drought.description,"An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected.",description,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_Drought.endMessage,The drought is ending.,endMessage,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_Drought.letterText,"An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected.",letterText,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+SpaceBattle.label,太空战,label,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+SpaceBattle.description,数支舰队正在此星球的上空激战，这可能持续1天之久。,description,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+SpaceBattle.endMessage,太空战结束了。,endMessage,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicStimulation.label,psychic stimulation,label,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicStimulation.description,"Some distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic.",description,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicStimulation.endMessage,The psychic stimulation is ending.,endMessage,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicStimulation.letterText,"Every {0} colonist seems more joyful!\n\nSome distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. Your colonists feel a deep, soothing calm as their minds are stimulated by the ethereal energy. They are finding great relaxation in this mental state. For a few days, their recreation will be completely satisfied.",letterText,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicOverdrive.label,psychic overdrive,label,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicOverdrive.description,"A wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!",description,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicOverdrive.endMessage,The psychic overdrive is ending.,endMessage,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicOverdrive.letterText,"Every {0} colonist focuses much more on their work!\n\nA wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!\n\nTheir thoughts are racing, and their bodies are moving with newfound efficiency. For the next few days, their work speed will be significantly boosted by this psychic overcharge.",letterText,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicHum.label,psychic hum,label,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicHum.description,"A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.",description,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicHum.endMessage,The psychic hum is ending.,endMessage,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+VEE_PsychicHum.letterText,"A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.\n\nThey are unable to rest or find any relief, and their mental state is rapidly deteriorating as their exhaustion and need for recreation skyrocket.\n\nColonists affected:\n\n{0}.",letterText,GameConditionDef/GameConditionDefs_RegularEvents.xml,def
+Traitor.description,背叛者,description,HediffDef/Hediffs_Global_Misc.xml,def
+Traitor.label,背叛者,label,HediffDef/Hediffs_Global_Misc.xml,def
+MightJoin.description,可能加入,description,HediffDef/Hediffs_Global_Misc.xml,def
+MightJoin.label,可能加入,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.label,sun sickness,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.description,Severe cellular damage and blistering caused by unprotected exposure to solar radiation. Recovery is incredibly slow and leaves the skin highly sensitive for days.,description,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.stages.0.label,initial,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.stages.1.label,minor,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.stages.2.label,moderate,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.stages.3.label,serious,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_SunSickness.stages.4.label,extreme,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_LongNight.label,long night,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_LongNight.description,"The celestial entity is emitting a heavy cosmic resonance. Organic beings will tire much faster than normal, and their psychic sensitivity will be dangerously amplified.",description,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_BloomPsychicSensitivity.label,psychic bloom,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_BloomPsychicSensitivity.description,"The psychic lotuses are mutating nearby flora into vibrant, otherworldly variants, and the ambient psychic sensitivity of everyone in the region has doubled.",description,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_PsychicRelaxationHediff.label,psychic relaxation,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_PsychicRelaxationHediff.description,"Some distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic.",description,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_PsychicOverdriveHediff.label,psychic overdrive,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_PsychicOverdriveHediff.description,"A wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!",description,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_PsychicHumHediff.label,psychic hum,label,HediffDef/Hediffs_Global_Misc.xml,def
+VEE_PsychicHumHediff.description,"A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.",description,HediffDef/Hediffs_Global_Misc.xml,def
+HuntAndLeave.reportString,狩猎TargetA。,reportString,JobDef/JobDefs_Misc.xml,def
+VEE_PsychicRelaxation.label,psychic relaxation,label,JoyKindDef/JoyKinds.xml,def
+VEE_TribalHunter.label,猎人,label,PawnKindDef/PawnKinds_Special.xml,def
+VEE_Hunter.label,猎人,label,PawnKindDef/PawnKinds_Special.xml,def
+VEE_WandererJoinsTraitor.questNameRules.rulesStrings.0,questName->流浪者加入,li,QuestScriptDef/QuestScriptDef_WanderJoinTraitor.xml,def
+VEE_WandererJoinsTraitor.questDescriptionRules.rulesStrings.0,questDescription->,li,QuestScriptDef/QuestScriptDef_WanderJoinTraitor.xml,def
+VEF_SunSicknessBuildupMultiplier.label,Sun sickness buildup multiplier,label,StatDef/Stats_Pawns.xml,def
+VEF_SunSicknessBuildupMultiplier.description,A factor on how fast sun sickness will be gained during a scorch incident.,description,StatDef/Stats_Pawns.xml,def
+VEE_Drought.label,旱灾,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Drought.letterLabel,旱灾,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Drought.letterText,一场不寻常的旱灾正在此地肆虐。\n\n干旱将会使土地变得极度贫瘠，未种植于水栽培植物盆和肥沃土地上的植物都将难以生长。,letterText,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_SpaceBattle.label,太空战,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_MeteoriteShower.label,陨石雨,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_MeteoriteShower.letterLabel,陨石雨,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_MeteoriteShower.letterText,数颗巨大的陨石撞击了此区域的地面，留下了大量资源。,letterText,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_CropSprout.label,作物萌芽,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_AnimalPodCrash.label,动物运输舱坠毁,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_ShuttleCrash.label,穿梭机坠毁,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Earthquake.label,地震,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Cargopodsweapons.label,货舱坠毁（武器）,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Cargopodsapparel.label,货舱坠毁（装备）,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_CaravanAnimalsWanderIn.label,游荡的驮运动物,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_BattleAnimalsWanderIn.label,游荡的战兽,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_WildMenWanderIn.label,游荡的野人,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_HuntingParty.label,狩猎小队,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_WandererJoinsTraitor.label,流浪者加入（背叛者）,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_ManhunterSingleArrival.label,manhunter animal,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Crashlanded.label,crashlanded survivors,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_PsychicStimulation.label,psychic stimulation,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_PsychicOverdrive.label,psychic overdrive,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_PsychicHum.label,psychic hum,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_VisitorGroupRaid.label,visitor group,label,IncidentDef/Incidents_Map_Misc.xml,def
+RaidEnemyPurple.label,冰河时代袭击,label,IncidentDef/Incidents_Map_Special.xml,def
+ManhunterPackPurple.label,大规模猎杀人类,label,IncidentDef/Incidents_Map_Special.xml,def
+InfestationPurple.label,infestation,label,IncidentDef/Incidents_Map_Special.xml,def
+InfestationPurple.letterLabel,Infestation,letterLabel,IncidentDef/Incidents_Map_Special.xml,def
+InfestationPurple.letterText,"Giant insects are tunneling towards you! They will break through in a few seconds and plant hives.\n\nThe hives will spawn more insects and more hives.\n\nIf you don't want the insects to infest the whole area, destroy the hives. But beware - the bugs will defend their home.",letterText,IncidentDef/Incidents_Map_Special.xml,def
+AnimalInsanityMassPurple.label,大规模动物发狂,label,IncidentDef/Incidents_Map_Special.xml,def
+VEE_WhiteoutRefugees.label,desperate refugees,label,IncidentDef/Incidents_Map_Special.xml,def
+VEE_Whiteout.label,whiteout,label,IncidentDef/Incidents_World_Purples.xml,def
+VEE_Scorch.label,scorch,label,IncidentDef/Incidents_World_Purples.xml,def
+VEE_LongNight.label,无尽长夜,label,IncidentDef/Incidents_World_Purples.xml,def
+VEE_PsychicBloom.label,灵爆,label,IncidentDef/Incidents_World_Purples.xml,def
+VEE_PsychicRain.label,灵能雾雨,label,IncidentDef/Incidents_World_Purples.xml,def
+VEE_PsychicRain.letterLabel,灵能雾雨,letterLabel,IncidentDef/Incidents_World_Purples.xml,def
+VEE_PsychicRain.letterText,一个危险的灵能实体正在引发亚原子扰动，使大气层的粒子也产生共振。一场似乎永无尽头的超自然雾雨已经开始，时间结构被打乱。任何不在屋顶下的人类和动物都会加速衰老。这场全球范围的气候异常将持续至少一个季度，至多数年。,letterText,IncidentDef/Incidents_World_Purples.xml,def
+VEE_LotusEffecter.label,psychic lotus,label,ThingDef/Buildings_Ethereal.xml,def
+VEE_LotusEffecter.description,Psychic lotus effecter.,description,ThingDef/Buildings_Ethereal.xml,def
+VEE_Shuttle.label,穿梭机残骸,label,ThingDef/Buildings_Exotic.xml,def
+VEE_Shuttle.description,穿梭机的一部分残骸。可以拆出有用的材料。,description,ThingDef/Buildings_Exotic.xml,def
+ShuttleChunkIncoming.label,穿梭机残骸（下落中）,label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHumanIncoming.label,orbital ship chunk (incoming),label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHumanIncoming_Volatile.label,orbital ship chunk (incoming),label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHumanIncoming_Cargo.label,orbital ship chunk (incoming),label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHumanIncoming_DropPod.label,orbital ship chunk (incoming),label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHuman.label,飞船残骸,label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHuman.description,飞船的一部分残骸。可以拆出有用的材料。,description,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHuman_Volatile_Spawner.label,orbital ship chunk,label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHuman_Cargo.label,orbital ship chunk,label,ThingDef/Buildings_Exotic.xml,def
+VEE_ShipChunkHuman_DropPod_Spawner.label,orbital ship chunk,label,ThingDef/Buildings_Exotic.xml,def
+SlagIncoming.label,渣块（下落中）,label,ThingDef/Buildings_Exotic.xml,def
+VEE_DeepSnow.label,deep snow,label,ThingDef/Buildings_Natural.xml,def
+VEE_DeepSnow.description,"A heavy, compacted layer of snow that resists movement and muffles sound. Can be mined to remove it.",description,ThingDef/Buildings_Natural.xml,def
+VEE_Plant_PsychicLotusSeedling.label,psychic lotus seedling,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PsychicLotusSeedling.description,"An unnatural, faintly glowing sprout that seems to root itself in reality rather than soil. While harmless, it is the beginning of a highly dangerous bloom and should be uprooted before it matures.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PsychicLotus.label,psychic lotus,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PsychicLotus.description,"A mesmerizing, ethereal bloom that acts as a dimensional anchor, emitting floating, firefly-like flecks of light. It actively terraforms the area by continuously spawning alien flora around it. Destroying it may trigger a final, rapid burst of otherworldly growth.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PinkGrass.label,pink grass,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PinkGrass.description,"A vibrant, otherworldly groundcover that feels unsettlingly smooth to the touch. It appears to feed on ambient psychic energy rather than soil or sunlight.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_TallPinkGrass.label,tall pink grass,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_TallPinkGrass.description,"Overgrown stalks of alien grass. Its long, vibrant blades sway rhythmically, completely ignoring the direction of the local wind.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_VyspStrands.label,vysp strands,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_VyspStrands.description,"Bizarre, thread-like growths that hum faintly when approached. The strands vibrate constantly, potentially echoing the psychic pressure of their home dimension.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_CyllenCluster.label,cyllen cluster,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_CyllenCluster.description,"A dense grouping of bulbous alien foliage that pulses with a slow, heartbeat-like rhythm. Standing near it leaves observers with the uneasy, creeping sensation of being watched by a thousand eyes.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PhoraxTree.label,phorax tree,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_PhoraxTree.description,"A towering, bizarre formation barely resembling a giant mushroom. Touching its trunk leaves a lingering, static-like tingling sensation in the mind.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_XyrilTree.label,xyril tree,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_XyrilTree.description,"A hauntingly beautiful, tree-like structure that refracts light in impossible colors. It appears almost crystalline and fragile, despite piercing the earth to anchor itself.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_MyrloxTree.label,myrlox tree,label,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_MyrloxTree.description,"A robust, twisted growth that resembles petrified muscle more than wood. It radiates a barely felt, unnatural warmth and smells sharply of ozone and burning copper.",description,ThingDef/PsychicBloom_Flowers.xml,def
+VEE_Plant_Bluebell.label,风信子,label,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Bluebell.description,常见于花园的紫罗兰色花，花瓣下弯，美丽修长。,description,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Gardenia.label,栀子花,label,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Gardenia.description,漂亮的大型花朵。,description,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Gentian.label,龙胆草,label,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Gentian.description,漂亮的大型蓝色连瓣花朵。,description,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Petunia.label,矮牵牛,label,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_Petunia.description,漂亮的紫色花朵，花期长。,description,ThingDef/PsychicBloom_Flowers_Legacy.xml,def
+VEE_Plant_PsychicLotus_Wilted.label,wilted psychic lotus,label,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_PsychicLotus_Wilted.description,"A wilted, ethereal bloom that acted as a dimensional anchor. Now dead and withering.",description,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_VyspStrands_Wilted.label,wilted vysp strands,label,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_VyspStrands_Wilted.description,"Bizarre, thread-like growths that hummed faintly when approached. Now dead and withering.",description,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_CyllenCluster_Wilted.label,wilted cyllen cluster,label,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_CyllenCluster_Wilted.description,"A dense grouping of bulbous alien foliage that pulsed with a slow, heartbeat-like rhythm. Now dead and withering.",description,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_PhoraxTree_Wilted.label,wilted phorax tree,label,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_PhoraxTree_Wilted.description,"A towering, bizarre formation barely resembling a giant mushroom. Now dead and withering.",description,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_XyrilTree_Wilted.label,wilted xyril tree,label,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_XyrilTree_Wilted.description,"A wilted, tree-like structure that refracted light in impossible colors. Now dead and withering.",description,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_MyrloxTree_Wilted.label,wilted myrlox tree,label,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Plant_MyrloxTree_Wilted.description,"A robust, twisted growth that resembles petrified muscle more than wood. Now dead and withering.",description,ThingDef/PsychicBloom_Flowers_Wilted.xml,def
+VEE_Aurora.stages.0.label,美丽的极光,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VEE_Aurora.stages.0.description,令人惊叹的景观。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VEE_SuperbloomPsychicDrone.stages.0.label,superbloom psychic drone,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VEE_SuperbloomPsychicDrone.stages.0.description,"My heart pounds and I'm sweating. All I can think of is hurting and suffering and all these enemies around me. They're my nightmare, my nightmare, my nightmare...",description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VEE_Whiteout.label,whiteout,label,WeatherDef/WeatherDefs.xml,def
+VEE_Whiteout.description,"Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.",description,WeatherDef/WeatherDefs.xml,def
+VEE_Swelter.label,swelter,label,WeatherDef/WeatherDefs.xml,def
+VEE_Swelter.description,"An unnatural, oppressive heat.",description,WeatherDef/WeatherDefs.xml,def
+VEE_Inferno.label,inferno,label,WeatherDef/WeatherDefs.xml,def
+VEE_Inferno.description,"A catastrophic, unnatural, oppressive heat.",description,WeatherDef/WeatherDefs.xml,def
+VEE_PsychicRain.label,psychic rain,label,WeatherDef/WeatherDefs.xml,def
+VEE_PsychicRain.description,A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.,description,WeatherDef/WeatherDefs.xml,def
+VEE_LongNight.label,long night,label,WeatherDef/WeatherDefs.xml,def
+VEE_LongNight.description,"A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.",description,WeatherDef/WeatherDefs.xml,def
+Drought.description,一场不寻常的旱灾正在此地肆虐。\n\n干旱将会使土地变得极度贫瘠，未种植于水栽培植物盆和肥沃土地上的植物都将难以生长。,Drought.description,GameConditionDef/GameConditionDef.xml,def
+Drought.endMessage,旱灾停止肆虐了。,Drought.endMessage,GameConditionDef/GameConditionDef.xml,def
+Drought.label,旱灾,Drought.label,GameConditionDef/GameConditionDef.xml,def
+Drought.letterText,一场不寻常的旱灾正在此地肆虐。\n\n干旱将会使土地变得极度贫瘠，未种植于水栽培植物盆和肥沃土地上的植物都将难以生长。,Drought.letterText,GameConditionDef/GameConditionDef.xml,def
+GlobalWarming.description,全球气候剧变导致温度显著上升。动植物为适应炎热气候出现了不同幅度的转变，各地的生物群系也随之变化。资源变得稀缺，派系冲突加剧。这场全球范围的气候异常将持续至少一个季度，至多数年。,GlobalWarming.description,GameConditionDef/GameConditionDef.xml,def
+GlobalWarming.endMessage,气候变暖结束了。,GlobalWarming.endMessage,GameConditionDef/GameConditionDef.xml,def
+GlobalWarming.label,气候变暖,GlobalWarming.label,GameConditionDef/GameConditionDef.xml,def
+HailStorm.description,一场反常的小规模冰雹风暴正在肆虐当地。任何不躲在屋顶下的人或生物都有被冰粒伤害的风险。,HailStorm.description,GameConditionDef/GameConditionDef.xml,def
+HailStorm.endMessage,冰雹风暴即将结束。,HailStorm.endMessage,GameConditionDef/GameConditionDef.xml,def
+HailStorm.label,冰雹风暴,HailStorm.label,GameConditionDef/GameConditionDef.xml,def
+HailStorm.letterText,一场反常的小规模冰雹风暴正在肆虐当地。任何不躲在屋顶下的人或生物都有被冰粒伤害的风险。,HailStorm.letterText,GameConditionDef/GameConditionDef.xml,def
+IceAge.description,全球气候剧变导致温度显著下降。动植物为适应寒冷气候出现了不同幅度的转变，各地的生物群系也随之变化。资源变得稀缺，派系冲突加剧。这场全球范围的气候异常将持续至少一个季度，至多数年。,IceAge.description,GameConditionDef/GameConditionDef.xml,def
+IceAge.endMessage,冰河时代结束了。,IceAge.endMessage,GameConditionDef/GameConditionDef.xml,def
+IceAge.label,冰河时代,IceAge.label,GameConditionDef/GameConditionDef.xml,def
+LongNight.description,一个庞大到难以想象的巨型太空实体遮住了恒星的光芒，引发了一场漫长的日食现象。资源变得稀缺，派系冲突加剧。这场全球范围的气候异常将持续至少一个季度，至多数年。,LongNight.description,GameConditionDef/GameConditionDef.xml,def
+LongNight.endMessage,长夜已尽，破晓降临。,LongNight.endMessage,GameConditionDef/GameConditionDef.xml,def
+LongNight.label,无尽长夜,LongNight.label,GameConditionDef/GameConditionDef.xml,def
+PsychicBloom.description,一个远古灵能实体放射出强大的灵能脉冲改变了当地植物群系的遗传结构。天空覆盖着无尽的极光，地上五颜六色的花朵四处绽放。所有的殖民者在此事件期间都会获得心情增益。迅速蔓延的花朵将会覆盖一切，包括你的田地。这场灵爆将持续至少几天，至多一个季度。,PsychicBloom.description,GameConditionDef/GameConditionDef.xml,def
+PsychicBloom.endMessage,灵爆结束了。,PsychicBloom.endMessage,GameConditionDef/GameConditionDef.xml,def
+PsychicBloom.label,灵爆,PsychicBloom.label,GameConditionDef/GameConditionDef.xml,def
+PsychicRain.description,一个危险的灵能实体正在引发亚原子扰动，使大气层的粒子也产生共振。一场似乎永无尽头的超自然雾雨已经开始，时间结构被打乱。任何不在屋顶下的人类和动物都会加速衰老。这场全球范围的气候异常将持续至少一个季度，至多数年。,PsychicRain.description,GameConditionDef/GameConditionDef.xml,def
+PsychicRain.endMessage,灵能雾雨结束了。,PsychicRain.endMessage,GameConditionDef/GameConditionDef.xml,def
+PsychicRain.label,灵能雾雨,PsychicRain.label,GameConditionDef/GameConditionDef.xml,def
+SpaceBattle.description,数支舰队正在此星球的上空激战，这可能持续1天之久。,SpaceBattle.description,GameConditionDef/GameConditionDef.xml,def
+SpaceBattle.endMessage,太空战结束了。,SpaceBattle.endMessage,GameConditionDef/GameConditionDef.xml,def
+SpaceBattle.label,太空战,SpaceBattle.label,GameConditionDef/GameConditionDef.xml,def
+SpaceBattle.letterText,数支舰队正在此星球的上空激战。流弹和碎片残骸可能会坠落至此地区，并引发大规模的火灾。,SpaceBattle.letterText,GameConditionDef/GameConditionDef.xml,def
+MightJoin.description,可能加入,MightJoin.description,HediffDef/HediffDef.xml,def
+MightJoin.label,可能加入,MightJoin.label,HediffDef/HediffDef.xml,def
+StandOff.description,对峙,StandOff.description,HediffDef/HediffDef.xml,def
+StandOff.label,对峙,StandOff.label,HediffDef/HediffDef.xml,def
+Traitor.description,背叛者,Traitor.description,HediffDef/HediffDef.xml,def
+Traitor.label,背叛者,Traitor.label,HediffDef/HediffDef.xml,def
+AnimalInsanityMassPurple.label,大规模动物发狂,AnimalInsanityMassPurple.label,IncidentDef/IncidentDef.xml,def
+ManhunterPackPurple.label,大规模猎杀人类,ManhunterPackPurple.label,IncidentDef/IncidentDef.xml,def
+RaidEnemyPurple.label,冰河时代袭击,RaidEnemyPurple.label,IncidentDef/IncidentDef.xml,def
+VEE_AnimalPodCrash.label,动物运输舱坠毁,VEE_AnimalPodCrash.label,IncidentDef/IncidentDef.xml,def
+VEE_BattleAnimalsWanderIn.label,游荡的战兽,VEE_BattleAnimalsWanderIn.label,IncidentDef/IncidentDef.xml,def
+VEE_CaravanAnimalsWanderIn.label,游荡的驮运动物,VEE_CaravanAnimalsWanderIn.label,IncidentDef/IncidentDef.xml,def
+VEE_Cargopodsapparel.label,货舱坠毁（装备）,VEE_Cargopodsapparel.label,IncidentDef/IncidentDef.xml,def
+VEE_Cargopodsweapons.label,货舱坠毁（武器）,VEE_Cargopodsweapons.label,IncidentDef/IncidentDef.xml,def
+VEE_CropSprout.label,作物萌芽,VEE_CropSprout.label,IncidentDef/IncidentDef.xml,def
+VEE_Drought.label,旱灾,VEE_Drought.label,IncidentDef/IncidentDef.xml,def
+VEE_Drought.letterLabel,旱灾,VEE_Drought.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_Drought.letterText,一场不寻常的旱灾正在此地肆虐。\n\n干旱将会使土地变得极度贫瘠，未种植于水栽培植物盆和肥沃土地上的植物都将难以生长。,VEE_Drought.letterText,IncidentDef/IncidentDef.xml,def
+VEE_Earthquake.label,地震,VEE_Earthquake.label,IncidentDef/IncidentDef.xml,def
+VEE_GlobalWarming.label,气候变暖,VEE_GlobalWarming.label,IncidentDef/IncidentDef.xml,def
+VEE_GlobalWarming.letterLabel,气候变暖,VEE_GlobalWarming.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_GlobalWarming.letterText,全球气候剧变导致温度显著上升。动植物为适应炎热气候出现了不同幅度的转变，各地的生物群系也随之变化。资源变得稀缺，派系冲突加剧。这场全球范围的气候异常将持续至少一个季度，至多数年。（仅在保存或重新加载当前存档后才会显示视觉更改）,VEE_GlobalWarming.letterText,IncidentDef/IncidentDef.xml,def
+VEE_HailStorm.label,冰雹风暴,VEE_HailStorm.label,IncidentDef/IncidentDef.xml,def
+VEE_HailStorm.letterLabel,冰雹风暴,VEE_HailStorm.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_HailStorm.letterText,一场反常的小规模冰雹风暴正在肆虐当地。任何不躲在屋顶下的人或生物都有被冰粒伤害的风险。,VEE_HailStorm.letterText,IncidentDef/IncidentDef.xml,def
+VEE_HuntingParty.label,狩猎小队,VEE_HuntingParty.label,IncidentDef/IncidentDef.xml,def
+VEE_IceAge.label,冰河时代,VEE_IceAge.label,IncidentDef/IncidentDef.xml,def
+VEE_IceAge.letterLabel,冰河时代,VEE_IceAge.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_IceAge.letterText,全球气候剧变导致温度显著下降。动植物为适应寒冷气候出现了不同幅度的转变，各地的生物群系也随之变化。资源变得稀缺，派系冲突加剧。这场全球范围的气候异常将持续至少一个季度，至多数年。（仅在保存或重新加载当前存档后才会显示视觉更改）,VEE_IceAge.letterText,IncidentDef/IncidentDef.xml,def
+VEE_LongNight.label,无尽长夜,VEE_LongNight.label,IncidentDef/IncidentDef.xml,def
+VEE_LongNight.letterLabel,无尽长夜,VEE_LongNight.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_LongNight.letterText,一个庞大到难以想象的巨型太空实体遮住了恒星的光芒，引发了一场漫长的日食现象。资源变得稀缺，派系冲突加剧。这场全球范围的气候异常将持续至少一个季度，至多数年。,VEE_LongNight.letterText,IncidentDef/IncidentDef.xml,def
+VEE_MeteoriteShower.label,陨石雨,VEE_MeteoriteShower.label,IncidentDef/IncidentDef.xml,def
+VEE_MeteoriteShower.letterLabel,陨石雨,VEE_MeteoriteShower.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_MeteoriteShower.letterText,数颗巨大的陨石撞击了此区域的地面，留下了大量资源。,VEE_MeteoriteShower.letterText,IncidentDef/IncidentDef.xml,def
+VEE_PsychicBloom.label,灵爆,VEE_PsychicBloom.label,IncidentDef/IncidentDef.xml,def
+VEE_PsychicBloom.letterLabel,灵爆,VEE_PsychicBloom.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_PsychicBloom.letterText,一个远古灵能实体放射出强大的灵能脉冲改变了当地植物群系的遗传结构。天空覆盖着无尽的极光，地上五颜六色的花朵四处绽放。所有的殖民者在此事件期间都会获得心情增益。迅速蔓延的花朵将会覆盖一切，包括你的田地。这场灵爆将持续至少几天，至多一个季度。,VEE_PsychicBloom.letterText,IncidentDef/IncidentDef.xml,def
+VEE_PsychicRain.label,灵能雾雨,VEE_PsychicRain.label,IncidentDef/IncidentDef.xml,def
+VEE_PsychicRain.letterLabel,灵能雾雨,VEE_PsychicRain.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_PsychicRain.letterText,一个危险的灵能实体正在引发亚原子扰动，使大气层的粒子也产生共振。一场似乎永无尽头的超自然雾雨已经开始，时间结构被打乱。任何不在屋顶下的人类和动物都会加速衰老。这场全球范围的气候异常将持续至少一个季度，至多数年。,VEE_PsychicRain.letterText,IncidentDef/IncidentDef.xml,def
+VEE_ShuttleCrash.label,穿梭机坠毁,VEE_ShuttleCrash.label,IncidentDef/IncidentDef.xml,def
+VEE_SpaceBattle.label,太空战,VEE_SpaceBattle.label,IncidentDef/IncidentDef.xml,def
+VEE_SpaceBattle.letterLabel,太空战,VEE_SpaceBattle.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_SpaceBattle.letterText,数支舰队正在此星球的上空激战。流弹和碎片残骸可能会坠落至此地区，并引发大规模的火灾。,VEE_SpaceBattle.letterText,IncidentDef/IncidentDef.xml,def
+VEE_WandererJoinTraitor.label,流浪者加入,VEE_WandererJoinTraitor.label,IncidentDef/IncidentDef.xml,def
+VEE_WandererJoinTraitor.letterLabel,流浪者加入,VEE_WandererJoinTraitor.letterLabel,IncidentDef/IncidentDef.xml,def
+VEE_WandererJoinTraitor.letterText,"一个名为 {PAWN_nameDef} 的 {PAWN_kind} 已抵达并正在加入殖民地。 {PAWN_pronoun}是{PAWN_title}。
 
-If rescued, it can freely join the colony, or go back to living in the wild.",AnimalPodCrash,VEE_Incidents.xml,keyed
-AJLabel,Rescued animal join,AJLabel,VEE_Incidents.xml,keyed
-AJLetter,The animal you rescued is joining the colony,AJLetter,VEE_Incidents.xml,keyed
-ADJLabel,Rescued animal don't join,ADJLabel,VEE_Incidents.xml,keyed
-ADJLetter,The animal you rescued isn't joining the colony,ADJLetter,VEE_Incidents.xml,keyed
-TraitorLabel,Traitor!,TraitorLabel,VEE_Incidents.xml,keyed
-Traitor,"A colonist named {PAWN_nameDef}, which you have accepted into your ranks, turns out to be an enemy agent from {PAWN_factionName}.
-
-You can capture {PAWN_objective} for recruitment or slavery purposes.",Traitor,VEE_Incidents.xml,keyed
-SpaceBattleLabel,Space battle,SpaceBattleLabel,VEE_Incidents.xml,keyed
-SpaceBattle,Several massive spaceships have engaged in combat in the planet's orbit. Missed shots and debris can impact the ground in the area. This can lead to massive fires.,SpaceBattle,VEE_Incidents.xml,keyed
-ShuttleCrashLabel,Shuttle Crash,ShuttleCrashLabel,VEE_Incidents.xml,keyed
-ShuttleCrash,"A planet-bound shuttle is crashing nearby. If the crew survives the impact, they will be badly wounded. The crashed ship can be deconstructed for useful resources.
-
-The crew is not affiliated with any faction, which means they can be rescued and may join you freely, or captured for recruitment or slavery purposes.",ShuttleCrash,VEE_Incidents.xml,keyed
-EarthquakeLabel,Earthquake,EarthquakeLabel,VEE_Incidents.xml,keyed
-Earthquake,Changes in the planet's crust caused a small scale localised earthquake. Some structures can become damaged and roofs can collapse.,Earthquake,VEE_Incidents.xml,keyed
-CPWLabel,Cargo pods (weapons),CPWLabel,VEE_Incidents.xml,keyed
-CPW,"You have detected a cluster of cargo pods crashing nearby.
-
-Perhaps you'll find something useful in the wreckage.",CPW,VEE_Incidents.xml,keyed
-CPALabel,Cargo pods (apparel),CPALabel,VEE_Incidents.xml,keyed
-CPA,"You have detected a cluster of cargo pods crashing nearby.
-
-Perhaps you'll find something useful in the wreckage.",CPA,VEE_Incidents.xml,keyed
-CAWILabel,Caravan animals wander in,CAWILabel,VEE_Incidents.xml,keyed
-CAWI,"A group of {PAWN_kind}, abandoned or lost, wanders in.
-
-They seem to have belonged to some caravan, as they still carry packs with valuable items. You can collect these items if you tame them or kill them. Otherwise, they will leave the area in a couple of days.",CAWI,VEE_Incidents.xml,keyed
-CSLabel,Crop sprout,CSLabel,VEE_Incidents.xml,keyed
-CS1,A large field of,CS1,VEE_Incidents.xml,keyed
-CS2,"has sprouted nearby. If you wait for it to grow, you will be able to harvest plenty of food! If left unharvested, it will slowly rot and disappear.",CS2,VEE_Incidents.xml,keyed
-BAWILabel,Battle animals wander in,BAWILabel,VEE_Incidents.xml,keyed
-BAWI,"A group of {0}, abandoned or lost, wanders in.
-
-They seem accustomed to human contact and are joining the colony.",BAWI,VEE_Incidents.xml,keyed
-WMWILabel,Wild men wander in,WMWILabel,VEE_Incidents.xml,keyed
-WMWI,"A small, pre-neolithic tribe of wild men wanders in. You can attempt to tame them.",WMWI,VEE_Incidents.xml,keyed
-HPLabel,Hunting party,HPLabel,VEE_Incidents.xml,keyed
-HP,A group of hunters from {0} are passing through the area. They will hunt here for a few hours and then move on.,HP,VEE_Incidents.xml,keyed
-VEE_Decay,Decaying due to drought.,VEE_Decay,VEE_Incidents.xml,keyed
-VEE_DroughtGui,Adjusted fertility due to drought: {0},VEE_DroughtGui,VEE_Incidents.xml,keyed
-SCat,Vanilla Event Expanded,SCat,VEE_Settings.xml,keyed
-BReset,Reset Settings,BReset,VEE_Settings.xml,keyed
-GCWReset,Stop all world conditions,GCWReset,VEE_Settings.xml,keyed
-GCMReset,Stop all map conditions,GCMReset,VEE_Settings.xml,keyed
-NeedToBeIngame,You need to be ingame to end game conditions,NeedToBeIngame,VEE_Settings.xml,keyed
-CEBC,<color=cyan><b>Change events base chance (set to 0 to disable) :</b></color>,CEBC,VEE_Settings.xml,keyed
-BCS,Open events base chance settings,BCS,VEE_Settings.xml,keyed
-MinTPE,Minimum days before refire :,MinTPE,VEE_Settings.xml,keyed
-ETPE,Minimum days before fire :,ETPE,VEE_Settings.xml,keyed
-PES,<color=cyan><b>Purple events settings :</b></color>,PES,VEE_Settings.xml,keyed
-IABaseC,Ice age,IABaseC,VEE_Settings.xml,keyed
-GWBaseC,Global warming,GWBaseC,VEE_Settings.xml,keyed
-PRBaseC,Psychic rain,PRBaseC,VEE_Settings.xml,keyed
-LNBaseC,Long night,LNBaseC,VEE_Settings.xml,keyed
-PBBaseC,Psychic Bloom,PBBaseC,VEE_Settings.xml,keyed
-HSBaseC,Hail storm,HSBaseC,VEE_Settings.xml,keyed
-MSBaseC,Meteorite shower,MSBaseC,VEE_Settings.xml,keyed
-APCBaseC,Animal pod crash,APCBaseC,VEE_Settings.xml,keyed
-WJTBaseC,Wanderer join traitor,WJTBaseC,VEE_Settings.xml,keyed
-SPBaseC,Space battle,SPBaseC,VEE_Settings.xml,keyed
-SCBaseC,Shuttle crash,SCBaseC,VEE_Settings.xml,keyed
-EBaseC,Earthquake,EBaseC,VEE_Settings.xml,keyed
-CPWBaseC,Cargo pods weapons,CPWBaseC,VEE_Settings.xml,keyed
-CPABaseC,Cargo pods apparels,CPABaseC,VEE_Settings.xml,keyed
-CAWIBaseC,Caravan animals wander in,CAWIBaseC,VEE_Settings.xml,keyed
-CSBaseC,Crop sprout,CSBaseC,VEE_Settings.xml,keyed
-BAWIBaseC,Battle animals wander in,BAWIBaseC,VEE_Settings.xml,keyed
-DBaseC,Drought,DBaseC,VEE_Settings.xml,keyed
-WMWIBaseC,Wild men wander in,WMWIBaseC,VEE_Settings.xml,keyed
-HPBaseC,Hunting party,HPBaseC,VEE_Settings.xml,keyed
-GCWResetOBO,Stop world condition...,GCWResetOBO,VEE_Settings.xml,keyed
-GCMResetOBO,Stop map condition...,GCMResetOBO,VEE_Settings.xml,keyed
-VEE_DaysBetweenPurpleEvents,Number of day(s) in-between purple events:,VEE_DaysBetweenPurpleEvents,VEE_Settings.xml,keyed
-Traitor.description,traitor,description,HediffDef/HediffDef.xml,def
-Traitor.label,traitor,label,HediffDef/HediffDef.xml,def
-StandOff.description,standoff,description,HediffDef/HediffDef.xml,def
-StandOff.label,standoff,label,HediffDef/HediffDef.xml,def
-MightJoin.description,might join,description,HediffDef/HediffDef.xml,def
-MightJoin.label,might join,label,HediffDef/HediffDef.xml,def
-HuntAndLeave.reportString,hunting TargetA.,reportString,JobDef/JobDef.xml,def
-IceAge.label,Ice Age,label,GameConditionDef/GameConditionDef.xml,def
-IceAge.description,"Atmospheric composition of the planet drastically changed resulting in a significant drop in temperature.
-
-Flora and Fauna is suffering from these changes as biomes shift into their colder counterparts. Resources become scarce, forcing factions into conflict.
-
-It will last anywhere between a season to several years.",description,GameConditionDef/GameConditionDef.xml,def
-IceAge.endMessage,The ice age is ending,endMessage,GameConditionDef/GameConditionDef.xml,def
-GlobalWarming.label,Global Warming,label,GameConditionDef/GameConditionDef.xml,def
-GlobalWarming.description,"Global temperatures have suddenly risen to dangerous levels.
-
-Flora and Fauna is suffering from these changes as biomes shift into their warmer counterparts. Resources become scarce, forcing factions into conflict.
-
-It will last anywhere between a season to several years.",description,GameConditionDef/GameConditionDef.xml,def
-GlobalWarming.endMessage,The global warming is ending,endMessage,GameConditionDef/GameConditionDef.xml,def
-PsychicRain.label,Psychic Rain,label,GameConditionDef/GameConditionDef.xml,def
-PsychicRain.description,"A dangerous psychic entity caused disturbance on subatomic levels, resonating across all particles of the atmosphere.
-
-A seemingly endless supernatural rain has begun, altering the very composition of time. Any person or creature not under the roof will age significantly faster.
-
-It will last anywhere between a season to several years.",description,GameConditionDef/GameConditionDef.xml,def
-PsychicRain.endMessage,The psychic rain is ending,endMessage,GameConditionDef/GameConditionDef.xml,def
-LongNight.label,Long Night,label,GameConditionDef/GameConditionDef.xml,def
-LongNight.description,"A space entity of unimaginable size has covered a local star, resulting in a long lasting eclipse.
-
-Terrified of this supernatural phenomenon, other factions will use this time to wage war and conflict across the surface.
-
-It will last anywhere between a season to several years.",description,GameConditionDef/GameConditionDef.xml,def
-LongNight.endMessage,The long night is ending,endMessage,GameConditionDef/GameConditionDef.xml,def
-PsychicBloom.label,Psychic Bloom,label,GameConditionDef/GameConditionDef.xml,def
-PsychicBloom.description,"A strong psychic pulse emitted by a long forgotten entity changed the very genetical structure of local flora. Whilst the sky filled with a seemingly endless auroras, colourful flowers started sprouting everywhere. 
-
-All pawns will gain a positive mood buff for the time of the event. The rapidly spreading flowers will overgrow everything, including your fields. 
-
-It will last anywhere between a few days to a season.",description,GameConditionDef/GameConditionDef.xml,def
-PsychicBloom.endMessage,The psychic bloom is ending,endMessage,GameConditionDef/GameConditionDef.xml,def
-HailStorm.label,Hail Storm,label,GameConditionDef/GameConditionDef.xml,def
-HailStorm.description,"A freak, small scale hail storm is ravaging the local area. Any person or creature not hiding under the roof risks getting injured by ice pellets.",description,GameConditionDef/GameConditionDef.xml,def
-HailStorm.endMessage,The hail storm is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-Drought.label,Drought,label,GameConditionDef/GameConditionDef.xml,def
-Drought.description,"An unusual drought has set in.
-
-Drought is devastating for plant life and will quickly destroy all the crops not planted in the hydroponics. Be sure to quickly harvest any plants you can.",description,GameConditionDef/GameConditionDef.xml,def
-Drought.endMessage,The drought is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-SpaceBattle.label,Space battle,label,GameConditionDef/GameConditionDef.xml,def
-SpaceBattle.description,"A space battle is raging in the sky, may last up to 1 day.",description,GameConditionDef/GameConditionDef.xml,def
-SpaceBattle.endMessage,The space battle is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-Hunter.label,hunter,label,PawnKindDef/PawnKindDef.xml,def
-Hunter.labelFemale,hunter,labelFemale,PawnKindDef/PawnKindDef.xml,def
-Hunter.labelPlural,hunters,labelPlural,PawnKindDef/PawnKindDef.xml,def
-VEE_IceAge.label,ice age,label,IncidentDef/IncidentDef.xml,def
-VEE_IceAge.letterLabel,Ice Age,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_IceAge.letterText,"Atmospheric composition of the planet drastically changed resulting in a significant drop in temperature.
-
-Flora and Fauna is suffering from these changes as biomes shift into their colder counterparts. Resources become scarce, forcing factions into conflict.
-
-It will last anywhere between a season to several years.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_GlobalWarming.label,global warming,label,IncidentDef/IncidentDef.xml,def
-VEE_GlobalWarming.letterLabel,Global Warming,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_GlobalWarming.letterText,"Global temperatures have suddenly risen to dangerous levels.
-
-Flora and Fauna is suffering from these changes as biomes shift into their warmer counterparts. Resources become scarce, forcing factions into conflict.
-
-It will last anywhere between a season to several years.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_PsychicRain.label,psychic rain,label,IncidentDef/IncidentDef.xml,def
-VEE_PsychicRain.letterLabel,Psychic Rain,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_PsychicRain.letterText,"A dangerous psychic entity caused disturbance on subatomic levels, resonating across all particles of the atmosphere.
-
-A seemingly endless supernatural rain has begun, altering the very composition of time. Any person or creature not under the roof will age significantly faster.
-
-It will last anywhere between a season to several years.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_LongNight.label,long night,label,IncidentDef/IncidentDef.xml,def
-VEE_LongNight.letterLabel,Long Night,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_LongNight.letterText,"A space entity of unimaginable size has covered a local star, resulting in a long lasting eclipse.
-
-Terrified of this supernatural phenomenon, other factions will use this time to wage war and conflict across the surface.
-
-It will last anywhere between a season to several years.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_PsychicBloom.label,psychic bloom,label,IncidentDef/IncidentDef.xml,def
-VEE_PsychicBloom.letterLabel,Psychic Bloom,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_PsychicBloom.letterText,"A strong psychic pulse emitted by a long forgotten entity changed the very genetical structure of local flora. Whilst the sky filled with a seemingly endless auroras, colourful flowers started sprouting everywhere. 
-
-All pawns will gain a positive mood buff for the time of the event. The rapidly spreading flowers will overgrow everything, including your fields. 
-
-It will last anywhere between a few days to a season.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_HailStorm.label,hail storm,label,IncidentDef/IncidentDef.xml,def
-VEE_HailStorm.letterLabel,Hail Storm,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_HailStorm.letterText,"A freak, small scale hail storm is ravaging the local area. Any person or creature not hiding under the roof risks getting injured by ice pellets.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_MeteoriteShower.label,meteorite shower,label,IncidentDef/IncidentDef.xml,def
-VEE_MeteoriteShower.letterLabel,Meteorite Shower,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_MeteoriteShower.letterText,Several large meteorites have struck ground in the area. They left behind large lumps of resources.,letterText,IncidentDef/IncidentDef.xml,def
-VEE_AnimalPodCrash.label,animal transport pod crash,label,IncidentDef/IncidentDef.xml,def
-VEE_SpaceBattle.label,space battle,label,IncidentDef/IncidentDef.xml,def
-VEE_ShuttleCrash.label,shuttle crash,label,IncidentDef/IncidentDef.xml,def
-VEE_Earthquake.label,earthquake,label,IncidentDef/IncidentDef.xml,def
-VEE_Cargopodsweapons.label,cargo pods (weapons),label,IncidentDef/IncidentDef.xml,def
-VEE_Cargopodsapparel.label,cargo pods (apparel),label,IncidentDef/IncidentDef.xml,def
-VEE_CaravanAnimalsWanderIn.label,caravan animals wander in,label,IncidentDef/IncidentDef.xml,def
-VEE_CropSprout.label,crop sprout,label,IncidentDef/IncidentDef.xml,def
-VEE_BattleAnimalsWanderIn.label,battle animals wander in,label,IncidentDef/IncidentDef.xml,def
-VEE_Drought.label,drought,label,IncidentDef/IncidentDef.xml,def
-VEE_Drought.letterLabel,Drought,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_Drought.letterText,"An unusual drought has set in.
-
-Drought is devastating for plant life and will quickly prevent all the crops not planted in hydroponics or high fertility soil to grow.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_WildMenWanderIn.label,wild men wander in,label,IncidentDef/IncidentDef.xml,def
-VEE_HuntingParty.label,hunting party,label,IncidentDef/IncidentDef.xml,def
-RaidEnemyPurple.label,enemy raid ice age,label,IncidentDef/IncidentDef.xml,def
-ManhunterPackPurple.label,manhunter pack,label,IncidentDef/IncidentDef.xml,def
-AnimalInsanityMassPurple.label,mass animal insanity,label,IncidentDef/IncidentDef.xml,def
-VEE_WandererJoinTraitor.label,wanderer join,label,IncidentDef/IncidentDef.xml,def
-VEE_WandererJoinTraitor.letterLabel,Wanderer joins,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_WandererJoinTraitor.letterText,"A {PAWN_kind} named {PAWN_nameDef} has arrived and is joining the colony. {PAWN_pronoun} is a {PAWN_title}.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily. If you don't want {PAWN_nameDef}, you can banish {PAWN_objective}, sell {PAWN_objective} into slavery, or simply kill {PAWN_objective}. However, your other colonists may find this disturbing.",letterText,IncidentDef/IncidentDef.xml,def
-VEE_ShipChunkHuman.label,ship chunk,label,ThingDef/ThingDef.xml,def
-VEE_ShipChunkHuman.description,A chunk of a spacecraft. Can be deconstructed to yield useful resources.,description,ThingDef/ThingDef.xml,def
-VEE_Shuttle.label,shuttle chunk,label,ThingDef/ThingDef.xml,def
-VEE_Shuttle.description,A chunk of a shuttle. Can be deconstructed to yield useful resources.,description,ThingDef/ThingDef.xml,def
-ShuttleChunkIncoming.label,shuttle chunk (incoming),label,ThingDef/ThingDef.xml,def
-SlagIncoming.label,slag (incoming),label,ThingDef/ThingDef.xml,def
-VEE_Plant_Bluebell.label,bluebell,label,ThingDef/ThingDef.xml,def
-VEE_Plant_Bluebell.description,"A garden flower with a violet–blue teint, with strongly recurved petals. Bluebells are very beautiful, and last long.",description,ThingDef/ThingDef.xml,def
-VEE_Plant_Gardenia.label,gardenia,label,ThingDef/ThingDef.xml,def
-VEE_Plant_Gardenia.description,A flower with large petals. Gardenias are very beautiful.,description,ThingDef/ThingDef.xml,def
-VEE_Plant_Gentian.label,gentian,label,ThingDef/ThingDef.xml,def
-VEE_Plant_Gentian.description,A large cultivated flower with inimitable blue petals. Gentians are very beautiful.,description,ThingDef/ThingDef.xml,def
-VEE_Plant_Petunia.label,petunia,label,ThingDef/ThingDef.xml,def
-VEE_Plant_Petunia.description,A long lasting flower with purple petals. Petunias are very beautiful.,description,ThingDef/ThingDef.xml,def
-VEE_Aurora.stages.0.label,beautiful aurora,label,ThoughtDef/ThoughtDef.xml,def
-VEE_Aurora.stages.0.description,The view is amazing.,description,ThoughtDef/ThoughtDef.xml,def
-VEE_Hail.stages.0.label,hit by hailstones,label,ThoughtDef/ThoughtDef.xml,def
-VEE_Hail.stages.0.description,I'm getting hit by hailstones.,description,ThoughtDef/ThoughtDef.xml,def
-VEE_Hail.label,hail,label,WeatherDef/WeatherDef.xml,def
-VEE_Hail.description,"Hail reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",description,WeatherDef/WeatherDef.xml,def
-HailStorm.letterText,"A freak, small scale hail storm is ravaging the local area. Any person or creature not hiding under the roof risks getting injured by ice pellets.",letterText,GameConditionDef/GameConditionDef.xml,def
-Drought.letterText,An unusual drought has set in.\n\nDrought is devastating for plant life and will quickly prevent all the crops not planted in hydroponics or high fertility soil to grow.,letterText,GameConditionDef/GameConditionDef.xml,def
-SpaceBattle.letterText,Several massive spaceships have engaged in combat in the planet’s orbit. Missed shots and debris can impact the ground in the area. This can lead to massive fires.,letterText,GameConditionDef/GameConditionDef.xml,def
-VEE_TribalHunter.label,hunter,label,PawnKindDef/PawnKindDef.xml,def
-VEE_WandererJoinsTraitor.questNameRules.rulesStrings.0,questName->Wanderer joins,li,QuestScriptDef/QuestScriptDef.xml,def
+[PAWN_pronoun]愿意贡献，但不会主动离开。如果您不想要 {PAWN_nameDef}，您可以驱逐 {PAWN_objective}、将 {PAWN_objective} 卖为奴隶，或者直接杀死 {PAWN_objective}。然而，您的其他殖民者可能会觉得这令人不安。",VEE_WandererJoinTraitor.letterText,IncidentDef/IncidentDef.xml,def
+VEE_WandererJoinsTraitor.label,流浪者加入（背叛者）,VEE_WandererJoinsTraitor.label,IncidentDef/IncidentDef.xml,def
+VEE_WildMenWanderIn.label,游荡的野人,VEE_WildMenWanderIn.label,IncidentDef/IncidentDef.xml,def
+HuntAndLeave.reportString,狩猎TargetA。,HuntAndLeave.reportString,JobDef/JobDef.xml,def
+Hunter.label,猎人,Hunter.label,PawnKindDef/PawnKindDef.xml,def
+Hunter.labelFemale,猎人,Hunter.labelFemale,PawnKindDef/PawnKindDef.xml,def
+Hunter.labelPlural,猎人,Hunter.labelPlural,PawnKindDef/PawnKindDef.xml,def
+VEE_Hunter.label,猎人,VEE_Hunter.label,PawnKindDef/PawnKindDef.xml,def
+VEE_TribalHunter.label,猎人,VEE_TribalHunter.label,PawnKindDef/PawnKindDef.xml,def
 VEE_WandererJoinsTraitor.questDescriptionRules.rulesStrings.0,questDescription->,li,QuestScriptDef/QuestScriptDef.xml,def
-VEE_WandererJoinsTraitor.label,wanderer join (traitor),label,IncidentDef/IncidentDef.xml,def
-VEE_SpaceBattle.letterLabel,Space Battle,letterLabel,IncidentDef/IncidentDef.xml,def
-VEE_SpaceBattle.letterText,Several massive spaceships have engaged in combat in the planet’s orbit. Missed shots and debris can impact the ground in the area. This can lead to massive fires.,letterText,IncidentDef/IncidentDef.xml,def
-VEE_Hunter.label,hunter,label,PawnKindDef/PawnKindDef.xml,def
+VEE_WandererJoinsTraitor.questNameRules.rulesStrings.0,questName->流浪者加入,li,QuestScriptDef/QuestScriptDef.xml,def
+ShuttleChunkIncoming.label,穿梭机残骸（下落中）,ShuttleChunkIncoming.label,ThingDef/ThingDef.xml,def
+SlagIncoming.label,渣块（下落中）,SlagIncoming.label,ThingDef/ThingDef.xml,def
+VEE_Plant_Bluebell.description,常见于花园的紫罗兰色花，花瓣下弯，美丽修长。,VEE_Plant_Bluebell.description,ThingDef/ThingDef.xml,def
+VEE_Plant_Bluebell.label,风信子,VEE_Plant_Bluebell.label,ThingDef/ThingDef.xml,def
+VEE_Plant_Gardenia.description,漂亮的大型花朵。,VEE_Plant_Gardenia.description,ThingDef/ThingDef.xml,def
+VEE_Plant_Gardenia.label,栀子花,VEE_Plant_Gardenia.label,ThingDef/ThingDef.xml,def
+VEE_Plant_Gentian.description,漂亮的大型蓝色连瓣花朵。,VEE_Plant_Gentian.description,ThingDef/ThingDef.xml,def
+VEE_Plant_Gentian.label,龙胆草,VEE_Plant_Gentian.label,ThingDef/ThingDef.xml,def
+VEE_Plant_Petunia.description,漂亮的紫色花朵，花期长。,VEE_Plant_Petunia.description,ThingDef/ThingDef.xml,def
+VEE_Plant_Petunia.label,矮牵牛,VEE_Plant_Petunia.label,ThingDef/ThingDef.xml,def
+VEE_ShipChunkHuman.description,飞船的一部分残骸。可以拆出有用的材料。,VEE_ShipChunkHuman.description,ThingDef/ThingDef.xml,def
+VEE_ShipChunkHuman.label,飞船残骸,VEE_ShipChunkHuman.label,ThingDef/ThingDef.xml,def
+VEE_Shuttle.description,穿梭机的一部分残骸。可以拆出有用的材料。,VEE_Shuttle.description,ThingDef/ThingDef.xml,def
+VEE_Shuttle.label,穿梭机残骸,VEE_Shuttle.label,ThingDef/ThingDef.xml,def
+VEE_Aurora.stages.0.description,令人惊叹的景观。,VEE_Aurora.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VEE_Aurora.stages.0.label,美丽的极光,VEE_Aurora.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VEE_Hail.stages.0.description,我被冰雹砸中了,VEE_Hail.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VEE_Hail.stages.0.label,被冰雹击中,VEE_Hail.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VEE_Hail.description,冰雹会降低远程武器的精确度、扑灭火势并减慢人们的行动速度。,VEE_Hail.description,WeatherDef/WeatherDef.xml,def
+VEE_Hail.label,冰雹,VEE_Hail.label,WeatherDef/WeatherDef.xml,def

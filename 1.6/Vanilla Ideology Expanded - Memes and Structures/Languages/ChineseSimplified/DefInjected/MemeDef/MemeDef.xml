@@ -1,7 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <!--EN: Trust is a resource in low supply, everyone our people meet is an enemy.-->
-  <VFEA_Isolationist.description>信任乃弥足珍贵之物，除我们以外的家伙皆为敌人。</VFEA_Isolationist.description>
   <VFEA_Isolationist.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Isolationist)        ->The people of the [place_summary] [place_name] squabbled endlessly among themselves, and [deity0_name] became tired of discord and anointed [memberNamePlural] as the only rightful rulers of every living being.-->
     <li>creation(tag=meme_Isolationist)        -&gt;[place_summary][place_name]上的人们一直持续着无止境的争吵，[deity0_name]厌倦了这种纷争，并指定[memberNamePlural]们成为万物的唯一合法统治者。</li>
@@ -80,10 +78,6 @@
     <!--EN: memeLeaderNoun->leader-->
     <li>memeLeaderNoun-&gt;领袖</li>
   </VFEA_Isolationist.generalRules.rulesStrings>
-  <!--EN: isolationist-->
-  <VFEA_Isolationist.label>孤立主义</VFEA_Isolationist.label>
-  <!--EN: It is better not to know your own kind and remain distant.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Anonymity severely affects both prisoner and slave interactions: wardens with the anonymity meme will get angry when they have to interact with prisoners. Slaves with the anonymity meme can't be suppressed by wardens, as they will ignore the social interaction. Long story short, don't use an ideo with this meme if you are planning on having lots of prisoners or slaves!-->
-  <VME_Anonymity.description>暴露我们的名字、容貌与背景也并非明智之举。这或许是种祝福，但更可能是种诅咒。</VME_Anonymity.description>
   <VME_Anonymity.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Anonymity)        ->[deity0_name] didn't speak to [deity0_possessive] followers, and instead just looked at them sternly. They understood the need for complete silence.-->
     <li>creation(tag=meme_Anonymity)        -&gt;[deity0_name]没有和[deity0_possessive]信徒们进行交流，仅仅是严肃的看着他们。信徒们了解了完全保持沉默的必要性。</li>
@@ -150,10 +144,6 @@
     <!--EN: memeLeaderNoun->anon-->
     <li>memeLeaderNoun-&gt;无名怪客</li>
   </VME_Anonymity.generalRules.rulesStrings>
-  <!--EN: anonymity-->
-  <VME_Anonymity.label>无名之辈</VME_Anonymity.label>
-  <!--EN: Kings and Queens are the true path to prosperity, the mind of the common man is unfit for leadership.-->
-  <VME_Aristocratic.description>只有精明的君主才能引领我们走向真正的繁荣，愚昧无知的草民并不具有领导才能。</VME_Aristocratic.description>
   <VME_Aristocratic.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Aristocratic)        ->[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Why do you treat everyone equally? Some of you are born to be rulers, while others are born to be ruled".-->
     <li>creation(tag=meme_Aristocratic)        -&gt;[deity0_name]发现一些[memberNamePlural]比其他人更适合当统治者。[deity0_name]对他们说：“为何要对众生一视同仁？汝等生来即为统治者，愚昧之人注定要被汝等所统治。”</li>
@@ -222,10 +212,6 @@
     <!--EN: memeLeaderNoun->count-->
     <li>memeLeaderNoun-&gt;伯爵</li>
   </VME_Aristocratic.generalRules.rulesStrings>
-  <!--EN: aristocratic-->
-  <VME_Aristocratic.label>君主专制</VME_Aristocratic.label>
-  <!--EN: We are guided by the stars.-->
-  <VME_Astrology.description>对星辰的研究将会为我们带来超乎想象的神秘力量。</VME_Astrology.description>
   <VME_Astrology.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Astrology)        ->[deity0_name] showed us that the path to true wisdom lies in understanding the stars.-->
     <li>creation(tag=meme_Astrology)        -&gt;[deity0_name]启发我们：通往真正智慧的道路在于理解星辰。</li>
@@ -286,10 +272,6 @@
     <!--EN: memeMoralist->star seer-->
     <li>memeMoralist-&gt;观星者</li>
   </VME_Astrology.generalRules.rulesStrings>
-  <!--EN: astrology-->
-  <VME_Astrology.label>占星神学</VME_Astrology.label>
-  <!--EN: Combat is an honorable and brutal practice.-->
-  <VME_BloodCourt.description>我们的领袖应当是名拥有高超格斗技巧的狂野战士，只有比其更强大的人才能取而代之。流血、杀戮、疤痕既是战斗生活的一部分，也是我们对这个星球展现强大力量的方式。</VME_BloodCourt.description>
   <VME_BloodCourt.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_BloodCourt)        ->[deity0_name] had slain the majority of the other gods, and [deity0_possessive] followers cowered in fear: "Strength comes from an indomitable will. Only those of you who prove themselves in bloody combat will be worthy of my respect."-->
     <li>creation(tag=meme_BloodCourt)        -&gt;[deity0_name]虐杀了大部分神明，但[deity0_possessive]信徒们却在恐惧中畏缩。[deity0_name]说：“力量源于百折不挠的信念。只有在血腥杀戮中证明自己的人才可得到吾之重视。”</li>
@@ -352,10 +334,6 @@
     <!--EN: memeLeaderNoun->gladiator-->
     <li>memeLeaderNoun-&gt;碎颅者</li>
   </VME_BloodCourt.generalRules.rulesStrings>
-  <!--EN: blood court-->
-  <VME_BloodCourt.label>血祭血神</VME_BloodCourt.label>
-  <!--EN: Honor can be found in combat, and displays of courage.-->
-  <VME_Bushido.description>战士的荣耀守则意味着要不断击败敌人直至力竭而死。如若意志动摇且贪生怕死，便只能在来世获得宽恕。</VME_Bushido.description>
   <VME_Bushido.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Bushido)        ->[deity0_name] spoke to [deity0_possessive] followers: "Act with the heart of the warrior."-->
     <li>creation(tag=meme_Bushido)        -&gt;[deity0_name]对[deity0_possessive]信徒们说：“战士理应随心而动。”</li>
@@ -418,10 +396,6 @@
     <!--EN: memeConcept->courage-->
     <li>memeConcept-&gt;勇气</li>
   </VME_Bushido.generalRules.rulesStrings>
-  <!--EN: bushido-->
-  <VME_Bushido.label>武士道义</VME_Bushido.label>
-  <!--EN: Building is important to our kind, it is unwise to travel. We should build our home like a city.-->
-  <VME_CityBuilders.description>我们的殖民地应当具备一个伟大城市的所有基础设施，例如温馨舒适的住宅、整洁高效的工作间以及使人流连忘返的娱乐室，这些地方也欢迎所有人前来参观。</VME_CityBuilders.description>
   <VME_CityBuilders.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_CityBuilders)        ->[deity0_name] thus spoke to us: "Build these cities and surround them with walls and towers, gates and bars. The land is yours because you have sought me; On every lofty mountain and on every high hill there will be streams running with water, until the towers fall".-->
     <li>creation(tag=meme_CityBuilders)        -&gt;[deity0_name]对我们说：“筑起这些城镇并用城墙、塔楼、大门和栅栏围住它们。这片土地是属于汝等的，因为汝等找到了我；在每座巍峨的高山上都会有小溪流淌，直至塔楼坍塌。”</li>
@@ -482,10 +456,6 @@
     <!--EN: memeConcept->cities-->
     <li>memeConcept-&gt;城市</li>
   </VME_CityBuilders.generalRules.rulesStrings>
-  <!--EN: city builders-->
-  <VME_CityBuilders.label>城镇建设</VME_CityBuilders.label>
-  <!--EN: Crafting is an essential part of our culture, and we treat it with great respect.-->
-  <VME_CraftCulture.description>一整天的手艺活应使我们充满成就感。天赋异禀的匠人理应受到尊重。</VME_CraftCulture.description>
   <VME_CraftCulture.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_CraftCulture)        ->[deity0_name] is the Great Artificer, [deity0_pronoun] created the Universe and crafted the first humans from the primordial clay.-->
     <li>creation(tag=meme_CraftCulture)        -&gt;[deity0_name]是一名伟大的匠人，[deity0_pronoun]铸造出了宇宙，并用黏土捏出了第一批人类。</li>
@@ -550,10 +520,6 @@
     <!--EN: memeMoralist->crafter-->
     <li>memeMoralist-&gt;工匠</li>
   </VME_CraftCulture.generalRules.rulesStrings>
-  <!--EN: craft culture-->
-  <VME_CraftCulture.label>工匠精神</VME_CraftCulture.label>
-  <!--EN: Our people and others deserve equality and respect.-->
-  <VME_Egalitarian.description>我们绝不容忍偏见的存在。帮助有难之人并尊重他们的信仰，这便是对我们最好的回报。</VME_Egalitarian.description>
   <VME_Egalitarian.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Egalitarian)        ->[deity0_name] showed us that the path to true wisdom lies in tolerance and equality.-->
     <li>creation(tag=meme_Egalitarian)        -&gt;[deity0_name]告诉我们，通往真正智慧的道路在于宽恕与平等。</li>
@@ -620,10 +586,6 @@
     <!--EN: memeConcept->equality-->
     <li>memeConcept-&gt;平等</li>
   </VME_Egalitarian.generalRules.rulesStrings>
-  <!--EN: egalitarian-->
-  <VME_Egalitarian.label>平权主义</VME_Egalitarian.label>
-  <!--EN: The elderly should be respected and we should consider their wisdom.-->
-  <VME_Elders.description>年龄与智慧往往相辅相成。智者与老人理应受到尊重，我们不该让他们去做粗重的体力活。</VME_Elders.description>
   <VME_Elders.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Elders)        ->[deity0_name] spoke to [deity0_possessive] followers: "Respect and obey your elders, for wisdom comes only from experience."-->
     <li>creation(tag=meme_Elders)        -&gt;[deity0_name]对[deity0_possessive]的信徒们说：“敬重并听从那些长者，智慧源于经验。”</li>
@@ -690,10 +652,6 @@
     <!--EN: memeLeaderNoun->elder-->
     <li>memeLeaderNoun-&gt;睿智长者</li>
   </VME_Elders.generalRules.rulesStrings>
-  <!--EN: elders-->
-  <VME_Elders.label>敬老尊贤</VME_Elders.label>
-  <!--EN: People should never be enslaved, and all slaves should be freed.-->
-  <VME_Emancipation.description>废除奴隶制度还远远不够。我们应当积极行动，对奴隶主们重拳出击，解放那些可怜的奴隶们。</VME_Emancipation.description>
   <VME_Emancipation.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Emancipation)        ->[deity0_name] showed us that slavery is aberrant, and should be stopped at all costs.-->
     <li>creation(tag=meme_Emancipation)        -&gt;[deity0_name]告诉我们奴隶制度不该存留于世，我们应当不惜代价地去阻止。</li>
@@ -760,10 +718,6 @@
     <!--EN: memeConcept->freedom-->
     <li>memeConcept-&gt;自由</li>
   </VME_Emancipation.generalRules.rulesStrings>
-  <!--EN: emancipation-->
-  <VME_Emancipation.label>解放主义</VME_Emancipation.label>
-  <!--EN: Our leader must also be our prophet, and it’s important that we honor them.-->
-  <VME_ExaltedPriesthood.description>我们的领袖亦是我们最伟大的先知，听取他们的意见至关重要。</VME_ExaltedPriesthood.description>
   <VME_ExaltedPriesthood.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_ExaltedPriesthood)        ->[deity0_name] munified our faith by appointing our dear founder, [founderName], as the head of [deity0_possessive] church.-->
     <li>creation(tag=meme_ExaltedPriesthood)        -&gt;[deity0_name]将我们的创始人[founderName]任命为教皇，以此来传播[deity0_possessive]信仰。</li>
@@ -826,10 +780,6 @@
     <!--EN: memeMoralist->archbishop-->
     <li>memeMoralist-&gt;大主教</li>
   </VME_ExaltedPriesthood.generalRules.rulesStrings>
-  <!--EN: exalted priesthood-->
-  <VME_ExaltedPriesthood.label>崇高圣职</VME_ExaltedPriesthood.label>
-  <!--EN: Flame should be revered.-->
-  <VME_FireWorship.description>神圣的火焰将生命播撒至宇宙各地，愿它指引我们走向救赎，愿它将我们的敌人焚为灰烬。</VME_FireWorship.description>
   <VME_FireWorship.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_FireWorship)        ->[deity0_name] infused [deity0_possessive] followers with a holy flame: "The hero and the coward both feel exactly the same fear, only the hero confronts his fear and converts it into fire."-->
     <li>creation(tag=meme_FireWorship)        -&gt;[deity0_name]为[deity0_possessive]信徒们注入了圣火：“英雄与懦夫感受到的恐惧是相同的，但唯有英雄才能将恐惧转化为火焰。”</li>
@@ -900,10 +850,6 @@
     <!--EN: memeConcept->fire-->
     <li>memeConcept-&gt;火焰</li>
   </VME_FireWorship.generalRules.rulesStrings>
-  <!--EN: fire worship-->
-  <VME_FireWorship.label>圣火之赎</VME_FireWorship.label>
-  <!--EN: Only through extreme biological experimentation may we unlock our hidden potential.-->
-  <VME_Fleshcrafters.description>我们应拒绝那些对强化血肉毫无帮助的技术。唯有通过极端的生物实验改造，我们才能真正释放出体内隐藏的潜能。</VME_Fleshcrafters.description>
   <VME_Fleshcrafters.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Fleshcrafting)        ->[deity0_name] granted us the knowledge of fleshcrafting, that we may use it to improve and remake ourselves in [deity0_possessive] perfect image.-->
     <li>creation(tag=meme_Fleshcrafting)        -&gt;[deity0_name]授予了我们有关血肉重塑的知识。我们可以用它来改造并重塑自身，使我们更加接近[deity0_possessive]完美形象。</li>
@@ -988,10 +934,6 @@
     <!--EN: memeMoralist->mutator-->
     <li>memeMoralist-&gt;突变者</li>
   </VME_Fleshcrafters.generalRules.rulesStrings>
-  <!--EN: fleshcrafting-->
-  <VME_Fleshcrafters.label>血肉重塑</VME_Fleshcrafters.label>
-  <!--EN: Each person should be in perfect synchronicity. People should achieve consensus and come to agreement.-->
-  <VME_Gestalt.description>个人主义根本就不该存在。通过将意识与思维合而为一，我们社会的实力将远超各个组成部分的总和。</VME_Gestalt.description>
   <VME_Gestalt.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Gestalt)        ->[deity0_name] made all men and women into a single consciousness, and only through our foolisness have we drifted apart.-->
     <li>creation(tag=meme_Gestalt)        -&gt;[deity0_name]将所有人的意识统合为一，是我们的愚笨导致了群体的疏远。</li>
@@ -1058,10 +1000,6 @@
     <!--EN: memeLeaderNoun->swarm-->
     <li>memeLeaderNoun-&gt;蜂群意志</li>
   </VME_Gestalt.generalRules.rulesStrings>
-  <!--EN: gestalt-->
-  <VME_Gestalt.label>格式塔</VME_Gestalt.label>
-  <!--EN: Our leader must be worshipped as a living God.-->
-  <VME_GodEmperor.description>我们将伟大领袖奉为至高的神明，这是我们思想与戒律的实质表现。</VME_GodEmperor.description>
   <VME_GodEmperor.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_GodEmperor)        ->[deity0_name] annointed [deity0_possessive] Chosen One to lead us through this life, our God Emperor.-->
     <li>creation(tag=meme_GodEmperor)        -&gt;[deity0_name]选出了一位天命之人——我们伟大的神皇，他将引导我们度过此生。</li>
@@ -1120,10 +1058,6 @@
     <!--EN: memeMoralist->seer-->
     <li>memeMoralist-&gt;先知</li>
   </VME_GodEmperor.generalRules.rulesStrings>
-  <!--EN: god emperor-->
-  <VME_GodEmperor.label>无上神皇</VME_GodEmperor.label>
-  <!--EN: Work gives a man dignity, being productive is our duty.-->
-  <VME_HardcoreIndustrialism.description>劳动最光荣。唯有通过辛勤努力的工作，我们才能获得真正的成长。</VME_HardcoreIndustrialism.description>
   <VME_HardcoreIndustrialism.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_HardcoreIndustrialis)        ->[deity0_name] spurned [deity0_possessive] followers to work, for there is nothing holier than perseverance.-->
     <li>creation(tag=meme_HardcoreIndustrialis)        -&gt;[deity0_name]鼓励[deity0_possessive]信徒们去劳动，没有比坚韧不拔的精神更神圣的了。</li>
@@ -1184,10 +1118,6 @@
     <!--EN: memeMoralist->foreman-->
     <li>memeMoralist-&gt;工头</li>
   </VME_HardcoreIndustrialism.generalRules.rulesStrings>
-  <!--EN: industrialism-->
-  <VME_HardcoreIndustrialism.label>劳动主义</VME_HardcoreIndustrialism.label>
-  <!--EN: The wellbeing of our bodies and minds is something our people take very seriously.-->
-  <VME_Healthcare.description>没有什么比身心健康更为重要。我们应当积德行善，并照料好受伤生病的家人朋友们。</VME_Healthcare.description>
   <VME_Healthcare.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Healthcare)        ->[deity0_name] spoke to [deity0_possessive] followers: "Give people what they need: food, medicine, clean air, pure water, trees and grass. Don't ask who deserves it. Every human being deserves it."-->
     <li>creation(tag=meme_Healthcare)        -&gt;[deity0_name]对[deity0_possessive]信徒们说：“吾施予人们所需求的东西：食品，药物，清新的空气，洁净的水，树木与青草。莫要问谁人值得。众生皆值得。”</li>
@@ -1256,10 +1186,6 @@
     <!--EN: memeMoralist->doctor-->
     <li>memeMoralist-&gt;医生</li>
   </VME_Healthcare.generalRules.rulesStrings>
-  <!--EN: healthcare-->
-  <VME_Healthcare.label>医者仁心</VME_Healthcare.label>
-  <!--EN: Sickness is a blesting, and should be considered a gift.-->
-  <VME_HolyDiseases.description>感染瘟疫是慈父赐予我们的无上恩赐。随着疫病恶疾的不断蔓延，将会有更多同志融入我们。</VME_HolyDiseases.description>
   <VME_HolyDiseases.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_HolyDiseases)        ->[deity0_name] filled the Universe with all kinds of viruses and bacteria, diminutive organisms that are the bearers of [deity0_possessive] gifts.-->
     <li>creation(tag=meme_HolyDiseases)        -&gt;[deity0_name]用各种病毒与细菌填满了宇宙，这些小家伙们都承载着[deity0_possessive]恩赐。</li>
@@ -1334,10 +1260,6 @@
     <!--EN: memeMoralist->plague doctor-->
     <li>memeMoralist-&gt;疫医</li>
   </VME_HolyDiseases.generalRules.rulesStrings>
-  <!--EN: holy diseases-->
-  <VME_HolyDiseases.label>疫病使者</VME_HolyDiseases.label>
-  <!--EN: Insectoids are better than humanity in all ways, and should be considered as our superiors.-->
-  <VME_InsectoidSupremacy.description>黑暗幽邃的地下洞穴中栖息着无数凶暴残忍的虫族。我们应当对它们顶礼膜拜，而不是心怀恐惧。</VME_InsectoidSupremacy.description>
   <VME_InsectoidSupremacy.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_InsectoidSupremacy)        ->[deity0_name] visage is otherworldly: a moving mass of chitin-covered flesh, thousands of small insects constantly darting in and out of its armoured plates."-->
     <li>creation(tag=meme_InsectoidSupremacy)        -&gt;[deity0_name]的样貌超凡脱俗：“覆盖着几丁质的血肉正缓缓蠕动，成千上万的小虫正不断从其坚硬的甲壳附近钻进钻出。”</li>
@@ -1404,10 +1326,6 @@
     <!--EN: memeConcept->insects-->
     <li>memeConcept-&gt;虫族</li>
   </VME_InsectoidSupremacy.generalRules.rulesStrings>
-  <!--EN: insectoid supremacy-->
-  <VME_InsectoidSupremacy.label>虫族至上</VME_InsectoidSupremacy.label>
-  <!--EN: We should be guided by the light, darklight is a wicked thing.-->
-  <VME_Light.description>无边的黑暗遮蔽了人们的视野与智慧！像微光这种邪恶的存在也不可饶恕。</VME_Light.description>
   <VME_Light.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Light)        ->In the beginning [deity0_name] created the heaven and the earth. And [deity0_pronoun] said: "Let there be light". And there was light.-->
     <li>creation(tag=meme_Light)        -&gt;万物伊始之时，神明[deity0_name]创造出了天地。接着神又说：“要有光。”光明便出现了。</li>
@@ -1476,10 +1394,6 @@
     <!--EN: memeMoralist->enlightener-->
     <li>memeMoralist-&gt;启蒙家</li>
   </VME_Light.generalRules.rulesStrings>
-  <!--EN: light-->
-  <VME_Light.label>光明亲和</VME_Light.label>
-  <!--EN: Mechanoids are better than humanity in all ways, and should be considered as our superiors.-->
-  <VME_MechanoidSupremacy.description>机械族是永恒不朽的。它们比人类更加完美，我们应当对它们顶礼膜拜。</VME_MechanoidSupremacy.description>
   <VME_MechanoidSupremacy.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_MechanoidSupremacy)        ->[deity0_name] spoke to [deity0_possessive] followers: "Mechanoids were created in my image. Their form is sacred, and you must aspire to become more like them."-->
     <li>creation(tag=meme_MechanoidSupremacy)        -&gt;[deity0_name]对[deity0_possessive]信徒们说：“机械族是按吾之形象创造的。它们的形态神圣而高洁，汝等须变得更像它们。”</li>
@@ -1558,10 +1472,6 @@
     <!--EN: memeLeaderAdjective->mecha-->
     <li>memeLeaderAdjective-&gt;机械</li>
   </VME_MechanoidSupremacy.generalRules.rulesStrings>
-  <!--EN: mechanoid supremacy-->
-  <VME_MechanoidSupremacy.label>机械至上</VME_MechanoidSupremacy.label>
-  <!--EN: Our people have a strong sense of patriotism, we have a duty to correct dissenters and deliver justice.-->
-  <VME_Nationalist.description>反动分子与忤逆者理应被翦除。我们的民族尊严至高无上。</VME_Nationalist.description>
   <VME_Nationalist.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Nationalist)        ->[deity0_name] showed us that plutocratic and reactionary democracies have blocked the march and frequently plotted against the existence of the [memberNamePlural].-->
     <li>creation(tag=meme_Nationalist)        -&gt;[deity0_name]向我们展示了地主财阀与反动分子们的恶行，是他们阻止了抗议游行并经常密谋反对[memberNamePlural]的存在。</li>
@@ -1654,10 +1564,6 @@
     <!--EN: memeMoralist->campaigner-->
     <li>memeMoralist-&gt;领导者</li>
   </VME_Nationalist.generalRules.rulesStrings>
-  <!--EN: nationalist-->
-  <VME_Nationalist.label>民族主义</VME_Nationalist.label>
-  <!--EN: Travel is important to our kind, it is unwise to remain stationary.-->
-  <VME_Nomad.description>停滞不前无异于宣告死亡。比起长久的房屋居所，我们更喜欢四海为家。远行与冒险总会为我们带来更大的收获。</VME_Nomad.description>
   <VME_Nomad.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Nomad)        ->[deity0_name] wrote [deity0_possessive] commandments in seven clay tablets. The third commandment read: "A nomad I will remain for life, in love with distant and uncharted places."-->
     <li>creation(tag=meme_Nomad)        -&gt;[deity0_name]将[deity0_possessive]戒律写在了七块泥板上。其中第三条戒律为：“我将永远是一个游牧民,爱着遥远而未知的地方。”</li>
@@ -1726,10 +1632,6 @@
     <!--EN: memeLeaderNoun->wanderer-->
     <li>memeLeaderNoun-&gt;漫游者</li>
   </VME_Nomad.generalRules.rulesStrings>
-  <!--EN: nomad-->
-  <VME_Nomad.label>游牧四海</VME_Nomad.label>
-  <!--EN: Violence should be discouraged, pacifism is the right way.-->
-  <VME_Pacifist.description>我们遵循“兼爱非攻”的思想理念，我们反对战争与奴隶制。即便是发脾气也不该诉诸暴力。不过，自卫行径是可以接受的。</VME_Pacifist.description>
   <VME_Pacifist.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Pacifist)        ->[deity0_name] saw the violence in the human heart, and recoiled in disgust.-->
     <li>creation(tag=meme_Pacifist)        -&gt;[deity0_name]看透了人类心中的暴力欲望，因此厌恶地退避三舍。</li>
@@ -1790,10 +1692,6 @@
     <!--EN: memeConcept->peace-->
     <li>memeConcept-&gt;和平</li>
   </VME_Pacifist.generalRules.rulesStrings>
-  <!--EN: pacifist-->
-  <VME_Pacifist.label>和平主义</VME_Pacifist.label>
-  <!--EN: Life is too short not to enjoy every celebration.-->
-  <VME_PartyLife.description>为我们荒淫放荡的生活干杯吧！摸鱼时间很棒，但聚会时间最棒。</VME_PartyLife.description>
   <VME_PartyLife.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_PartyLife)        ->[deity0_name] spoke to [deity0_possessive] followers: "Mark this day in your calendars as an occasion for revelry, for celebrations are sacred to me."-->
     <li>creation(tag=meme_PartyLife)        -&gt;[deity0_name]对[deity0_possessive]信徒们说：“吾将这一天定为狂欢日，因为庆典对吾来说是神圣的。”</li>
@@ -1860,10 +1758,6 @@
     <!--EN: memeMoralist->reveler-->
     <li>memeMoralist-&gt;设宴者</li>
   </VME_PartyLife.generalRules.rulesStrings>
-  <!--EN: party life-->
-  <VME_PartyLife.label>聚会狂欢</VME_PartyLife.label>
-  <!--EN: We should use automation to do our work, people should not do work normally meant for machines.-->
-  <VME_Progressive.description>繁荣的殖民地需为全面推行工业自动化而努力奋斗。</VME_Progressive.description>
   <VME_Progressive.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Progressive)        ->[deity0_name] saw the [memberNamePlural] struggling with their machines, and laughed good-naturedly at them: "Haven't I given you the tools to make the machines do the work for you? It's senseless to struggle".-->
     <li>creation(tag=meme_Progressive)        -&gt;[deity0_name]看到[memberNamePlural]正在与他们的机械体斗争,便和善地嘲弄它们：“吾没有给予汝等生产工具，让这些机器替你们从事生产吧。这是无谓的挣扎。”</li>
@@ -1920,10 +1814,6 @@
     <!--EN: memeLeaderNoun->great automancer-->
     <li>memeLeaderNoun-&gt;伟大的自动化计划者</li>
   </VME_Progressive.generalRules.rulesStrings>
-  <!--EN: progressive-->
-  <VME_Progressive.label>工业进步</VME_Progressive.label>
-  <!--EN: No one person should lead, leadership must be balanced between a select few.-->
-  <VME_Republic.description>若权力不能在三位领袖间得到制衡，那么殖民地必将走向堕落与腐败。</VME_Republic.description>
   <VME_Republic.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Republic)        ->[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Your governance shall be split between three leaders, and they will lead you to unimaginable glory".-->
     <li>creation(tag=meme_Republic)        -&gt;[deity0_name]发现一些[memberNamePlural]比其他人更适合当统治者。[deity0_name]对他们说：“汝等须实行三权分立制度，三位领袖将带领汝等取得难以想象的荣耀。”</li>
@@ -1982,10 +1872,6 @@
     <!--EN: memeLeaderNoun->senator-->
     <li>memeLeaderNoun-&gt;参议员</li>
   </VME_Republic.generalRules.rulesStrings>
-  <!--EN: republic-->
-  <VME_Republic.label>三权分立</VME_Republic.label>
-  <!--EN: Materials should not be wasted, it's important to scrap and scavenge carefully.-->
-  <VME_Scrapper.description>任何东西都不应该被浪费，即使是遍布血迹或已经被撕破的衣服。废弃的古文明遗迹应该被当作珍宝和纪念品妥善保护起来。</VME_Scrapper.description>
   <VME_Scrapper.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Scrapper)        ->[deity0_name] taught us to never leave anything to waste: "Squandering is a great sin, for I created the world in my image, and by letting things unused your are also insulting me."-->
     <li>creation(tag=meme_Scrapper)        -&gt;[deity0_name]教导我们永远不要浪费任何东西:“浪费乃弥天大罪，吾按自身之形创造了世界，浪费汝等的东西也是对吾之侮辱。”</li>
@@ -2058,10 +1944,6 @@
     <!--EN: memeMoralist->junk rat-->
     <li>memeMoralist-&gt;垃圾鼠</li>
   </VME_Scrapper.generalRules.rulesStrings>
-  <!--EN: scrapper-->
-  <VME_Scrapper.label>节俭主义</VME_Scrapper.label>
-  <!--EN: The theory that any gods or all-powerful force watches or guides us down to trivialities is either asinine or incomprehensible by mere man, and equally so is the idea that all came from nothing. It is better to ignore such dogma and respect the freedom of those who find respite in such beliefs.-->
-  <VME_Structure_Agnosticism.description>这个世界总是会有像「神明或全知全能的力量会观察并指引我们，乃至日常生活中的琐碎小事」这样的理论，它们要么愚蠢至极，要么不可理喻。同样的，那些无中生有的想法也是如此。不过我们最好还是无视这些教义信条，并尊重那些在信仰中寻求片刻安宁之人的自由。</VME_Structure_Agnosticism.description>
   <VME_Structure_Agnosticism.generalRules.rulesStrings>
     <!--EN: memeAdjective->disbelieving-->
     <li>memeAdjective-&gt;猜疑</li>
@@ -2100,10 +1982,6 @@
     <!--EN: memeMoralist->sophist-->
     <li>memeMoralist-&gt;智者</li>
   </VME_Structure_Agnosticism.generalRules.rulesStrings>
-  <!--EN: agnosticism-->
-  <VME_Structure_Agnosticism.label>不可知论</VME_Structure_Agnosticism.label>
-  <!--EN: Plurality only brings a false illusion of choice, and breeds discontent, rebellion and chaos. With an iron fist we will govern our people and bring prosperity to all.-->
-  <VME_Structure_Authoritarianism.description>政治多元化只会让人们对选择权产生虚假的幻想，随之而来的便是不满、谋反与混乱。唯有采用强硬的独裁制度来管控人民，才能真正地带领我们走向繁荣与昌盛。</VME_Structure_Authoritarianism.description>
   <VME_Structure_Authoritarianism.generalRules.rulesStrings>
     <!--EN: memeAdjective->firm-->
     <li>memeAdjective-&gt;稳固</li>
@@ -2148,10 +2026,6 @@
     <!--EN: memeMoralist->campaigner-->
     <li>memeMoralist-&gt;领导者</li>
   </VME_Structure_Authoritarianism.generalRules.rulesStrings>
-  <!--EN: authoritarian-->
-  <VME_Structure_Authoritarianism.label>独裁专制</VME_Structure_Authoritarianism.label>
-  <!--EN: Man's time on this earth is brief and fleeting, to deny oneself of any of life's pleasures such as lust or gluttony is the one true sin. Throw wide the gates to tireless festivity, live and breathe endless splendor.-->
-  <VME_Structure_Bacchanalianism.description>人生如此短暂，不如及时行乐。拒绝生命中的一切乐趣才是真正的罪过。</VME_Structure_Bacchanalianism.description>
   <VME_Structure_Bacchanalianism.generalRules.rulesStrings>
     <!--EN: memeAdjective->hedonistic-->
     <li>memeAdjective-&gt;享乐</li>
@@ -2180,10 +2054,6 @@
     <!--EN: memeMoralist->love priest-->
     <li>memeMoralist-&gt;爱欲祭司</li>
   </VME_Structure_Bacchanalianism.generalRules.rulesStrings>
-  <!--EN: hedonism-->
-  <VME_Structure_Bacchanalianism.label>纵情享乐</VME_Structure_Bacchanalianism.label>
-  <!--EN: There are ancient entities in this Universe that are more powerful than mere gods. Immensely powerful and utterly indifferent to us humans who can barely begin to comprehend them. Only by worshipping them can we hope to placate their ire.-->
-  <VME_Structure_ChthonianCult.description>在这浩瀚宇宙中有一些极其古老的存在，祂们的力量远超于普通的神明。祂们对渺小的人类漠不关心，而人类也几乎无法理解祂们。唯有心怀畏惧地敬拜祂们，我们才有希望平息祂们的怒火。</VME_Structure_ChthonianCult.description>
   <VME_Structure_ChthonianCult.generalRules.rulesStrings>
     <!--EN: memeAdjective->chthonian-->
     <li>memeAdjective-&gt;克托尼亚</li>
@@ -2222,10 +2092,6 @@
     <!--EN: memeMoralist->stygian advocate-->
     <li>memeMoralist-&gt;幽冥引领者</li>
   </VME_Structure_ChthonianCult.generalRules.rulesStrings>
-  <!--EN: eldritch cult-->
-  <VME_Structure_ChthonianCult.label>外神崇拜</VME_Structure_ChthonianCult.label>
-  <!--EN: No Gods or Kings should be worshipped, only man and his unslakable desire for wealth. Colonies should be managed like companies.-->
-  <VME_Structure_Corporate.description>没有神明或君主应被敬拜，有的只是人类和对财富的不竭渴望。我们应当像经营公司一样管理殖民地。</VME_Structure_Corporate.description>
   <VME_Structure_Corporate.generalRules.rulesStrings>
     <!--EN: memeAdjective->private-->
     <li>memeAdjective-&gt;私人</li>
@@ -2258,10 +2124,6 @@
     <!--EN: memeMoralist->manager-->
     <li>memeMoralist-&gt;经理</li>
   </VME_Structure_Corporate.generalRules.rulesStrings>
-  <!--EN: corporate origin-->
-  <VME_Structure_Corporate.label>巨企起源</VME_Structure_Corporate.label>
-  <!--EN: It is forbidden to question the crown of a king or queen, even the soil itself is undeserving to feel the touch of our leaders' divine feet. Our leader should want for nothing and through their grand design we will prosper.-->
-  <VME_Structure_CultOfPersonality.description>君王的权威不容置疑，即便是土地本身也不配触碰他们神圣的玉足。我们的领袖应当衣食无忧，通过他们所规划出的宏伟蓝图，我们必将走向繁荣与昌盛。</VME_Structure_CultOfPersonality.description>
   <VME_Structure_CultOfPersonality.generalRules.rulesStrings>
     <!--EN: memeAdjective->unified-->
     <li>memeAdjective-&gt;统一</li>
@@ -2306,10 +2168,6 @@
     <!--EN: memeMoralist->magistrate-->
     <li>memeMoralist-&gt;执法官</li>
   </VME_Structure_CultOfPersonality.generalRules.rulesStrings>
-  <!--EN: cult of personality-->
-  <VME_Structure_CultOfPersonality.label>个人崇拜</VME_Structure_CultOfPersonality.label>
-  <!--EN: To be cursed to walk this earth is true torture, and whether by means of cataclysm, famine, or pestilence the departure of ones soul from their mortal coil should be celebrated.-->
-  <VME_Structure_Eschatologism.description>在这片诅咒之地上行走简直令人苦痛至极。无论是通过战乱、饥荒还是瘟疫，人们都理应欢庆灵魂因此得到了解脱。</VME_Structure_Eschatologism.description>
   <VME_Structure_Eschatologism.generalRules.rulesStrings>
     <!--EN: memeAdjective->doomsday-->
     <li>memeAdjective-&gt;末日</li>
@@ -2344,10 +2202,6 @@
     <!--EN: memeMoralist->harbinger of doom-->
     <li>memeMoralist-&gt;末日先驱</li>
   </VME_Structure_Eschatologism.generalRules.rulesStrings>
-  <!--EN: eschatologism-->
-  <VME_Structure_Eschatologism.label>末世论</VME_Structure_Eschatologism.label>
-  <!--EN: The forces that guide this world are not for the faint of heart nor weak of will. Only through forbidden texts, dark pacts and proper initiation can one truly see beyond the veil.-->
-  <VME_Structure_Esotericism.description>操控世界之力是无法被畏首畏尾与意志薄弱的人掌握的。唯有通过禁书、暗黑契约以及正确的仪式，我们才能真正看透帷幕彼端的事物。</VME_Structure_Esotericism.description>
   <VME_Structure_Esotericism.generalRules.rulesStrings>
     <!--EN: memeAdjective->obscure-->
     <li>memeAdjective-&gt;隐晦</li>
@@ -2382,10 +2236,6 @@
     <!--EN: memeMoralist->wizard-->
     <li>memeMoralist-&gt;巫师</li>
   </VME_Structure_Esotericism.generalRules.rulesStrings>
-  <!--EN: esotericism-->
-  <VME_Structure_Esotericism.label>秘奥探求</VME_Structure_Esotericism.label>
-  <!--EN: All creeds and beliefs have both truths and fabrications, a healthy mind will listen carefully and with scrutiny to what tenets say as well as what they choose not to say.-->
-  <VME_Structure_Omnism.description>一切教条信仰都兼具真理与谬论。无论是教义所述还是被刻意隐匿的内容，智者都会对其进行仔细地审视。</VME_Structure_Omnism.description>
   <VME_Structure_Omnism.generalRules.rulesStrings>
     <!--EN: memeAdjective->universal-->
     <li>memeAdjective-&gt;普遍</li>
@@ -2410,10 +2260,6 @@
     <!--EN: memeMoralist->preacher-->
     <li>memeMoralist-&gt;传教士</li>
   </VME_Structure_Omnism.generalRules.rulesStrings>
-  <!--EN: omnism-->
-  <VME_Structure_Omnism.label>普神论</VME_Structure_Omnism.label>
-  <!--EN: The Universe is God. There is no God but the combined substance, forces, and laws that are manifested in the existing universe.-->
-  <VME_Structure_Pantheism.description>宇宙本身即是神明。所谓的上帝与天主并不存在，而宇宙中的万物、力量与法则都只是神明的体现。</VME_Structure_Pantheism.description>
   <VME_Structure_Pantheism.generalRules.rulesStrings>
     <!--EN: memeAdjective->immanent-->
     <li>memeAdjective-&gt;固有</li>
@@ -2446,10 +2292,6 @@
     <!--EN: memeMoralist->spiritualist-->
     <li>memeMoralist-&gt;巫师</li>
   </VME_Structure_Pantheism.generalRules.rulesStrings>
-  <!--EN: pantheism-->
-  <VME_Structure_Pantheism.label>泛神论</VME_Structure_Pantheism.label>
-  <!--EN: Putting one’s faith in rituals, prayer or powers beyond only delays one’s personal growth. Enlightenment, happiness, and purpose can all be found from within and through any matter one feels is right.-->
-  <VME_Structure_SecularSpirituality.description>将宗教信仰至于仪式、祷告或权力之上只会耽误我们的个人成长。启发、幸福与目标既可以由心而生，也可以从任何自己认为正确之事里找到。</VME_Structure_SecularSpirituality.description>
   <VME_Structure_SecularSpirituality.generalRules.rulesStrings>
     <!--EN: memeAdjective->psychic-->
     <li>memeAdjective-&gt;心灵</li>
@@ -2476,10 +2318,6 @@
     <!--EN: memeMoralist->meditation teacher-->
     <li>memeMoralist-&gt;禅师</li>
   </VME_Structure_SecularSpirituality.generalRules.rulesStrings>
-  <!--EN: secular spirituality-->
-  <VME_Structure_SecularSpirituality.label>世俗灵性</VME_Structure_SecularSpirituality.label>
-  <!--EN: The true face of gods is found in the bite of a spider, the sting of the scorpion. Let those of many legs crawl all over us.-->
-  <VME_Structure_Serketist.description>神明的真实面貌显现在蜘蛛的蛰咬与毒蝎的螫刺中。快让那些腿多的虫子们爬满我们全身吧！</VME_Structure_Serketist.description>
   <VME_Structure_Serketist.generalRules.rulesStrings>
     <!--EN: memeAdjective->serketic-->
     <li>memeAdjective-&gt;虫神</li>
@@ -2504,10 +2342,6 @@
     <!--EN: memeMoralist->plague advocate-->
     <li>memeMoralist-&gt;瘟疫传播者</li>
   </VME_Structure_Serketist.generalRules.rulesStrings>
-  <!--EN: serketism-->
-  <VME_Structure_Serketist.label>虫神崇拜</VME_Structure_Serketist.label>
-  <!--EN: This ideoligion is a descendant of ancient Shinto and Taoism. It may have very different precepts than those of thousands of years ago, but its symbols are similar.-->
-  <VME_Structure_Shintaoism.description>这种思想宗教是远古道教和神道教的延续。它的戒律可能与几千年前的戒律大不相同，但它的符号却很相似。</VME_Structure_Shintaoism.description>
   <VME_Structure_Shintaoism.generalRules.rulesStrings>
     <!--EN: memeAdjective->balanced-->
     <li>memeAdjective-&gt;平衡</li>
@@ -2530,10 +2364,6 @@
     <!--EN: memeMoralist->shintaoist priest-->
     <li>memeMoralist-&gt;道长</li>
   </VME_Structure_Shintaoism.generalRules.rulesStrings>
-  <!--EN: shintaoist origin-->
-  <VME_Structure_Shintaoism.label>东方教起源</VME_Structure_Shintaoism.label>
-  <!--EN: With wealth comes power, generating profit is an important part of life.-->
-  <VME_Trader.description>财富与权力相伴，利益高于一切。</VME_Trader.description>
   <VME_Trader.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Trader)        ->[deity0_name] spoke to [deity0_possessive] followers: "Poverty is the greatest sin. Amassing wealth is the true measure of humanity."-->
     <li>creation(tag=meme_Trader)        -&gt;[deity0_name]对[deity0_possessive]信徒们说：“贫穷乃罪大恶极之事。财富的积累是衡量人性的真正方法。”</li>
@@ -2602,10 +2432,6 @@
     <!--EN: memeLeaderNoun->merchant-->
     <li>memeLeaderNoun-&gt;批发商</li>
   </VME_Trader.generalRules.rulesStrings>
-  <!--EN: trader-->
-  <VME_Trader.label>商贸大亨</VME_Trader.label>
-  <!--EN: Eating plants is the right way; raising animals to eat is not.-->
-  <VME_Vegan.description>吃肉既粗野又没教养，最好的食物当然是辛勤劳作后采摘的蔬果。</VME_Vegan.description>
   <VME_Vegan.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Vegan)        ->[deity0_name] spoke to [deity0_possessive] followers: "Shun the flesh, for it is sinful and impure."-->
     <li>creation(tag=meme_Vegan)        -&gt;[deity0_name]对[deity0_possessive]信徒们说：“血肉乃是罪恶与不洁之物。”</li>
@@ -2670,10 +2496,6 @@
     <!--EN: memeConcept->animal rights-->
     <li>memeConcept-&gt;动物权益</li>
   </VME_Vegan.generalRules.rulesStrings>
-  <!--EN: vegan-->
-  <VME_Vegan.label>素食主义</VME_Vegan.label>
-  <!--EN: It is our duty to spread our beliefs, even by force.-->
-  <VME_ViolentConversion.description>异教徒只有两种选择：要么皈依，要么死亡。</VME_ViolentConversion.description>
   <VME_ViolentConversion.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_ViolentConversion)        ->[deity0_name] anointed a few crusaders among mortals to carry out [deity0_possessive] will.-->
     <li>creation(tag=meme_ViolentConversion)        -&gt;[deity0_name]将一些凡人钦点为卫道者，并让他们来执行[deity0_possessive]的意志。</li>
@@ -2734,6 +2556,4 @@
     <!--EN: memeMoralist->crusader-->
     <li>memeMoralist-&gt;卫道者</li>
   </VME_ViolentConversion.generalRules.rulesStrings>
-  <!--EN: violent conversion-->
-  <VME_ViolentConversion.label>暴力传教</VME_ViolentConversion.label>
 </LanguageData>

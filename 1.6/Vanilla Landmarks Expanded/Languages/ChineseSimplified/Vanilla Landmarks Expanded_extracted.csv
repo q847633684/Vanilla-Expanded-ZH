@@ -1,0 +1,901 @@
+key,text,tag,file,type
+VEE_MineralDevoid,devoid of {MINERAL_label},VEE_MineralDevoid,Misc_Gameplay.xml,keyed
+VEE_MineralDevoidDescription,This area has a complete lack of {MINERAL_label} deposits. Other resource ores are however twice as common.,VEE_MineralDevoidDescription,Misc_Gameplay.xml,keyed
+VEE_LetterLabelTornado,Tornado touching down!,VEE_LetterLabelTornado,Misc_Gameplay.xml,keyed
+VEE_LetterTornado,"A dangerous and highly destructive tornado has formed and is descending upon the colony! There is no way to get rid of the tornado, so buckle down and prepare to ride it out!",VEE_LetterTornado,Misc_Gameplay.xml,keyed
+VEE_ColossalFauna.label,colossal fauna,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_ColossalFauna.description,All fauna in this area is much larger than usual.,description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_Microfauna.label,microfauna,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_Microfauna.description,All fauna in this area is much smaller than usual.,description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_NoWind.label,no wind,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_NoWind.description,Winds are almost completely absent in this area.,description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_RagingWind.label,raging winds,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_RagingWind.description,Winds are extraordinarily stronger in this area.,description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_GeomagneticStorm.label,geomagnetic storm,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_GeomagneticStorm.description,"An intense geomagnetic event blankets the region, completely disabling all electrical devices.",description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_SkygazingSpot.label,skygazing spot,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_SkygazingSpot.description,A serene atmospheric phenomenon encourages colonists to spend more time gazing at the sky. Increases the chance of skygazing and boosts the joy it provides.,description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_RottenStench.label,rotten stench,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_RottenStench.description,"Acrid vapors seep from the ground, blanketing the area in a foul smell that burns the lungs and sours the mood.",description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_FertileRainsGameCondition.label,fertile rain,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_FertileRainsGameCondition.description,"Unusually nutrient-rich rainfall is sweeping across the region, boosting plant growth for its duration.",description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_FertileRainsGameCondition.endMessage,The fertile rain is ending.,endMessage,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_TidalFlooding.label,tidal flooding,label,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_TidalFlooding.description,"In this extremely flat coastal plain the tides push far inland, regularly submerging large stretches of land.",description,GameConditionDef/GameConditions_Odyssey.xml,def
+VEE_ColossalFauna.label,colossal animal,label,HediffDef/Hediffs_Misc.xml,def
+VEE_ColossalFauna.description,This animal is larger than usual.,description,HediffDef/Hediffs_Misc.xml,def
+VEE_Microfauna.label,microfauna,label,HediffDef/Hediffs_Misc.xml,def
+VEE_Microfauna.description,This animal is smaller than usual.,description,HediffDef/Hediffs_Misc.xml,def
+VEE_RottenStench.label,rotten stench,label,HediffDef/Hediffs_Misc.xml,def
+VEE_RottenStench.description,"Acrid vapors seep from the ground, blanketing the area in a foul smell that burns the lungs and sours the mood.",description,HediffDef/Hediffs_Misc.xml,def
+VEE_DustStorm.label,affected by dust storm,label,HediffDef/Hediffs_Misc.xml,def
+VEE_DustStorm.description,A dust storm is making vision practically impossible in this region.,description,HediffDef/Hediffs_Misc.xml,def
+VEE_QuicksandHediff.label,traversing quicksand,label,HediffDef/Hediffs_Misc.xml,def
+VEE_QuicksandHediff.description,Moving through quicksand. Greatly reduces movement speed.,description,HediffDef/Hediffs_Misc.xml,def
+VEE_AnimaPearlsHediff.label,psychic sensitivity boost,label,HediffDef/Hediffs_Misc.xml,def
+VEE_AnimaPearlsHediff.description,Eating some anima pearls has provided a small psychic sensitivity boost.,description,HediffDef/Hediffs_Misc.xml,def
+VEE_Alphabeavers.label,alphabeavers,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_MigratoryHerds.label,herd migration,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_MigratoryHerds.letterLabel,Animal migration: {0},letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_MigratoryHerds.letterText,A group of {0} is passing through the area.\n\nThey won't attack unless provoked.,letterText,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Infestation.label,infestation,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Infestation.letterLabel,Infestation,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Infestation.letterText,"Giant insects are tunneling towards you! They will break through in a few seconds and plant hives.\n\nThe hives will spawn more insects and more hives.\n\nIf you don't want the insects to infest the whole area, destroy the hives. But beware - the bugs will defend their home.",letterText,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_TornadoAlley.label,tornado,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_FertileRains.label,fertile rains,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_FertileRains.letterLabel,Fertile Rains,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_FertileRains.letterText,"Unusually nutrient-rich rainfall is sweeping across the region, boosting plant growth for its duration.",letterText,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Aurora.label,aurora,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_Aurora.letterLabel,Aurora,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_TidalFloodingIncident.label,tidal flooding,label,IncidentDef/Incidents_Map_Misc.xml,def
+VEE_OptionalFeatures.label,Vanilla Landmarks Expanded,label,VEF.OptionalFeatures.ModDef/OptionalFeatures.xml,def
+VEE_OptionalFeatures.description,VE Framework optional features for Vanilla Landmarks Expanded,description,VEF.OptionalFeatures.ModDef/OptionalFeatures.xml,def
+VEE_NamerLandmark_ImpactCrater.rulePack.rulesStrings.0,terrain_word(p=3)->impact crater,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ImpactCrater.rulePack.rulesStrings.1,terrain_word->meteor crater,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ImpactCrater.rulePack.rulesStrings.2,terrain_word->impact basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentCaldera.rulePack.rulesStrings.0,terrain_word(p=3)->resurgent caldera,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentCaldera.rulePack.rulesStrings.1,terrain_word->uplifted caldera,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentCaldera.rulePack.rulesStrings.2,terrain_word->central dome caldera,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CraterLake.rulePack.rulesStrings.0,terrain_word(p=3)->crater lake,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CraterLake.rulePack.rulesStrings.1,terrain_word->caldera lake,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CraterLake.rulePack.rulesStrings.2,terrain_word->impact lake,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ToxicCraterLake.rulePack.rulesStrings.0,terrain_word(p=3)->toxic crater lake,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ToxicCraterLake.rulePack.rulesStrings.1,terrain_word->poisoned caldera,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ToxicCraterLake.rulePack.rulesStrings.2,terrain_word->toxic basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Volcano.rulePack.rulesStrings.0,terrain_word(p=3)->volcano,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Volcano.rulePack.rulesStrings.1,terrain_word->lava caldera,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Volcano.rulePack.rulesStrings.2,terrain_word->molten crater,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CalmBasin.rulePack.rulesStrings.0,terrain_word(p=3)->calm basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CalmBasin.rulePack.rulesStrings.1,terrain_word->silent basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CalmBasin.rulePack.rulesStrings.2,terrain_word->windless hollow,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LoneIsland.rulePack.rulesStrings.0,terrain_word(p=3)->lone island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LoneIsland.rulePack.rulesStrings.1,terrain_word->isolated isle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LoneIsland.rulePack.rulesStrings.2,terrain_word->detached island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LoneIsland.rulePack.rulesStrings.3,terrain_word->solitary isle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DetachedIceberg.rulePack.rulesStrings.0,terrain_word->drift iceberg,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DetachedIceberg.rulePack.rulesStrings.1,terrain_word->pack ice mass,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DetachedIceberg.rulePack.rulesStrings.2,terrain_word->floating ice,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceAndFireIsland.rulePack.rulesStrings.0,terrain_word(p=3)->ice and fire island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceAndFireIsland.rulePack.rulesStrings.1,terrain_word->frozen caldera,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceAndFireIsland.rulePack.rulesStrings.2,terrain_word->glacial fire isle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceAndFireIsland.rulePack.rulesStrings.3,terrain_word->polar volcano isle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CentralLakeIsland.rulePack.rulesStrings.0,terrain_word(p=3)->lake island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CentralLakeIsland.rulePack.rulesStrings.1,terrain_word->isle of waters,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CentralLakeIsland.rulePack.rulesStrings.2,terrain_word->ringed lake isle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CentralLakeIsland.rulePack.rulesStrings.3,terrain_word->inland lake island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentIsland.rulePack.rulesStrings.0,terrain_word(p=3)->resurgent island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentIsland.rulePack.rulesStrings.1,terrain_word->uplifted island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentIsland.rulePack.rulesStrings.2,terrain_word->central peak isle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ResurgentIsland.rulePack.rulesStrings.3,terrain_word->emergent island,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SaltPlains.rulePack.rulesStrings.0,terrain_word->salt plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SaltPlains.rulePack.rulesStrings.1,terrain_word->desiccated ocean,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SaltPlains.rulePack.rulesStrings.2,terrain_word->evaporation plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SaltPlains.rulePack.rulesStrings.3,terrain_word->saline flats,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SaltPlains.rulePack.rulesStrings.4,terrain_word->white barrens,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Ridges.rulePack.rulesStrings.0,terrain_word(p=4)->ridge,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Ridges.rulePack.rulesStrings.1,terrain_word->crest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Ridges.rulePack.rulesStrings.2,terrain_word->spine,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DryRiver.rulePack.rulesStrings.0,terrain_word->dry river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DryRiver.rulePack.rulesStrings.1,terrain_word->sand river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DryRiver.rulePack.rulesStrings.2,terrain_word->barren river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.1,terrain_word(p=2)->mangrove,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.2,terrain_word->tidal forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.3,terrain_word->mangal,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.4,terrain_word->brackish swamp,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.5,terrain_word->saltmire thicket,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Mangrove.rulePack.rulesStrings.6,terrain_word->saltwater forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Canyons.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Canyons.rulePack.rulesStrings.1,terrain_word(p=2)->canyons,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_JaggedRocks.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_JaggedRocks.rulePack.rulesStrings.1,terrain_word(p=2)->jagged rocks,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_JaggedRocks.rulePack.rulesStrings.2,terrain_word->jagged ridges,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CoralReef.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CoralReef.rulePack.rulesStrings.1,terrain_word(p=2)->coral reef,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CoralReef.rulePack.rulesStrings.2,terrain_word->coral shoal,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CoralReef.rulePack.rulesStrings.3,terrain_word->reef formation,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CoralReef.rulePack.rulesStrings.4,terrain_word->barrier reef,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CoralReef.rulePack.rulesStrings.5,terrain_word->fringing reef,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DustBowl.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DustBowl.rulePack.rulesStrings.1,terrain_word(p=2)->dust bowl,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DustBowl.rulePack.rulesStrings.2,terrain_word->depression,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DustBowl.rulePack.rulesStrings.3,terrain_word->blasted expanse,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DustBowl.rulePack.rulesStrings.4,terrain_word->parched barrens,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DustBowl.rulePack.rulesStrings.5,terrain_word->scorched dustplain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.1,terrain_word(p=2)->sulfuric lake,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.2,terrain_word->acidic basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.3,terrain_word->sulfur spring,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.4,terrain_word->stinging waters,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.5,terrain_word->stinkpool,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricLake.rulePack.rulesStrings.6,terrain_word->yellowmire,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.1,terrain_word(p=2)->sulfuric river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.2,terrain_word->acidic stream,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.3,terrain_word->sulfur flow,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.4,terrain_word->stinging waters,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.5,terrain_word->reeking river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_SulfuricRiver.rulePack.rulesStrings.6,terrain_word->yellow run,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BurnedForest.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BurnedForest.rulePack.rulesStrings.1,terrain_word(p=2)->burned forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BurnedForest.rulePack.rulesStrings.2,terrain_word->charred forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BurnedForest.rulePack.rulesStrings.3,terrain_word->burnt woodland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BurnedForest.rulePack.rulesStrings.4,terrain_word->scorched grove,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BloomingFields.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BloomingFields.rulePack.rulesStrings.1,terrain_word(p=2)->wildflower meadow,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BloomingFields.rulePack.rulesStrings.2,terrain_word->blooming field,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BloomingFields.rulePack.rulesStrings.3,terrain_word->floral plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BloomingFields.rulePack.rulesStrings.4,terrain_word->petal-covered grasslands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.1,terrain_word(p=2)->cactus field,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.2,terrain_word->xerophile garden,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.3,terrain_word->cactus plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.4,terrain_word->spinebrush flats,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.5,terrain_word->thorned lowlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CactusFields.rulePack.rulesStrings.6,terrain_word->prickled desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FloodPlains.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FloodPlains.rulePack.rulesStrings.1,terrain_word(p=2)->flood plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FloodPlains.rulePack.rulesStrings.2,terrain_word->river floodlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FloodPlains.rulePack.rulesStrings.3,terrain_word->alluvial plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FloodPlains.rulePack.rulesStrings.4,terrain_word->seasonal floodplain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FloodPlains.rulePack.rulesStrings.5,terrain_word->silt-rich lowlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedReservoir.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedReservoir.rulePack.rulesStrings.1,terrain_word(p=2)->contaminated reservoir,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedReservoir.rulePack.rulesStrings.2,terrain_word->irradiated lake,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedReservoir.rulePack.rulesStrings.3,terrain_word->radioactive waters,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedReservoir.rulePack.rulesStrings.4,terrain_word->glowwater basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedReservoir.rulePack.rulesStrings.5,terrain_word->radioactive lakebed,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedRiver.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedRiver.rulePack.rulesStrings.1,terrain_word(p=2)->contaminated river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedRiver.rulePack.rulesStrings.2,terrain_word->irradiated river,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedRiver.rulePack.rulesStrings.3,terrain_word->radioactive waters,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedRiver.rulePack.rulesStrings.4,terrain_word->glowwater stream,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedRiver.rulePack.rulesStrings.5,terrain_word->radioactive riverbed,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedCoast.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedCoast.rulePack.rulesStrings.1,terrain_word(p=2)->contaminated coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedCoast.rulePack.rulesStrings.2,terrain_word->irradiated shoreline,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedCoast.rulePack.rulesStrings.3,terrain_word->radioactive shallows,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedCoast.rulePack.rulesStrings.4,terrain_word->glowwater coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_ContaminatedCoast.rulePack.rulesStrings.5,terrain_word->radioactive beachfront,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandPits.rulePack.rulesStrings.0,terrain_word(p=4)->quicksand pits,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandPits.rulePack.rulesStrings.1,terrain_word->sinking sands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandPits.rulePack.rulesStrings.2,terrain_word->loose earth pockets,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandPits.rulePack.rulesStrings.3,terrain_word->unstable ground,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AbandonedFarmlands.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AbandonedFarmlands.rulePack.rulesStrings.1,terrain_word(p=2)->abandoned farmlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AbandonedFarmlands.rulePack.rulesStrings.2,terrain_word->forgotten fields,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AbandonedFarmlands.rulePack.rulesStrings.3,terrain_word->derelict croplands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AbandonedFarmlands.rulePack.rulesStrings.4,terrain_word->overgrown farms,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AbandonedFarmlands.rulePack.rulesStrings.5,terrain_word->fallow plains,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DriftwoodShore.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DriftwoodShore.rulePack.rulesStrings.1,terrain_word(p=2)->driftwood shore,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DriftwoodShore.rulePack.rulesStrings.2,terrain_word->driftwood coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DriftwoodShore.rulePack.rulesStrings.3,terrain_word->wreckwood beach,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DriftwoodShore.rulePack.rulesStrings.4,terrain_word->tidal woodline,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_DriftwoodShore.rulePack.rulesStrings.5,terrain_word->bleached timber shore,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AlluvialFan.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AlluvialFan.rulePack.rulesStrings.1,terrain_word(p=2)->alluvial fan,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AlluvialFan.rulePack.rulesStrings.2,terrain_word->sediment fan,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AlluvialFan.rulePack.rulesStrings.3,terrain_word->river spillplain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AlluvialFan.rulePack.rulesStrings.4,terrain_word->depositional flats,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RelictDelta.rulePack.rulesStrings.0,terrain_word(p=2)->relict delta,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RelictDelta.rulePack.rulesStrings.1,terrain_word->abandoned delta,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RelictDelta.rulePack.rulesStrings.2,terrain_word->desiccated delta,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RelictDelta.rulePack.rulesStrings.3,terrain_word->silt delta,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RelictDelta.rulePack.rulesStrings.4,terrain_word->braided flats,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StagnantRivulet.rulePack.rulesStrings.0,terrain_word(p=2)->stagnant rivulet,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StagnantRivulet.rulePack.rulesStrings.1,terrain_word->stilled stream,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StagnantRivulet.rulePack.rulesStrings.2,terrain_word->sluggish rivulet,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StagnantRivulet.rulePack.rulesStrings.3,terrain_word->standing channel,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StagnantRivulet.rulePack.rulesStrings.4,terrain_word->silted creek,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.1,terrain_word(p=3)->anima forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.2,terrain_word(p=2)->anima woods,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.3,terrain_word->psychoactive forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.4,terrain_word->glowleaf grove,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.5,terrain_word->whispering anima trees,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaForest.rulePack.rulesStrings.6,terrain_word->lucent woodland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaCoast.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaCoast.rulePack.rulesStrings.1,terrain_word(p=3)->anima coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaCoast.rulePack.rulesStrings.2,terrain_word->anima shoreline,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaCoast.rulePack.rulesStrings.3,terrain_word->spirit-touched coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaCoast.rulePack.rulesStrings.4,terrain_word->anima forest shore,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AnimaCoast.rulePack.rulesStrings.5,terrain_word->glowing coastal grove,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CradleOfLife.rulePack.rulesStrings.0,r_name(p=0.2)->[NamePerson]'s [terrain_word],li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CradleOfLife.rulePack.rulesStrings.1,terrain_word(p=3)->cradle of life,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CradleOfLife.rulePack.rulesStrings.2,terrain_word(p=2)->life basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CradleOfLife.rulePack.rulesStrings.3,terrain_word->verdant cradle,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CradleOfLife.rulePack.rulesStrings.4,terrain_word->genesis hollow,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_CradleOfLife.rulePack.rulesStrings.5,terrain_word->primeval basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_WindBlownPlateau.rulePack.rulesStrings.0,terrain_word->wind-blown plateau,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_WindBlownPlateau.rulePack.rulesStrings.1,terrain_word->windswept mesa,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_WindBlownPlateau.rulePack.rulesStrings.2,terrain_word->exposed rise,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_WindBlownPlateau.rulePack.rulesStrings.3,terrain_word->gusted tableland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_WindBlownPlateau.rulePack.rulesStrings.4,terrain_word->barren butte,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StoneForest.rulePack.rulesStrings.0,terrain_word->jagged stone grove,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StoneForest.rulePack.rulesStrings.1,terrain_word->pillar-strewn expanse,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StoneForest.rulePack.rulesStrings.2,terrain_word->rocky spire field,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StoneForest.rulePack.rulesStrings.3,terrain_word->shattered monoliths,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_StoneForest.rulePack.rulesStrings.4,terrain_word->craggy stone thicket,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GravelBeach.rulePack.rulesStrings.0,terrain_word->gravel shore,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GravelBeach.rulePack.rulesStrings.1,terrain_word->shingle coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GravelBeach.rulePack.rulesStrings.2,terrain_word->stone-littered beach,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GravelBeach.rulePack.rulesStrings.3,terrain_word->pebble strand,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GravelBeach.rulePack.rulesStrings.4,terrain_word->rocky shoreline,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AuburnForest.rulePack.rulesStrings.0,terrain_word->auburn woods,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AuburnForest.rulePack.rulesStrings.1,terrain_word->auburn forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AuburnForest.rulePack.rulesStrings.2,terrain_word->auburn grove,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AuburnForest.rulePack.rulesStrings.3,terrain_word->auburn woodland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_AuburnForest.rulePack.rulesStrings.4,terrain_word->auburn thicket,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Cenotes.rulePack.rulesStrings.0,terrain_word->cenote field,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Cenotes.rulePack.rulesStrings.1,terrain_word->cenote lakes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Cenotes.rulePack.rulesStrings.2,terrain_word->collapsed limestone pools,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Cenotes.rulePack.rulesStrings.3,terrain_word->water-filled cenotes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Cenotes.rulePack.rulesStrings.4,terrain_word->karst hollows,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BasaltCape.rulePack.rulesStrings.0,terrain_word->basalt cape,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BasaltCape.rulePack.rulesStrings.1,terrain_word->basalt headland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BasaltCape.rulePack.rulesStrings.2,terrain_word->black stone promontory,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BasaltCape.rulePack.rulesStrings.3,terrain_word->volcanic headland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_BasaltCape.rulePack.rulesStrings.4,terrain_word->basalt cliffs,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RedSandDesert.rulePack.rulesStrings.0,terrain_word->red sand desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RedSandDesert.rulePack.rulesStrings.1,terrain_word->crimson desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RedSandDesert.rulePack.rulesStrings.2,terrain_word->rust-colored desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RedSandDesert.rulePack.rulesStrings.3,terrain_word->iron-rich desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_VolcanicSandDesert.rulePack.rulesStrings.0,terrain_word->volcanic sand desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_VolcanicSandDesert.rulePack.rulesStrings.1,terrain_word->black sand wastes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_VolcanicSandDesert.rulePack.rulesStrings.2,terrain_word->black desert,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_VolcanicSandDesert.rulePack.rulesStrings.3,terrain_word->obsidian sands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PermafrostBasin.rulePack.rulesStrings.0,terrain_word->permafrost basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PermafrostBasin.rulePack.rulesStrings.1,terrain_word->frozen lowland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PermafrostBasin.rulePack.rulesStrings.2,terrain_word->ice-locked tundra,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PermafrostBasin.rulePack.rulesStrings.3,terrain_word->frostbound basin,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PermafrostBasin.rulePack.rulesStrings.4,terrain_word->perennial frost tundra,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandDunes.rulePack.rulesStrings.0,terrain_word(p=4)->quicksand dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandDunes.rulePack.rulesStrings.1,terrain_word->sinking dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandDunes.rulePack.rulesStrings.2,terrain_word->loose earth dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_QuicksandDunes.rulePack.rulesStrings.3,terrain_word->unstable dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PebbleDunes.rulePack.rulesStrings.0,terrain_word->pebble dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PebbleDunes.rulePack.rulesStrings.1,terrain_word->shingle dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PebbleDunes.rulePack.rulesStrings.2,terrain_word->gravel drifts,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PebbleDunes.rulePack.rulesStrings.3,terrain_word->stone-swept ridges,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_PebbleDunes.rulePack.rulesStrings.4,terrain_word->rolling pebble fields,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LittoralDunes.rulePack.rulesStrings.0,terrain_word->littoral dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LittoralDunes.rulePack.rulesStrings.1,terrain_word->coastal sand dunes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LittoralDunes.rulePack.rulesStrings.2,terrain_word->shoreline dune fields,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LittoralDunes.rulePack.rulesStrings.3,terrain_word->wind-sculpted coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LittoralDunes.rulePack.rulesStrings.4,terrain_word->beach dune ridges,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RisingWaters.rulePack.rulesStrings.0,terrain_word->rising waters,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RisingWaters.rulePack.rulesStrings.1,terrain_word->tidal flats,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RisingWaters.rulePack.rulesStrings.2,terrain_word->flooded lowlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RisingWaters.rulePack.rulesStrings.3,terrain_word->tidal floodplain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_RisingWaters.rulePack.rulesStrings.4,terrain_word->inundated coast,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FleshPits.rulePack.rulesStrings.0,terrain_word->flesh pits,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FleshPits.rulePack.rulesStrings.1,terrain_word->anomalous caverns,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_FleshPits.rulePack.rulesStrings.2,terrain_word->flesh pit expanse,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TemperateGrasslands.rulePack.rulesStrings.0,terrain_word->temperate grasslands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TemperateGrasslands.rulePack.rulesStrings.1,terrain_word->open plains,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TemperateGrasslands.rulePack.rulesStrings.2,terrain_word->rolling grasslands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TemperateGrasslands.rulePack.rulesStrings.3,terrain_word->wind-swept prairie,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TemperateGrasslands.rulePack.rulesStrings.4,terrain_word->broad meadowlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceSpires.rulePack.rulesStrings.0,terrain_word->ice spires,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceSpires.rulePack.rulesStrings.1,terrain_word->frozen spire field,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceSpires.rulePack.rulesStrings.2,terrain_word->glacial pinnacles,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceSpires.rulePack.rulesStrings.3,terrain_word->ice needle plains,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_IceSpires.rulePack.rulesStrings.4,terrain_word->frosted towers,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GlacialMoraine.rulePack.rulesStrings.0,terrain_word->glacial moraine,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GlacialMoraine.rulePack.rulesStrings.1,terrain_word->ice-pushed ridge,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GlacialMoraine.rulePack.rulesStrings.2,terrain_word->stone-strewn moraine,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GlacialMoraine.rulePack.rulesStrings.3,terrain_word->frozen debris fields,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_GlacialMoraine.rulePack.rulesStrings.4,terrain_word->glacial rubble ridges,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Sinkholes.rulePack.rulesStrings.0,terrain_word->sinkholes,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Sinkholes.rulePack.rulesStrings.1,terrain_word->collapsed ground,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Sinkholes.rulePack.rulesStrings.2,terrain_word->subsurface hollows,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Sinkholes.rulePack.rulesStrings.3,terrain_word->broken lowlands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TropicalBeach.rulePack.rulesStrings.0,terrain_word->tropical beach,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TropicalBeach.rulePack.rulesStrings.1,terrain_word->palm-lined shore,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TropicalBeach.rulePack.rulesStrings.2,terrain_word->warm coastal strand,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TropicalBeach.rulePack.rulesStrings.3,terrain_word->sunlit shoreline,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_TropicalBeach.rulePack.rulesStrings.4,terrain_word->tropical seaboard,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LaurelForest.rulePack.rulesStrings.0,terrain_word->laurel forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LaurelForest.rulePack.rulesStrings.1,terrain_word->evergreen cloud forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LaurelForest.rulePack.rulesStrings.2,terrain_word->mist-laden woodland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LaurelForest.rulePack.rulesStrings.3,terrain_word->humid evergreen forest,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LaurelForest.rulePack.rulesStrings.4,terrain_word->broadleaf evergreen woods,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Moor.rulePack.rulesStrings.0,terrain_word->moor,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Moor.rulePack.rulesStrings.1,terrain_word->open heath,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Moor.rulePack.rulesStrings.2,terrain_word->windswept moorland,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Moor.rulePack.rulesStrings.3,terrain_word->heather plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_Moor.rulePack.rulesStrings.4,terrain_word->peaty uplands,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LushLavaFields.rulePack.rulesStrings.0,terrain_word->lush lava fields,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LushLavaFields.rulePack.rulesStrings.1,terrain_word->vegetated lava plain,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LushLavaFields.rulePack.rulesStrings.2,terrain_word->green volcanic flats,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LushLavaFields.rulePack.rulesStrings.3,terrain_word->overgrown basalt fields,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_NamerLandmark_LushLavaFields.rulePack.rulesStrings.4,terrain_word->life-bound lava flows,li,RulePackDef/RulePacks_Namers_Landmarks.xml,def
+VEE_BurntForestSoil.label,burnt forest soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_VolcanicAsh.label,impact regolith,label,TerrainDef/Terrain_Natural.xml,def
+VEE_VolcanicSoilRich.label,rich volcanic soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_VolcanicSoilRich.tools.0.label,dirt,label,TerrainDef/Terrain_Natural.xml,def
+VEE_Salt.label,salt,label,TerrainDef/Terrain_Natural.xml,def
+VEE_SaltySand.label,salty sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_DryRiverBed.label,dry river bed,label,TerrainDef/Terrain_Natural.xml,def
+VEE_DryRiverBank.label,dry river bank,label,TerrainDef/Terrain_Natural.xml,def
+VEE_FertileRiverbank.label,fertile riverbank,label,TerrainDef/Terrain_Natural.xml,def
+VEE_FertileRiverbank.tools.0.label,dirt,label,TerrainDef/Terrain_Natural.xml,def
+VEE_IrradiatedSoil.label,irradiated soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_Quicksand.label,quicksand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_RuinedFarmland.label,ruined farmland,label,TerrainDef/Terrain_Natural.xml,def
+VEE_RuinedFarmland.tools.0.label,gravel,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSoil.label,anima soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSoil.tools.0.label,dirt,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSoilRich.label,enchanted anima soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSoilRich.tools.0.label,dirt,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaCrackedSoil.label,cracked anima soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaCrackedSoil.tools.0.label,mud,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSand.label,anima sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSoftSand.label,soft anima sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_AnimaSoftSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_GravelBeach.label,gravel beach,label,TerrainDef/Terrain_Natural.xml,def
+VEE_GravelBeach.tools.0.label,gravel,label,TerrainDef/Terrain_Natural.xml,def
+VEE_Basalt.label,basalt,label,TerrainDef/Terrain_Natural.xml,def
+VEE_RedSand.label,red sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_RedSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_RedSoftSand.label,red soft sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_RedSoftSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_VolcanicSand.label,volcanic sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_VolcanicSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_SoftVolcanicSand.label,volcanic soft sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_SoftVolcanicSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_PebbleDunes.label,loose pebbles,label,TerrainDef/Terrain_Natural.xml,def
+VEE_PebbleDunes.tools.0.label,gravel,label,TerrainDef/Terrain_Natural.xml,def
+VEE_LittoralDuneSand.label,littoral dune sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_LittoralDuneSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_TropicalBeachSand.label,tropical beach sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_TropicalBeachSand.tools.0.label,sand,label,TerrainDef/Terrain_Natural.xml,def
+VEE_MossySoil.label,mossy soil,label,TerrainDef/Terrain_Natural.xml,def
+VEE_TidalFloodwater.label,tidal floodwater,label,TerrainDef/Terrain_Temporary.xml,def
+VEE_SulfuricWaterDeep.label,sulfuric deep water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_SulfuricWaterDeepMovingChestDeep.label,sulfuric chest-deep moving water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_SulfuricWaterMovingShallow.label,sulfuric shallow moving water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_SulfuricWaterFlood.label,sulfuric shallow floodwater,label,TerrainDef/Terrain_Waters.xml,def
+VEE_SulfuricWaterShallow.label,sulfuric shallow water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedWaterDeep.label,irradiated deep water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedOceanWaterDeep.label,irradiated deep ocean water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedWaterDeepMovingChestDeep.label,irradiated chest-deep moving water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedWaterFlood.label,irradiated shallow floodwater,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedWaterShallow.label,irradiated shallow water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedWaterMovingShallow.label,irradiated shallow moving water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_IrradiatedWaterOceanShallow.label,irradiated shallow ocean water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_SwampyWaterMovingChestDeep.label,chest-deep swampy moving water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_SwampyWaterMovingShallow.label,shallow swampy moving water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_StagnantRiverWater.label,stagnant river water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_AnimaWaterDeep.label,deep anima water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_AnimaWaterOceanDeep.label,deep anima ocean water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_AnimaWaterMovingChestDeep.label,chest-deep moving anima water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_AnimaWaterShallow.label,shallow anima water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_AnimaWaterOceanShallow.label,shallow ocean anima water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_AnimaWaterMovingShallow.label,shallow moving anima water,label,TerrainDef/Terrain_Waters.xml,def
+VEE_RadioactiveBarrel.label,radioactive barrel,label,ThingDef/Buildings_Ancient.xml,def
+VEE_RadioactiveBarrel.description,A rusted barrel leaking discarded nuclear fuel.,description,ThingDef/Buildings_Ancient.xml,def
+VEE_RotstinkVent.label,rotstink geyser,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_RotstinkVent.description,"A foul geyser that intermittently belches clouds of corpse-born miasma, choking the air with the stench of decay.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_ToxicVent.label,toxic geyser,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_ToxicVent.description,"A volatile fissure that periodically spews noxious green gas, poisoning the air and sickening anything that breathes it.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_SmokeVent.label,smoke geyser,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_SmokeVent.description,"A smoldering fissure that intermittently exhales thick, acrid smoke, reducing visibility and choking the lungs.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DeadlifeVent.label,deadlife geyser,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DeadlifeVent.description,"A sinister geyser that exhales eerie, ash-like dust, capable of reawakening the dead under its influence.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Coral.label,coral,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Coral.description,"A colorful, calcified colony of tiny marine organisms, forming intricate reef structures teeming with life.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_SulfurVent.label,sulfur fissure,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_SulfurVent.description,A naturally-occurring break in the ground from which sulfuric gases escape. The gas produced on these fissures stinks of rotten eggs.,description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DryWheat.label,dry wheat,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DryWheat.description,An amber cereal plant that takes almost an entire growing season to come to fruition. This wheat has been subjected to drought conditions for too long and has wilted away.,description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Sinkhole.label,sinkhole,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Sinkhole.description,"A sudden collapse in the ground forming a deep, unstable pit, often exposing bare rock beneath the surface.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DriftwoodChunk.label,driftwood,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DriftwoodChunk.description,"A sun-bleached fragment of wood, smoothed by waves and time, carried ashore from some distant and unknown origin.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_JadeChunk.label,jadeite chunk,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_JadeChunk.description,A chunk of jadeite. It can be deconstructed to acquire some jade.,description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_ObsidianChunk.label,obsidian chunk,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_ObsidianChunk.description,A chunk of obsidian. It can be deconstructed to acquire some obsidian.,description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Cenote.label,cenote,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Cenote.description,"A deep, water filled sinkhole carved into the stone. The surface appears calm. Due to its depth, it can't be filled.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Cenote_Small.label,small cenote,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_Cenote_Small.description,"A deep, water filled sinkhole carved into the stone. The surface appears calm. Due to its depth, it can't be filled.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_InertPitGate.label,pit gate,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_InertPitGate.description,"A massive, foreboding hole that connects the surface with a dark network of underground caves. It is possible to climb down into the caverns below.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_MineableComponentSpacer.label,advanced compacted machinery,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_MineableComponentSpacer.description,"Advanced ancient electronics, compacted over time. Can be mined for useful advanced components.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_MineableJadeite.label,jadeite,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_MineableJadeite.description,A silicate mineral in the pyroxene family that is one of the two forms of jade.,description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_SmoothedJadeite.label,smoothed jadeite,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_SmoothedJadeite.description,A silicate mineral in the pyroxene family that is one of the two forms of jade.,description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DenseSnow.label,solid snow,label,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_DenseSnow.description,"A heavy, compacted layer of snow that resists movement and muffles sound. Can be mined to remove it.",description,ThingDef/Buildings_Natural_Odyssey.xml,def
+VEE_AnimaPearls.label,anima pearl,label,ThingDef/Items_Resource_Misc.xml,def
+VEE_AnimaPearls.description,"A smooth, lustrous pearl formed within anima blossoms, faintly humming with psychic resonance. Anima pearls can be consumed to increase psychic sensitivity for some time.",description,ThingDef/Items_Resource_Misc.xml,def
+VEE_RawDates.label,dates,label,ThingDef/Items_Resource_RawPlant.xml,def
+VEE_RawDates.description,"Raw dates. Nice to eat, even when raw. They are sweet, nutrient-rich fruit harvested from date palms. They keep well in warm climates and provide a reliable source of energy.",description,ThingDef/Items_Resource_RawPlant.xml,def
+VEE_Filth_Seashells.label,seashells,label,ThingDef/Filth_Various.xml,def
+VEE_Plant_AnimaBell.label,anima bell,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaBell.description,Clumps of vines that burst through the soil to bloom into beautiful flowers. Believed to be part of great collective roots that spread deep under the terrain which occasionally breach the surface to pollinate. The attractive qualities of the flowers encourage humans not to remove them.,description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_MysticCap.label,mystic cap,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_MysticCap.description,"A small, vividly colored mushroom with a faintly iridescent cap. Can be harvested for raw fungus.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaBush.label,anima bush,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaBush.description,"A short shrub. Does talk, but only when you're not around.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaRoot.label,anima root,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaRoot.description,"Pale, twisting roots shot through with a soft inner glow, drawn from anima-touched soil. Can be harvested for wood.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaBrambles.label,anima brambles,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaBrambles.description,"Thorny, fast-growing vines infused with faint anima energy. Their barbs are humming softly to the touch.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaHeartBlossom.label,anima heart blossom,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaHeartBlossom.description,"A delicate, softly glowing flower that blooms near anima trees, resonating faintly with psychic energy. Can be harvested to acquire anima pearls.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_YoungAnimaTree.label,anima sapling,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_YoungAnimaTree.description,"A small anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_FakeAnimaTree.label,anima tree,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_FakeAnimaTree.description,"An anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_GrandAnimaTree.label,grand anima tree,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_GrandAnimaTree.description,"A grand anima-touched tree. It lacks the psychic potency of a true anima tree, but still hums faintly with psychic life.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_TreeAnima_Ancient.label,ancient anima tree,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_TreeAnima_Ancient.description,"A huge rare tree with warm, skin-smooth bark and long iridescent leaves. Infused with bioluminescent micro-organisms, ancient anima trees develop a unique form of psychic symbiosis with surrounding lifeforms.\n\nIf a person (psycaster or not) meditates near an ancient anima tree, it will grow anima grass around its base. Once enough grass is grown, it becomes possible to carry out a psychic linking ritual with the tree and upgrade a person's psychic powers. Only tribal peoples know the secret of this ritual. Tribal psycasters are also able to draw psyfocus from ancient anima trees while meditating to them.\n\nAncient anima trees' psychic properties are weakened if artificial structures are placed nearby. They refuse to be caged or studied, and must remain part of nature.\n\nMost tribes believe that ancient anima trees are not simply trees, but are rather the physical extremities of a single world spirit.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_TreeAnima_Ancient.comps.4.message,The ancient anima tree has died and emitted a disturbing psychic scream.,message,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaHusk.label,anima husk,label,ThingDef/Plants_Anima.xml,def
+VEE_Plant_AnimaHusk.description,"A withered anima tree whose bark has hardened into a gray, lifeless shell under relentless pollution. Its psychic presence is muted and distorted, yet a stubborn echo of anima still clings to the husk, refusing to fully fade.",description,ThingDef/Plants_Anima.xml,def
+VEE_Plant_Fern.label,fern,label,ThingDef/Plants_Bushes.xml,def
+VEE_Plant_Fern.description,A shade-loving plant with broad fronds that spreads across damp forest floors and sheltered ground.,description,ThingDef/Plants_Bushes.xml,def
+VEE_Plant_JuniperBush.label,juniper bush,label,ThingDef/Plants_Bushes.xml,def
+VEE_Plant_JuniperBush.description,"A hardy, low-growing bush with aromatic needles and dense berries. Its branches twist and spread, enduring harsh winds and exposed conditions.",description,ThingDef/Plants_Bushes.xml,def
+VEE_Plant_BarrelCactus.label,barrel cactus,label,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_BarrelCactus.description,"A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.",description,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_BeavertailCactus.label,beavertail cactus,label,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_BeavertailCactus.description,"A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.",description,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_HedgehogCactus.label,hedgehog cactus,label,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_HedgehogCactus.description,"A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.",description,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_OrganPipeCactus.label,organ pipe cactus,label,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_OrganPipeCactus.description,"A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.",description,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_ChollaCactus.label,cholla cactus,label,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_ChollaCactus.description,"A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.",description,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_HoodiaCactus.label,hoodia cactus,label,ThingDef/Plants_Cacti.xml,def
+VEE_Plant_HoodiaCactus.description,"A large cactus native to arid Earth environments. Though it is not a tree, it yields a small amount of fibrous material that can be used like wood.",description,ThingDef/Plants_Cacti.xml,def
+VEE_DayBoomshroom.label,light-resistant boomshroom,label,ThingDef/Plants_DaylightMushrooms.xml,def
+VEE_DayBoomshroom.description,"These mushrooms produce volatile chemicals as a defensive measure. They can be harvested for chemfuel. However, this must be done with extreme caution, as the mushrooms can explode if they're destroyed.\n\nGlitterworld researchers have used genetic material from boomshrooms to bioengineer a number of chemfuel-producing animals.",description,ThingDef/Plants_DaylightMushrooms.xml,def
+VEE_DayPsilocap.label,light-resistant psilocap,label,ThingDef/Plants_DaylightMushrooms.xml,def
+VEE_DayPsilocap.description,A fungus that gives off hallucinogenic spores. Standing next to them is enough to produce mild hallucinations. Psilocaps can be harvested and ingested to produce a vivid sensory experience that increases the user's mood.,description,ThingDef/Plants_DaylightMushrooms.xml,def
+VEE_DayWillowgill.label,light-resistant willowgill,label,ThingDef/Plants_DaylightMushrooms.xml,def
+VEE_DayWillowgill.description,A tall spindly slow-growing mushroom with gills that droop like a willow tree.,description,ThingDef/Plants_DaylightMushrooms.xml,def
+VEE_ButtercupFlower.label,buttercup,label,ThingDef/Plants_Flowers.xml,def
+VEE_ButtercupFlower.description,A beautiful wild flower.,description,ThingDef/Plants_Flowers.xml,def
+VEE_ForgetMeNot.label,forget-me-not,label,ThingDef/Plants_Flowers.xml,def
+VEE_ForgetMeNot.description,A beautiful wild flower.,description,ThingDef/Plants_Flowers.xml,def
+VEE_Knapweed.label,knapweed,label,ThingDef/Plants_Flowers.xml,def
+VEE_Knapweed.description,"A robust, weedy, wild plant.",description,ThingDef/Plants_Flowers.xml,def
+VEE_Loosestrife.label,loosestrife,label,ThingDef/Plants_Flowers.xml,def
+VEE_Loosestrife.description,A beautiful herbaceous perennial wild plant.,description,ThingDef/Plants_Flowers.xml,def
+VEE_Heather.label,heather,label,ThingDef/Plants_Flowers.xml,def
+VEE_Heather.description,"A low, flowering shrub with dense clusters of tiny blooms. It carpets the landscape with muted colors and weathers wind and exposure with ease.",description,ThingDef/Plants_Flowers.xml,def
+VEE_Gorse.label,gorse,label,ThingDef/Plants_Flowers.xml,def
+VEE_Gorse.description,"A spiny, evergreen shrub covered in bright yellow flowers. Its thick, tangled branches provide shelter while resisting wind and harsh conditions.",description,ThingDef/Plants_Flowers.xml,def
+VEE_Plant_TreeOak_Auburn.label,auburn oak tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreeOak_Auburn.description,"A hardwood tree. Oaks take a long time to grow, but their wood is so strong that 'oak' is used as a metaphor for strength across many cultures.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreePoplar_Auburn.label,auburn poplar tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreePoplar_Auburn.description,"A softwood tree that grows very fast. Unfortunately, its wood is weak and so it yields less useful material than hardwood trees.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreeBirch_Auburn.label,auburn birch tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreeBirch_Auburn.description,"A temperate-biome tree known for its thin, white, paper-like bark.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreeMaple_Auburn.label,auburn maple tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_TreeMaple_Auburn.description,"A common medium-sized tree, easily identifiable by its distinct three-pointed leaf.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_ScrewPine.label,screw pine,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_ScrewPine.description,"A hardy coastal tree with spiraled leaves and exposed roots, adapted to wind, salt, and shifting sand.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_ScrewPine_ChoppedStump.label,chopped stump,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_ScrewPine_ChoppedStump.description,"A stump left behind after a screw pine has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_ScrewPine_SmashedStump.label,smashed stump,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_ScrewPine_SmashedStump.description,"The remnants of a screw pine destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_DatePalm.label,date palm,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_DatePalm.description,"A tall palm thriving along warm coasts, bearing clusters of sweet, energy-rich fruit. Its deep roots and flexible trunk help it withstand salt spray and coastal winds.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Laurel.label,laurel tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Laurel.description,"An evergreen broadleaf tree with dense foliage and aromatic leaves, well adapted to mild, humid climates.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_LaurelTree_ChoppedStump.label,chopped stump,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_LaurelTree_ChoppedStump.description,"A stump left behind after a laurel tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_LaurelTree_SmashedStump.label,smashed stump,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_LaurelTree_SmashedStump.description,"The remnants of a laurel tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_GnarledPine.label,gnarled pine tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_GnarledPine.description,"A twisted, weathered pine shaped by wind and poor soil. Its gnarled branches and sparse needles give it a rugged, enduring appearance.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Firewood.label,firewood tree,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Firewood.description,"A hardy tree adapted to grow on volcanic ground. It is among the first plants to colonize cooled lava, helping life return to the black stone.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Firewood_ChoppedStump.label,chopped stump,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Firewood_ChoppedStump.description,"A stump left behind after a firewood tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Firewood_SmashedStump.label,smashed stump,label,ThingDef/Plants_Trees.xml,def
+VEE_Plant_Firewood_SmashedStump.description,"The remnants of a firewood tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Trees.xml,def
+VEE_Mangrove.label,mangrove,label,ThingDef/Plants_Water.xml,def
+VEE_Mangrove.description,A salt-tolerant tree adapted to life in brackish wetlands. Its tangled roots anchor it in shifting mud and provide shelter for aquatic life.,description,ThingDef/Plants_Water.xml,def
+VEE_Mangrove_ChoppedStump.label,mangrove chopped stump,label,ThingDef/Plants_Water.xml,def
+VEE_Mangrove_ChoppedStump.description,"A stump left behind after a mangrove tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Water.xml,def
+VEE_Mangrove_SmashedStump.label,mangrove smashed stump,label,ThingDef/Plants_Water.xml,def
+VEE_Mangrove_SmashedStump.description,"The remnants of a mangrove tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time.",description,ThingDef/Plants_Water.xml,def
+VEE_SulfuricWater.stages.0.label,sulfuric water,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_SulfuricWater.stages.0.description,The rotten egg smell of this rancid water in unbearable.,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_RottenStench.stages.0.label,rotten stench,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_RottenStench.stages.0.description,The whole region stinks.,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_IrradiatedWater.stages.0.label,irradiated water,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_IrradiatedWater.stages.0.description,I can feel my cells screaming in pain.,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_DustStorm.stages.0.label,dust storm,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_DustStorm.stages.0.description,This dust gets everywhere!,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_Quicksand.stages.0.label,traversing quicksand,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_Quicksand.stages.0.description,It's like moving through molasses...,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VEE_MeteorCrater.label,meteor crater,label,LandmarkDef/Landmarks.xml,def
+VEE_ResurgentCaldera.label,resurgent caldera,label,LandmarkDef/Landmarks.xml,def
+VEE_CraterLake.label,crater lake,label,LandmarkDef/Landmarks.xml,def
+VEE_ToxicCrater.label,toxic crater lake,label,LandmarkDef/Landmarks.xml,def
+VEE_Volcano.label,volcano,label,LandmarkDef/Landmarks.xml,def
+VEE_CalmBasin.label,calm basin,label,LandmarkDef/Landmarks.xml,def
+VEE_LoneIsland.label,lone island,label,LandmarkDef/Landmarks.xml,def
+VEE_DetachedIceberg.label,detached iceberg,label,LandmarkDef/Landmarks.xml,def
+VEE_IceAndFire.label,ice and fire,label,LandmarkDef/Landmarks.xml,def
+VEE_LoneIslandWithLake.label,central lake island,label,LandmarkDef/Landmarks.xml,def
+VEE_LoneIslandWithMountain.label,resurgent island,label,LandmarkDef/Landmarks.xml,def
+VEE_CoralReef.label,coral reef,label,LandmarkDef/Landmarks.xml,def
+VEE_SaltPlains.label,salt plains,label,LandmarkDef/Landmarks.xml,def
+VEE_RockRidge.label,rock ridge,label,LandmarkDef/Landmarks.xml,def
+VEE_JaggedRocks.label,jagged rocks,label,LandmarkDef/Landmarks.xml,def
+VEE_SerpentineCanyons.label,serpentine canyons,label,LandmarkDef/Landmarks.xml,def
+VEE_DryRiver.label,dry river,label,LandmarkDef/Landmarks.xml,def
+VEE_Mangrove.label,mangrove,label,LandmarkDef/Landmarks.xml,def
+VEE_DustBowl.label,dust bowl,label,LandmarkDef/Landmarks.xml,def
+VEE_SulfuricLake.label,sulfuric lake,label,LandmarkDef/Landmarks.xml,def
+VEE_SulfuricRiver.label,sulfuric river,label,LandmarkDef/Landmarks.xml,def
+VEE_BurnedForest.label,burned forest,label,LandmarkDef/Landmarks.xml,def
+VEE_BloomingFields.label,blooming fields,label,LandmarkDef/Landmarks.xml,def
+VEE_CactusFields.label,cactus fields,label,LandmarkDef/Landmarks.xml,def
+VEE_FloodPlains.label,flood plains,label,LandmarkDef/Landmarks.xml,def
+VEE_ContaminatedReservoir.label,contaminated reservoir,label,LandmarkDef/Landmarks.xml,def
+VEE_ContaminatedRiver.label,contaminated river,label,LandmarkDef/Landmarks.xml,def
+VEE_ContaminatedCoast.label,contaminated coast,label,LandmarkDef/Landmarks.xml,def
+VEE_QuicksandPits.label,quicksand pits,label,LandmarkDef/Landmarks.xml,def
+VEE_AbandonedFarmland.label,abandoned farmlands,label,LandmarkDef/Landmarks.xml,def
+VEE_DriftwoodShore.label,driftwood shore,label,LandmarkDef/Landmarks.xml,def
+VEE_AlluvialFan.label,alluvial fan,label,LandmarkDef/Landmarks.xml,def
+VEE_RelictDelta.label,relict delta,label,LandmarkDef/Landmarks.xml,def
+VEE_StagnantRivulet.label,stagnant rivulet,label,LandmarkDef/Landmarks.xml,def
+VEE_AnimaForest.label,anima forest,label,LandmarkDef/Landmarks.xml,def
+VEE_AnimaCoast.label,anima coast,label,LandmarkDef/Landmarks.xml,def
+VEE_CradleOfLife.label,cradle of life,label,LandmarkDef/Landmarks.xml,def
+VEE_WindBlownPlateau.label,wind-blown plateau,label,LandmarkDef/Landmarks.xml,def
+VEE_StoneForest.label,stone forest,label,LandmarkDef/Landmarks.xml,def
+VEE_GravelBeach.label,gravel beach,label,LandmarkDef/Landmarks.xml,def
+VEE_AuburnForest.label,auburn forest,label,LandmarkDef/Landmarks.xml,def
+VEE_Cenotes.label,cenotes,label,LandmarkDef/Landmarks.xml,def
+VEE_BasaltCape.label,basalt cape,label,LandmarkDef/Landmarks.xml,def
+VEE_RedDesert.label,red sand desert,label,LandmarkDef/Landmarks.xml,def
+VEE_VolcanicSandDesert.label,volcanic sand desert,label,LandmarkDef/Landmarks.xml,def
+VEE_PermafrostBasin.label,permafrost basin,label,LandmarkDef/Landmarks.xml,def
+VEE_QuicksandDunes.label,quicksand dunes,label,LandmarkDef/Landmarks.xml,def
+VEE_PebbleDunes.label,pebble dunes,label,LandmarkDef/Landmarks.xml,def
+VEE_LittoralDunes.label,littoral dunes,label,LandmarkDef/Landmarks.xml,def
+VEE_RisingWaters.label,rising waters,label,LandmarkDef/Landmarks.xml,def
+VEE_FleshPits.label,flesh pits,label,LandmarkDef/Landmarks.xml,def
+VEE_TemperateGrasslands.label,temperate grasslands,label,LandmarkDef/Landmarks.xml,def
+VEE_IceSpires.label,ice spires,label,LandmarkDef/Landmarks.xml,def
+VEE_GlacialMoraine.label,glacial moraine,label,LandmarkDef/Landmarks.xml,def
+VEE_Sinkholes.label,sinkholes,label,LandmarkDef/Landmarks.xml,def
+VEE_TropicalBeach.label,tropical beach,label,LandmarkDef/Landmarks.xml,def
+VEE_LaurelForest.label,laurel forest,label,LandmarkDef/Landmarks.xml,def
+VEE_Moor.label,moor,label,LandmarkDef/Landmarks.xml,def
+VEE_LushLavaFields.label,lush lava fields,label,LandmarkDef/Landmarks.xml,def
+VEE_AbundantPredators.label,abundant predators,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_AbundantPredators.description,Animals considered predators appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_ReducedPredators.label,reduced predators,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_ReducedPredators.description,Animals considered predators appear in lesser numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_AbundantPrey.label,abundant prey,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_AbundantPrey.description,Animals considered prey appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_ReducedPrey.label,reduced prey,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_ReducedPrey.description,Animals considered prey appear in lesser numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NaturalAerie.label,natural aerie,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NaturalAerie.description,Flying animals appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_MarineSanctuary.label,marine sanctuary,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_MarineSanctuary.description,Coastal animals appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NocturnalFauna.label,nocturnal fauna,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NocturnalFauna.description,Nocturnal and crepuscular animals appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_RodentPlagues.label,rodent plagues,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_RodentPlagues.description,This area is infested with rats.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_VenomousEcosystem.label,venomous ecosystem,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_VenomousEcosystem.description,Venomous animals appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_ColossalFauna.label,colossal fauna,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_ColossalFauna.description,All fauna in this area is much larger than usual.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_Microfauna.label,microfauna,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_Microfauna.description,All fauna in this area is much smaller than usual.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_Alphabeavers.label,alphabeavers,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_Alphabeavers.description,Alphabeavers have been spotted in this region.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_MigratoryHerds.label,migratory herds,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_MigratoryHerds.description,Groups of herd animals will periodically cross this region.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_FeralKinship.label,feral kinship,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_FeralKinship.description,All animals in this region have a decreased wildness.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_DistressedWildlife.label,distressed wildlife,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_DistressedWildlife.description,All animals in this region have increased wildness.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_AggressiveHerds.label,aggressive herds,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_AggressiveHerds.description,Animals in this region have increased manhunter on damage chances.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_DomesticatedEscapees.label,domesticated escapees,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_DomesticatedEscapees.description,"Farm animals like chickens, pigs, and cows will appear in the wild in small herds, remnants of lost settlements or farms.",description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NobleSteeds.label,noble steeds,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NobleSteeds.description,Horses and Donkeys will appear in this area.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_WanderingCompanions.label,wandering companions,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_WanderingCompanions.description,"Animals are more used to humans in this region, making it easier for colonists to bond with them.",description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_WastelandFauna.label,wasteland fauna,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_WastelandFauna.description,Wasteland animals appear in greater numbers here.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_IncreasedInfestations.label,increased infestations,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_IncreasedInfestations.description,Insectoid infestations are more common in this region.,description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_Megafauna.label,abundant megafauna,label,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_Megafauna.description,"This region has an abundance of megafauna, brought back to life by genetic engineering.",description,TileMutatorDef/TileMutators_Animals.xml,def
+VEE_NoDiseases.label,no diseases,label,TileMutatorDef/TileMutators_Biological.xml,def
+VEE_NoDiseases.description,"Diseases very rarely strike in this region, making them almost a nonexistent threat.",description,TileMutatorDef/TileMutators_Biological.xml,def
+VEE_ReducedDiseases.label,reduced diseases,label,TileMutatorDef/TileMutators_Biological.xml,def
+VEE_ReducedDiseases.description,Diseases are 25% less common in this region.,description,TileMutatorDef/TileMutators_Biological.xml,def
+VEE_IncreasedDiseases.label,increased diseases,label,TileMutatorDef/TileMutators_Biological.xml,def
+VEE_IncreasedDiseases.description,Diseases are 25% more common in this region.,description,TileMutatorDef/TileMutators_Biological.xml,def
+VEE_SteamGeysers_Decreased.label,no geothermal activity,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_SteamGeysers_Decreased.description,Steam geysers are absent from this area.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_RotstinkVents.label,rotstink geysers,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_RotstinkVents.description,"Foul geysers that intermittently belch clouds of corpse-born miasma, choking the air with the stench of decay.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_ToxicVents.label,toxic geysers,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_ToxicVents.description,"Volatile fissures that periodically spew noxious green gas, poisoning the air and sickening anything that breathes it.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_SmokeVents.label,smoke geysers,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_SmokeVents.description,"Smoldering fissures that intermittently exhale thick, acrid smoke, reducing visibility and choking the lungs.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeadlifeVents.label,deadlife geysers,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeadlifeVents.description,"Sinister geysers that exhale eerie, ash-like dust—capable of reawakening the dead under its haunting influence.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_MineralDevoid.label,mineral devoid,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_Fertility_Reduced.label,decreased soil fertility,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_Fertility_Reduced.description,This area contains no fertile soils.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_VolcanicRichSoil.label,rich volcanic soil,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_VolcanicRichSoil.description,This area has patches of volcanic soil that have higher than average fertility.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepOreRich.label,deep ore rich,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepOreRich.description,"This area is rich in deep ores, increasing the yield of deep drills by 25%.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepOrePoor.label,deep ore poor,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepOrePoor.description,"This area is poor in deep ores, decreasing the yield of deep drills by 25%.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepOreDevoid.label,no deep ores,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepOreDevoid.description,This area is so poor in deep ores that they are almost non-existant.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_HardToTraverse.label,hard to traverse,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_HardToTraverse.description,Certain geographical features in this region make it harder to traverse.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_EasyToTraverse.label,easy to traverse,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_EasyToTraverse.description,Certain geographical features in this region make it easier to traverse.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_EltexDeposits.label,eltex deposits,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_EltexDeposits.description,This area has deposits of psychically active eltex.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_Sinkholes.label,sinkholes,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_Sinkholes.description,"This region contains several collapses in the ground forming deep, unstable pits, often exposing bare rock beneath the surface.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_UndergroundGasDeposits.label,underground gas deposits,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_UndergroundGasDeposits.description,This region is rich in deep Helixien gas deposits.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_StrongerTides.label,stronger tides,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_StrongerTides.description,"Tides in this region are particularly strong, increasing output of tidal generators by 40%.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_LargeRiverBanks.label,large river banks,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_LargeRiverBanks.description,The river present in this region has larger banks.,description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_MineableComponentSpacer.label,advanced component deposits,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_MineableComponentSpacer.description,"This area has deposits of advanced ancient machinery, which can be mined for advanced components.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepSnow.label,solid snow,label,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_DeepSnow.description,"This region is covered in heavy, compacted layers of snow that resist movement and muffle sound.",description,TileMutatorDef/TileMutators_Geological.xml,def
+VEE_AbandonedFarmland.label,abandoned farmland,label,TileMutatorDef/TileMutators_Landmarks_ManMade.xml,def
+VEE_AbandonedFarmland.description,This region contains ancient farms that were abandoned long ago due to the presence of droughts.,description,TileMutatorDef/TileMutators_Landmarks_ManMade.xml,def
+VEE_MeteorCrater.label,meteor crater,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_MeteorCrater.description,A vast impact site with jagged rocky edges and a debris-littered basin.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ResurgentCaldera.label,resurgent caldera,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ResurgentCaldera.description,"Ancient volcanic collapse zone with steep crater walls, a central rocky dome, and echoes of past eruptions.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_CraterLake.label,crater lake,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_CraterLake.description,"A vast ring of rocky walls encircles a serene, deep-blue lake.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ToxicCrater.label,toxic crater,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ToxicCrater.description,"A blasted ring of stone surrounds a stagnant, foul-smelling pool. The water glows faintly...",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Volcano.label,volcano,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Volcano.description,"Charred stone ridges form the rim of an ancient caldera, its heart glowing with molten fury.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_CalmBasin.label,calm basin,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_CalmBasin.description,"A wide, shallow crater filled with fine, undisturbed sand. Shielded from the wind by its sloped rim, the basin remains eerily still.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LoneIsland.label,detached coastal island,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LoneIsland.description,A large island separated from the shore.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DetachedIceberg.label,detached iceberg,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DetachedIceberg.description,"A floating mass of ice, detached from the larger ice sheet and quite distant from the shore.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_IceAndFire.label,ice and fire,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_IceAndFire.description,"A floating mass of ice, with an active lava lake inside. It doesn't get more metal than this.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LoneIslandWithLake.label,central lake island,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LoneIslandWithLake.description,A large island separated from the shore with a freshwater lake inside it.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LoneIslandWithMountain.label,resurgent island,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LoneIslandWithMountain.description,A large island separated from the shore with a tall peak in its center.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_CoralReef.label,coral reef,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_CoralReef.description,A large atoll separated from the shore with a ring of corals growing around it.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SaltPlains.label,salt plains,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SaltPlains.description,The dried surface of an inland ocean. Sterile and hard to traverse.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RockRidge.label,rock ridge,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RockRidge.description,A rock ridge separating this region in two.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_JaggedRocks.label,jagged rocks,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_JaggedRocks.description,Thin rock ridges criss cross this region.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DryRiver.label,dry river,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DryRiver.description,"A section of this river that has dried up, presumably due to absence of precipitation up-river.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_MangroveTerrain.label,coastal wetland,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_MangroveTerrain.description,Large interconnected backish water pools dominate the area.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SerpentineCanyons.label,serpentine canyons,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SerpentineCanyons.description,Geological movement has caused several deep fissures in this mountain.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DustBowl.label,dust bowl,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DustBowl.description,"A sun-scorched wasteland choked with dust and dry winds. Vegetation is nearly gone, and relentless sandstorms make survival harsh and unforgiving.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SulfuricLake.label,sulfuric lake,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SulfuricLake.description,"A stagnant volcanic lake with a strong, foul sulfuric odor. While the water is very mildly toxic, the surrounding soil is rich in nutrients, supporting hardy, sulfur-tolerant plant life.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SulfuricRiver.label,sulfuric river,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_SulfuricRiver.description,"A foul-smelling river carrying acidic, sulfur-laden waters, its banks scorched and inhospitable to most forms of life.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_BurnedForest.label,burned forest,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_BurnedForest.description,A forested area that has been recently affected by a severe wildfire.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_FloodPlains.label,flood plains,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_FloodPlains.description,"A low-lying stretch of land shaped by seasonal flooding, where nutrient-rich waters periodically spill over the banks and retreat, leaving fertile soil in their wake.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ContaminatedReservoir.label,contaminated reservoir,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ContaminatedReservoir.description,"A stagnant body of water saturated with lingering radiation, its depths unsafe for drinking or fishing and its shores hostile to life.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ContaminatedRiver.label,contaminated river,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ContaminatedRiver.description,"A flowing waterway tainted by lingering radiation, spreading contamination downstream and rendering its waters unsafe for use.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ContaminatedCoast.label,contaminated coast,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ContaminatedCoast.description,"A stretch of shoreline where irradiated waters lap against the land, poisoning the shallows and disrupting all nearby life.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_QuicksandPits.label,quicksand pits,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_QuicksandPits.description,This region contains pools of shallow quicksand that impede movement.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DriftwoodShore.label,driftwood,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_DriftwoodShore.description,"A stretch of coastline littered with bleached logs and broken timber, deposited by tides and storms from distant shores.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AlluvialFan.label,aluvial fan,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AlluvialFan.description,"A broad, fan-shaped spread of rich sediment deposited where flowing water from a river slows and disperses across the land.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RelictDelta.label,relict delta,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RelictDelta.description,"A fan of dried channels and silt deposits, shaped by a river that once split and flowed here long ago.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_StagnantRivulet.label,stagnant rivulet,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_StagnantRivulet.description,"A slow-moving river where water barely flows, its course clogged with silt and shallow pools.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaSoils.label,anima soils,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaSoils.description,"This area contains soil infused with latent anima energy, subtly influencing plants, animals, and minds.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaSoils_Coast.label,anima soils,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaSoils_Coast.description,"This area contains soil infused with latent anima energy, subtly influencing plants, animals, and minds.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_JadeChunks.label,jadeite chunks,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_JadeChunks.description,This area contains small deposits of jadeite.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaFlora.label,anima flora,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaFlora.description,"This region contains a dense forest with anima trees and lesser anima growths, quietly resonating with psychic energy. The air feels attentive, as if the land itself is listening.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaFauna.label,anima fauna,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_AnimaFauna.description,The placid environment of the anima forest attracts some anima-touched animals.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_JadeiteMountains.label,jadeite mountains,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_JadeiteMountains.description,The stone found in this region is a jade rich mineral.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_StoneForest.label,stone forest,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_StoneForest.description,"A strange expanse of towering stone spires and jagged rock formations, rising like gigantic, petrified trees from the ground.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_GravelBeach.label,gravel beach,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_GravelBeach.description,"A harsh shoreline of loose gravel and rounded stones, where waves grind rock against rock.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Cenotes.label,cenotes,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Cenotes.description,"A scattered network of deep, water-filled sinkholes formed by collapsed stone.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_BasaltCape.label,basalt cape,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_BasaltCape.description,"A jutting headland of dark basalt, fractured into sharp columns by ancient lava flows. Rich in volcanic rocks.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ObsidianChunks.label,obsidian chunks,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_ObsidianChunks.description,This area contains small chunks of obsidian.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RedDesert.label,red desert,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RedDesert.description,"A vast desert of iron-rich sand, stained red by the slow grinding of ancient stone.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RedDesertPlants.label,red desert cacti,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RedDesertPlants.description,This region contains some cacti adapted to the red sands.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_VolcanicSandDesert.label,volcanic sand desert,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_VolcanicSandDesert.description,"A barren desert of black volcanic sand, born from long-dead eruptions.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_VolcanicSandDesertFlora.label,volcanic sand flora,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_VolcanicSandDesertFlora.description,"This region contains some cacti adapted to the volcanic sands, and an absence of grass.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_PermafrostBasin.label,permafrost basin,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_PermafrostBasin.description,A shallow basin where the ground remains permanently frozen beneath a thin surface thaw.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_QuicksandDunes.label,quicksand dunes,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_QuicksandDunes.description,A barren expanse of sand and shallow quicksand that impedes movement. This area is extremely inhospitable.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_PebbleDunes.label,pebble dunes,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_PebbleDunes.description,Low dunes of rounded pebbles shaped by constant wind and shifting ground.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LittoralDunes.label,littoral dunes,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LittoralDunes.description,"A band of fertile, wind-shaped dunes running along the shoreline, built from sand pulled inland from the sea.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RisingWaters.label,rising waters,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_RisingWaters.description,An extremely flat coastal plain where the tides push far inland. Large stretches of land are regularly submerged.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_FleshPits.label,flesh pits,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_FleshPits.description,"A scattered network of anomalous cave entrances, leading to a subterranean realm of pulsating flesh and grotesque abominations.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_IceSpires.label,ice spires,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_IceSpires.description,"Tall, narrow columns of ice rise from the frozen ground, shaped by wind and extreme cold.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_GlacialMoraine.label,glacial moraine,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_GlacialMoraine.description,"Long ridges of rock and sediment left behind by retreating ice. The ground is uneven and unstable, full of ponds of melted glacial water.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_TropicalBeach.label,tropical beach,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_TropicalBeach.description,A warm coastal region shaped by steady tides and seasonal storms. Sandy beaches and shallow waters support dense vegetation along the shoreline.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_TropicalBeachFlora.label,tropical beach flora,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_TropicalBeachFlora.description,"This region is rich in palm trees, including cocoa trees, screw pines and date palms.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Mossy.label,mossy,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Mossy.description,This area contains large patches of mossy soil.,description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LaurelForest.label,laurel forest,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LaurelForest.description,"A dense evergreen forest thriving in mild temperatures and constant humidity. Broad-leaved trees trap moisture from passing clouds, keeping the ground shaded and damp year-round.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Moor.label,moor,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_Moor.description,"An open, windswept landscape of low shrubs and grasses growing over waterlogged soil. The ground is peaty and uneven, shaped by constant exposure and poor drainage.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_MoorFlora.label,moor plants,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_MoorFlora.description,"This region is rich in low, hardy shrubs and grasses mingled with twisted, gnarled pines, all adapted to acidic, waterlogged soil and constant wind.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LushLavaFields.label,lush lava fields,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_LushLavaFields.description,"Ancient lava flows broken by cracks and cooled rock now support dense vegetation. Heat lingers beneath the surface, creating a strange landscape where living growth spreads across black stone.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_FirewoodTrees.label,firewood trees,label,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_FirewoodTrees.description,"This region is rich in firewood trees, adapted to fertile volcanic terrain.",description,TileMutatorDef/TileMutators_Landmarks_Natural.xml,def
+VEE_BombardedSurface.label,bombarded surface,label,TileMutatorDef/TileMutators_ManMade.xml,def
+VEE_BombardedSurface.description,"This region was subject to orbital or artillery bombardment in a past long gone, and the craters from that bombardment are still present.",description,TileMutatorDef/TileMutators_ManMade.xml,def
+VEE_MechanoidShipChunks.label,mechanoid chunks,label,TileMutatorDef/TileMutators_ManMade.xml,def
+VEE_MechanoidShipChunks.description,Chunks of a crashed mechanoid ship are found around this region.,description,TileMutatorDef/TileMutators_ManMade.xml,def
+VEE_LargerRegion.label,larger region,label,TileMutatorDef/TileMutators_MapSize.xml,def
+VEE_LargerRegion.description,This region is 30% larger than usual.,description,TileMutatorDef/TileMutators_MapSize.xml,def
+VEE_SmallerRegion.label,smaller region,label,TileMutatorDef/TileMutators_MapSize.xml,def
+VEE_SmallerRegion.description,This region is 30% smaller than usual.,description,TileMutatorDef/TileMutators_MapSize.xml,def
+VEE_PlantLife_Overgrown.label,overgrown,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PlantLife_Overgrown.description,Plant life is extremely more abundant here.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PlantLife_Decimated.label,decimated,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PlantLife_Decimated.description,Plant life is extremely scarce here.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildRice.label,wild rice,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildRice.description,This area can grow a large number of wild {0}.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildWheat.label,wild wheat,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildWheat.description,This area can grow a large number of wild {0}.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildCereals.label,wild cereals,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildCereals.description,This area can grow a large number of wild cereals.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_NoTrees.label,lack of trees,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_NoTrees.description,Trees of any kind do not grow here naturally.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PoisonousFlora.label,poisonous flora,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PoisonousFlora.description,Harvesting any flora in this area will cause toxic buildup. Crops planted by colonists won't be affected.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_MangroveTrees.label,mangrove trees,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_MangroveTrees.description,This area is filled with large amounts of mangrove trees whose roots can thrive in brackish water.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildFruitTrees.label,wild fruit trees,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildFruitTrees.description,This area can grow a large number of wild {0}.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_Buttercup.label,blooming buttercups,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_Buttercup.description,This area can grow a large number of colorful wild buttercups.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_ForgetMeNot.label,blooming forget-me-nots,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_ForgetMeNot.description,This area can grow a large number of colorful wild forget-me-nots.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_Knapweed.label,blooming knapweed,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_Knapweed.description,This area can grow a large number of colorful wild knapweed.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_Loosestrife.label,blooming loosestrife,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Blooming_Loosestrife.description,This area can grow a large number of colorful wild loosestrife.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_Barrel.label,barrel cacti,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_Barrel.description,This area can grow a large number of wild barrel cacti.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_Beavertail.label,beavertail cacti,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_Beavertail.description,This area can grow a large number of wild beavertail cacti.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_Hedgehog.label,hedgehog cacti,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_Hedgehog.description,This area can grow a large number of wild hedgehog cacti.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_OrganPipe.label,organ pipe cacti,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Cactus_OrganPipe.description,This area can grow a large number of wild organ pipe cacti.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildSucculents.label,wild succulents,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_WildSucculents.description,This area can grow a large number of wild {0}.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Oaks.label,auburn oaks,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Oaks.description,"In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.",description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Poplars.label,auburn poplars,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Poplars.description,"In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.",description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Maples.label,auburn maples,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Maples.description,"In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.",description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Birches.label,auburn birches,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_AuburnTree_Birches.description,"In this forested area many trees remain locked in shades of red and gold, as if autumn never fully passes.",description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Mycelium.label,mycelium,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_Mycelium.description,A variety of light-resistant mushrooms similar to the ones growing in glowforests are common in this area.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PlentifulGrass.label,plentiful grass,label,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_PlentifulGrass.description,Grass is very common in this region.,description,TileMutatorDef/TileMutators_Plants.xml,def
+VEE_NoWind.label,no wind,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_NoWind.description,Winds are virtually absent in this region.,description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_RagingWind.label,raging winds,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_RagingWind.description,Winds are extraordinarily stronger in this area.,description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_GeomagneticStorm.label,geomagnetic storm,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_GeomagneticStorm.description,"An intense geomagnetic event blankets the region, completely disabling all electrical devices.",description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_SkygazingSpot.label,skygazing spot,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_SkygazingSpot.description,A serene atmospheric phenomenon encourages colonists to spend more time gazing at the sky. Increases the chance of skygazing and boosts the joy it provides.,description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_TornadoAlley.label,tornado alley,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_TornadoAlley.description,"Frequent and intense tornadoes sweep through this region, threatening the colony.",description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_Sandstorms.label,sandstorms,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_Sandstorms.description,Sandstorms are much more frequent in this area.,description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_RottenStench.label,rotten stench,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_RottenStench.description,"Acrid vapors seep from the ground, blanketing the area in a foul smell that burns the lungs and sours the mood.",description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_FertileRains.label,fertile rains,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_FertileRains.description,"This region is subject to unusually nutrient-rich rainfall, boosting plant growth for its duration.",description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_DustStorms.label,dust storms,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_DustStorms.description,Dust storms that impede vision are much stronger in this area.,description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_MoreSolarPower.label,increased solar exposure,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_MoreSolarPower.description,"Insolation is stronger in this area, increasing the output of solar power by 25%.",description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_LessSolarPower.label,reduced solar exposure,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_LessSolarPower.description,"Insolation is weaker in this area, reducing the output of solar power by 25%.",description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_FrequentAuroras.label,frequent auroras,label,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_FrequentAuroras.description,Auroras happen much more often in this region.,description,TileMutatorDef/TileMutators_Weather.xml,def
+VEE_FertileRains.label,fertile rain,label,WeatherDef/Weathers.xml,def
+VEE_FertileRains.description,"Unusually nutrient-rich rainfall is sweeping across the region, boosting plant growth for its duration.",description,WeatherDef/Weathers.xml,def
+VEE_DustStorm.label,dust storm,label,WeatherDef/Weathers.xml,def
+VEE_DustStorm.description,"A choking wall of wind-driven dust sweeps across the land, reducing visibility, slowing movement, and scouring anything left exposed.",description,WeatherDef/Weathers.xml,def

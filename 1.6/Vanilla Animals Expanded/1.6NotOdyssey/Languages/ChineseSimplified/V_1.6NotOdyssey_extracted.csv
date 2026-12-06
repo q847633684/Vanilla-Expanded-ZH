@@ -1,101 +1,201 @@
 key,text,tag,file,type
-AEXP_WalrusTusk.label,walrus tusk,label,ThingDef/ThingDef.xml,def
-AEXP_WalrusTusk.description,"A walrus's tusk. It is quite valuable, but somewhat unwieldy as a melee weapon.",description,ThingDef/ThingDef.xml,def
-AEXP_WalrusTusk.tools.0.label,point,label,ThingDef/ThingDef.xml,def
-AEXP_WalrusTusk.tools.1.label,base,label,ThingDef/ThingDef.xml,def
-AEXP_EggPenguinUnfertilized.label,penguin egg (unfert.),label,ThingDef/ThingDef.xml,def
-AEXP_EggPenguinUnfertilized.description,"An unfertilized penguin egg. It can be eaten raw, but it's much, much better cooked.",description,ThingDef/ThingDef.xml,def
-AEXP_EggPenguinFertilized.label,penguin egg (fert.),label,ThingDef/ThingDef.xml,def
-AEXP_EggPenguinFertilized.description,"A fertilized penguin egg. If all goes well, it should hatch into a baby penguin. It can be eaten raw, but it's much better cooked.",description,ThingDef/ThingDef.xml,def
-AEXP_EggAlligatorUnfertilized.label,alligator egg (unfert.),label,ThingDef/ThingDef.xml,def
-AEXP_EggAlligatorUnfertilized.description,"An unfertilized alligator egg. It can be eaten raw, but it's much, much better cooked.",description,ThingDef/ThingDef.xml,def
-AEXP_EggAlligatorFertilized.label,alligator egg (fert.),label,ThingDef/ThingDef.xml,def
-AEXP_EggAlligatorFertilized.description,"A fertilized alligator egg. If all goes well, it should hatch into an alligator. It can be eaten raw, but it's much better cooked.",description,ThingDef/ThingDef.xml,def
-AEXP_RawFish.label,raw fish,label,ThingDef/ThingDef.xml,def
-AEXP_RawFish.description,Raw fish. A resourceful penguin has fished this.,description,ThingDef/ThingDef.xml,def
-AEXP_RawFish.tools.0.label,raw fish,label,ThingDef/ThingDef.xml,def
-AEXP_Leather_Hippopotamus.label,hippopotamus leather,label,ThingDef/ThingDef.xml,def
-AEXP_Leather_Hippopotamus.description,"A thick leather of a hippopotamus. Not only it's extremely durable, but it also provides considerable heat insulation.",description,ThingDef/ThingDef.xml,def
-AEXP_Leather_Pinniped.label,pinniped leather,label,ThingDef/ThingDef.xml,def
-AEXP_Leather_Pinniped.description,Tanned and dried leather from a Pinniped. It is of average strength but insulates well against heat.,description,ThingDef/ThingDef.xml,def
-AEXP_Leather_Tiger.label,tiger leather,label,ThingDef/ThingDef.xml,def
-AEXP_Leather_Tiger.description,"Tigers were often the target of poachers in old Earth due to their luxurious pelts, a fact that almost drove them to extinction. With the near lawlessness of the Rim, tiger leather is seen as another exotic commodity to trade between settlements.",description,ThingDef/ThingDef.xml,def
-AEXP_MuskOxWool.label,musk ox wool,label,ThingDef/ThingDef.xml,def
-AEXP_MuskOxWool.description,"The inner wool of the muskox, originally known in Inuktitut as Qiviuq. Stronger and warmer than sheep's wool, and softer than cashmere wool.",description,ThingDef/ThingDef.xml,def
-AEXP_Hippopotamus.label,hippopotamus,label,ThingDef/ThingDef.xml,def
-AEXP_Hippopotamus.description,"A massive semi-aquatic hoofed mammal with thick skin and a very powerful jaw.\n\nExtremely difficult to tame, these monstrous beings often attack on a failed attempt.",description,ThingDef/ThingDef.xml,def
-AEXP_Hippopotamus.tools.1.label,left foot,label,ThingDef/ThingDef.xml,def
-AEXP_Hippopotamus.tools.2.label,right foot,label,ThingDef/ThingDef.xml,def
-AEXP_Hippopotamus.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Hippopotamus.label,hippopotamus,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Hippopotamus.labelPlural,hippopotami,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Hippopotamus.lifeStages.0.label,hippopotamus calf,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Otter.label,otter,label,ThingDef/ThingDef.xml,def
-AEXP_Otter.description,"Long, slim, semi-aquatic mammal dieting mostly on fish and small plants. They are extremaly good swimmers and can hold breath under water for a prolonged amount of time.",description,ThingDef/ThingDef.xml,def
-AEXP_Otter.tools.0.label,left claw,label,ThingDef/ThingDef.xml,def
-AEXP_Otter.tools.1.label,right claw,label,ThingDef/ThingDef.xml,def
-AEXP_Otter.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Otter.label,otter,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Penguin.label,penguin,label,ThingDef/ThingDef.xml,def
-AEXP_Penguin.description,"An aquatic, flightless bird, only found in arctic regions. Often seen in massive flocks, penguins are fierce when cornered, and can quickly overrun any hunter incompetent enough to get close to them.",description,ThingDef/ThingDef.xml,def
-AEXP_Penguin.tools.0.label,claws,label,ThingDef/ThingDef.xml,def
-AEXP_Penguin.tools.1.label,beak,label,ThingDef/ThingDef.xml,def
-AEXP_Penguin.tools.2.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Penguin.label,penguin,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Penguin.labelPlural,penguins,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Seal.label,seal,label,ThingDef/ThingDef.xml,def
-AEXP_Seal.description,"A medium sized semi-aquatic mammal, which only comes ashore to eat, mate and escape from predators. Being an aggresive hunter, seals are capable of tackling much bigger prey and are known for cannibalism if the food is scarce.",description,ThingDef/ThingDef.xml,def
-AEXP_Seal.tools.0.label,left fore-flipper,label,ThingDef/ThingDef.xml,def
-AEXP_Seal.tools.1.label,right fore-flipper,label,ThingDef/ThingDef.xml,def
-AEXP_Seal.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Seal.label,seal,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Walrus.label,walrus,label,ThingDef/ThingDef.xml,def
-AEXP_Walrus.description,"A large marine animal only found in the arctic regions of the planet, a walrus has prominent tusks which are a valuable luxury good across the planet.",description,ThingDef/ThingDef.xml,def
-AEXP_Walrus.tools.1.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Walrus.label,walrus,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Badger.label,badger,label,ThingDef/ThingDef.xml,def
-AEXP_Badger.description,"Badgers are small nocturnal mammals with flat, wedge-shaped bodies, broad feet with long claws and coarse hair. Badgers have strong limbs and sharp claws that help them dig burrows and find food underground. They are omnivorous, with a diet consisting largely of earthworms, insects, grubs and small animals such as hedgehogs and rabbits.",description,ThingDef/ThingDef.xml,def
-AEXP_Badger.tools.0.label,left paw,label,ThingDef/ThingDef.xml,def
-AEXP_Badger.tools.1.label,right paw,label,ThingDef/ThingDef.xml,def
-AEXP_Badger.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Badger.label,badger,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Gorilla.label,gorilla,label,ThingDef/ThingDef.xml,def
-AEXP_Gorilla.description,"These ground-dwelling herbivorous apes are the largest living primates, and they are the next closest living relatives to humans after the chimpanzees and bonobos. Like all the great apes, the arms of the gorilla are longer than its legs. Gorillas are usually surprisingly shy, though they may show aggression by beating their chests and charging if their social group is threatened.",description,ThingDef/ThingDef.xml,def
-AEXP_Gorilla.tools.0.label,left fist,label,ThingDef/ThingDef.xml,def
-AEXP_Gorilla.tools.1.label,right fist,label,ThingDef/ThingDef.xml,def
-AEXP_Gorilla.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Gorilla.label,gorilla,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Gorilla.labelPlural,gorillas,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Tiger.label,tiger,label,ThingDef/ThingDef.xml,def
-AEXP_Tiger.description,"The tiger is the largest species among the big cats. It is most recognisable for its dark vertical stripes on reddish-orange fur with a lighter underside. It is an apex predator, territorial and generally solitary. In the wild, tigers mostly feed on large and medium-sized mammals.",description,ThingDef/ThingDef.xml,def
-AEXP_Tiger.tools.0.label,left claw,label,ThingDef/ThingDef.xml,def
-AEXP_Tiger.tools.1.label,right claw,label,ThingDef/ThingDef.xml,def
-AEXP_Tiger.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Tiger.label,tiger,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Alligator.label,alligator,label,ThingDef/ThingDef.xml,def
-AEXP_Alligator.description,"The alligator is a large reptile that inhabits freshwater wetlands. They are apex predators and consume fish, amphibians, reptiles, birds, and mammals.  Like other crocodilians, healthy alligators may continue to grow throughout their lives.",description,ThingDef/ThingDef.xml,def
-AEXP_Alligator.label,alligator,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Muskox.label,musk ox,label,ThingDef/ThingDef.xml,def
-AEXP_Muskox.description,"Musk oxen are massive buffalo-like mammals that roam the tundra areas in search for roots, mosses and lichens to sustain them. Being related to muffalos, musk oxen can be used as pack animals. They are noted for their thick coat and for the strong odor emitted during the seasonal rut by males, from which their name derives.",description,ThingDef/ThingDef.xml,def
-AEXP_Muskox.tools.0.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Muskox.tools.1.label,left hoof,label,ThingDef/ThingDef.xml,def
-AEXP_Muskox.tools.2.label,right hoof,label,ThingDef/ThingDef.xml,def
-AEXP_Muskox.label,musk ox,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Muskox.labelPlural,musk oxen,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Muskox.lifeStages.0.label,musk ox calf,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Muskox.lifeStages.0.labelPlural,musk oxen calves,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Moose.label,moose,label,ThingDef/ThingDef.xml,def
-AEXP_Moose.description,"The largest and heaviest member of the deer family, well-adapted to life in cold climates. Can easily be identified due to the size of the antlers and long, thin legs. Cannot carry packs, but domesticated moose can be milked. Unlike most other deer species, moose do not form herds and are solitary animals. Although generally slow-moving and sedentary, moose can become aggressive and move quickly if angered or startled.",description,ThingDef/ThingDef.xml,def
-AEXP_Moose.tools.0.label,left hoof,label,ThingDef/ThingDef.xml,def
-AEXP_Moose.tools.1.label,right hoof,label,ThingDef/ThingDef.xml,def
-AEXP_Moose.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Moose.label,moose,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Moose.labelPlural,moose,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Moose.lifeStages.0.label,moose calf,label,PawnKindDef/PawnKindDef.xml,def
-AEXP_Moose.lifeStages.0.labelPlural,moose calves,labelPlural,PawnKindDef/PawnKindDef.xml,def
-AEXP_Porcupine.label,porcupine,label,ThingDef/ThingDef.xml,def
-AEXP_Porcupine.description,A large rodent with a coat of sharp quills that protect it against predators.,description,ThingDef/ThingDef.xml,def
-AEXP_Porcupine.tools.0.label,left claw,label,ThingDef/ThingDef.xml,def
-AEXP_Porcupine.tools.1.label,right claw,label,ThingDef/ThingDef.xml,def
-AEXP_Porcupine.tools.3.label,head,label,ThingDef/ThingDef.xml,def
-AEXP_Porcupine.label,porcupine,label,PawnKindDef/PawnKindDef.xml,def
+AEXP_WalrusTusk.label,海象牙,label,ThingDef/Items_Exotic.xml,def
+AEXP_WalrusTusk.description,海象的牙，挺值钱的，还能当近战武器，不过有点笨重,description,ThingDef/Items_Exotic.xml,def
+AEXP_WalrusTusk.tools.0.label,左爪,label,ThingDef/Items_Exotic.xml,def
+AEXP_WalrusTusk.tools.1.label,右爪,label,ThingDef/Items_Exotic.xml,def
+AEXP_EggPenguinUnfertilized.label,企鹅蛋（未受精）,label,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggPenguinUnfertilized.description,未受精的短吻鳄蛋。可以生吃，但是最好烹饪后食用。,description,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggPenguinFertilized.label,企鹅蛋（已受精）,label,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggPenguinFertilized.description,已受精的企鹅蛋。如果一切顺利应该可以孵化出小企鹅。可以生吃，但是最好烹饪后食用。,description,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggAlligatorUnfertilized.label,短吻鳄蛋（未受精）,label,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggAlligatorUnfertilized.description,未受精的短吻鳄蛋。可以生吃，但是最好烹饪后食用。,description,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggAlligatorFertilized.label,短吻鳄蛋（已受精）,label,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_EggAlligatorFertilized.description,已受精的短吻鳄蛋。如果一切顺利应该可以孵化出小短吻鳄。可以生吃，但是最好烹饪后食用。,description,ThingDef/Items_Resource_AnimalProduct_NO.xml,def
+AEXP_RawFish.label,生鱼,label,ThingDef/Items_Resource_Misc.xml,def
+AEXP_RawFish.description,由一只多才多艺的企鹅捉到的鱼。,description,ThingDef/Items_Resource_Misc.xml,def
+AEXP_RawFish.tools.0.label,左爪,label,ThingDef/Items_Resource_Misc.xml,def
+AEXP_Leather_Hippopotamus.label,河马皮,label,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_Leather_Hippopotamus.description,河马的极厚皮，不仅坚韧、耐用，隔温能力也良好。,description,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_Leather_Pinniped.label,鳍足动物皮,label,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_Leather_Pinniped.description,鞣制过的鳍足动物皮，强度适中，隔温能力出色。,description,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_Leather_Tiger.label,虎皮,label,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_Leather_Tiger.description,老虎是旧地球上偷猎者的老目标了，因它们的皮毛奢华而珍贵，差点也因此而灭绝。在边缘世界这种无法之地里，殖民地之间的虎皮贸易更为猖獗。,description,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_MuskOxWool.label,麝牛毛,label,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_MuskOxWool.description,麝牛的内层毛，比绵羊毛暖，比山羊绒软。,description,ThingDef/Items_Resource_WoolLeather_NO.xml,def
+AEXP_Hippopotamus.label,河马,label,ThingDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.description,一种巨大的水陆两栖型带蹄哺乳生物，有着很厚的皮和咬合力巨大的颌。\n\n超难驯服，很大可能会攻击没讨得它欢心的人。,description,ThingDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.tools.1.label,右爪,label,ThingDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.tools.2.label,右蹄,label,ThingDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.tools.3.label,头,label,ThingDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.label,河马,label,PawnKindDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.labelPlural,河马,labelPlural,PawnKindDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Hippopotamus.lifeStages.0.label,土狼小狗,label,PawnKindDef/Races_Expanded_AridShrubland_NO.xml,def
+AEXP_Otter.label,水獭,label,ThingDef/Races_Expanded_BorealForest_NO.xml,def
+AEXP_Otter.description,一种身体细长的两栖哺乳类动物，捕食鱼和小植物。它们是极好的游泳者，可以屏住呼吸在水里很长时间。,description,ThingDef/Races_Expanded_BorealForest_NO.xml,def
+AEXP_Otter.tools.0.label,左爪,label,ThingDef/Races_Expanded_BorealForest_NO.xml,def
+AEXP_Otter.tools.1.label,右爪,label,ThingDef/Races_Expanded_BorealForest_NO.xml,def
+AEXP_Otter.tools.3.label,头,label,ThingDef/Races_Expanded_BorealForest_NO.xml,def
+AEXP_Otter.label,水獭,label,PawnKindDef/Races_Expanded_BorealForest_NO.xml,def
+AEXP_Penguin.label,企鹅,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Penguin.description,一种水生、不会飞的鸟类，只在南极被发现，并且经常成群出现。企鹅在被逼急的时候，可以迅速离开任何未能足够地接近它们的捕猎者。,description,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Penguin.tools.0.label,左爪,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Penguin.tools.1.label,右爪,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Penguin.tools.2.label,右蹄,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Penguin.label,企鹅,label,PawnKindDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Penguin.labelPlural,企鹅,labelPlural,PawnKindDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Seal.label,海豹,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Seal.description,一种中等大小的两栖哺乳类动物，只有在进食、交配、逃离捕食者时才会上岸。作为一种侵略性的捕猎者，海豹能够解决更大的猎物，如果食物不足，还会同类相食。,description,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Seal.tools.0.label,左爪,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Seal.tools.1.label,右爪,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Seal.tools.3.label,头,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Seal.label,海豹,label,PawnKindDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Walrus.label,海象,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Walrus.description,一种大型海洋动物，只存在于星球的极地地区。海象有突出的獠牙，是一种奢侈品。,description,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Walrus.tools.1.label,右爪,label,ThingDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Walrus.label,海象,label,PawnKindDef/Races_Expanded_IceSheet_NO.xml,def
+AEXP_Badger.label,獾,label,ThingDef/Races_Expanded_TemperateForest_NO.xml,def
+AEXP_Badger.description,獾是夜间活动的小型哺乳类动物，身体扁平，楔形，足宽，爪长，毛粗糙。獾有强壮的四肢和锋利的爪子，帮助它们在地下挖洞和寻找食物。它们是杂食性的，食物主要包括蚯蚓、昆虫、蛴螬和小动物，如刺猬和兔子。,description,ThingDef/Races_Expanded_TemperateForest_NO.xml,def
+AEXP_Badger.tools.0.label,左爪,label,ThingDef/Races_Expanded_TemperateForest_NO.xml,def
+AEXP_Badger.tools.1.label,右爪,label,ThingDef/Races_Expanded_TemperateForest_NO.xml,def
+AEXP_Badger.tools.3.label,头,label,ThingDef/Races_Expanded_TemperateForest_NO.xml,def
+AEXP_Badger.label,獾,label,PawnKindDef/Races_Expanded_TemperateForest_NO.xml,def
+AEXP_Gorilla.label,大猩猩,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Gorilla.description,这些陆生草食性猿类是现存体型最大的灵长类动物，它们与人类亲缘关系很近，仅次于黑猩猩和倭黑猩猩。像所有的猿类动物，大猩猩的手臂比腿长。大猩猩通常十分害羞，但它们会在种群受到威胁时捶胸示威，或向敌人发起冲锋。,description,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Gorilla.tools.0.label,左爪,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Gorilla.tools.1.label,右爪,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Gorilla.tools.3.label,头,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Gorilla.label,大猩猩,label,PawnKindDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Gorilla.labelPlural,大猩猩,labelPlural,PawnKindDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Tiger.label,虎,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Tiger.description,老虎是最大的猫科动物。黑色竖条纹，底面是较淡的橘红色皮毛。是一种顶端的食肉动物，一般独居，有领土意识。老虎主要以大中型哺乳类动物为食。,description,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Tiger.tools.0.label,左爪,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Tiger.tools.1.label,右爪,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Tiger.tools.3.label,头,label,ThingDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Tiger.label,虎,label,PawnKindDef/Races_Expanded_TropicalRainforest_NO.xml,def
+AEXP_Alligator.label,短吻鳄,label,ThingDef/Races_Expanded_TropicalSwamp_NO.xml,def
+AEXP_Alligator.description,短吻鳄是一种大型爬行类动物，栖息在淡水湿地。它们是食物链顶端的食肉动物，捕猎鱼类、两栖、爬行类动物、鸟类和哺乳类动物。就像其他鳄类，一头健康的短吻鳄只要还活着，就会一直生长。,description,ThingDef/Races_Expanded_TropicalSwamp_NO.xml,def
+AEXP_Alligator.label,短吻鳄,label,PawnKindDef/Races_Expanded_TropicalSwamp_NO.xml,def
+AEXP_Muskox.label,麝牛,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.description,麝牛是类似牦牛的重型哺乳类动物，生活在苔原地区。驯化后可作驼运动物。它们的皮毛出了名地厚，更昭著的是公麝牛在发情期散发的强烈气味，这也是它们名字的由来。,description,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.tools.0.label,左爪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.tools.1.label,右爪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.tools.2.label,右蹄,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.label,麝牛,label,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.labelPlural,麝牛,labelPlural,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.lifeStages.0.label,土狼小狗,label,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Muskox.lifeStages.0.labelPlural,土狼小狗,labelPlural,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.label,驼鹿,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.description,可以根据其显著的大鹿角和长瘦腿很容易地识别出它们。驯化后也不能驮包，但可以挤奶。驼鹿是独居动物，不爱成群。虽然通常行动缓慢和久坐不动，但如果被激怒或被吓了一跳，驼鹿会变得行动迅速、咄咄逼人。,description,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.tools.0.label,左爪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.tools.1.label,右爪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.tools.3.label,头,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.label,驼鹿,label,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.labelPlural,驼鹿,labelPlural,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.lifeStages.0.label,土狼小狗,label,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Moose.lifeStages.0.labelPlural,土狼小狗,labelPlural,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Porcupine.label,豪猪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Porcupine.description,一种大型啮齿动物，外皮有锋利的刺，保护它们免受捕食。,description,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Porcupine.tools.0.label,左爪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Porcupine.tools.1.label,右爪,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Porcupine.tools.3.label,头,label,ThingDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Porcupine.label,豪猪,label,PawnKindDef/Races_Expanded_Tundra_NO.xml,def
+AEXP_Alligator.label,短吻鳄,AEXP_Alligator.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Badger.label,獾,AEXP_Badger.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Gorilla.label,大猩猩,AEXP_Gorilla.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Gorilla.labelPlural,大猩猩,AEXP_Gorilla.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Hippopotamus.label,河马,AEXP_Hippopotamus.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Hippopotamus.labelPlural,河马,AEXP_Hippopotamus.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Hippopotamus.lifeStages.0.label,土狼小狗,AEXP_Hippopotamus.lifeStages.0.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Moose.label,驼鹿,AEXP_Moose.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Moose.labelPlural,驼鹿,AEXP_Moose.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Moose.lifeStages.0.label,土狼小狗,AEXP_Moose.lifeStages.0.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Moose.lifeStages.0.labelPlural,土狼小狗,AEXP_Moose.lifeStages.0.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Muskox.label,麝牛,AEXP_Muskox.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Muskox.labelPlural,麝牛,AEXP_Muskox.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Muskox.lifeStages.0.label,土狼小狗,AEXP_Muskox.lifeStages.0.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Muskox.lifeStages.0.labelPlural,土狼小狗,AEXP_Muskox.lifeStages.0.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Otter.label,水獭,AEXP_Otter.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Penguin.label,企鹅,AEXP_Penguin.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Penguin.labelPlural,企鹅,AEXP_Penguin.labelPlural,PawnKindDef/PawnKindDef.xml,def
+AEXP_Porcupine.label,豪猪,AEXP_Porcupine.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Seal.label,海豹,AEXP_Seal.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Tiger.label,虎,AEXP_Tiger.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Walrus.label,海象,AEXP_Walrus.label,PawnKindDef/PawnKindDef.xml,def
+AEXP_Alligator.description,短吻鳄是一种大型爬行类动物，栖息在淡水湿地。它们是食物链顶端的食肉动物，捕猎鱼类、两栖、爬行类动物、鸟类和哺乳类动物。就像其他鳄类，一头健康的短吻鳄只要还活着，就会一直生长。,AEXP_Alligator.description,ThingDef/ThingDef.xml,def
+AEXP_Alligator.label,短吻鳄,AEXP_Alligator.label,ThingDef/ThingDef.xml,def
+AEXP_Badger.description,獾是夜间活动的小型哺乳类动物，身体扁平，楔形，足宽，爪长，毛粗糙。獾有强壮的四肢和锋利的爪子，帮助它们在地下挖洞和寻找食物。它们是杂食性的，食物主要包括蚯蚓、昆虫、蛴螬和小动物，如刺猬和兔子。,AEXP_Badger.description,ThingDef/ThingDef.xml,def
+AEXP_Badger.label,獾,AEXP_Badger.label,ThingDef/ThingDef.xml,def
+AEXP_Badger.tools.0.label,左爪,AEXP_Badger.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Badger.tools.1.label,右爪,AEXP_Badger.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Badger.tools.3.label,头,AEXP_Badger.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_EggAlligatorFertilized.description,已受精的短吻鳄蛋。如果一切顺利应该可以孵化出小短吻鳄。可以生吃，但是最好烹饪后食用。,AEXP_EggAlligatorFertilized.description,ThingDef/ThingDef.xml,def
+AEXP_EggAlligatorFertilized.label,短吻鳄蛋（已受精）,AEXP_EggAlligatorFertilized.label,ThingDef/ThingDef.xml,def
+AEXP_EggAlligatorUnfertilized.description,未受精的短吻鳄蛋。可以生吃，但是最好烹饪后食用。,AEXP_EggAlligatorUnfertilized.description,ThingDef/ThingDef.xml,def
+AEXP_EggAlligatorUnfertilized.label,短吻鳄蛋（未受精）,AEXP_EggAlligatorUnfertilized.label,ThingDef/ThingDef.xml,def
+AEXP_EggPenguinFertilized.description,已受精的企鹅蛋。如果一切顺利应该可以孵化出小企鹅。可以生吃，但是最好烹饪后食用。,AEXP_EggPenguinFertilized.description,ThingDef/ThingDef.xml,def
+AEXP_EggPenguinFertilized.label,企鹅蛋（已受精）,AEXP_EggPenguinFertilized.label,ThingDef/ThingDef.xml,def
+AEXP_EggPenguinUnfertilized.description,未受精的短吻鳄蛋。可以生吃，但是最好烹饪后食用。,AEXP_EggPenguinUnfertilized.description,ThingDef/ThingDef.xml,def
+AEXP_EggPenguinUnfertilized.label,企鹅蛋（未受精）,AEXP_EggPenguinUnfertilized.label,ThingDef/ThingDef.xml,def
+AEXP_Gorilla.description,这些陆生草食性猿类是现存体型最大的灵长类动物，它们与人类亲缘关系很近，仅次于黑猩猩和倭黑猩猩。像所有的猿类动物，大猩猩的手臂比腿长。大猩猩通常十分害羞，但它们会在种群受到威胁时捶胸示威，或向敌人发起冲锋。,AEXP_Gorilla.description,ThingDef/ThingDef.xml,def
+AEXP_Gorilla.label,大猩猩,AEXP_Gorilla.label,ThingDef/ThingDef.xml,def
+AEXP_Gorilla.tools.0.label,左爪,AEXP_Gorilla.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Gorilla.tools.1.label,右爪,AEXP_Gorilla.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Gorilla.tools.3.label,头,AEXP_Gorilla.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_Hippopotamus.description,一种巨大的水陆两栖型带蹄哺乳生物，有着很厚的皮和咬合力巨大的颌。\n\n超难驯服，很大可能会攻击没讨得它欢心的人。,AEXP_Hippopotamus.description,ThingDef/ThingDef.xml,def
+AEXP_Hippopotamus.label,河马,AEXP_Hippopotamus.label,ThingDef/ThingDef.xml,def
+AEXP_Hippopotamus.tools.1.label,右爪,AEXP_Hippopotamus.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Hippopotamus.tools.2.label,右蹄,AEXP_Hippopotamus.tools.2.label,ThingDef/ThingDef.xml,def
+AEXP_Hippopotamus.tools.3.label,头,AEXP_Hippopotamus.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_Leather_Hippopotamus.description,河马的极厚皮，不仅坚韧、耐用，隔温能力也良好。,AEXP_Leather_Hippopotamus.description,ThingDef/ThingDef.xml,def
+AEXP_Leather_Hippopotamus.label,河马皮,AEXP_Leather_Hippopotamus.label,ThingDef/ThingDef.xml,def
+AEXP_Leather_Pinniped.description,鞣制过的鳍足动物皮，强度适中，隔温能力出色。,AEXP_Leather_Pinniped.description,ThingDef/ThingDef.xml,def
+AEXP_Leather_Pinniped.label,鳍足动物皮,AEXP_Leather_Pinniped.label,ThingDef/ThingDef.xml,def
+AEXP_Leather_Tiger.description,老虎是旧地球上偷猎者的老目标了，因它们的皮毛奢华而珍贵，差点也因此而灭绝。在边缘世界这种无法之地里，殖民地之间的虎皮贸易更为猖獗。,AEXP_Leather_Tiger.description,ThingDef/ThingDef.xml,def
+AEXP_Leather_Tiger.label,虎皮,AEXP_Leather_Tiger.label,ThingDef/ThingDef.xml,def
+AEXP_Moose.description,可以根据其显著的大鹿角和长瘦腿很容易地识别出它们。驯化后也不能驮包，但可以挤奶。驼鹿是独居动物，不爱成群。虽然通常行动缓慢和久坐不动，但如果被激怒或被吓了一跳，驼鹿会变得行动迅速、咄咄逼人。,AEXP_Moose.description,ThingDef/ThingDef.xml,def
+AEXP_Moose.label,驼鹿,AEXP_Moose.label,ThingDef/ThingDef.xml,def
+AEXP_Moose.tools.0.label,左爪,AEXP_Moose.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Moose.tools.1.label,右爪,AEXP_Moose.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Moose.tools.3.label,头,AEXP_Moose.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_MuskOxWool.description,麝牛的内层毛，比绵羊毛暖，比山羊绒软。,AEXP_MuskOxWool.description,ThingDef/ThingDef.xml,def
+AEXP_MuskOxWool.label,麝牛毛,AEXP_MuskOxWool.label,ThingDef/ThingDef.xml,def
+AEXP_Muskox.description,麝牛是类似牦牛的重型哺乳类动物，生活在苔原地区。驯化后可作驼运动物。它们的皮毛出了名地厚，更昭著的是公麝牛在发情期散发的强烈气味，这也是它们名字的由来。,AEXP_Muskox.description,ThingDef/ThingDef.xml,def
+AEXP_Muskox.label,麝牛,AEXP_Muskox.label,ThingDef/ThingDef.xml,def
+AEXP_Muskox.tools.0.label,左爪,AEXP_Muskox.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Muskox.tools.1.label,右爪,AEXP_Muskox.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Muskox.tools.2.label,右蹄,AEXP_Muskox.tools.2.label,ThingDef/ThingDef.xml,def
+AEXP_Otter.description,一种身体细长的两栖哺乳类动物，捕食鱼和小植物。它们是极好的游泳者，可以屏住呼吸在水里很长时间。,AEXP_Otter.description,ThingDef/ThingDef.xml,def
+AEXP_Otter.label,水獭,AEXP_Otter.label,ThingDef/ThingDef.xml,def
+AEXP_Otter.tools.0.label,左爪,AEXP_Otter.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Otter.tools.1.label,右爪,AEXP_Otter.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Otter.tools.3.label,头,AEXP_Otter.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_Penguin.description,一种水生、不会飞的鸟类，只在南极被发现，并且经常成群出现。企鹅在被逼急的时候，可以迅速离开任何未能足够地接近它们的捕猎者。,AEXP_Penguin.description,ThingDef/ThingDef.xml,def
+AEXP_Penguin.label,企鹅,AEXP_Penguin.label,ThingDef/ThingDef.xml,def
+AEXP_Penguin.tools.0.label,左爪,AEXP_Penguin.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Penguin.tools.1.label,右爪,AEXP_Penguin.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Penguin.tools.2.label,右蹄,AEXP_Penguin.tools.2.label,ThingDef/ThingDef.xml,def
+AEXP_Porcupine.description,一种大型啮齿动物，外皮有锋利的刺，保护它们免受捕食。,AEXP_Porcupine.description,ThingDef/ThingDef.xml,def
+AEXP_Porcupine.label,豪猪,AEXP_Porcupine.label,ThingDef/ThingDef.xml,def
+AEXP_Porcupine.tools.0.label,左爪,AEXP_Porcupine.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Porcupine.tools.1.label,右爪,AEXP_Porcupine.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Porcupine.tools.3.label,头,AEXP_Porcupine.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_RawFish.description,由一只多才多艺的企鹅捉到的鱼。,AEXP_RawFish.description,ThingDef/ThingDef.xml,def
+AEXP_RawFish.label,生鱼,AEXP_RawFish.label,ThingDef/ThingDef.xml,def
+AEXP_RawFish.tools.0.label,左爪,AEXP_RawFish.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Seal.description,一种中等大小的两栖哺乳类动物，只有在进食、交配、逃离捕食者时才会上岸。作为一种侵略性的捕猎者，海豹能够解决更大的猎物，如果食物不足，还会同类相食。,AEXP_Seal.description,ThingDef/ThingDef.xml,def
+AEXP_Seal.label,海豹,AEXP_Seal.label,ThingDef/ThingDef.xml,def
+AEXP_Seal.tools.0.label,左爪,AEXP_Seal.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Seal.tools.1.label,右爪,AEXP_Seal.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Seal.tools.3.label,头,AEXP_Seal.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_Tiger.description,老虎是最大的猫科动物。黑色竖条纹，底面是较淡的橘红色皮毛。是一种顶端的食肉动物，一般独居，有领土意识。老虎主要以大中型哺乳类动物为食。,AEXP_Tiger.description,ThingDef/ThingDef.xml,def
+AEXP_Tiger.label,虎,AEXP_Tiger.label,ThingDef/ThingDef.xml,def
+AEXP_Tiger.tools.0.label,左爪,AEXP_Tiger.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_Tiger.tools.1.label,右爪,AEXP_Tiger.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_Tiger.tools.3.label,头,AEXP_Tiger.tools.3.label,ThingDef/ThingDef.xml,def
+AEXP_Walrus.description,一种大型海洋动物，只存在于星球的极地地区。海象有突出的獠牙，是一种奢侈品。,AEXP_Walrus.description,ThingDef/ThingDef.xml,def
+AEXP_Walrus.label,海象,AEXP_Walrus.label,ThingDef/ThingDef.xml,def
+AEXP_Walrus.tools.1.label,右爪,AEXP_Walrus.tools.1.label,ThingDef/ThingDef.xml,def
+AEXP_WalrusTusk.description,海象的牙，挺值钱的，还能当近战武器，不过有点笨重,AEXP_WalrusTusk.description,ThingDef/ThingDef.xml,def
+AEXP_WalrusTusk.label,海象牙,AEXP_WalrusTusk.label,ThingDef/ThingDef.xml,def
+AEXP_WalrusTusk.tools.0.label,左爪,AEXP_WalrusTusk.tools.0.label,ThingDef/ThingDef.xml,def
+AEXP_WalrusTusk.tools.1.label,右爪,AEXP_WalrusTusk.tools.1.label,ThingDef/ThingDef.xml,def

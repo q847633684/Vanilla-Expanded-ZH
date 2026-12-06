@@ -1,137 +1,401 @@
 key,text,tag,file,type
-GR_CantUseMoreGenetrainers,This genetrainer can't be used. This colonist already had a genetrainer applied.,GR_CantUseMoreGenetrainers,Misc_Gameplay.xml,keyed
-GR_AgePills.label,age pills,label,ThingDef/ThingDef.xml,def
-GR_AgePills.description,"These capsules are filled with a mixture of chemicals and nanomachines, able to modify an organism's age by carefully manipulating its DNA. Every pill taken increases age by 1 year. Useful to make animals mature quickly.\n\nOnce consumed, the animal will be extremely dizzy for at least a day, and additional pills administered during that period won't be effective.\n\nOh, your colonists can also consume them...",description,ThingDef/ThingDef.xml,def
-GR_AgePillsTaken.description,"Recovering from age pills. Age pills are hard on the body's metabolism, and it takes at least a day before other pill can take effect.",description,HediffDef/HediffDef.xml,def
-GR_AgePillsTaken.label,age pills,label,HediffDef/HediffDef.xml,def
-GR_UrsineGenetrainerEffect.label,ursine genetrainer (bear resilience),label,HediffDef/HediffDef.xml,def
-GR_UrsineGenetrainerEffect.description,"This genetrainer gives a series of health states related to bear resilience.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_BoomGenetrainerEffect.label,boom genetrainer (chemfuel production),label,HediffDef/HediffDef.xml,def
-GR_BoomGenetrainerEffect.description,"This genetrainer gives the ability to produce chemfuel like a boomalope.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_FelineGenetrainerEffect.label,feline genetrainer (keen sight),label,HediffDef/HediffDef.xml,def
-GR_FelineGenetrainerEffect.description,"This genetrainer gives the keen sight health state, increasing shooting accuracy.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_AvianGenetrainerEffect.label,avian genetrainer (birdlike curiosity),label,HediffDef/HediffDef.xml,def
-GR_AvianGenetrainerEffect.description,"This genetrainer gives the birdlike curiosity health state, increasing global learning speed.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_MuffaloGenetrainerEffect.label,muffalo genetrainer (wild attunement),label,HediffDef/HediffDef.xml,def
-GR_MuffaloGenetrainerEffect.description,"This genetrainer gives the wild attunement health state, increasing plant work speed, carrying capacity, foraging and... leather amount.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_CanineGenetrainerEffect.label,canine genetrainer (wolf speed),label,HediffDef/HediffDef.xml,def
-GR_CanineGenetrainerEffect.description,"This genetrainer gives the wolf speed health state, increasing movement speed, eating speed and immunity gain speed.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_RodentGenetrainerEffect.label,rodent genetrainer (gregarious),label,HediffDef/HediffDef.xml,def
-GR_RodentGenetrainerEffect.description,"This genetrainer gives the gregarious health state, increasing all social capacities.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_ReptileGenetrainerEffect.label,reptile genetrainer (cold blood),label,HediffDef/HediffDef.xml,def
-GR_ReptileGenetrainerEffect.description,"This genetrainer gives the cold blood health state, making the subject more stealthy and resistant to high temperatures.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_InsectoidGenetrainerEffect.label,insectoid genetrainer (eusocial mind),label,HediffDef/HediffDef.xml,def
-GR_InsectoidGenetrainerEffect.description,"This genetrainer gives the eusocial mind health state, making the subject specialized in construction and repair at the expense of plant and animal skills.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_EquineGenetrainerEffect.label,equine genetrainer (tireless),label,HediffDef/HediffDef.xml,def
-GR_EquineGenetrainerEffect.description,"This genetrainer gives the tireless health state, making the subject need less rest.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_ColossalGenetrainerEffect.label,colossal genetrainer (animal affinity),label,HediffDef/HediffDef.xml,def
-GR_ColossalGenetrainerEffect.description,"This genetrainer gives the animal empathy health state, making the subject much more efficient when dealing with animals.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect and the genetrainer will be wasted. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,HediffDef/HediffDef.xml,def
-GR_AnimalControlImplant.label,animal controller,label,HediffDef/HediffDef.xml,def
-GR_AnimalControlImplant.labelNoun,an animal controller,labelNoun,HediffDef/HediffDef.xml,def
-GR_AnimalControlImplant.description,An installed animal controller implant. This implant will allow this creature to be drafted and controlled by the player.,description,HediffDef/HediffDef.xml,def
-GR_HybridArmor.label,animal Implant: mecha-skin,label,HediffDef/HediffDef.xml,def
-GR_HybridArmor.description,"A synthetic skin mesh consisting on a fortified lattice of networked mechanites that covers the entirety of this animal's surface, protecting it from harm.",description,HediffDef/HediffDef.xml,def
-GR_HybridAttack.label,animal Implant: rending plasteel claws,label,HediffDef/HediffDef.xml,def
-GR_HybridAttack.description,Sharp plasteel claws extending from one of the animal's legs. These can be used as a powerful melee weapon.,description,HediffDef/HediffDef.xml,def
-GR_HybridAttack.comps.0.tools.0.label,rending plasteel claws,label,HediffDef/HediffDef.xml,def
-GR_UseGenetrainer.reportString,using genetrainer.,reportString,JobDef/JobDef.xml,def
-GR_Craft_GenderSelector_Female.label,Craft Gender selector: female,label,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Female.description,Craft a gender selector: female booster.,description,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Female_Bulk.label,Craft 5x Gender selector: female,label,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Female_Bulk.description,Craft gender selector: female boosters in bulk.,description,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Male.label,Craft Gender selector: male,label,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Male.description,Craft a gender selector: male booster.,description,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Male_Bulk.label,Craft 5x Gender selector: male,label,RecipeDef/RecipeDef.xml,def
-GR_Craft_GenderSelector_Male_Bulk.description,Craft gender selector: male boosters in bulk.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftBearGenetrainer.label,craft ursine genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftBearGenetrainer.description,Craft ursine genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftBearGenetrainer.jobString,Craft ursine genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftBoomGenetrainer.label,craft boom genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftBoomGenetrainer.description,Craft boom genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftBoomGenetrainer.jobString,Craft boom genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftFelineGenetrainer.label,craft feline genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftFelineGenetrainer.description,Craft feline genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftFelineGenetrainer.jobString,Craft feline genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftAvianGenetrainer.label,craft avian genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftAvianGenetrainer.description,Craft avian genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftAvianGenetrainer.jobString,Craft avian genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftMuffaloGenetrainer.label,craft muffalo genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftMuffaloGenetrainer.description,Craft muffalo genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftMuffaloGenetrainer.jobString,Craft muffalo genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftRodentGenetrainer.label,craft rodent genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftRodentGenetrainer.description,Craft rodent genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftRodentGenetrainer.jobString,Craft rodent genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftCanineGenetrainer.label,craft canine genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftCanineGenetrainer.description,Craft canine genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftCanineGenetrainer.jobString,Craft canine genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftReptileGenetrainer.label,craft reptile genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftReptileGenetrainer.description,Craft reptile genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftReptileGenetrainer.jobString,Craft reptile genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftInsectoidGenetrainer.label,craft insectoid genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftInsectoidGenetrainer.description,Craft insectoid genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftInsectoidGenetrainer.jobString,Craft insectoid genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftEquineGenetrainer.label,craft equine genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftEquineGenetrainer.description,Craft equine genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftEquineGenetrainer.jobString,Craft equine genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_CraftColossalGenetrainer.label,craft colossal genome genetrainer,label,RecipeDef/RecipeDef.xml,def
-GR_CraftColossalGenetrainer.description,Craft colossal genome genetrainer. Genetrainers are implants that do not take the place of any given organ. This will require the repurposing of any mech serum.,description,RecipeDef/RecipeDef.xml,def
-GR_CraftColossalGenetrainer.jobString,Craft colossal genome genetrainer.,jobString,RecipeDef/RecipeDef.xml,def
-GR_MakeAnimalControlImplant.label,animal mind controller,label,RecipeDef/RecipeDef.xml,def
-GR_MakeAnimalControlImplant.description,Craft an animal mind controller implant. This implant will allow this creature to be drafted and controlled by the player.,description,RecipeDef/RecipeDef.xml,def
-GR_MakeAnimalControlImplant.jobString,Making animal mind controller implant.,jobString,RecipeDef/RecipeDef.xml,def
-GR_InstallAnimalControlImplant.label,<color=#E89D1B>install animal Implant: animal mind controller</color>,label,RecipeDef/RecipeDef.xml,def
-GR_InstallAnimalControlImplant.description,Installs animal mind controller implant. This implant will allow this creature to be drafted and controlled by the player.,description,RecipeDef/RecipeDef.xml,def
-GR_InstallAnimalControlImplant.jobString,Installing animal mind controller.,jobString,RecipeDef/RecipeDef.xml,def
-GR_GenetrainerRepurposing.label,genetrainer repurposing,label,ResearchProjectDef/ResearchProjectDef.xml,def
-GR_GenetrainerRepurposing.description,"Genetrainer repurposing unlocks the jury rigging of mech serum neurotrainers, healers, psytrainers and resurrectors to craft genetrainers, single use artifacts that inject animal genetic material in a human being, acting as a powerful implant that doesn't take the place of any organ in the body.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-GR_GenetrainersCategory.label,genetrainers,label,ThingCategoryDef/ThingCategoryDef.xml,def
-GR_GenetrainerBench.label,genetrainer bench,label,ThingDef/ThingDef.xml,def
-GR_GenetrainerBench.description,"The Genetrainer bench allows jury rigging of mech serum neurotrainers, psytrainers, healers and resurrectors to craft genetrainers, single use artifacts that inject animal genetic material in a human being, acting as a powerful implant that doesn't take the place of any organ in the body.",description,ThingDef/ThingDef.xml,def
-GR_UrsineGenetrainer.label,ursine genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_UrsineGenetrainer.description,"Directly injects ursine genes in an humanoid. This genetrainer gives a series of health states related to bear resilience.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_UrsineGenetrainer.comps.0.useLabel,Using ursine genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_BoomGenetrainer.label,boom genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_BoomGenetrainer.description,"Directly injects boom genes in an humanoid. This genetrainer gives the ability to produce chemfuel like a boomalope.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_BoomGenetrainer.comps.0.useLabel,Using boom genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_FelineGenetrainer.label,feline genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_FelineGenetrainer.description,"Directly injects feline genes in an humanoid. This genetrainer gives the keen sight health state, increasing shooting accuracy.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_FelineGenetrainer.comps.0.useLabel,Using feline genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_AvianGenetrainer.label,avian genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_AvianGenetrainer.description,"Directly injects avian genes in an humanoid. This genetrainer gives the birdlike curiosity health state, increasing global learning speed.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_AvianGenetrainer.comps.0.useLabel,Using avian genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_MuffaloGenetrainer.label,muffalo genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_MuffaloGenetrainer.description,"Directly injects muffalo genes in an humanoid. This genetrainer gives the wild attunement health state, increasing plant work speed, carrying capacity, foraging and... leather amount.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_MuffaloGenetrainer.comps.0.useLabel,Using muffalo genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_RodentGenetrainer.label,rodent genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_RodentGenetrainer.description,"Directly injects rodent genes in an humanoid. This genetrainer gives the gregarious health state, increasing all social capacities.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_RodentGenetrainer.comps.0.useLabel,Using rodent genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_CanineGenetrainer.label,canine genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_CanineGenetrainer.description,"Directly injects canine genes in an humanoid. This genetrainer gives the wolf speed health state, increasing movement speed, eating speed and immunity gain speed.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_CanineGenetrainer.comps.0.useLabel,Using canine genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_ReptileGenetrainer.label,reptile genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_ReptileGenetrainer.description,"Directly injects reptile genes in an humanoid. This genetrainer gives the cold blood health state, making the subject more stealthy and resistant to high temperatures.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_ReptileGenetrainer.comps.0.useLabel,Using reptile genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_InsectoidGenetrainer.label,insectoid genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_InsectoidGenetrainer.description,"Directly injects insectoid genes in an humanoid. This genetrainer gives the eusocial mind health state, making the subject specialized in construction and repair at the expense of plant and animal skills.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_InsectoidGenetrainer.comps.0.useLabel,Using insectoid genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_EquineGenetrainer.label,equine genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_EquineGenetrainer.description,"Directly injects equine genes in an humanoid. This genetrainer gives the tireless health state, making the subject need less rest.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_EquineGenetrainer.comps.0.useLabel,Using equine genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_ColossalGenetrainer.label,colossal genome genetrainer,label,ThingDef/ThingDef.xml,def
-GR_ColossalGenetrainer.description,"Directly injects colossal genes in an humanoid. This genetrainer gives the animal empathy health state, making the subject much more efficient when dealing with animals.\n\nGenetrainers are implants that do not take the place of any given organ. Only one can be ""installed"" at a time. Using a second genetrainer will have no effect. Bear in mind that a genetrainer modifies the genes of the human subject, and only death will get rid of its effects.",description,ThingDef/ThingDef.xml,def
-GR_ColossalGenetrainer.comps.0.useLabel,Using colossal genome genetrainer,useLabel,ThingDef/ThingDef.xml,def
-GR_GenderSelector_Female.label,gender selector: female,label,ThingDef/ThingDef.xml,def
-GR_GenderSelector_Female.description,A fertility booster that also forces the produced embryo to develop female characteristics. Effectively allows hybrids to reproduce with the exact same species.\n\nNote: Insectoid hybrids are always incapable of reproducing.,description,ThingDef/ThingDef.xml,def
-GR_GenderSelectorMajor_Female.label,improved gender selector: female,label,ThingDef/ThingDef.xml,def
-GR_GenderSelectorMajor_Female.description,"A fertility booster that also forces the produced embryo to develop female characteristics. Effectively allows hybrids to reproduce with the exact same species.\n\nThis booster can't be crafted, only scavenged.\n\nNote: Insectoid hybrids are always incapable of reproducing.",description,ThingDef/ThingDef.xml,def
-GR_GenderSelector_Male.label,gender selector: male,label,ThingDef/ThingDef.xml,def
-GR_GenderSelector_Male.description,A fertility booster that also forces the produced embryo to develop male characteristics. Effectively allows hybrids to reproduce with the exact same species.\n\nNote: Insectoid hybrids are always incapable of reproducing.,description,ThingDef/ThingDef.xml,def
-GR_GenderSelectorMajor_Male.label,improved gender selector: male,label,ThingDef/ThingDef.xml,def
-GR_GenderSelectorMajor_Male.description,"A fertility booster that also forces the produced embryo to develop male characteristics. Effectively allows hybrids to reproduce with the exact same species.\n\nThis booster can't be crafted, only scavenged.\n\nNote: Insectoid hybrids are always incapable of reproducing.",description,ThingDef/ThingDef.xml,def
-GR_ControllerAttackBooster.label,improved controller with attack module,label,ThingDef/ThingDef.xml,def
-GR_ControllerAttackBooster.description,"Self-assembling machinery that fuses with the specimen’s nerve centers during the growth process. Allows hybrids to be drafted and causes sharp plasteel claws to grow from one of the creature's limbs.\n\nThis booster can't be crafted, only scavenged.",description,ThingDef/ThingDef.xml,def
-GR_ControllerDefendBooster.label,improved controller with defend module,label,ThingDef/ThingDef.xml,def
-GR_ControllerDefendBooster.description,"Self-assembling machinery that fuses with the specimen’s nerve centers during the growth process. Allows hybrids to be drafted and creates a strong mechanite skin that protects the animal from harm.\n\nThis booster can't be crafted, only scavenged.",description,ThingDef/ThingDef.xml,def
-GR_DoBillsGenetrainerBench.label,works at genetrainer bench,label,WorkGiverDef/WorkGiverDef.xml,def
-GR_DoBillsGenetrainerBench.verb,crafting genetrainer,verb,WorkGiverDef/WorkGiverDef.xml,def
-GR_DoBillsGenetrainerBench.gerund,crafting genetrainer at,gerund,WorkGiverDef/WorkGiverDef.xml,def
+GR_AgePills.label,抗衰老药丸,label,ThingDef/AgePills.xml,def
+GR_AgePills.description,"这些胶囊充满了化学物质和纳米机器的混合物，能够通过仔细操纵生物体的 DNA 来改变其年龄。每服用一颗药丸，就会增加一岁的年龄。有助于快速让动物成熟。
+
+一旦食用，动物会极度头晕至少一天，在此期间服用额外的药丸不会有效。
+
+哦，你的殖民者也可以食用它们...",description,ThingDef/AgePills.xml,def
+GR_AgePillsTaken.description,老年恢复药。抗衰老药对身体的新陈代谢不利，其他药至少需要一天才能发挥作用。,description,HediffDef/AgePills.xml,def
+GR_AgePillsTaken.label,抗衰老药丸,label,HediffDef/AgePills.xml,def
+GR_UrsineGenetrainerEffect.label,熊基因训练师（熊恢复力）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_UrsineGenetrainerEffect.description,"该基因训练器提供了一系列与熊恢复能力相关的健康状态。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_BoomGenetrainerEffect.label,繁荣基因训练机（化学燃料生产）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_BoomGenetrainerEffect.description,"该基因训练器具有像繁荣猿一样生产化学燃料的能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_FelineGenetrainerEffect.label,猫基因训练师（敏锐的视力）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_FelineGenetrainerEffect.description,"该基因训练器可提供敏锐的视力健康状态，提高射击精度。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_AvianGenetrainerEffect.label,鸟类基因训练师（鸟类​​般的好奇心）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_AvianGenetrainerEffect.description,"该基因训练器赋予鸟类般的好奇心健康状态，提高整体学习速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_MuffaloGenetrainerEffect.label,穆法罗基因训练师（狂野调谐）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_MuffaloGenetrainerEffect.description,"该基因训练器可调节野生动物的健康状态，提高植物工作速度、承载能力、觅食和...皮革量。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_CanineGenetrainerEffect.label,犬基因训练器（狼速度）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_CanineGenetrainerEffect.description,"该基因训练器提供 狼🐺 速度健康状态，提高移动速度、进食速度和免疫力增益速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_RodentGenetrainerEffect.label,啮齿动物基因训练师（群居）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_RodentGenetrainerEffect.description,"该基因训练器提供群居健康状态，提高所有社交能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_ReptileGenetrainerEffect.label,爬行动物基因训练器（冷血）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_ReptileGenetrainerEffect.description,"该基因训练器赋予寒冷的血液健康状态，使对象更加隐秘并能抵抗高温。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_InsectoidGenetrainerEffect.label,类昆虫基因训练器（真社会思维）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_InsectoidGenetrainerEffect.description,"该基因训练器赋予社会性心理健康状态，使受试者以植物和动物技能为代价专门从事建造和修复。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_EquineGenetrainerEffect.label,马基因训练机（不知疲倦）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_EquineGenetrainerEffect.description,"该基因训练器提供不知疲倦的健康状态，使受试者需要更少的休息。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_ColossalGenetrainerEffect.label,巨大的基因训练器（动物亲和力）,label,HediffDef/Hediffs_Genetrainers.xml,def
+GR_ColossalGenetrainerEffect.description,"该基因训练器赋予动物同理心健康状态，使受试者在与动物打交道时更加高效。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,HediffDef/Hediffs_Genetrainers.xml,def
+GR_AnimalControlImplant.label,动物控制器,label,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_AnimalControlImplant.labelNoun,动物控制器,labelNoun,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_AnimalControlImplant.description,已安装的动物控制器植入物。该植入物将允许玩家选择和控制该生物。,description,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_HybridArmor.label,动物植入物：机甲皮肤,label,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_HybridArmor.description,一种合成皮肤网，由强化的网络机械网格组成，覆盖了该动物的整个表面，保护其免受伤害。,description,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_HybridAttack.label,动物植入物：撕裂的钢爪,label,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_HybridAttack.description,锋利的钢爪从动物的一条腿上伸出。这些可以用作强大的近战武器。,description,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_HybridAttack.comps.0.tools.0.label,撕裂的塑料爪,label,HediffDef/Hediffs_Local_Implants_Animals.xml,def
+GR_UseGenetrainer.reportString,使用基因训练器。,reportString,JobDef/Jobs_Work.xml,def
+GR_Craft_GenderSelector_Female.label,工艺性别选择器：女,label,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Female.description,制作性别选择器：女性助推器。,description,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Female_Bulk.label,Craft 5x 性别选择器：女,label,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Female_Bulk.description,工艺性别选择器：批量女性助推器。,description,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Male.label,工艺性别选择器：男,label,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Male.description,制作性别选择器：男性助推器。,description,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Male_Bulk.label,Craft 5x 性别选择器：男,label,RecipeDef/Recipes_Boosters.xml,def
+GR_Craft_GenderSelector_Male_Bulk.description,工艺性别选择器：批量男性助推器。,description,RecipeDef/Recipes_Boosters.xml,def
+GR_CraftBearGenetrainer.label,工艺熊基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftBearGenetrainer.description,手工制作熊基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftBearGenetrainer.jobString,制作熊基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftBoomGenetrainer.label,工艺繁荣基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftBoomGenetrainer.description,工艺繁荣基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftBoomGenetrainer.jobString,工艺繁荣基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftFelineGenetrainer.label,Craft 猫科动物基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftFelineGenetrainer.description,制作猫科动物基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftFelineGenetrainer.jobString,制作猫科动物基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftAvianGenetrainer.label,Craft 鸟类基因组基因训练机,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftAvianGenetrainer.description,制作鸟类基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftAvianGenetrainer.jobString,制作鸟类基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftMuffaloGenetrainer.label,Craft 野牛基因组基因训练机,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftMuffaloGenetrainer.description,Craft 野牛基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftMuffaloGenetrainer.jobString,Craft 野牛基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftRodentGenetrainer.label,Craft 啮齿动物基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftRodentGenetrainer.description,Craft 啮齿动物基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftRodentGenetrainer.jobString,Craft 啮齿动物基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftCanineGenetrainer.label,Craft 犬基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftCanineGenetrainer.description,制作犬基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftCanineGenetrainer.jobString,制作犬基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftReptileGenetrainer.label,Craft 爬行动物基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftReptileGenetrainer.description,工艺爬行动物基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftReptileGenetrainer.jobString,工艺爬行动物基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftInsectoidGenetrainer.label,Craft 类昆虫基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftInsectoidGenetrainer.description,制作类昆虫基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftInsectoidGenetrainer.jobString,制作类昆虫基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftEquineGenetrainer.label,Craft 马基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftEquineGenetrainer.description,工艺马基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftEquineGenetrainer.jobString,工艺马基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftColossalGenetrainer.label,制作巨大的基因组基因训练器,label,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftColossalGenetrainer.description,制作巨大的基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,description,RecipeDef/Recipes_Genetrainers.xml,def
+GR_CraftColossalGenetrainer.jobString,制作巨大的基因组基因训练器。,jobString,RecipeDef/Recipes_Genetrainers.xml,def
+GR_MakeAnimalControlImplant.label,动物心灵控制器,label,RecipeDef/Recipes_Implants_Animals.xml,def
+GR_MakeAnimalControlImplant.description,制作动物心灵控制器植入物。该植入物将允许玩家选择和控制该生物。,description,RecipeDef/Recipes_Implants_Animals.xml,def
+GR_MakeAnimalControlImplant.jobString,制作动物心灵控制器植入物。,jobString,RecipeDef/Recipes_Implants_Animals.xml,def
+GR_InstallAnimalControlImplant.label,<color=#E89D1B>安装动物植入物：动物心灵控制器</color>,label,RecipeDef/Recipes_Surgery_Implants_Animals.xml,def
+GR_InstallAnimalControlImplant.description,安装动物心灵控制器植入物。该植入物将允许玩家选择和控制该生物。,description,RecipeDef/Recipes_Surgery_Implants_Animals.xml,def
+GR_InstallAnimalControlImplant.jobString,安装动物心灵控制器。,jobString,RecipeDef/Recipes_Surgery_Implants_Animals.xml,def
+GR_GenetrainerRepurposing.label,基因训练机再利用,label,ResearchProjectDef/ResearchGenetic.xml,def
+GR_GenetrainerRepurposing.description,基因训练器的重新利用解锁了机械血清神经训练器、治疗器、精神训练器和复活器的陪审团操纵，以制作基因训练器，这是将动物遗传物质注射到人类体内的一次性制品，充当强大的植入物，不会取代体内的任何器官。,description,ResearchProjectDef/ResearchGenetic.xml,def
+GR_GenetrainersCategory.label,基因训练者,label,ThingCategoryDef/ThingCategories.xml,def
+GR_GenetrainerBench.label,基因训练台,label,ThingDef/Buildings_Production.xml,def
+GR_GenetrainerBench.description,基因训练器工作台允许对机甲血清神经训练器、精神训练器、治疗器和复活器进行陪审团操纵，以制作基因训练器，这是一种一次性制品，可以将动物遗传物质注射到人类体内，充当强大的植入物，不会取代体内的任何器官。,description,ThingDef/Buildings_Production.xml,def
+GR_AnimalControlImplant.label,animal Implant: animal mind controller,label,ThingDef/Items_BodyParts_Animals.xml,def
+GR_AnimalControlImplant.description,An animal mind controller implant. This implant will allow this creature to be drafted and controlled by the player.,description,ThingDef/Items_BodyParts_Animals.xml,def
+GR_UrsineGenetrainer.label,熊基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_UrsineGenetrainer.description,"直接将熊基因注射到人形体内。该基因训练器提供了一系列与熊恢复能力相关的健康状态。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_UrsineGenetrainer.comps.0.useLabel,使用熊基因组genetrainer,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_BoomGenetrainer.label,繁荣基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_BoomGenetrainer.description,"直接将繁荣基因注入类人生物体内。该基因训练器具有像繁荣猿一样生产化学燃料的能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_BoomGenetrainer.comps.0.useLabel,使用繁荣基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_FelineGenetrainer.label,猫科动物基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_FelineGenetrainer.description,"直接将猫科动物基因注射到人形体内。该基因训练器可提供敏锐的视力健康状态，提高射击精度。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_FelineGenetrainer.comps.0.useLabel,使用猫科动物基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_AvianGenetrainer.label,禽类基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_AvianGenetrainer.description,"直接将鸟类基因注入人形生物体内。该基因训练器赋予鸟类般的好奇心健康状态，提高整体学习速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_AvianGenetrainer.comps.0.useLabel,使用鸟类基因组基因训练仪,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_MuffaloGenetrainer.label,野牛基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_MuffaloGenetrainer.description,"直接将野牛基因注入人形生物体内。该基因训练器可调节野生动物的健康状态，提高植物工作速度、承载能力、觅食和...皮革量。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_MuffaloGenetrainer.comps.0.useLabel,使用 muffalo 基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_RodentGenetrainer.label,啮齿动物基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_RodentGenetrainer.description,"直接将啮齿动物基因注射到人形体内。该基因训练器提供群居健康状态，提高所有社交能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_RodentGenetrainer.comps.0.useLabel,使用啮齿动物基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_CanineGenetrainer.label,犬基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_CanineGenetrainer.description,"直接将犬类基因注射到人形体内。该基因训练器提供 狼🐺 速度健康状态，提高移动速度、进食速度和免疫力增益速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_CanineGenetrainer.comps.0.useLabel,使用犬基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_ReptileGenetrainer.label,爬行动物基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_ReptileGenetrainer.description,"直接将爬行动物基因注入人形生物体内。该基因训练器赋予寒冷的血液健康状态，使对象更加隐秘并能抵抗高温。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_ReptileGenetrainer.comps.0.useLabel,使用爬行动物基因组genetrainer,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_InsectoidGenetrainer.label,类昆虫基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_InsectoidGenetrainer.description,"直接将类昆虫基因注入类人生物体内。该基因训练器赋予社会性心理健康状态，使受试者以植物和动物技能为代价专门从事建造和修复。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_InsectoidGenetrainer.comps.0.useLabel,使用类昆虫基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_EquineGenetrainer.label,马基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_EquineGenetrainer.description,"直接将马基因注入类人动物体内。该基因训练器提供不知疲倦的健康状态，使受试者需要更少的休息。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_EquineGenetrainer.comps.0.useLabel,使用马基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_ColossalGenetrainer.label,巨大的基因组基因训练器,label,ThingDef/Items_Genetrainers.xml,def
+GR_ColossalGenetrainer.description,"直接将庞大的基因注入人形体内。该基因训练器赋予动物同理心健康状态，使受试者在与动物打交道时更加高效。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",description,ThingDef/Items_Genetrainers.xml,def
+GR_ColossalGenetrainer.comps.0.useLabel,使用巨大的基因组基因训练器,useLabel,ThingDef/Items_Genetrainers.xml,def
+GR_GenderSelector_Female.label,性别选择器：女,label,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelector_Female.description,"一种生育力增强剂，还能迫使产生的胚胎发育出女性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+注意：类昆虫杂交体始终无法繁殖。",description,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelectorMajor_Female.label,改进的性别选择器：女性,label,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelectorMajor_Female.description,"一种生育力增强剂，还能迫使产生的胚胎发育出女性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+此助推器无法制作，只能通过清除。
+
+注意：类昆虫杂交体始终无法繁殖。",description,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelector_Male.label,性别选择器：男,label,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelector_Male.description,"一种生育力增强剂，还能迫使产生的胚胎发育出男性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+注意：类昆虫杂交体始终无法繁殖。",description,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelectorMajor_Male.label,改进的性别选择器：男性,label,ThingDef/Items_Resource_Boosters.xml,def
+GR_GenderSelectorMajor_Male.description,"一种生育力增强剂，还能迫使产生的胚胎发育出男性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+此助推器无法制作，只能通过清除。
+
+注意：类昆虫杂交体始终无法繁殖。",description,ThingDef/Items_Resource_Boosters.xml,def
+GR_ControllerAttackBooster.label,带有攻击模块的改进控制器,label,ThingDef/Items_Resource_Boosters.xml,def
+GR_ControllerAttackBooster.description,"在生长过程中与样本的神经中枢融合的自我组装机器。允许混合体被选中，并使锋利的钢爪从该生物的一根肢体上长出来。
+
+此助推器无法制作，只能拾取。",description,ThingDef/Items_Resource_Boosters.xml,def
+GR_ControllerDefendBooster.label,带防御模块的改进控制器,label,ThingDef/Items_Resource_Boosters.xml,def
+GR_ControllerDefendBooster.description,"在生长过程中与样本的神经中枢融合的自我组装机器。允许选择混合体并创建坚固的机械皮肤，保护动物免受伤害。
+
+此助推器无法制作，只能拾取。",description,ThingDef/Items_Resource_Boosters.xml,def
+GR_DoBillsGenetrainerBench.label,在 Genetrainer 工作台工作,label,WorkGiverDef/WorkGivers.xml,def
+GR_DoBillsGenetrainerBench.verb,制作基因训练器,verb,WorkGiverDef/WorkGivers.xml,def
+GR_DoBillsGenetrainerBench.gerund,制作基因训练器,gerund,WorkGiverDef/WorkGivers.xml,def
+GR_AgePillsTaken.description,老年恢复药。抗衰老药对身体的新陈代谢不利，其他药至少需要一天才能发挥作用。,GR_AgePillsTaken.description,HediffDef/HediffDef.xml,def
+GR_AgePillsTaken.label,抗衰老药丸,GR_AgePillsTaken.label,HediffDef/HediffDef.xml,def
+GR_AnimalControlImplant.description,已安装的动物控制器植入物。该植入物将允许玩家选择和控制该生物。,GR_AnimalControlImplant.description,HediffDef/HediffDef.xml,def
+GR_AnimalControlImplant.label,动物控制器,GR_AnimalControlImplant.label,HediffDef/HediffDef.xml,def
+GR_AnimalControlImplant.labelNoun,动物控制器,GR_AnimalControlImplant.labelNoun,HediffDef/HediffDef.xml,def
+GR_AvianGenetrainerEffect.description,"该基因训练器赋予鸟类般的好奇心健康状态，提高整体学习速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_AvianGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_AvianGenetrainerEffect.label,鸟类基因训练师（鸟类​​般的好奇心）,GR_AvianGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_BoomGenetrainerEffect.description,"该基因训练器具有像繁荣猿一样生产化学燃料的能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_BoomGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_BoomGenetrainerEffect.label,繁荣基因训练机（化学燃料生产）,GR_BoomGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_CanineGenetrainerEffect.description,"该基因训练器提供 狼🐺 速度健康状态，提高移动速度、进食速度和免疫力增益速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_CanineGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_CanineGenetrainerEffect.label,犬基因训练器（狼速度）,GR_CanineGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_ColossalGenetrainerEffect.description,"该基因训练器赋予动物同理心健康状态，使受试者在与动物打交道时更加高效。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_ColossalGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_ColossalGenetrainerEffect.label,巨大的基因训练器（动物亲和力）,GR_ColossalGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_EquineGenetrainerEffect.description,"该基因训练器提供不知疲倦的健康状态，使受试者需要更少的休息。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_EquineGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_EquineGenetrainerEffect.label,马基因训练机（不知疲倦）,GR_EquineGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_FelineGenetrainerEffect.description,"该基因训练器可提供敏锐的视力健康状态，提高射击精度。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_FelineGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_FelineGenetrainerEffect.label,猫基因训练师（敏锐的视力）,GR_FelineGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_HybridArmor.description,一种合成皮肤网，由强化的网络机械网格组成，覆盖了该动物的整个表面，保护其免受伤害。,GR_HybridArmor.description,HediffDef/HediffDef.xml,def
+GR_HybridArmor.label,动物植入物：机甲皮肤,GR_HybridArmor.label,HediffDef/HediffDef.xml,def
+GR_HybridAttack.comps.0.tools.0.label,撕裂的塑料爪,GR_HybridAttack.comps.0.tools.0.label,HediffDef/HediffDef.xml,def
+GR_HybridAttack.description,锋利的钢爪从动物的一条腿上伸出。这些可以用作强大的近战武器。,GR_HybridAttack.description,HediffDef/HediffDef.xml,def
+GR_HybridAttack.label,动物植入物：撕裂的钢爪,GR_HybridAttack.label,HediffDef/HediffDef.xml,def
+GR_InsectoidGenetrainerEffect.description,"该基因训练器赋予社会性心理健康状态，使受试者以植物和动物技能为代价专门从事建造和修复。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_InsectoidGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_InsectoidGenetrainerEffect.label,类昆虫基因训练器（真社会思维）,GR_InsectoidGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_MuffaloGenetrainerEffect.description,"该基因训练器可调节野生动物的健康状态，提高植物工作速度、承载能力、觅食和...皮革量。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_MuffaloGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_MuffaloGenetrainerEffect.label,穆法罗基因训练师（狂野调谐）,GR_MuffaloGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_ReptileGenetrainerEffect.description,"该基因训练器赋予寒冷的血液健康状态，使对象更加隐秘并能抵抗高温。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_ReptileGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_ReptileGenetrainerEffect.label,爬行动物基因训练器（冷血）,GR_ReptileGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_RodentGenetrainerEffect.description,"该基因训练器提供群居健康状态，提高所有社交能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_RodentGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_RodentGenetrainerEffect.label,啮齿动物基因训练师（群居）,GR_RodentGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_UrsineGenetrainerEffect.description,"该基因训练器提供了一系列与熊恢复能力相关的健康状态。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练器不会产生任何效果，并且基因训练器将被浪费。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_UrsineGenetrainerEffect.description,HediffDef/HediffDef.xml,def
+GR_UrsineGenetrainerEffect.label,熊基因训练师（熊恢复力）,GR_UrsineGenetrainerEffect.label,HediffDef/HediffDef.xml,def
+GR_UseGenetrainer.reportString,使用基因训练器。,GR_UseGenetrainer.reportString,JobDef/JobDef.xml,def
+GR_CraftAvianGenetrainer.description,制作鸟类基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftAvianGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftAvianGenetrainer.jobString,制作鸟类基因组基因训练器。,GR_CraftAvianGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftAvianGenetrainer.label,Craft 鸟类基因组基因训练机,GR_CraftAvianGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftBearGenetrainer.description,手工制作熊基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftBearGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftBearGenetrainer.jobString,制作熊基因组基因训练器。,GR_CraftBearGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftBearGenetrainer.label,工艺熊基因组基因训练器,GR_CraftBearGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftBoomGenetrainer.description,工艺繁荣基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftBoomGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftBoomGenetrainer.jobString,工艺繁荣基因组基因训练器。,GR_CraftBoomGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftBoomGenetrainer.label,工艺繁荣基因组基因训练器,GR_CraftBoomGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftCanineGenetrainer.description,制作犬基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftCanineGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftCanineGenetrainer.jobString,制作犬基因组基因训练器。,GR_CraftCanineGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftCanineGenetrainer.label,Craft 犬基因组基因训练器,GR_CraftCanineGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftColossalGenetrainer.description,制作巨大的基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftColossalGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftColossalGenetrainer.jobString,制作巨大的基因组基因训练器。,GR_CraftColossalGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftColossalGenetrainer.label,制作巨大的基因组基因训练器,GR_CraftColossalGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftEquineGenetrainer.description,工艺马基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftEquineGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftEquineGenetrainer.jobString,工艺马基因组基因训练器。,GR_CraftEquineGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftEquineGenetrainer.label,Craft 马基因组基因训练器,GR_CraftEquineGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftFelineGenetrainer.description,制作猫科动物基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftFelineGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftFelineGenetrainer.jobString,制作猫科动物基因组基因训练器。,GR_CraftFelineGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftFelineGenetrainer.label,Craft 猫科动物基因组基因训练器,GR_CraftFelineGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftInsectoidGenetrainer.description,制作类昆虫基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftInsectoidGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftInsectoidGenetrainer.jobString,制作类昆虫基因组基因训练器。,GR_CraftInsectoidGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftInsectoidGenetrainer.label,Craft 类昆虫基因组基因训练器,GR_CraftInsectoidGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftMuffaloGenetrainer.description,Craft 野牛基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftMuffaloGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftMuffaloGenetrainer.jobString,Craft 野牛基因组基因训练器。,GR_CraftMuffaloGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftMuffaloGenetrainer.label,Craft 野牛基因组基因训练机,GR_CraftMuffaloGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftReptileGenetrainer.description,工艺爬行动物基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftReptileGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftReptileGenetrainer.jobString,工艺爬行动物基因组基因训练器。,GR_CraftReptileGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftReptileGenetrainer.label,Craft 爬行动物基因组基因训练器,GR_CraftReptileGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_CraftRodentGenetrainer.description,Craft 啮齿动物基因组基因训练器。基因训练器是不取代任何特定器官的植入物。这将需要重新利用任何机甲血清。,GR_CraftRodentGenetrainer.description,RecipeDef/RecipeDef.xml,def
+GR_CraftRodentGenetrainer.jobString,Craft 啮齿动物基因组基因训练器。,GR_CraftRodentGenetrainer.jobString,RecipeDef/RecipeDef.xml,def
+GR_CraftRodentGenetrainer.label,Craft 啮齿动物基因组基因训练器,GR_CraftRodentGenetrainer.label,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Female.description,制作性别选择器：女性助推器。,GR_Craft_GenderSelector_Female.description,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Female.label,工艺性别选择器：女,GR_Craft_GenderSelector_Female.label,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Female_Bulk.description,工艺性别选择器：批量女性助推器。,GR_Craft_GenderSelector_Female_Bulk.description,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Female_Bulk.label,Craft 5x 性别选择器：女,GR_Craft_GenderSelector_Female_Bulk.label,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Male.description,制作性别选择器：男性助推器。,GR_Craft_GenderSelector_Male.description,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Male.label,工艺性别选择器：男,GR_Craft_GenderSelector_Male.label,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Male_Bulk.description,工艺性别选择器：批量男性助推器。,GR_Craft_GenderSelector_Male_Bulk.description,RecipeDef/RecipeDef.xml,def
+GR_Craft_GenderSelector_Male_Bulk.label,Craft 5x 性别选择器：男,GR_Craft_GenderSelector_Male_Bulk.label,RecipeDef/RecipeDef.xml,def
+GR_InstallAnimalControlImplant.description,安装动物心灵控制器植入物。该植入物将允许玩家选择和控制该生物。,GR_InstallAnimalControlImplant.description,RecipeDef/RecipeDef.xml,def
+GR_InstallAnimalControlImplant.jobString,安装动物心灵控制器。,GR_InstallAnimalControlImplant.jobString,RecipeDef/RecipeDef.xml,def
+GR_InstallAnimalControlImplant.label,<color=#E89D1B>安装动物植入物：动物心灵控制器</color>,GR_InstallAnimalControlImplant.label,RecipeDef/RecipeDef.xml,def
+GR_MakeAnimalControlImplant.description,制作动物心灵控制器植入物。该植入物将允许玩家选择和控制该生物。,GR_MakeAnimalControlImplant.description,RecipeDef/RecipeDef.xml,def
+GR_MakeAnimalControlImplant.jobString,制作动物心灵控制器植入物。,GR_MakeAnimalControlImplant.jobString,RecipeDef/RecipeDef.xml,def
+GR_MakeAnimalControlImplant.label,动物心灵控制器,GR_MakeAnimalControlImplant.label,RecipeDef/RecipeDef.xml,def
+GR_GenetrainerRepurposing.description,基因训练器的重新利用解锁了机械血清神经训练器、治疗器、精神训练器和复活器的陪审团操纵，以制作基因训练器，这是将动物遗传物质注射到人类体内的一次性制品，充当强大的植入物，不会取代体内的任何器官。,GR_GenetrainerRepurposing.description,ResearchProjectDef/ResearchProjectDef.xml,def
+GR_GenetrainerRepurposing.label,基因训练机再利用,GR_GenetrainerRepurposing.label,ResearchProjectDef/ResearchProjectDef.xml,def
+GR_GenetrainersCategory.label,基因训练者,GR_GenetrainersCategory.label,ThingCategoryDef/ThingCategoryDef.xml,def
+GR_AgePills.description,"这些胶囊充满了化学物质和纳米机器的混合物，能够通过仔细操纵生物体的 DNA 来改变其年龄。每服用一颗药丸，就会增加一岁的年龄。有助于快速让动物成熟。
+
+一旦食用，动物会极度头晕至少一天，在此期间服用额外的药丸不会有效。
+
+哦，你的殖民者也可以食用它们...",GR_AgePills.description,ThingDef/ThingDef.xml,def
+GR_AgePills.label,抗衰老药丸,GR_AgePills.label,ThingDef/ThingDef.xml,def
+GR_AvianGenetrainer.comps.0.useLabel,使用鸟类基因组基因训练仪,GR_AvianGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_AvianGenetrainer.description,"直接将鸟类基因注入人形生物体内。该基因训练器赋予鸟类般的好奇心健康状态，提高整体学习速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_AvianGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_AvianGenetrainer.label,禽类基因组基因训练器,GR_AvianGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_BoomGenetrainer.comps.0.useLabel,使用繁荣基因组基因训练器,GR_BoomGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_BoomGenetrainer.description,"直接将繁荣基因注入类人生物体内。该基因训练器具有像繁荣猿一样生产化学燃料的能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_BoomGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_BoomGenetrainer.label,繁荣基因组基因训练器,GR_BoomGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_CanineGenetrainer.comps.0.useLabel,使用犬基因组基因训练器,GR_CanineGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_CanineGenetrainer.description,"直接将犬类基因注射到人形体内。该基因训练器提供 狼🐺 速度健康状态，提高移动速度、进食速度和免疫力增益速度。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_CanineGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_CanineGenetrainer.label,犬基因组基因训练器,GR_CanineGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_ColossalGenetrainer.comps.0.useLabel,使用巨大的基因组基因训练器,GR_ColossalGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_ColossalGenetrainer.description,"直接将庞大的基因注入人形体内。该基因训练器赋予动物同理心健康状态，使受试者在与动物打交道时更加高效。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_ColossalGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_ColossalGenetrainer.label,巨大的基因组基因训练器,GR_ColossalGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_ControllerAttackBooster.description,"在生长过程中与样本的神经中枢融合的自我组装机器。允许混合体被选中，并使锋利的钢爪从该生物的一根肢体上长出来。
+
+此助推器无法制作，只能拾取。",GR_ControllerAttackBooster.description,ThingDef/ThingDef.xml,def
+GR_ControllerAttackBooster.label,带有攻击模块的改进控制器,GR_ControllerAttackBooster.label,ThingDef/ThingDef.xml,def
+GR_ControllerDefendBooster.description,"在生长过程中与样本的神经中枢融合的自我组装机器。允许选择混合体并创建坚固的机械皮肤，保护动物免受伤害。
+
+此助推器无法制作，只能拾取。",GR_ControllerDefendBooster.description,ThingDef/ThingDef.xml,def
+GR_ControllerDefendBooster.label,带防御模块的改进控制器,GR_ControllerDefendBooster.label,ThingDef/ThingDef.xml,def
+GR_EquineGenetrainer.comps.0.useLabel,使用马基因组基因训练器,GR_EquineGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_EquineGenetrainer.description,"直接将马基因注入类人动物体内。该基因训练器提供不知疲倦的健康状态，使受试者需要更少的休息。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_EquineGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_EquineGenetrainer.label,马基因组基因训练器,GR_EquineGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_FelineGenetrainer.comps.0.useLabel,使用猫科动物基因组基因训练器,GR_FelineGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_FelineGenetrainer.description,"直接将猫科动物基因注射到人形体内。该基因训练器可提供敏锐的视力健康状态，提高射击精度。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_FelineGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_FelineGenetrainer.label,猫科动物基因组基因训练器,GR_FelineGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_GenderSelectorMajor_Female.description,"一种生育力增强剂，还能迫使产生的胚胎发育出女性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+此助推器无法制作，只能通过清除。
+
+注意：类昆虫杂交体始终无法繁殖。",GR_GenderSelectorMajor_Female.description,ThingDef/ThingDef.xml,def
+GR_GenderSelectorMajor_Female.label,改进的性别选择器：女性,GR_GenderSelectorMajor_Female.label,ThingDef/ThingDef.xml,def
+GR_GenderSelectorMajor_Male.description,"一种生育力增强剂，还能迫使产生的胚胎发育出男性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+此助推器无法制作，只能通过清除。
+
+注意：类昆虫杂交体始终无法繁殖。",GR_GenderSelectorMajor_Male.description,ThingDef/ThingDef.xml,def
+GR_GenderSelectorMajor_Male.label,改进的性别选择器：男性,GR_GenderSelectorMajor_Male.label,ThingDef/ThingDef.xml,def
+GR_GenderSelector_Female.description,"一种生育力增强剂，还能迫使产生的胚胎发育出女性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+注意：类昆虫杂交体始终无法繁殖。",GR_GenderSelector_Female.description,ThingDef/ThingDef.xml,def
+GR_GenderSelector_Female.label,性别选择器：女,GR_GenderSelector_Female.label,ThingDef/ThingDef.xml,def
+GR_GenderSelector_Male.description,"一种生育力增强剂，还能迫使产生的胚胎发育出男性特征。有效地允许杂交体与完全相同的物种繁殖。
+
+注意：类昆虫杂交体始终无法繁殖。",GR_GenderSelector_Male.description,ThingDef/ThingDef.xml,def
+GR_GenderSelector_Male.label,性别选择器：男,GR_GenderSelector_Male.label,ThingDef/ThingDef.xml,def
+GR_GenetrainerBench.description,基因训练器工作台允许对机甲血清神经训练器、精神训练器、治疗器和复活器进行陪审团操纵，以制作基因训练器，这是一种一次性制品，可以将动物遗传物质注射到人类体内，充当强大的植入物，不会取代体内的任何器官。,GR_GenetrainerBench.description,ThingDef/ThingDef.xml,def
+GR_GenetrainerBench.label,基因训练台,GR_GenetrainerBench.label,ThingDef/ThingDef.xml,def
+GR_InsectoidGenetrainer.comps.0.useLabel,使用类昆虫基因组基因训练器,GR_InsectoidGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_InsectoidGenetrainer.description,"直接将类昆虫基因注入类人生物体内。该基因训练器赋予社会性心理健康状态，使受试者以植物和动物技能为代价专门从事建造和修复。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_InsectoidGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_InsectoidGenetrainer.label,类昆虫基因组基因训练器,GR_InsectoidGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_MuffaloGenetrainer.comps.0.useLabel,使用 muffalo 基因组基因训练器,GR_MuffaloGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_MuffaloGenetrainer.description,"直接将野牛基因注入人形生物体内。该基因训练器可调节野生动物的健康状态，提高植物工作速度、承载能力、觅食和...皮革量。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_MuffaloGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_MuffaloGenetrainer.label,野牛基因组基因训练器,GR_MuffaloGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_ReptileGenetrainer.comps.0.useLabel,使用爬行动物基因组genetrainer,GR_ReptileGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_ReptileGenetrainer.description,"直接将爬行动物基因注入人形生物体内。该基因训练器赋予寒冷的血液健康状态，使对象更加隐秘并能抵抗高温。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_ReptileGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_ReptileGenetrainer.label,爬行动物基因组基因训练器,GR_ReptileGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_RodentGenetrainer.comps.0.useLabel,使用啮齿动物基因组基因训练器,GR_RodentGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_RodentGenetrainer.description,"直接将啮齿动物基因注射到人形体内。该基因训练器提供群居健康状态，提高所有社交能力。
+
+基因训练器是不取代任何特定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_RodentGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_RodentGenetrainer.label,啮齿动物基因组基因训练器,GR_RodentGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_UrsineGenetrainer.comps.0.useLabel,使用熊基因组genetrainer,GR_UrsineGenetrainer.comps.0.useLabel,ThingDef/ThingDef.xml,def
+GR_UrsineGenetrainer.description,"直接将熊基因注射到人形体内。该基因训练器提供了一系列与熊恢复能力相关的健康状态。
+
+基因训练器是不取代任何给定器官的植入物。一次只能“安装”一个。使用第二个基因训练仪不会有任何效果。请记住，基因训练器会修改人类受试者的基因，只有死亡才能消除其影响。",GR_UrsineGenetrainer.description,ThingDef/ThingDef.xml,def
+GR_UrsineGenetrainer.label,熊基因组基因训练器,GR_UrsineGenetrainer.label,ThingDef/ThingDef.xml,def
+GR_DoBillsGenetrainerBench.gerund,制作基因训练器,GR_DoBillsGenetrainerBench.gerund,WorkGiverDef/WorkGiverDef.xml,def
+GR_DoBillsGenetrainerBench.label,在 Genetrainer 工作台工作,GR_DoBillsGenetrainerBench.label,WorkGiverDef/WorkGiverDef.xml,def
+GR_DoBillsGenetrainerBench.verb,制作基因训练器,GR_DoBillsGenetrainerBench.verb,WorkGiverDef/WorkGiverDef.xml,def

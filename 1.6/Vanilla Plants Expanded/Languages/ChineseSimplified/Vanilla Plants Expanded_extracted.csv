@@ -1,89 +1,169 @@
 key,text,tag,file,type
-VCE_PlumsDrying,Plums drying,VCE_PlumsDrying,Misc_Gameplay.xml,keyed
-VCE_PlumsCurrentlyFrozen,These plums are frozen and will not dry into prunes,VCE_PlumsCurrentlyFrozen,Misc_Gameplay.xml,keyed
-VCE_PlumsCurrentlyRefrigerated,These plums are refrigerated and will not dry into prunes as fast as they could (dries in {0}),VCE_PlumsCurrentlyRefrigerated,Misc_Gameplay.xml,keyed
-VCE_PlumsDryingCorrectly,These plums are drying into prunes correctly (dries in {0}),VCE_PlumsDryingCorrectly,Misc_Gameplay.xml,keyed
-VCE_TilledSoil.label,tilled soil,label,TerrainDef/TerrainDef.xml,def
-VCE_TilledSoil.description,"Tillage is the agricultural preparation of soil by mechanical agitation of various types, increasing terrain fertility. Tilling soil can only be done on normal soil (not rich soil). When a plant is harvested on a plowed soil, the floor becomes a normal soil again and needs to be plowed again manually.",description,TerrainDef/TerrainDef.xml,def
-VCE_TilledSoil.tools.0.label,dirt,label,TerrainDef/TerrainDef.xml,def
-VCE_Fruit.label,raw fruits,label,ThingCategoryDef/ThingCategoryDef.xml,def
-VCE_RawApple.label,apples,label,ThingDef/ThingDef.xml,def
-VCE_RawApple.description,"Glossy, red apples. Apples have been used as snacking food, a dessert ingredient, and brewed into cider since early mankind.",description,ThingDef/ThingDef.xml,def
-VCE_RawPeach.label,peaches,label,ThingDef/ThingDef.xml,def
-VCE_RawPeach.description,An edible juicy fruit called peach or nectarine. A ripe peach will have a fragrant aroma and be delicious eaten fresh out of hand.,description,ThingDef/ThingDef.xml,def
-VCE_RawCherry.label,cherries,label,ThingDef/ThingDef.xml,def
-VCE_RawCherry.description,"Tiny purple-red sweet cherries. Cherries are notable for requiring a brief freezing season, as such they quickly became a favorite among northern occidental cultures.",description,ThingDef/ThingDef.xml,def
-VCE_RawPlum.label,plums,label,ThingDef/ThingDef.xml,def
-VCE_RawPlum.description,"A smooth-skinned purple fruit. Many cultures dry-age plums into prunes for long-term preservation. Instead of rotting, once the 15 days have passed the plums will dry into prunes, which are considered preserved food.",description,ThingDef/ThingDef.xml,def
-VCE_RawPrunes.label,prunes,label,ThingDef/ThingDef.xml,def
-VCE_RawPrunes.description,Dried plums. Prunes take a very long time to deteriorate.,description,ThingDef/ThingDef.xml,def
-VCE_RawPear.label,pears,label,ThingDef/ThingDef.xml,def
-VCE_RawPear.description,"Crispy green pears. While at first similar to apples, pears are slightly more fibrous and less sweet.",description,ThingDef/ThingDef.xml,def
-VCE_RawPricklyPear.label,prickly pears,label,ThingDef/ThingDef.xml,def
-VCE_RawPricklyPear.description,"Pink, melon-like edible fruits, used historically for both snacking as well as medicine by desert natives.",description,ThingDef/ThingDef.xml,def
-VCE_Bearberry.label,bearberries,label,ThingDef/ThingDef.xml,def
-VCE_Bearberry.description,"These are small, pink berries known as bearberries. While raw bearberries possess an acidic and bland taste, after cooking a natural sweetness comes through and the results can be much more palatable.",description,ThingDef/ThingDef.xml,def
-VCE_RawBanana.label,bananas,label,ThingDef/ThingDef.xml,def
-VCE_RawBanana.description,"Yellow, elongated berries, easily peeled to reveal a deeply sweet, nearly mushy flesh inside. They have been a favorite of both humans and other primates across the tropics for millenia.",description,ThingDef/ThingDef.xml,def
-VCE_RawOrange.label,oranges,label,ThingDef/ThingDef.xml,def
-VCE_RawOrange.description,"Spherical and perforated, oranges are notoriously annoying to peel and quite pulpy, but known as one of the absolute juiciest fruits with a bright tang and sour aftertaste.",description,ThingDef/ThingDef.xml,def
-VCE_RawOnion.label,onions,label,ThingDef/ThingDef.xml,def
-VCE_RawOnion.description,"An edible bulb of pungent, savory taste and smell with almost as many varieties as cooking applications.",description,ThingDef/ThingDef.xml,def
-VCE_RawPumpkin.label,pumpkins,label,ThingDef/ThingDef.xml,def
-VCE_RawPumpkin.description,"Technically a giant berry, pumpkins are renowned for being trivial to both sow and harvest.",description,ThingDef/ThingDef.xml,def
-VCE_RawPepper.label,peppers,label,ThingDef/ThingDef.xml,def
-VCE_RawPepper.description,"Tiny, spicy, crimson pods often used in sauces, relishes, or powders. While the flavor itself is mild the capsaicin contained inside means humans find them oddly addicting, if painful when consumed in mass. Animals are known to avoid eating the plant entirely.",description,ThingDef/ThingDef.xml,def
-VCE_RawPeas.label,peas,label,ThingDef/ThingDef.xml,def
-VCE_RawPeas.description,Spherical green seeds tucked safely away in a fleshy pod. Peas are notable for having potentially long shelf-lives when dried properly.,description,ThingDef/ThingDef.xml,def
-VCE_RawEggplant.label,eggplants,label,ThingDef/ThingDef.xml,def
-VCE_RawEggplant.description,"A bulbous purple fruit of the nightshade family. Eggplant is rarely served as a side, generally filling the role of the main component of the dish.",description,ThingDef/ThingDef.xml,def
-VCE_RawCabbage.label,cabbages,label,ThingDef/ThingDef.xml,def
-VCE_RawCabbage.description,"A somewhat hardy, leafy green vegetable, often chopped and then fermented or stewed.",description,ThingDef/ThingDef.xml,def
-VCE_RawBeets.label,beets,label,ThingDef/ThingDef.xml,def
-VCE_RawBeets.description,"An herb-like vegetable widely cultivated for humans and livestock alike, notably nutritious and historically used in dye making.",description,ThingDef/ThingDef.xml,def
-VCE_RawTomatoes.label,tomatoes,label,ThingDef/ThingDef.xml,def
-VCE_RawTomatoes.description,"A series of juicy, glossy red fruits attached by vine, used commonly as a vegetable. Strong stewing releases natural sugars and mellows out acids contained within.",description,ThingDef/ThingDef.xml,def
-VCE_Grass.label,Grass,label,ThingDef/ThingDef.xml,def
-VCE_Grass.description,Cultivated grass. Grows anywhere there is a little light and minimally fertile ground.,description,ThingDef/ThingDef.xml,def
-VCE_TallGrass.label,tall grass,label,ThingDef/ThingDef.xml,def
-VCE_TallGrass.description,Cultivated tall grass. Grows anywhere there is a little light and minimally fertile ground. Slows down anyone moving over it.,description,ThingDef/ThingDef.xml,def
-VCE_Onion.label,onion plant,label,ThingDef/ThingDef.xml,def
-VCE_Onion.description,"An edible bulb of pungent, savory taste and smell with almost as many varieties as cooking applications. Cannot suffer the effects of blight.",description,ThingDef/ThingDef.xml,def
-VCE_Pumpkin.label,pumpkin plant,label,ThingDef/ThingDef.xml,def
-VCE_Pumpkin.description,"Technically a giant berry, pumpkins are renowned for being trivial to both sow and harvest. However, their durability means added weight and mass - Too cumbersome for hydroponics basins.",description,ThingDef/ThingDef.xml,def
-VCE_Pepper.label,pepper plant,label,ThingDef/ThingDef.xml,def
-VCE_Pepper.description,"Tiny, spicy, crimson pods often used in sauces, relishes, or powders. While the flavor itself is mild the capsaicin contained inside means humans find them oddly addicting, if painful when consumed in mass. Animals are known to avoid eating them entirely.",description,ThingDef/ThingDef.xml,def
-VCE_Peas.label,pea plant,label,ThingDef/ThingDef.xml,def
-VCE_Peas.description,"Spherical green seeds tucked safely away in a fleshy pod. Pea plants are known to be quite thirsty, and will benefit greatly from rainfall. Peas are also notable for having potentially long shelf-lives when dried properly.",description,ThingDef/ThingDef.xml,def
-VCE_Eggplant.label,eggplant,label,ThingDef/ThingDef.xml,def
-VCE_Eggplant.description,"A bulbous purple fruit of the nightshade family. Eggplant is rarely served as a side, generally filling the role of the main component of the dish. Flourishes in warm weather.",description,ThingDef/ThingDef.xml,def
-VCE_Cabbage.label,cabbage plant,label,ThingDef/ThingDef.xml,def
-VCE_Cabbage.description,"A somewhat hardy, leafy green vegetable, often chopped and then fermented or stewed. This particular strain seems highly resistant to airborne toxin and radiation.",description,ThingDef/ThingDef.xml,def
-VCE_Beet.label,beet plant,label,ThingDef/ThingDef.xml,def
-VCE_Beet.description,"An herb-like vegetable widely cultivated for humans and livestock alike, notably nutritious and historically used in dye making. While beets do require rich soil they are quite hearty, and will continue to grow very slowly through winter. They need to be planted during growing season, though.",description,ThingDef/ThingDef.xml,def
-VCE_Tomato.label,tomato plant,label,ThingDef/ThingDef.xml,def
-VCE_Tomato.description,"A series of juicy, glossy red fruits attached by vine, used commonly as a vegetable. Strong stewing releases natural sugars and mellows out acids contained within. Tomatoes are easily removed from the vine without having to uproot the plant.",description,ThingDef/ThingDef.xml,def
-VCE_AppleTree.label,apple tree,label,ThingDef/ThingDef.xml,def
-VCE_AppleTree.description,"A tree bearing glossy, red apples, while a myriad of different varieties exist this particular type favors warm summers and mild winters. Apples have been used as snacking food, a dessert ingredient, and brewed into cider since early mankind.",description,ThingDef/ThingDef.xml,def
-VCE_PeachTree.label,peach tree,label,ThingDef/ThingDef.xml,def
-VCE_PeachTree.description,"A deciduous tree bearing fuzzy, stone fruit known as peaches, peach trees often require full sunlight and warm temperatures. Ancient oriental cultures cultivated these trees groves at a time, noting its ability to survive in drought conditions.",description,ThingDef/ThingDef.xml,def
-VCE_CherryTree.label,cherry tree,label,ThingDef/ThingDef.xml,def
-VCE_CherryTree.description,"A tree bearing tiny purple-red sweet cherries. Cherry trees are notable for requiring a brief freezing season, as such their fruit quickly became a favorite among northern occidental civilizations. This particular genus is quite beautiful, speckled with pink blossoms throughout, blooming fully each winter.",description,ThingDef/ThingDef.xml,def
-VCE_PlumTree.label,plum tree,label,ThingDef/ThingDef.xml,def
-VCE_PlumTree.description,"A bushy tree bearing a smooth-skinned purple fruit. Plums are particularly tart and produced into a variety of jams, jellies, and ciders. Many cultures also dry-age plums into prunes for long-term preservation.",description,ThingDef/ThingDef.xml,def
-VCE_PearTree.label,pear tree,label,ThingDef/ThingDef.xml,def
-VCE_PearTree.description,"A stout tree bearing crispy green pears, pear trees are notable for requiring high amounts of water and cool weather, and also doing quite well in shade. While at first similar to apples, pears are slightly more fibrous and less sweet.",description,ThingDef/ThingDef.xml,def
-VCE_Opuntia.label,opuntia,label,ThingDef/ThingDef.xml,def
-VCE_Opuntia.description,"More often referred to as the “prickly pear” cactus, this plant is known to be quite bountiful even in hot, dry deserts. The pads of this tall, spiny cactus bloom pink, melon-like edible fruits, used historically for both snacking as well as medicine by desert natives.",description,ThingDef/ThingDef.xml,def
-VCE_BearBerryBush.label,bearberry bush,label,ThingDef/ThingDef.xml,def
-VCE_BearBerryBush.description,"A low-lying bush speckled with pink berries that thrives in poor, even sandy soil. While raw bearberries possess an acidic and bland taste, after cooking a natural sweetness comes through and the results can be much more palatable. This plant can be grown in pots.",description,ThingDef/ThingDef.xml,def
-VCE_BananaTree.label,banana tree,label,ThingDef/ThingDef.xml,def
-VCE_BananaTree.description,"A broad-leafed, tall tropical tree adorned with a cluster of yellow, elongated berries succinctly known as bananas. Bananas are easily peeled to reveal a deeply sweet, nearly mushy flesh inside and have been a favorite of both humans and other primates across the tropics for millenia. Bananas are easy to harvest, since a whole ""hand"" can be cut at the same time.",description,ThingDef/ThingDef.xml,def
-VCE_OrangeTree.label,orange tree,label,ThingDef/ThingDef.xml,def
-VCE_OrangeTree.description,"A bushy, semi-tropical tree dotted with orange fruits well equipped for growing in humid environments and in wet soil. Spherical and perforated, oranges are notoriously annoying to peel and quite pulpy, but known as one of the absolute juiciest fruits with a bright tang and sour aftertaste.",description,ThingDef/ThingDef.xml,def
-VCE_Agave.label,agave,label,ThingDef/ThingDef.xml,def
-VCE_Agave.description,A large-leafed desert plant with edible flowers and stalks.,description,ThingDef/ThingDef.xml,def
-VCE_TilledSoil.modExtensions.0.constructionSkillRequirement.reportStringOverride,tilling soil.,reportStringOverride,TerrainDef/TerrainDef.xml,def
-VPE_TillSoilWorkDeliverBp.label,till soil,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_TillSoilWorkBuild.label,till soil,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_TillSoilWorkDeliverFr.label,till soil,label,WorkGiverDef/WorkGiverDef.xml,def
+VCE_TilledSoil.label,耕土,label,TerrainDef/Terrain_Floors.xml,def
+VCE_TilledSoil.description,人工耕的土地，增加土壤肥沃度。只能在普通土地上耕作（肥沃土地不行）。当耕土上有植物被收割了，它会变回普通土地。,description,TerrainDef/Terrain_Floors.xml,def
+VCE_TilledSoil.tools.0.label,泥土,label,TerrainDef/Terrain_Floors.xml,def
+VCE_TilledSoil.modExtensions.0.constructionSkillRequirement.reportStringOverride,在地上作画。,reportStringOverride,TerrainDef/Terrain_Floors.xml,def
+VCE_Fruit.label,水果,label,ThingCategoryDef/ThingCategories.xml,def
+VCE_RawApple.label,苹果,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawApple.description,光洁通红的苹果。苹果可以作为点心，甜点材料或者酿酒材料。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPeach.label,桃子,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPeach.description,毛茸茸的桃子。有浓厚的芳香，生吃非常美味。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawCherry.label,樱桃,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawCherry.description,小巧的紫红色樱桃。樱桃树的成长需要一季度的低温环境，所以深受北方人喜爱。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPlum.label,梅子,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPlum.description,光滑的紫色梅子。梅子不会腐化，而是在采摘的15天后变成梅子干。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPrunes.label,梅子干,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPrunes.description,干燥的梅子，保质期很长。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPear.label,梨子,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPear.description,脆脆的绿色梨子。梨子比苹果老，没苹果甜。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPricklyPear.label,花椒梨,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawPricklyPear.description,粉色的瓜状果实，可以吃，曾被沙漠住民用来疗伤。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_Bearberry.label,熊梅,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_Bearberry.description,小巧的粉色熊梅。熊梅生吃会非常酸，但烧熟后就只剩下了轻甜，更加好吃。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawBanana.label,香蕉,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawBanana.description,黄色的长条水果，剥皮方便，果肉很烂，有一种浓郁的甜味。千年来深受热带住民的喜爱。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawOrange.label,橘子,label,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawOrange.description,圆形的水果，橘子很烂且剥皮很麻烦，但甜美多汁。,description,ThingDef/Items_Resource_RawFruit.xml,def
+VCE_RawOnion.label,洋葱,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawOnion.description,有一种辛辣的气味，很适合用来做菜。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawPumpkin.label,南瓜,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawPumpkin.description,巨型的瓜状果实，不管是播种还是收割都很容易。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawPepper.label,辣椒,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawPepper.description,又小又辣的红色荚状果实，适合用来做成各式调味料。味道的效果一般，但其中的辣椒素让人欲罢不能。食用过多会产生痛觉。动物不会主动吃它。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawPeas.label,豌豆,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawPeas.description,装在豆荚内的绿色原型果实。干燥时保质期会很长。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawEggplant.label,茄子,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawEggplant.description,丰满的紫色果实。茄子经常在烹饪时替代肉类作为主菜。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawCabbage.label,卷心菜,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawCabbage.description,强健的叶状蔬菜，通常适合切片水煮。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawBeets.label,甜菜,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawBeets.description,草状蔬菜，营养丰富也曾被用作染料，人和动物都爱吃。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawTomatoes.label,番茄,label,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_RawTomatoes.description,长在藤上的光洁多汁的红色水果，也经常被看作蔬菜。水煮时会放出天然糖分并有醇厚的酸味。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VCE_Grass.label,草,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Grass.description,人工种植的草。只要少许光照和略微肥沃的土地就能生长。\n\n<color=#E5E54C>游戏效果：</color>和干草一样，种植草可以用来喂养牲畜。它不会被枯萎病影响，但不能像干草那样被收割并储存。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_TallGrass.label,高草,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_TallGrass.description,人工种植的高草。只要少许光照和略微肥沃的土地就能生长。会减慢在它之上的移动速度。\n\n<color=#E5E54C>游戏效果：</color>和干草一样，种植草可以用来喂养牲畜。它不会被枯萎病影响，但不能像干草那样被收割并储存。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Agave.label,龙舌兰,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Agave.description,宽大叶子的沙漠植物，花和茎可以食用。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Onion.label,洋葱,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Onion.description,有一种辛辣的气味，很适合用来做菜。\n\n<color=#E5E54C>游戏效果：</color>不会受到枯萎病的影响。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Pumpkin.label,南瓜,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Pumpkin.description,巨型的瓜状果实，不管是播种还是收割都很容易。然而果实的重量过高让它不适合水培。\n\n<color=#E5E54C>游戏效果：</color>南瓜的收割永远不会失败，不论收割者的种植技术如何。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Pepper.label,辣椒,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Pepper.description,又小又辣的红色荚状果实，适合用来做成各式调味料。味道的效果一般，但其中的辣椒素让人欲罢不能。食用过多会产生痛觉。\n\n<color=#E5E54C>游戏效果：</color>动物不会主动吃地里的辣椒，但已收割的成品不受限制。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Peas.label,豌豆,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Peas.description,装在豆荚内的绿色原型果实。对水分需求很高，下雨时会加速生长。\n\n<color=#E5E54C>游戏效果：</color>在平时的效率远远不如土豆，玉米和大米，但下雨时生长速度会有50%的可怕加成。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Eggplant.label,茄子,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Eggplant.description,丰满的紫色果实。茄子经常在烹饪时替代肉类作为主菜。适合在温暖的环境中成长。\n\n<color=#E5E54C>游戏效果：</color>在37到60ºC之间生长速度会有30%的加成。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Cabbage.label,卷心菜,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Cabbage.description,强健的叶状蔬菜，通常适合切片水煮。这种菜对毒气和辐射有很高的抗性。\n\n<color=#E5E54C>游戏效果：</color>不会受到毒气的影响,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Beet.label,甜菜,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Beet.description,草状蔬菜，营养丰富也曾被用作染料，人和动物都爱吃。\n\n<color=#E5E54C>游戏效果：</color>虽然对土壤要求高，但生命力很旺盛，即便在冬季也会以10%的速度缓慢生长。仍然需要在适耕季播种。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Tomato.label,番茄,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_Tomato.description,长在藤上的光洁多汁的红色水果，也经常被看作蔬菜。水煮时会放出天然糖分并有醇厚的酸味。\n\n<color=#E5E54C>游戏效果：</color>番茄在收割后不会消失，而是会留下藤，与果树类似。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VCE_AppleTree.label,苹果树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_AppleTree.description,树上能结出光洁通红的苹果。苹果树的亚种很多，这一种更加喜欢温暖的夏天和冬天。苹果可以作为点心，甜点材料或者酿酒材料。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_PeachTree.label,桃子树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_PeachTree.description,一种落叶树，树上能结出毛茸茸的桃子，桃子树需要温暖的环境和充足的光照。因为其对干旱的抗性，远古的东方人曾一度种植这种树。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_CherryTree.label,樱桃树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_CherryTree.description,树上能结出紫红色的樱桃。樱桃树的成长需要一季度的低温环境，所以深受北方人喜爱。这一种樱桃树每逢冬季能长出漂亮的樱花。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。樱桃树有其它果树双倍的美观度,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_PlumTree.label,梅树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_PlumTree.description,一种矮生树，能长出光滑的紫色梅子。梅子非常酸，经常被做成果酱，果冻和果酒。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。梅子晾干后会变成梅子干，保质期很长。,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_PearTree.label,梨树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_PearTree.description,一种粗矮的树，需求大量水分和凉快的环境，对光照要求不高。梨子比苹果老，没苹果甜。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。梨树可以在室内种植，也不会阻碍风力发电机。,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_Opuntia.label,花椒仙人掌,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_Opuntia.description,一种特殊的仙人掌，即便在最热最干的沙漠里也能保持丰满。顶部能结出瓜状的果实，可以吃，曾被沙漠住民用来疗伤。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。花椒仙人掌可以被挨个种在一起，没有4格的空间限制,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_BearBerryBush.label,熊梅灌木,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_BearBerryBush.description,一种灌木，能结出粉色的莓果，即便在肥力不高的土地也能茁壮成长。熊梅生吃会非常酸，但烧熟后就只剩下了轻甜，更加好吃。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。熊梅能在种植箱中生长。,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_BananaTree.label,香蕉树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_BananaTree.description,一种热带阔叶树，能结出一串串的长条香蕉。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。香蕉的收割速度非常快，毕竟能一抓一把下来。,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_OrangeTree.label,橘树,label,ThingDef/Plants_Cultivated_Trees.xml,def
+VCE_OrangeTree.description,一种亚热带矮生树，能结出橘色的橘子，适合在湿润的环境和土壤中生长。橘子很烂且剥皮很麻烦，但甜美多汁。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。橘子树的半径3格内每有一格水域就增加1%的生长速度,description,ThingDef/Plants_Cultivated_Trees.xml,def
+VPE_TillSoilWorkDeliverBp.label,耕土,label,WorkGiverDef/WorkGivers_Tilling.xml,def
+VPE_TillSoilWorkBuild.label,耕土,label,WorkGiverDef/WorkGivers_Tilling.xml,def
+VPE_TillSoilWorkDeliverFr.label,耕土,label,WorkGiverDef/WorkGivers_Tilling.xml,def
+VCE_TilledSoil.description,人工耕的土地，增加土壤肥沃度。只能在普通土地上耕作（肥沃土地不行）。当耕土上有植物被收割了，它会变回普通土地。,VCE_TilledSoil.description,TerrainDef/TerrainDef.xml,def
+VCE_TilledSoil.label,耕土,VCE_TilledSoil.label,TerrainDef/TerrainDef.xml,def
+VCE_TilledSoil.modExtensions.0.constructionSkillRequirement.reportStringOverride,在地上作画。,VCE_TilledSoil.modExtensions.0.constructionSkillRequirement.reportStringOverride,TerrainDef/TerrainDef.xml,def
+VCE_TilledSoil.tools.0.label,泥土,VCE_TilledSoil.tools.0.label,TerrainDef/TerrainDef.xml,def
+VCE_Fruit.label,水果,VCE_Fruit.label,ThingCategoryDef/ThingCategoryDef.xml,def
+VCE_Agave.description,宽大叶子的沙漠植物，花和茎可以食用。,VCE_Agave.description,ThingDef/ThingDef.xml,def
+VCE_Agave.label,龙舌兰,VCE_Agave.label,ThingDef/ThingDef.xml,def
+VCE_AppleTree.description,树上能结出光洁通红的苹果。苹果树的亚种很多，这一种更加喜欢温暖的夏天和冬天。苹果可以作为点心，甜点材料或者酿酒材料。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。,VCE_AppleTree.description,ThingDef/ThingDef.xml,def
+VCE_AppleTree.label,苹果树,VCE_AppleTree.label,ThingDef/ThingDef.xml,def
+VCE_BananaTree.description,一种热带阔叶树，能结出一串串的长条香蕉。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。香蕉的收割速度非常快，毕竟能一抓一把下来。,VCE_BananaTree.description,ThingDef/ThingDef.xml,def
+VCE_BananaTree.label,香蕉树,VCE_BananaTree.label,ThingDef/ThingDef.xml,def
+VCE_BearBerryBush.description,一种灌木，能结出粉色的莓果，即便在肥力不高的土地也能茁壮成长。熊梅生吃会非常酸，但烧熟后就只剩下了轻甜，更加好吃。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。熊梅能在种植箱中生长。,VCE_BearBerryBush.description,ThingDef/ThingDef.xml,def
+VCE_BearBerryBush.label,熊梅灌木,VCE_BearBerryBush.label,ThingDef/ThingDef.xml,def
+VCE_Bearberry.description,小巧的粉色熊梅。熊梅生吃会非常酸，但烧熟后就只剩下了轻甜，更加好吃。,VCE_Bearberry.description,ThingDef/ThingDef.xml,def
+VCE_Bearberry.label,熊梅,VCE_Bearberry.label,ThingDef/ThingDef.xml,def
+VCE_Beet.description,草状蔬菜，营养丰富也曾被用作染料，人和动物都爱吃。\n\n<color=#E5E54C>游戏效果：</color>虽然对土壤要求高，但生命力很旺盛，即便在冬季也会以10%的速度缓慢生长。仍然需要在适耕季播种。,VCE_Beet.description,ThingDef/ThingDef.xml,def
+VCE_Beet.label,甜菜,VCE_Beet.label,ThingDef/ThingDef.xml,def
+VCE_Cabbage.description,强健的叶状蔬菜，通常适合切片水煮。这种菜对毒气和辐射有很高的抗性。\n\n<color=#E5E54C>游戏效果：</color>不会受到毒气的影响,VCE_Cabbage.description,ThingDef/ThingDef.xml,def
+VCE_Cabbage.label,卷心菜,VCE_Cabbage.label,ThingDef/ThingDef.xml,def
+VCE_CherryTree.description,树上能结出紫红色的樱桃。樱桃树的成长需要一季度的低温环境，所以深受北方人喜爱。这一种樱桃树每逢冬季能长出漂亮的樱花。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。樱桃树有其它果树双倍的美观度,VCE_CherryTree.description,ThingDef/ThingDef.xml,def
+VCE_CherryTree.label,樱桃树,VCE_CherryTree.label,ThingDef/ThingDef.xml,def
+VCE_Eggplant.description,丰满的紫色果实。茄子经常在烹饪时替代肉类作为主菜。适合在温暖的环境中成长。\n\n<color=#E5E54C>游戏效果：</color>在37到60ºC之间生长速度会有30%的加成。,VCE_Eggplant.description,ThingDef/ThingDef.xml,def
+VCE_Eggplant.label,茄子,VCE_Eggplant.label,ThingDef/ThingDef.xml,def
+VCE_Grass.description,人工种植的草。只要少许光照和略微肥沃的土地就能生长。\n\n<color=#E5E54C>游戏效果：</color>和干草一样，种植草可以用来喂养牲畜。它不会被枯萎病影响，但不能像干草那样被收割并储存。,VCE_Grass.description,ThingDef/ThingDef.xml,def
+VCE_Grass.label,草,VCE_Grass.label,ThingDef/ThingDef.xml,def
+VCE_Onion.description,有一种辛辣的气味，很适合用来做菜。\n\n<color=#E5E54C>游戏效果：</color>不会受到枯萎病的影响。,VCE_Onion.description,ThingDef/ThingDef.xml,def
+VCE_Onion.label,洋葱,VCE_Onion.label,ThingDef/ThingDef.xml,def
+VCE_Opuntia.description,一种特殊的仙人掌，即便在最热最干的沙漠里也能保持丰满。顶部能结出瓜状的果实，可以吃，曾被沙漠住民用来疗伤。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。花椒仙人掌可以被挨个种在一起，没有4格的空间限制,VCE_Opuntia.description,ThingDef/ThingDef.xml,def
+VCE_Opuntia.label,花椒仙人掌,VCE_Opuntia.label,ThingDef/ThingDef.xml,def
+VCE_OrangeTree.description,一种亚热带矮生树，能结出橘色的橘子，适合在湿润的环境和土壤中生长。橘子很烂且剥皮很麻烦，但甜美多汁。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。橘子树的半径3格内每有一格水域就增加1%的生长速度,VCE_OrangeTree.description,ThingDef/ThingDef.xml,def
+VCE_OrangeTree.label,橘树,VCE_OrangeTree.label,ThingDef/ThingDef.xml,def
+VCE_PeachTree.description,一种落叶树，树上能结出毛茸茸的桃子，桃子树需要温暖的环境和充足的光照。因为其对干旱的抗性，远古的东方人曾一度种植这种树。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。,VCE_PeachTree.description,ThingDef/ThingDef.xml,def
+VCE_PeachTree.label,桃子树,VCE_PeachTree.label,ThingDef/ThingDef.xml,def
+VCE_PearTree.description,一种粗矮的树，需求大量水分和凉快的环境，对光照要求不高。梨子比苹果老，没苹果甜。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。梨树可以在室内种植，也不会阻碍风力发电机。,VCE_PearTree.description,ThingDef/ThingDef.xml,def
+VCE_PearTree.label,梨树,VCE_PearTree.label,ThingDef/ThingDef.xml,def
+VCE_Peas.description,装在豆荚内的绿色原型果实。对水分需求很高，下雨时会加速生长。\n\n<color=#E5E54C>游戏效果：</color>在平时的效率远远不如土豆，玉米和大米，但下雨时生长速度会有50%的可怕加成。,VCE_Peas.description,ThingDef/ThingDef.xml,def
+VCE_Peas.label,豌豆,VCE_Peas.label,ThingDef/ThingDef.xml,def
+VCE_Pepper.description,又小又辣的红色荚状果实，适合用来做成各式调味料。味道的效果一般，但其中的辣椒素让人欲罢不能。食用过多会产生痛觉。\n\n<color=#E5E54C>游戏效果：</color>动物不会主动吃地里的辣椒，但已收割的成品不受限制。,VCE_Pepper.description,ThingDef/ThingDef.xml,def
+VCE_Pepper.label,辣椒,VCE_Pepper.label,ThingDef/ThingDef.xml,def
+VCE_PlumTree.description,一种矮生树，能长出光滑的紫色梅子。梅子非常酸，经常被做成果酱，果冻和果酒。\n\n<color=#E5E54C>游戏效果：</color>所有果树都需要占用四格空间，需要很长的时间生长，并最终会结出可以生吃的果实。果树在被收割后不会消失，但依旧有自己的寿命限制。梅子晾干后会变成梅子干，保质期很长。,VCE_PlumTree.description,ThingDef/ThingDef.xml,def
+VCE_PlumTree.label,梅树,VCE_PlumTree.label,ThingDef/ThingDef.xml,def
+VCE_Pumpkin.description,巨型的瓜状果实，不管是播种还是收割都很容易。然而果实的重量过高让它不适合水培。\n\n<color=#E5E54C>游戏效果：</color>南瓜的收割永远不会失败，不论收割者的种植技术如何。,VCE_Pumpkin.description,ThingDef/ThingDef.xml,def
+VCE_Pumpkin.label,南瓜,VCE_Pumpkin.label,ThingDef/ThingDef.xml,def
+VCE_RawApple.description,光洁通红的苹果。苹果可以作为点心，甜点材料或者酿酒材料。,VCE_RawApple.description,ThingDef/ThingDef.xml,def
+VCE_RawApple.label,苹果,VCE_RawApple.label,ThingDef/ThingDef.xml,def
+VCE_RawBanana.description,黄色的长条水果，剥皮方便，果肉很烂，有一种浓郁的甜味。千年来深受热带住民的喜爱。,VCE_RawBanana.description,ThingDef/ThingDef.xml,def
+VCE_RawBanana.label,香蕉,VCE_RawBanana.label,ThingDef/ThingDef.xml,def
+VCE_RawBeets.description,草状蔬菜，营养丰富也曾被用作染料，人和动物都爱吃。,VCE_RawBeets.description,ThingDef/ThingDef.xml,def
+VCE_RawBeets.label,甜菜,VCE_RawBeets.label,ThingDef/ThingDef.xml,def
+VCE_RawCabbage.description,强健的叶状蔬菜，通常适合切片水煮。,VCE_RawCabbage.description,ThingDef/ThingDef.xml,def
+VCE_RawCabbage.label,卷心菜,VCE_RawCabbage.label,ThingDef/ThingDef.xml,def
+VCE_RawCherry.description,小巧的紫红色樱桃。樱桃树的成长需要一季度的低温环境，所以深受北方人喜爱。,VCE_RawCherry.description,ThingDef/ThingDef.xml,def
+VCE_RawCherry.label,樱桃,VCE_RawCherry.label,ThingDef/ThingDef.xml,def
+VCE_RawEggplant.description,丰满的紫色果实。茄子经常在烹饪时替代肉类作为主菜。,VCE_RawEggplant.description,ThingDef/ThingDef.xml,def
+VCE_RawEggplant.label,茄子,VCE_RawEggplant.label,ThingDef/ThingDef.xml,def
+VCE_RawOnion.description,有一种辛辣的气味，很适合用来做菜。,VCE_RawOnion.description,ThingDef/ThingDef.xml,def
+VCE_RawOnion.label,洋葱,VCE_RawOnion.label,ThingDef/ThingDef.xml,def
+VCE_RawOrange.description,圆形的水果，橘子很烂且剥皮很麻烦，但甜美多汁。,VCE_RawOrange.description,ThingDef/ThingDef.xml,def
+VCE_RawOrange.label,橘子,VCE_RawOrange.label,ThingDef/ThingDef.xml,def
+VCE_RawPeach.description,毛茸茸的桃子。有浓厚的芳香，生吃非常美味。,VCE_RawPeach.description,ThingDef/ThingDef.xml,def
+VCE_RawPeach.label,桃子,VCE_RawPeach.label,ThingDef/ThingDef.xml,def
+VCE_RawPear.description,脆脆的绿色梨子。梨子比苹果老，没苹果甜。,VCE_RawPear.description,ThingDef/ThingDef.xml,def
+VCE_RawPear.label,梨子,VCE_RawPear.label,ThingDef/ThingDef.xml,def
+VCE_RawPeas.description,装在豆荚内的绿色原型果实。干燥时保质期会很长。,VCE_RawPeas.description,ThingDef/ThingDef.xml,def
+VCE_RawPeas.label,豌豆,VCE_RawPeas.label,ThingDef/ThingDef.xml,def
+VCE_RawPepper.description,又小又辣的红色荚状果实，适合用来做成各式调味料。味道的效果一般，但其中的辣椒素让人欲罢不能。食用过多会产生痛觉。动物不会主动吃它。,VCE_RawPepper.description,ThingDef/ThingDef.xml,def
+VCE_RawPepper.label,辣椒,VCE_RawPepper.label,ThingDef/ThingDef.xml,def
+VCE_RawPlum.description,光滑的紫色梅子。梅子不会腐化，而是在采摘的15天后变成梅子干。,VCE_RawPlum.description,ThingDef/ThingDef.xml,def
+VCE_RawPlum.label,梅子,VCE_RawPlum.label,ThingDef/ThingDef.xml,def
+VCE_RawPricklyPear.description,粉色的瓜状果实，可以吃，曾被沙漠住民用来疗伤。,VCE_RawPricklyPear.description,ThingDef/ThingDef.xml,def
+VCE_RawPricklyPear.label,花椒梨,VCE_RawPricklyPear.label,ThingDef/ThingDef.xml,def
+VCE_RawPrunes.description,干燥的梅子，保质期很长。,VCE_RawPrunes.description,ThingDef/ThingDef.xml,def
+VCE_RawPrunes.label,梅子干,VCE_RawPrunes.label,ThingDef/ThingDef.xml,def
+VCE_RawPumpkin.description,巨型的瓜状果实，不管是播种还是收割都很容易。,VCE_RawPumpkin.description,ThingDef/ThingDef.xml,def
+VCE_RawPumpkin.label,南瓜,VCE_RawPumpkin.label,ThingDef/ThingDef.xml,def
+VCE_RawTomatoes.description,长在藤上的光洁多汁的红色水果，也经常被看作蔬菜。水煮时会放出天然糖分并有醇厚的酸味。,VCE_RawTomatoes.description,ThingDef/ThingDef.xml,def
+VCE_RawTomatoes.label,番茄,VCE_RawTomatoes.label,ThingDef/ThingDef.xml,def
+VCE_TallGrass.description,人工种植的高草。只要少许光照和略微肥沃的土地就能生长。会减慢在它之上的移动速度。\n\n<color=#E5E54C>游戏效果：</color>和干草一样，种植草可以用来喂养牲畜。它不会被枯萎病影响，但不能像干草那样被收割并储存。,VCE_TallGrass.description,ThingDef/ThingDef.xml,def
+VCE_TallGrass.label,高草,VCE_TallGrass.label,ThingDef/ThingDef.xml,def
+VCE_Tomato.description,长在藤上的光洁多汁的红色水果，也经常被看作蔬菜。水煮时会放出天然糖分并有醇厚的酸味。\n\n<color=#E5E54C>游戏效果：</color>番茄在收割后不会消失，而是会留下藤，与果树类似。,VCE_Tomato.description,ThingDef/ThingDef.xml,def
+VCE_Tomato.label,番茄,VCE_Tomato.label,ThingDef/ThingDef.xml,def
+VPE_TillSoilWorkBuild.label,耕土,VPE_TillSoilWorkBuild.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_TillSoilWorkDeliverBp.label,耕土,VPE_TillSoilWorkDeliverBp.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_TillSoilWorkDeliverFr.label,耕土,VPE_TillSoilWorkDeliverFr.label,WorkGiverDef/WorkGiverDef.xml,def

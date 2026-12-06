@@ -46,4 +46,112 @@
   <VFES_Submerge>淹没</VFES_Submerge>
   <!--EN: Submerge the structure into the ground, making it much harder for it to take damage.-->
   <VFES_SubmergeDesc>将结构浸入地下，使其更难受到损坏。</VFES_SubmergeDesc>
+  <!--翻译内容: 'Transitioning',新增于2026-12-06-->
+  <!--EN: Transitioning-->
+  <VFES_Transitioning>Transitioning</VFES_Transitioning>
+  <!--翻译内容: 'Ammo crate',新增于2026-12-06-->
+  <!--EN: Ammo crate-->
+  <VFESecurity.AmmoCrate>Ammo crate</VFESecurity.AmmoCrate>
+  <!--翻译内容: 'Armed',新增于2026-12-06-->
+  <!--EN: Armed-->
+  <VFESecurity.Armed>Armed</VFESecurity.Armed>
+  <!--翻译内容: '{0} destruction from artillery',新增于2026-12-06-->
+  <!--EN: {0} destruction from artillery-->
+  <VFESecurity.ArtileryDestruction>{0} destruction from artillery</VFESecurity.ArtileryDestruction>
+  <!--翻译内容: 'Artillery shell has destroyed the {0} location.',新增于2026-12-06-->
+  <!--EN: Artillery shell has destroyed the {0} location.-->
+  <VFESecurity.ArtileryHitDestroyedMessage>Artillery shell has destroyed the {0} location.</VFESecurity.ArtileryHitDestroyedMessage>
+  <!--翻译内容: 'Artillery shell has hit the {0} location. ({1} destruction).',新增于2026-12-06-->
+  <!--EN: Artillery shell has hit the {0} location. ({1} destruction).-->
+  <VFESecurity.ArtileryHitMessage>Artillery shell has hit the {0} location. ({1} destruction).</VFESecurity.ArtileryHitMessage>
+  <!--翻译内容: 'By sending an artillery strike at their peace talks negotiation party, relations between you and {0} have soured. They may send a raiding party in retaliation.',新增于2026-12-06-->
+  <!--EN: By sending an artillery strike at their peace talks negotiation party, relations between you and {0} have soured. They may send a raiding party in retaliation.-->
+  <VFESecurity.ArtilleryStrikePeaceTalks_LetterText>By sending an artillery strike at their peace talks negotiation party, relations between you and {0} have soured. They may send a raiding party in retaliation.</VFESecurity.ArtilleryStrikePeaceTalks_LetterText>
+  <!--翻译内容: 'Provoked {0}',新增于2026-12-06-->
+  <!--EN: Provoked {0}-->
+  <VFESecurity.ArtilleryStrikeProvokedGeneric_Letter>Provoked {0}</VFESecurity.ArtilleryStrikeProvokedGeneric_Letter>
+  <!--翻译内容: 'Artillery retaliation',新增于2026-12-06-->
+  <!--EN: Artillery retaliation-->
+  <VFESecurity.ArtilleryStrikeSettlement_Letter>Artillery retaliation</VFESecurity.ArtilleryStrikeSettlement_Letter>
+  <!--翻译内容: 'Due to your provocation via artillery strike, the {0} at {1} have decided to return fire at your settlements using their own artillery!\n\nThis bombardment will go on for a few days, or until you destroy the settlement.',新增于2026-12-06-->
+  <!--EN: Due to your provocation via artillery strike, the {0} at {1} have decided to return fire at your settlements using their own artillery!\n\nThis bombardment will go on for a few days, or until you destroy the settlement.-->
+  <VFESecurity.ArtilleryStrikeSettlement_LetterText>Due to your provocation via artillery strike, the {0} at {1} have decided to return fire at your settlements using their own artillery!\n\nThis bombardment will go on for a few days, or until you destroy the settlement.</VFESecurity.ArtilleryStrikeSettlement_LetterText>
+  <!--翻译内容: 'This {0} does not have any suitable artillery.',新增于2026-12-06-->
+  <!--EN: This {0} does not have any suitable artillery.-->
+  <VFESecurity.CommandTargetTileFailNoArtillery>This {0} does not have any suitable artillery.</VFESecurity.CommandTargetTileFailNoArtillery>
+  <!--翻译内容: 'Rearm',新增于2026-12-06-->
+  <!--EN: Rearm-->
+  <VFESecurity.DesignatorRearmTraps>Rearm</VFESecurity.DesignatorRearmTraps>
+  <!--翻译内容: 'Mark unarmed rearmable traps to be rearmed by your colonists.',新增于2026-12-06-->
+  <!--EN: Mark unarmed rearmable traps to be rearmed by your colonists.-->
+  <VFESecurity.DesignatorRearmTraps_Description>Mark unarmed rearmable traps to be rearmed by your colonists.</VFESecurity.DesignatorRearmTraps_Description>
+  <!--翻译内容: 'attacked by artillery',新增于2026-12-06-->
+  <!--EN: attacked by artillery-->
+  <VFESecurity.GoodwillChangedReason_ArtilleryStrike>attacked by artillery</VFESecurity.GoodwillChangedReason_ArtilleryStrike>
+  <!--翻译内容: 'The enemy base {0} has been destroyed.',新增于2026-12-06-->
+  <!--EN: The enemy base {0} has been destroyed.-->
+  <VFESecurity.LetterFactionBaseDefeatedStrike>The enemy base {0} has been destroyed.</VFESecurity.LetterFactionBaseDefeatedStrike>
+  <!--翻译内容: 'Must designate unarmed rearmable traps.',新增于2026-12-06-->
+  <!--EN: Must designate unarmed rearmable traps.-->
+  <VFESecurity.MessageMustDesignateRearmables>Must designate unarmed rearmable traps.</VFESecurity.MessageMustDesignateRearmables>
+  <!--翻译内容: 'Targeted area is invalid.',新增于2026-12-06-->
+  <!--EN: Targeted area is invalid.-->
+  <VFESecurity.MessageTargetWorldTileInvalid>Targeted area is invalid.</VFESecurity.MessageTargetWorldTileInvalid>
+  <!--翻译内容: 'Targeted area is out of the {0}'s range.',新增于2026-12-06-->
+  <!--EN: Targeted area is out of the {0}'s range.-->
+  <VFESecurity.MessageTargetWorldTileOutOfRange>Targeted area is out of the {0}'s range.</VFESecurity.MessageTargetWorldTileOutOfRange>
+  <!--翻译内容: '{0} from {1} have stopped bombarding your settlements.',新增于2026-12-06-->
+  <!--EN: {0} from {1} have stopped bombarding your settlements.-->
+  <VFESecurity.Message_ArtilleryBombardmentEnded>{0} from {1} have stopped bombarding your settlements.</VFESecurity.Message_ArtilleryBombardmentEnded>
+  <!--翻译内容: 'Needs rearming',新增于2026-12-06-->
+  <!--EN: Needs rearming-->
+  <VFESecurity.NeedsRearming>Needs rearming</VFESecurity.NeedsRearming>
+  <!--翻译内容: 'Psychic pylon exposure',新增于2026-12-06-->
+  <!--EN: Psychic pylon exposure-->
+  <VFESecurity.PsychicPylonExposure>Psychic pylon exposure</VFESecurity.PsychicPylonExposure>
+  <!--翻译内容: 'settlement',新增于2026-12-06-->
+  <!--EN: settlement-->
+  <VFESecurity.Settlement>settlement</VFESecurity.Settlement>
+  <!--翻译内容: 'submerged',新增于2026-12-06-->
+  <!--EN: submerged-->
+  <VFESecurity.Submerged>submerged</VFESecurity.Submerged>
+  <!--翻译内容: 'Target map',新增于2026-12-06-->
+  <!--EN: Target map-->
+  <VFESecurity.TargetMap>Target map</VFESecurity.TargetMap>
+  <!--翻译内容: 'Target outpost',新增于2026-12-06-->
+  <!--EN: Target outpost-->
+  <VFESecurity.TargetOutpost>Target outpost</VFESecurity.TargetOutpost>
+  <!--翻译内容: 'Target peace talks',新增于2026-12-06-->
+  <!--EN: Target peace talks-->
+  <VFESecurity.TargetPeaceTalks>Target peace talks</VFESecurity.TargetPeaceTalks>
+  <!--翻译内容: 'Target settlement',新增于2026-12-06-->
+  <!--EN: Target settlement-->
+  <VFESecurity.TargetSettlement>Target settlement</VFESecurity.TargetSettlement>
+  <!--翻译内容: 'Target site',新增于2026-12-06-->
+  <!--EN: Target site-->
+  <VFESecurity.TargetSite>Target site</VFESecurity.TargetSite>
+  <!--翻译内容: 'Cannot target flying objects.',新增于2026-12-06-->
+  <!--EN: Cannot target flying objects.-->
+  <VFESecurity.TargetWorldFlyingObject>Cannot target flying objects.</VFESecurity.TargetWorldFlyingObject>
+  <!--翻译内容: 'Target world tile',新增于2026-12-06-->
+  <!--EN: Target world tile-->
+  <VFESecurity.TargetWorldTile>Target world tile</VFESecurity.TargetWorldTile>
+  <!--翻译内容: 'Target area (will have no effect)',新增于2026-12-06-->
+  <!--EN: Target area (will have no effect)-->
+  <VFESecurity.TargetWorldTileEmpty>Target area (will have no effect)</VFESecurity.TargetWorldTileEmpty>
+  <!--翻译内容: 'Tile is out of range.',新增于2026-12-06-->
+  <!--EN: Tile is out of range.-->
+  <VFESecurity.TargetWorldTileOutOfRange>Tile is out of range.</VFESecurity.TargetWorldTileOutOfRange>
+  <!--翻译内容: 'Cannot target the same tile.',新增于2026-12-06-->
+  <!--EN: Cannot target the same tile.-->
+  <VFESecurity.TargetWorldTileSameTile>Cannot target the same tile.</VFESecurity.TargetWorldTileSameTile>
+  <!--翻译内容: 'Select a world tile for this {0} to fire at.',新增于2026-12-06-->
+  <!--EN: Select a world tile for this {0} to fire at.-->
+  <VFESecurity.TargetWorldTile_Description>Select a world tile for this {0} to fire at.</VFESecurity.TargetWorldTile_Description>
+  <!--翻译内容: 'Select a world tile to fire at.',新增于2026-12-06-->
+  <!--EN: Select a world tile to fire at.-->
+  <VFESecurity.TargetWorldTile_DescriptionShort>Select a world tile to fire at.</VFESecurity.TargetWorldTile_DescriptionShort>
+  <!--翻译内容: 'World tile range',新增于2026-12-06-->
+  <!--EN: World tile range-->
+  <VFESecurity.WorldTileRange>World tile range</VFESecurity.WorldTileRange>
 </LanguageData>

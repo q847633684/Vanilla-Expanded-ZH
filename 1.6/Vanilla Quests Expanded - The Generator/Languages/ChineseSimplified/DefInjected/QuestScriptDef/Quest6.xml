@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. A group of [siteFaction_pawnsPlural] has taken control of an abandoned nuclear ARC husk site. The camp is currently under the control of [siteFaction_name].\n\n[asker_nameDef] is requesting that we clear out the area by eliminating all enemies and defenses. Once the site is secured, we will have the opportunity to study the nuclear ARC husk and recover valuable ARC components. [asker_label] also mentions that [sitePart0_description]. [sitePart1_description]-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull]，[asker_faction_name] 的 [asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已经控制了一个废弃的 ARC 核外壳站点。该营地目前由[siteFaction_name]控制。
+
+[asker_nameDef]要求我们消灭所有敌人和防御来清理该区域。一旦场地安全，我们将有机会研究 ARC 核外壳并回收有价值的 ARC 组件。 [asker_label] 还提到了 [sitePart0_description]。 [sitePart1_description]</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: questDescription(askerIsNull==true)->We have received intelligence that an abandoned nuclear ARC husk site has been overtaken by [siteFaction_pawnsPlural] from [siteFaction_name]. The bandits have fortified their position and are using the location as a hideout.\n\nSecuring the site will allow us to examine the nuclear ARC husk for any remaining research data and salvageable ARC components. Be prepared for resistance, as the bandits have likely set up significant defenses. Additionally, [sitePart0_description]. [sitePart1_description]-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1>questDescription(askerIsNull==true)-&gt;我们收到情报，一个废弃的 ARC 核外壳站点已被来自 [siteFaction_name] 的 [siteFaction_pawnsPlural] 占领。强盗们已经加固了自己的阵地，并利用该地点作为藏身处。
+
+确保该地点的安全将使我们能够检查 ARC 核外壳，以获取任何剩余的研究数据和可回收的 ARC 组件。做好抵抗的准备，因为土匪可能已经建立了重要的防御设施。此外，[sitePart0_description]。 [sitePart1_description]</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart1_description->Toxic fallout from the ARC husk’s old reactor has poisoned the area, presenting a significant environmental danger-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10>sitePart1_description-&gt;ARC 外壳旧反应堆产生的有毒尘埃污染了该地区，造成了严重的环境危险</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart1_description->The site is covered in toxic fallout, making survival without protective gear extremely difficult-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11>sitePart1_description-&gt;该地点被有毒尘埃覆盖，在没有防护装备的情况下生存极其困难</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart1_description->Hazardous fallout clouds the area, a grim reminder of the ARC’s unstable nuclear past-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12>sitePart1_description-&gt;危险的尘埃笼罩该地区，残酷地提醒人们 ARC 不稳定的核过去</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart0_description->the nuclear ARC husk is surrounded by overgrowth, with much of its structure showing signs of decay-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2>sitePart0_description-&gt;ARC 核外壳被过度生长所包围，其大部分结构显示出腐烂的迹象</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart0_description->the bandits have heavily fortified the area with makeshift barriers and traps-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3>sitePart0_description-&gt;土匪在该地区设置了临时障碍和陷阱，严密设防</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart0_description->the husk appears partially intact, holding the promise of valuable salvage-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4>sitePart0_description-&gt;外壳看起来部分完好，有望进行有价值的打捞</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart0_description->the site is a mix of ancient industrial ruins and ramshackle bandit encampments-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5>sitePart0_description-&gt;该地点是古代工业废墟和摇摇欲坠的强盗营地的混合体</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart0_description->hostile patrols have been spotted guarding the perimeter-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6>sitePart0_description-&gt;被发现有敌对巡逻队守卫周边</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart0_description->the bandits are using the ARC husk to power their crude machinery and weapons-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7>sitePart0_description-&gt;强盗正在使用 ARC 外壳为其简陋的机械和武器提供动力</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart1_description->The entire area is blanketed in toxic fallout, making prolonged exposure dangerous without proper equipment-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8>sitePart1_description-&gt;整个区域都被有毒尘埃覆盖，如果没有适当的设备，长时间暴露在危险之中</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: sitePart1_description->A thick layer of toxic fallout lingers over the site, creating an additional hazard for anyone attempting to approach-->
+  <VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9>sitePart1_description-&gt;该地点上空残留着一层厚厚的有毒尘埃，对任何试图接近的人造成了额外的危险</VQE_NuclearArcSite.questDescriptionRules.rulesStrings.9>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: questName->[adj] [nuclearArcName]-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.0>questName-&gt;[adj] [nuclearArcName]</VQE_NuclearArcSite.questNameRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->abandoned-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.1>adj-&gt;已放弃</VQE_NuclearArcSite.questNameRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->hidden-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.10>adj-&gt;隐藏</VQE_NuclearArcSite.questNameRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Nuclear ARC Site-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.11>nuclearArcName-&gt;核 ARC 站点</VQE_NuclearArcSite.questNameRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->ARC Husk-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.12>nuclearArcName-&gt;ARC 外壳</VQE_NuclearArcSite.questNameRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Reactor Remains-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.13>nuclearArcName-&gt;反应堆遗迹</VQE_NuclearArcSite.questNameRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->ARC Ruins-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.14>nuclearArcName-&gt;ARC 遗址</VQE_NuclearArcSite.questNameRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Generator Relic-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.15>nuclearArcName-&gt;发电机遗迹</VQE_NuclearArcSite.questNameRules.rulesStrings.15>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Reactor Core-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.16>nuclearArcName-&gt;反应堆核心</VQE_NuclearArcSite.questNameRules.rulesStrings.16>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Power Husk-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.17>nuclearArcName-&gt;动力外壳</VQE_NuclearArcSite.questNameRules.rulesStrings.17>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Energy Vault-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.18>nuclearArcName-&gt;能量库</VQE_NuclearArcSite.questNameRules.rulesStrings.18>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Forsaken Reactor-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.19>nuclearArcName-&gt;被遗忘的反应堆</VQE_NuclearArcSite.questNameRules.rulesStrings.19>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->ruined-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.2>adj-&gt;毁了</VQE_NuclearArcSite.questNameRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: nuclearArcName->Generator Site-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.20>nuclearArcName-&gt;生成器站点</VQE_NuclearArcSite.questNameRules.rulesStrings.20>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->bandit-occupied-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.3>adj-&gt;被强盗占领</VQE_NuclearArcSite.questNameRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->forgotten-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.4>adj-&gt;被遗忘</VQE_NuclearArcSite.questNameRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->derelict-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.5>adj-&gt;废弃</VQE_NuclearArcSite.questNameRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->ancient-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.6>adj-&gt;古代</VQE_NuclearArcSite.questNameRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->overrun-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.7>adj-&gt;超限</VQE_NuclearArcSite.questNameRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->desecrated-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.8>adj-&gt;被亵渎</VQE_NuclearArcSite.questNameRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: adj->dangerous-->
+  <VQE_NuclearArcSite.questNameRules.rulesStrings.9>adj-&gt;危险</VQE_NuclearArcSite.questNameRules.rulesStrings.9>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: Quest expired: [resolvedQuestName]-->
+  <VQE_NuclearArcSite.root.nodes.2.node.nodes.0.label>任务已过期：[resolvedQuestName]</VQE_NuclearArcSite.root.nodes.2.node.nodes.0.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired.-->
+  <VQE_NuclearArcSite.root.nodes.2.node.nodes.0.text>强盗营地已经收拾行装，继续前行。任务 [resolvedQuestName] 已过期。</VQE_NuclearArcSite.root.nodes.2.node.nodes.0.text>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: Quest failed: [resolvedQuestName]-->
+  <VQE_NuclearArcSite.root.nodes.3.node.nodes.0.label>任务失败：[resolvedQuestName]</VQE_NuclearArcSite.root.nodes.3.node.nodes.0.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest6.xml', 更新于2026-12-06-->
+  <!--EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended.-->
+  <VQE_NuclearArcSite.root.nodes.3.node.nodes.0.text>被发现后，土匪阵营已经散去。任务 [resolvedQuestName] 已结束。</VQE_NuclearArcSite.root.nodes.3.node.nodes.0.text>
+</LanguageData>

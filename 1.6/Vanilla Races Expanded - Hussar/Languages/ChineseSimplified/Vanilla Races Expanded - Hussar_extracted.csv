@@ -1,39 +1,59 @@
 key,text,tag,file,type
-VREH_WeaponAptitude,Genetic weapon aptitude,VREH_WeaponAptitude,Misc_Gameplay.xml,keyed
-VRE_HussarsSettings,VRE - Hussar,VRE_HussarsSettings,Settings.xml,keyed
-VREH_Label_onlyVanillaWeapon,Aptitudes are only for vanilla weapons,VREH_Label_onlyVanillaWeapon,Settings.xml,keyed
-VREH_ToolTip_onlyVanillaWeapon,"If enabled, weapon aptitudes genes will not be generated for mods.
-
-A restart is required.",VREH_ToolTip_onlyVanillaWeapon,Settings.xml,keyed
-VREH_Label_allowNonBiocodableWeapon,Allow non-biocodable weapon,VREH_Label_allowNonBiocodableWeapon,Settings.xml,keyed
-VREH_ToolTip_allowNonBiocodableWeapon,"If disabled, genes will not be generated for non-biocodable weapons.
-
-A restart is required.",VREH_ToolTip_allowNonBiocodableWeapon,Settings.xml,keyed
-VREH_WeaponAptitudes.label,weapon aptitudes,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VREH_Dutiful.label,dutiful,label,GeneDef/GeneDef.xml,def
-VREH_Dutiful.description,Carriers of this gene have a greatly increased sense of duty and will never break down when drafted.,description,GeneDef/GeneDef.xml,def
-VREH_BulletproofSkin.label,bulletproof skin,label,GeneDef/GeneDef.xml,def
-VREH_BulletproofSkin.description,"Carriers of this gene have their skin reinforced by organic kevlar-like strands, allowing them to deflect smaller calliber bullets and only end up with bruises.",description,GeneDef/GeneDef.xml,def
-VREH_Giant.label,giant,label,GeneDef/GeneDef.xml,def
-VREH_Giant.description,Carriers of this gene are slightly larger than baseline humans.,description,GeneDef/GeneDef.xml,def
-VREH_Toughness.label,toughness,label,GeneDef/GeneDef.xml,def
-VREH_Toughness.description,"Carriers of this gene have thick skin, dense flesh, and durable bones, and take much less damage than other people from the same blows.",description,GeneDef/GeneDef.xml,def
-VREH_Arrogant.label,arrogant,label,GeneDef/GeneDef.xml,def
-VREH_Arrogant.description,"Carriers of this gene do not have a filter and always say what’s on their mind, even if it rubs the others the wrong way.",description,GeneDef/GeneDef.xml,def
-VREH_Unconstrained.label,unconstrained,label,GeneDef/GeneDef.xml,def
-VREH_Unconstrained.description,Carriers of this gene do not suffer movement speed penalties caused by wearing clothing that would normally slow them down.,description,GeneDef/GeneDef.xml,def
-VREH_ChemicalDependency_Luciferium.label,luciferium dependency,label,GeneDef/GeneDef.xml,def
-VREH_ChemicalDependency_Luciferium.description,"Carriers of this gene need to ingest Luciferium on a regular basis to survive. After 10 days without luciferium, carriers will suffer from luciferium deficiency. After 20 days, they will fall into a coma. After 30 days, they will die.",description,GeneDef/GeneDef.xml,def
-VREH_Glidewings.label,glidewings,label,GeneDef/GeneDef.xml,def
-VREH_Glidewings.description,"Carriers of this gene grow a small set of wings from their shoulderblades. They are not capable of flight, but they will not be slowed down by any obstacles.",description,GeneDef/GeneDef.xml,def
-VREHT_WeaponAptitude.label,aptitude for {0},label,VREHussars.WeaponGeneTemplateDef/VREHussars.WeaponGeneTemplateDef.xml,def
-VREHT_WeaponAptitude.description,The carrier's aptitude in {0} is greatly increased. Aptitude acts like an offset on hit chance and accuracy when the weapon is equipped.,description,VREHussars.WeaponGeneTemplateDef/VREHussars.WeaponGeneTemplateDef.xml,def
-VREHT_WeaponAptitude_Randomizer.label,random weapon aptitude,label,GeneDef/GeneDef.xml,def
-VREHT_WeaponAptitude_Randomizer.description,This will get swapped for a random weapon aptitude gene. It should never be visible to players.,description,GeneDef/GeneDef.xml,def
-VREH_Uhlan.label,uhlan,label,XenotypeDef/XenotypeDef.xml,def
-VREH_Uhlan.description,"Uhlans are a side-development from captured hussars, turned by certain elements to become a counter to the military-developed supersoldier programs. Their genetic dependence on luciferium is both a deterrent against capturing and an improvement to long-term usefulness.\n\nAppropriately named demons for their permanently flushed skin and intense bloodthirst, uhlans are incredibly resilient and specialized in certain styles of combat. Quite often they are decked out in heavy armor, in which they can charge full tilt at their intended target.\n\nExtremely specialized and on a permanent hair-trigger, there has been much speculation that their development was sponsored by megacorporations as part of the latest arms race. No substantial evidence has been presented to support these claims.",description,XenotypeDef/XenotypeDef.xml,def
-VREH_Uhlan.descriptionShort,"Uhlans are engineered super-soldiers who fight aggressively and without emotion. They heal extremely fast, glide through obstacles using their small wings, freely ingest military drugs and rely on luciferium to keep their bodies functioning.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VREH_GeneticDrugNeed_Luci.label,chemical dependency,label,HediffDef/HediffDef.xml,def
-VREH_GeneticDrugNeed_Luci.description,"This person has a genetically-induced biochemical dependency on a specific drug. Without regular doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.\n\nTakes effect after age: 13.",description,HediffDef/HediffDef.xml,def
-VREH_GeneticDrugNeed_Luci.stages.1.label,deficiency,label,HediffDef/HediffDef.xml,def
-VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel,deficiency coma,overrideLabel,HediffDef/HediffDef.xml,def
+VREH_WeaponAptitudes.label,武器天赋,label,GeneCategoryDef/GeneCategoryDefs.xml,def
+VREH_Dutiful.label,赤胆忠肝,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_Dutiful.description,这种基因的携带者有很强的责任感，被征召时永远不会崩溃。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_BulletproofSkin.label,防弹皮肤,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_BulletproofSkin.description,这种基因的携带者皮肤被类似防弹背心的有机纤维所加强，使其能够抵挡小口径的子弹，最终只留下瘀伤。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_Giant.label,牛高马大,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_Giant.description,这种基因的携带者的体型略大于正常人。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_Toughness.label,皮糙肉厚,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_Toughness.description,这种基因的携带者皮糙肉厚，骨骼坚实。受到的伤害比其他人要少。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_Arrogant.label,傲慢无礼,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_Arrogant.description,这种基因的携带者嘴上没把门，他们总是说出自己的想法，即使会惹怒其他人。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_Unconstrained.label,无拘无束,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_Unconstrained.description,这种基因的携带者不会被某些衣物带来的移动速度减益所影响。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_ChemicalDependency_Luciferium.label,魔鬼素依赖,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_ChemicalDependency_Luciferium.description,这种基因的携带者需定期摄取魔鬼素才能够生存。如果10天没有摄入魔鬼素，他们就会因缺乏魔鬼素而感到痛苦。在20天后基因携带者会陷入昏迷。在30天后基因携带者会死亡。,description,GeneDef/GeneDefs_Misc.xml,def
+VREH_Glidewings.label,滑翔翼翅,label,GeneDef/GeneDefs_Misc.xml,def
+VREH_Glidewings.description,这种基因的携带者肩胛骨处长出了一对小翅膀。翅膀不能飞行，但能让他们不会因为障碍物而减速。,description,GeneDef/GeneDefs_Misc.xml,def
+VREHT_WeaponAptitude.label,{0}天赋,label,VREHussars.WeaponGeneTemplateDef/WeaponGeneTemplateDefs.xml,def
+VREHT_WeaponAptitude.description,这种基因的携带者在使用{0}方面的天赋大幅提升。装备该武器时，天赋会影响命中率和射击精度。,description,VREHussars.WeaponGeneTemplateDef/WeaponGeneTemplateDefs.xml,def
+VREHT_WeaponAptitude_Randomizer.label,随机武器天赋,label,GeneDef/WeaponGeneTemplateDefs.xml,def
+VREHT_WeaponAptitude_Randomizer.description,这将会被替换成随机的武器天赋基因。它对玩家隐藏。,description,GeneDef/WeaponGeneTemplateDefs.xml,def
+VREH_Uhlan.label,枪骑种,label,XenotypeDef/XenotypeDefs.xml,def
+VREH_Uhlan.description,枪骑种是骠骑种俘虏侧面发展的产物，因某些原因而成为了对抗军方而研发的生物兵器。他们对魔鬼素的依赖，既能威胁那些要俘虏他们的人，也能改进对魔鬼素的长期使用。\n\n枪骑种因其永久性的红色皮肤和强烈嗜血而获得了“恶魔”的外号，真是名副其实。枪骑种皮糙肉厚，擅长某种战斗风格。他们经常穿着厚重的装甲，向着预定好的目标全速冲锋。\n\n由于极度专业化和一触即发的战斗风格，很多人猜测他们的研发是由某家巨企赞助的，是最新军备竞赛的一部分。不过没有实质性的证据来佐证这些说法。,description,XenotypeDef/XenotypeDefs.xml,def
+VREH_Uhlan.descriptionShort,枪骑种是经过精心设计的超级战士，攻击性强，没有感情。他们的愈合速度极快，能够利用小翅膀在障碍物中滑翔，不受限制地摄取军用成瘾品，依靠魔鬼素来维持身体机能。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VREH_Glidewings.label,glidewings,label,HediffDef/Hediffs_Global_Misc.xml,def
+VREH_Glidewings.description,"A small set of wings growing from this person's shoulderblades. They are not capable of flight, but they will not be slowed down by any obstacles.",description,HediffDef/Hediffs_Global_Misc.xml,def
+VREH_GeneticDrugNeed_Luci.label,化学依赖,label,HediffDef/Hediffs_Global_Misc.xml,def
+VREH_GeneticDrugNeed_Luci.description,此人对特定的成瘾品有着基因性化学依赖。如果不定期服用这种成瘾品，其身体将无法维持健康状态，健康与心情都会持续恶化，直至死亡。\n\n生效年龄：13。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VREH_GeneticDrugNeed_Luci.stages.1.label,不足,label,HediffDef/Hediffs_Global_Misc.xml,def
+VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel,昏迷,overrideLabel,HediffDef/Hediffs_Global_Misc.xml,def
+VREH_WeaponAptitudes.label,武器天赋,VREH_WeaponAptitudes.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VREHT_WeaponAptitude_Randomizer.description,这将会被替换成随机的武器天赋基因。它对玩家隐藏。,VREHT_WeaponAptitude_Randomizer.description,GeneDef/GeneDef.xml,def
+VREHT_WeaponAptitude_Randomizer.label,随机武器天赋,VREHT_WeaponAptitude_Randomizer.label,GeneDef/GeneDef.xml,def
+VREH_Arrogant.description,这种基因的携带者嘴上没把门，他们总是说出自己的想法，即使会惹怒其他人。,VREH_Arrogant.description,GeneDef/GeneDef.xml,def
+VREH_Arrogant.label,傲慢无礼,VREH_Arrogant.label,GeneDef/GeneDef.xml,def
+VREH_BulletproofSkin.description,这种基因的携带者皮肤被类似防弹背心的有机纤维所加强，使其能够抵挡小口径的子弹，最终只留下瘀伤。,VREH_BulletproofSkin.description,GeneDef/GeneDef.xml,def
+VREH_BulletproofSkin.label,防弹皮肤,VREH_BulletproofSkin.label,GeneDef/GeneDef.xml,def
+VREH_ChemicalDependency_Luciferium.description,这种基因的携带者需定期摄取魔鬼素才能够生存。如果10天没有摄入魔鬼素，他们就会因缺乏魔鬼素而感到痛苦。在20天后基因携带者会陷入昏迷。在30天后基因携带者会死亡。,VREH_ChemicalDependency_Luciferium.description,GeneDef/GeneDef.xml,def
+VREH_ChemicalDependency_Luciferium.label,魔鬼素依赖,VREH_ChemicalDependency_Luciferium.label,GeneDef/GeneDef.xml,def
+VREH_Dutiful.description,这种基因的携带者有很强的责任感，被征召时永远不会崩溃。,VREH_Dutiful.description,GeneDef/GeneDef.xml,def
+VREH_Dutiful.label,赤胆忠肝,VREH_Dutiful.label,GeneDef/GeneDef.xml,def
+VREH_Giant.description,这种基因的携带者的体型略大于正常人。,VREH_Giant.description,GeneDef/GeneDef.xml,def
+VREH_Giant.label,牛高马大,VREH_Giant.label,GeneDef/GeneDef.xml,def
+VREH_Glidewings.description,这种基因的携带者肩胛骨处长出了一对小翅膀。翅膀不能飞行，但能让他们不会因为障碍物而减速。,VREH_Glidewings.description,GeneDef/GeneDef.xml,def
+VREH_Glidewings.label,滑翔翼翅,VREH_Glidewings.label,GeneDef/GeneDef.xml,def
+VREH_Toughness.description,这种基因的携带者皮糙肉厚，骨骼坚实。受到的伤害比其他人要少。,VREH_Toughness.description,GeneDef/GeneDef.xml,def
+VREH_Toughness.label,皮糙肉厚,VREH_Toughness.label,GeneDef/GeneDef.xml,def
+VREH_Unconstrained.description,这种基因的携带者不会被某些衣物带来的移动速度减益所影响。,VREH_Unconstrained.description,GeneDef/GeneDef.xml,def
+VREH_Unconstrained.label,无拘无束,VREH_Unconstrained.label,GeneDef/GeneDef.xml,def
+VREH_GeneticDrugNeed_Luci.description,此人对特定的成瘾品有着基因性化学依赖。如果不定期服用这种成瘾品，其身体将无法维持健康状态，健康与心情都会持续恶化，直至死亡。\n\n生效年龄：13。,VREH_GeneticDrugNeed_Luci.description,HediffDef/HediffDef.xml,def
+VREH_GeneticDrugNeed_Luci.label,化学依赖,VREH_GeneticDrugNeed_Luci.label,HediffDef/HediffDef.xml,def
+VREH_GeneticDrugNeed_Luci.stages.1.label,不足,VREH_GeneticDrugNeed_Luci.stages.1.label,HediffDef/HediffDef.xml,def
+VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel,昏迷,VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel,HediffDef/HediffDef.xml,def
+VREHT_WeaponAptitude.description,这种基因的携带者在使用{0}方面的天赋大幅提升。装备该武器时，天赋会影响命中率和射击精度。,VREHT_WeaponAptitude.description,VREHussars.WeaponGeneTemplateDef/VREHussars.WeaponGeneTemplateDef.xml,def
+VREHT_WeaponAptitude.label,{0}天赋,VREHT_WeaponAptitude.label,VREHussars.WeaponGeneTemplateDef/VREHussars.WeaponGeneTemplateDef.xml,def
+VREH_Uhlan.description,枪骑种是骠骑种俘虏侧面发展的产物，因某些原因而成为了对抗军方而研发的生物兵器。他们对魔鬼素的依赖，既能威胁那些要俘虏他们的人，也能改进对魔鬼素的长期使用。\n\n枪骑种因其永久性的红色皮肤和强烈嗜血而获得了“恶魔”的外号，真是名副其实。枪骑种皮糙肉厚，擅长某种战斗风格。他们经常穿着厚重的装甲，向着预定好的目标全速冲锋。\n\n由于极度专业化和一触即发的战斗风格，很多人猜测他们的研发是由某家巨企赞助的，是最新军备竞赛的一部分。不过没有实质性的证据来佐证这些说法。,VREH_Uhlan.description,XenotypeDef/XenotypeDef.xml,def
+VREH_Uhlan.descriptionShort,枪骑种是经过精心设计的超级战士，攻击性强，没有感情。他们的愈合速度极快，能够利用小翅膀在障碍物中滑翔，不受限制地摄取军用成瘾品，依靠魔鬼素来维持身体机能。,VREH_Uhlan.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VREH_Uhlan.label,枪骑种,VREH_Uhlan.label,XenotypeDef/XenotypeDef.xml,def

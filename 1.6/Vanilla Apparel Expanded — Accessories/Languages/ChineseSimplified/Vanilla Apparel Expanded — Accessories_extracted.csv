@@ -1,29 +1,57 @@
 key,text,tag,file,type
-VAEA.label,VAE - Accessories,label,MVCF.ModDef/MVCF.ModDef.xml,def
-VAEA.description,Vanilla Apparel Expanded - Accessories,description,MVCF.ModDef/MVCF.ModDef.xml,def
-VAEA_Make_Quiver.label,make quiver,label,RecipeDef/RecipeDef.xml,def
-VAEA_Make_Quiver.description,Make a quiver.,description,RecipeDef/RecipeDef.xml,def
-VAEA_Make_Quiver.jobString,Making quiver.,jobString,RecipeDef/RecipeDef.xml,def
-VAEA_Apparel_Backpack.label,backpack,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_Backpack.description,A simple roomy backpack. Greatly increases the carry weight of the wearer.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_BattleBanner.label,battle banner,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_BattleBanner.description,A battle banner. Gives the wearer a fighting spirit and confidence.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MedicBag.label,medic bag,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MedicBag.description,A bag with everything needed to provide medical treatment.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_Quiver.label,quiver,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_Quiver.description,Small quiver for arrows.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_ToolBelt.label,tool belt,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_ToolBelt.description,A simple tool belt with everything needed to nail a couple of planks or fix electrical appliances.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_AmmoPack.label,ammo pack,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_AmmoPack.description,Bandolier with ammunition.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_ExplosiveBelt.label,explosive belt,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_ExplosiveBelt.description,A belt with explosives.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_RangedShieldBelt.label,ranged shield belt,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_RangedShieldBelt.description,"A projectile-repulsion device. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks or heat. It doesn't prevent the wearer from firing out, and shuts down instantly if hit by EMP.",description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_RessurectorBelt.label,ressurector belt,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_RessurectorBelt.description,A belt containing a dose of resurrector serum. Injects the serum immediately after death.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MiniTurretPack.label,mini-turret pack,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MiniTurretPack.description,A small pack of ammunition and components that control a shoulder mounted mini-turret.,description,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MiniTurretPack.verbs.0.label,Gun,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.label,Gun,label,ThingDef/ThingDef.xml,def
-VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.description,A simple automatic gun made to be mounted on a shoulder.,description,ThingDef/ThingDef.xml,def
+VAEA.label,VAE - Accessories,label,MVCF.ModDef/MVCF.xml,def
+VAEA.description,Vanilla Apparel Expanded - Accessories(原版服饰拓展-配件),description,MVCF.ModDef/MVCF.xml,def
+VAEA_Make_Quiver.label,制作箭袋,label,RecipeDef/Recipes_Utility.xml,def
+VAEA_Make_Quiver.description,制作箭袋。,description,RecipeDef/Recipes_Utility.xml,def
+VAEA_Make_Quiver.jobString,正在制作箭袋。,jobString,RecipeDef/Recipes_Utility.xml,def
+VAEA_Apparel_Backpack.label,背包,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_Backpack.description,内部宽敞的简易背包。可以有效提高穿戴者的负重能力。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_BattleBanner.label,战旗,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_BattleBanner.description,能使穿戴者士气高涨、信心百倍的战旗。也可以提高疼痛休克阈值。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MedicBag.label,医疗包,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MedicBag.description,装有医用工具和物资的小包。可以提高穿戴者的治疗质量和手术成功率。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_Quiver.label,箭袋,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_Quiver.description,装满了箭的小袋子。穿戴者持有石器时代或中世纪级别的远程武器时，其远程冷却时间将减少50%。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_ToolBelt.label,工具腰带,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_ToolBelt.description,做工简易的工具腰带，里面装有钉木板或修理电器所需的工具和物资。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_AmmoPack.label,弹药包,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_AmmoPack.description,用于携带弹药的背包。穿戴者持有任何远程武器时，其远程冷却时间将减少25%。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_ExplosiveBelt.label,自爆腰带,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_ExplosiveBelt.description,绑满了爆炸物的腰带。一旦穿戴者死亡，它便会立即引爆。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_RangedShieldBelt.label,远程护盾腰带,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_RangedShieldBelt.description,一个单人用的能量护盾装置。它可以拦截袭来的投射物或弹片，但无法阻挡近战攻击、高温以及火焰。与寻常的护盾腰带不同，它的穿戴者可以从内向外开火射击。\n\n护盾腰带遭受EMP打击后会立即耗尽能量。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_RessurectorBelt.label,复活腰带,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_RessurectorBelt.description,装有一剂复活机械液的腰带。一旦穿戴者死亡，它便会立即为其注射机械液。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MiniTurretPack.label,小型自动机枪背包,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MiniTurretPack.description,装满了弹药和零部件的背包，附带有可供穿戴者控制的肩载小型自动机枪。,description,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MiniTurretPack.verbs.0.label,枪,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.label,枪,label,ThingDef/Apparel_Utility.xml,def
+VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.description,一种简单的自动枪，可以安装在肩膀上。,description,ThingDef/Apparel_Utility.xml,def
+VAEA.description,Vanilla Apparel Expanded - Accessories(原版服饰拓展-配件),VAEA.description,MVCF.ModDef/MVCF.ModDef.xml,def
+VAEA.label,VAE - Accessories,VAEA.label,MVCF.ModDef/MVCF.ModDef.xml,def
+VAEA_Make_Quiver.description,制作箭袋。,VAEA_Make_Quiver.description,RecipeDef/RecipeDef.xml,def
+VAEA_Make_Quiver.jobString,正在制作箭袋。,VAEA_Make_Quiver.jobString,RecipeDef/RecipeDef.xml,def
+VAEA_Make_Quiver.label,制作箭袋,VAEA_Make_Quiver.label,RecipeDef/RecipeDef.xml,def
+VAEA_Apparel_AmmoPack.description,用于携带弹药的背包。穿戴者持有任何远程武器时，其远程冷却时间将减少25%。,VAEA_Apparel_AmmoPack.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_AmmoPack.label,弹药包,VAEA_Apparel_AmmoPack.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_Backpack.description,内部宽敞的简易背包。可以有效提高穿戴者的负重能力。,VAEA_Apparel_Backpack.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_Backpack.label,背包,VAEA_Apparel_Backpack.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_BattleBanner.description,能使穿戴者士气高涨、信心百倍的战旗。也可以提高疼痛休克阈值。,VAEA_Apparel_BattleBanner.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_BattleBanner.label,战旗,VAEA_Apparel_BattleBanner.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_ExplosiveBelt.description,绑满了爆炸物的腰带。一旦穿戴者死亡，它便会立即引爆。,VAEA_Apparel_ExplosiveBelt.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_ExplosiveBelt.label,自爆腰带,VAEA_Apparel_ExplosiveBelt.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MedicBag.description,装有医用工具和物资的小包。可以提高穿戴者的治疗质量和手术成功率。,VAEA_Apparel_MedicBag.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MedicBag.label,医疗包,VAEA_Apparel_MedicBag.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.description,一种简单的自动枪，可以安装在肩膀上。,VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.label,枪,VAEA_Apparel_MiniTurretPack.comps.0.verbProps.0.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MiniTurretPack.description,装满了弹药和零部件的背包，附带有可供穿戴者控制的肩载小型自动机枪。,VAEA_Apparel_MiniTurretPack.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MiniTurretPack.label,小型自动机枪背包,VAEA_Apparel_MiniTurretPack.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_MiniTurretPack.verbs.0.label,枪,VAEA_Apparel_MiniTurretPack.verbs.0.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_Quiver.description,装满了箭的小袋子。穿戴者持有石器时代或中世纪级别的远程武器时，其远程冷却时间将减少50%。,VAEA_Apparel_Quiver.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_Quiver.label,箭袋,VAEA_Apparel_Quiver.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_RangedShieldBelt.description,一个单人用的能量护盾装置。它可以拦截袭来的投射物或弹片，但无法阻挡近战攻击、高温以及火焰。与寻常的护盾腰带不同，它的穿戴者可以从内向外开火射击。\n\n护盾腰带遭受EMP打击后会立即耗尽能量。,VAEA_Apparel_RangedShieldBelt.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_RangedShieldBelt.label,远程护盾腰带,VAEA_Apparel_RangedShieldBelt.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_RessurectorBelt.description,装有一剂复活机械液的腰带。一旦穿戴者死亡，它便会立即为其注射机械液。,VAEA_Apparel_RessurectorBelt.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_RessurectorBelt.label,复活腰带,VAEA_Apparel_RessurectorBelt.label,ThingDef/ThingDef.xml,def
+VAEA_Apparel_ToolBelt.description,做工简易的工具腰带，里面装有钉木板或修理电器所需的工具和物资。,VAEA_Apparel_ToolBelt.description,ThingDef/ThingDef.xml,def
+VAEA_Apparel_ToolBelt.label,工具腰带,VAEA_Apparel_ToolBelt.label,ThingDef/ThingDef.xml,def

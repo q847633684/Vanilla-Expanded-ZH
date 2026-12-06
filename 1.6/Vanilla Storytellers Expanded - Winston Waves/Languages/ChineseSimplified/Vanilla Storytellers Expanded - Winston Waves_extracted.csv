@@ -1,473 +1,861 @@
 key,text,tag,file,type
-VESWW.RandomRewardOf,Random reward of the {0} category,VESWW.RandomRewardOf,Misc.xml,keyed
-VESWW.RandomApparel,{0} random apparel(s) of {1} quality with the {3} tag,VESWW.RandomApparel,Misc.xml,keyed
-VESWW.RandomWeapons,{0} random weapon(s) of {1} quality with the {3} tag,VESWW.RandomWeapons,Misc.xml,keyed
-VESWW.RandomThing,{0} random thing(s) of {1} quality within the {3} category,VESWW.RandomThing,Misc.xml,keyed
-VESWW.RandomThingMC,{0} random thing(s) of {1} quality within the {3} categories,VESWW.RandomThingMC,Misc.xml,keyed
-VESWW.RandomBlocks,{0} random stone blocks,VESWW.RandomBlocks,Misc.xml,keyed
-VESWW.RandomPawns,{0} random pawn(s) of {1} intelligence,VESWW.RandomPawns,Misc.xml,keyed
-VESWW.FiringEvent,The {0} event,VESWW.FiringEvent,Misc.xml,keyed
-VESWW.Item,{0} {1},VESWW.Item,Misc.xml,keyed
-VESWW.ItemWQuality,{0} {1} of {2} quality,VESWW.ItemWQuality,Misc.xml,keyed
-VESWW.Pawn,{0} {1},VESWW.Pawn,Misc.xml,keyed
-VESWW.Research,Unlock {0} researches,VESWW.Research,Misc.xml,keyed
-VESWW.SkillBoost,"Add {0} points to every colonists, slaves and prisonners",VESWW.SkillBoost,Misc.xml,keyed
-VESWW.Delay,Next wave is delayed by {0} days,VESWW.Delay,Misc.xml,keyed
-VESWW.Weaken,Next wave is wekeaned by {0},VESWW.Weaken,Misc.xml,keyed
-VESWW.Allies,Next wave will also spawn friendlies to help you out,VESWW.Allies,Misc.xml,keyed
-VESWW.MassHeal,"Instantly heal all damages on all colonists, slaves and prisonners",VESWW.MassHeal,Misc.xml,keyed
-VESWW.ResearchUnlocked,{0} has been researched,VESWW.ResearchUnlocked,Misc.xml,keyed
-VESWW.Reward,{0} reward,VESWW.Reward,Misc.xml,keyed
-VESWW.SelectReward,Select reward,VESWW.SelectReward,Misc.xml,keyed
-VESWW.WaveNum,Wave {0},VESWW.WaveNum,Misc.xml,keyed
-VESWW.EnemiesC,Enemies coming ({0}):,VESWW.EnemiesC,Misc.xml,keyed
-VESWW.EnemiesR,Defeat remaining enemies:,VESWW.EnemiesR,Misc.xml,keyed
-VESWW.RandRewardOutcome,You are getting: {0},VESWW.RandRewardOutcome,Misc.xml,keyed
-VESWW.RemoveOldDropSpot,Removing other reward drop spot,VESWW.RemoveOldDropSpot,Misc.xml,keyed
-VESWW.SkipWave,Summon early,VESWW.SkipWave,Misc.xml,keyed
-VESWW.BossWave,Boss wave,VESWW.BossWave,Misc.xml,keyed
-VESWW.NormalWave,Normal wave,VESWW.NormalWave,Misc.xml,keyed
-VESWW.PointUsed,{0} points used,VESWW.PointUsed,Misc.xml,keyed
-VESWW.RewardChance,Reward commonality at this wave:,VESWW.RewardChance,Misc.xml,keyed
-VESWW.MoreRewardChance,{0} chance of getting a fourth reward choice if summoning the wave now,VESWW.MoreRewardChance,Misc.xml,keyed
-VESWW.GameOver,Game Over!,VESWW.GameOver,Misc.xml,keyed
-VESWW.SurvivedX,Waves survived: {0},VESWW.SurvivedX,Misc.xml,keyed
-VESWW.SurvivedDaysX,Days survived: {0},VESWW.SurvivedDaysX,Misc.xml,keyed
-VESWW.TotalKill,Total kills: {0},VESWW.TotalKill,Misc.xml,keyed
-VESWW.MaxPopEver,Greatest population: {0},VESWW.MaxPopEver,Misc.xml,keyed
-VESWW.Reinforcement,Reinforcement!,VESWW.Reinforcement,Misc.xml,keyed
-VESWW.Score,Final score: {0},VESWW.Score,Misc.xml,keyed
-VESWW.Locked,Draggable:,VESWW.Locked,Misc.xml,keyed
-VESWW.Poor,Poor,VESWW.Poor,Misc.xml,keyed
-VESWW.Normal,Normal,VESWW.Normal,Misc.xml,keyed
-VESWW.Good,Good,VESWW.Good,Misc.xml,keyed
-VESWW.Excellent,Excellent,VESWW.Excellent,Misc.xml,keyed
-VESWW.Legendary,Legendary,VESWW.Legendary,Misc.xml,keyed
-VESWW.PawnsArriving,Raid pawns arriving...,VESWW.PawnsArriving,Misc.xml,keyed
-VESWW.ModName,Winston Wave,VESWW.ModName,Misc.xml,keyed
-VESWW.TimeBeforeFirstWave,Time before first wave:,VESWW.TimeBeforeFirstWave,Misc.xml,keyed
-VESWW.TimeBetweenWaves,Time between waves:,VESWW.TimeBetweenWaves,Misc.xml,keyed
-VESWW.TimeToDefeatWave,Maximum days to deafeat a wave:,VESWW.TimeToDefeatWave,Misc.xml,keyed
-VESWW.MaxPoints,Max threat points used:,VESWW.MaxPoints,Misc.xml,keyed
-VESWW.EnableMaxPoints,Enable raid point cap:,VESWW.EnableMaxPoints,Misc.xml,keyed
-VESWW.DrawBackground,Draw wave counter background:,VESWW.DrawBackground,Misc.xml,keyed
-VESWW.PointMultiplierBefore20,Wave points multiplier before wave 20:,VESWW.PointMultiplierBefore20,Misc.xml,keyed
-VESWW.PointMultiplierAfter20,Wave points multiplier after wave 20:,VESWW.PointMultiplierAfter20,Misc.xml,keyed
-VESWW.EnableStats,Enable stats increase:,VESWW.EnableStats,Misc.xml,keyed
-VESWW.DrawBack,Draw wave counter background:,VESWW.DrawBack,Misc.xml,keyed
-VESWW.MysteryMod,Enable mystery mode:,VESWW.MysteryMod,Misc.xml,keyed
-VESWW.RandomRewardMod,Send random reward:,VESWW.RandomRewardMod,Misc.xml,keyed
-VESWW.Modifiers,Exclude modifier(s) from waves:,VESWW.Modifiers,Misc.xml,keyed
-VESWW.RModifiers,Remove modifier(s) from excluded,VESWW.RModifiers,Misc.xml,keyed
-VESWW.AModifiers,Exclude modifier(s),VESWW.AModifiers,Misc.xml,keyed
-VESWW.ExcludedFaction,Exclude certain faction(s) from waves:,VESWW.ExcludedFaction,Misc.xml,keyed
-VESWW.AddExcludedFaction,Exclude faction,VESWW.AddExcludedFaction,Misc.xml,keyed
-VESWW.RemoveExcludedFaction,Remove faction from excluded,VESWW.RemoveExcludedFaction,Misc.xml,keyed
-VESWW.ExcludedStrategy,Exclude certain strategies from boss waves:,VESWW.ExcludedStrategy,Misc.xml,keyed
-VESWW.AddExcludedStrategy,Exclude raid strategy,VESWW.AddExcludedStrategy,Misc.xml,keyed
-VESWW.RemoveExcludedStrategy,Remove raid strategy from excluded,VESWW.RemoveExcludedStrategy,Misc.xml,keyed
-VESWW.ShowDraggable,"Hide the wave counter ""draggable"" checkbox:",VESWW.ShowDraggable,Misc.xml,keyed
-VESWW.UseRimworldTime,Timer use rimworld time:,VESWW.UseRimworldTime,Misc.xml,keyed
-VESWW.DontShowPawnList,Show raiders pawns list and faction:,VESWW.DontShowPawnList,Misc.xml,keyed
-VESWW.ResetCounterPos,Reset wave counter position,VESWW.ResetCounterPos,Misc.xml,keyed
-VESWW.LoadToReset,Load a save using Winston first!,VESWW.LoadToReset,Misc.xml,keyed
-VESWW.DisableSteelSlagChunk,Reward drop pods also drop steel slag chunk(s),VESWW.DisableSteelSlagChunk,Misc.xml,keyed
-VESWW.GS,General,VESWW.GS,Misc.xml,keyed
-VESWW.VS,Waves,VESWW.VS,Misc.xml,keyed
-VESWW.MS,Modifiers,VESWW.MS,Misc.xml,keyed
-VESWW.WCS,Wave counter,VESWW.WCS,Misc.xml,keyed
-VESWW.TimeBeforeFirstWaveTip,Number of days before the first wave arrive.,VESWW.TimeBeforeFirstWaveTip,Misc.xml,keyed
-VESWW.TimeBetweenWavesTip,Number of days in between each wave.,VESWW.TimeBetweenWavesTip,Misc.xml,keyed
-VESWW.TimeToDefeatWaveTip,"Maximum number of days the player have to defeat a wave. If the wave isn't defeated in this time, the next wave is prepared and no rewards are given.",VESWW.TimeToDefeatWaveTip,Misc.xml,keyed
-VESWW.MaxPointsTip,Maximum amount of points used in the raid generation.,VESWW.MaxPointsTip,Misc.xml,keyed
-VESWW.PointMultiplierBefore20Tip,Raid point multiplier used before the wave 20.,VESWW.PointMultiplierBefore20Tip,Misc.xml,keyed
-VESWW.PointMultiplierAfter20Tip,Raid point multiplier used after the wave 20.,VESWW.PointMultiplierAfter20Tip,Misc.xml,keyed
-VESWW.EnableStatsTip,"Stats increased are: natural healing factor, global work speed, research speed and plant growth speed.",VESWW.EnableStatsTip,Misc.xml,keyed
-VESWW.RandomRewardModTip,"With this enabled, the reward window will never be showed. You will always get a random reward.",VESWW.RandomRewardModTip,Misc.xml,keyed
-VESWW.MysteryModTip,"With this enabled, the modifier will always be hidden. You will know a modifier has been applied, but not which one.",VESWW.MysteryModTip,Misc.xml,keyed
-VESWW.ShowDraggableTip,"If disabled, you won't be able to change the counter draggabality until you reactivate this.",VESWW.ShowDraggableTip,Misc.xml,keyed
-VESWW.UseRimworldTimeTip,If this is enabled the timer use rimworld time instead of real life time.,VESWW.UseRimworldTimeTip,Misc.xml,keyed
-VESWW_DeathSuperAcidifier.label,death super acidifier,label,HediffDef/HediffDef.xml,def
-VESWW_DeathSuperAcidifier.labelNoun,a death super acidifier,labelNoun,HediffDef/HediffDef.xml,def
-VESWW_DeathSuperAcidifier.description,An installed death super acidifier.,description,HediffDef/HediffDef.xml,def
-VESWW_InstallDeathSuperAcidifier.label,install death super acidifier,label,RecipeDef/RecipeDef.xml,def
-VESWW_InstallDeathSuperAcidifier.description,Install a death super acidifier.,description,RecipeDef/RecipeDef.xml,def
-VESWW_InstallDeathSuperAcidifier.jobString,Installing death super acidifier.,jobString,RecipeDef/RecipeDef.xml,def
-VESWW_IncreasedStats.label,increased stats,label,HediffDef/HediffDef.xml,def
-VESWW_IncreasedStats.description,Increased stats as a counterpart of Winston,description,HediffDef/HediffDef.xml,def
-VESWW_NoPain.label,no pain,label,HediffDef/HediffDef.xml,def
-VESWW_NoPain.description,No pain.,description,HediffDef/HediffDef.xml,def
-VSEWW_Sprinter.label,sprinter,label,HediffDef/HediffDef.xml,def
-VSEWW_Sprinter.description,Sprint fast.,description,HediffDef/HediffDef.xml,def
-VSEWW_Boom.label,boom,label,HediffDef/HediffDef.xml,def
-VSEWW_Boom.description,Boom!,description,HediffDef/HediffDef.xml,def
-VESWW_Veterans.label,veteran,label,HediffDef/HediffDef.xml,def
-VESWW_Veterans.description,Veteran,description,HediffDef/HediffDef.xml,def
-VESWW_Ninja.label,ninja,label,HediffDef/HediffDef.xml,def
-VESWW_Ninja.description,ninja,description,HediffDef/HediffDef.xml,def
-VSEWW_BulletSponge.label,bullet sponge,label,HediffDef/HediffDef.xml,def
-VSEWW_BulletSponge.description,bullet sponge,description,HediffDef/HediffDef.xml,def
-VESWW_BulletProof.label,bullet proof,label,HediffDef/HediffDef.xml,def
-VESWW_BulletProof.description,bullet proof,description,HediffDef/HediffDef.xml,def
-VSEWW_DoubleTrouble.label,Double trouble,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_DoubleTrouble.description,Raid size in points is doubled,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_BulletSponges.label,Bullet sponges,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_BulletSponges.description,Health of the enemies is doubled,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Sprinters.label,Sprinters,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Sprinters.description,Movement speed of all the enemies is doubled,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Veterans.label,Veterans,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Veterans.description,"All stats of the enemies (Manipulation, sight etc) is multiplied by x1.5",description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Reinforcements.label,Reinforcements,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Reinforcements.description,"Enemies receive reinforcements from the same faction, worth 50% of the initial wave size, after about 20% of the raid size is defeated",description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_OrbitalBombardment.label,Orbital bombardment,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_OrbitalBombardment.description,"During the wave, orbital bombardment falls on the entire map",description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Flashstorm.label,Flashstorm,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Flashstorm.description,"During the wave, flashstorm is present on the map and rain won’t trigger to extinguish the flames",description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Ninjas.label,Ninjas,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Ninjas.description,All enemies are invisible for the first 30 seconds,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Bulletproof.label,Bulletproof,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Bulletproof.description,All enemies have their natural armor increased by 50%,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_NoPainNoGain.label,No Pain No Gain,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_NoPainNoGain.description,All enemies don’t feel pain,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_NoRetreat.label,No retreat!,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_NoRetreat.description,Enemies will not retreat,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_AcidifiersForEveryone.label,Acidifiers for everyone!,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_AcidifiersForEveryone.description,All enemies have death acidifiers,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_BodyModder.label,Body modders,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_BodyModder.description,All enemies use bionics part. Lower raid size in points.,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_SniperForEveryone.label,Snipers for everyone!,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_SniperForEveryone.description,All enemies get a sniper.,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_OnlyMelee.label,Melee only!,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_OnlyMelee.description,All pawns get a melee weapon and a shield belt.,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_ChargeForEveryone.label,Charge weapons for everyone!,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_ChargeForEveryone.description,All enemies have a charge weapon.,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_StrategicApproach.label,Strategic approach,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_StrategicApproach.description,"Enemies use a combination of : grenades, rocket launcher and sniper. Wave raid point is multiplied by 0.7.",description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_MeteorStorm.label,Meteor storm,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_MeteorStorm.description,"During the wave, meteors fall on the map.",description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Mystery.label,Mystery,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_Mystery.description,A random modifier has been applied. You will discover it soon enough.,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_BigBosses.label,Big Bosses,label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_BigBosses.description,All enemies are mercenaries. Wave raid point is divided by two.,description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
-VSEWW_ExcellentPawnJoins.label,Pawns join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentPawnJoins.description,A group of 5 pawns worth a minimum of 175 Combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentResourceDrop.label,Resource drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentResourceDrop.description,"Cargo pods drop 1000 wood, 1000 steel, 60 components, 20 advanced components and 300 plasteel",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentFoodAndMedicineDrop.label,Food and medicine drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentFoodAndMedicineDrop.description,"Cargo pods drop 120 survival meals, 20 glitterworld medicine and 100 medicine",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentFuelDrop.label,Fuel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentFuelDrop.description,"Cargo pods drop 1000 chemfuel, 1000 wood and 400 uranium",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentWeaponDrop.label,Excellent weapons drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentWeaponDrop.description,"Cargo pods 5 random weapons, quality is Excellent",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentArmorDrop.label,Excellent armor drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentArmorDrop.description,"Cargo pods 5 random pieces of armor, quality is Excellent",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentCashDrop.label,Cash,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentCashDrop.description,"Cargo pods drop 10000 silver, 500 gold",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_DelayBy15.label,Delay next wave,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_DelayBy15.description,The next wave is delayed by 15 days,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_WargDrop.label,Wargs drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_WargDrop.description,Cargo pod drops 10 tamed wargs,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentSkillBoost.label,Skill boost,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentSkillBoost.description,Improve every skill of every pawn under your control by 3,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentReseachBoost.label,Research boost,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentReseachBoost.description,Instantly research 8 random research projects you meet prerequisites for,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentArchotechArtifactsDrop.label,Archotech artifacts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentArchotechArtifactsDrop.description,Receive 8 random archotech items (can be minified structures),description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_TargetersDrop.label,Targeters drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_TargetersDrop.description,"Receive an orbital beam targeter, orbital bombardment targeter and tornado generator",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentDrugsDrop.label,Drugs drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentDrugsDrop.description,"Receive 100 Ambrosia, 100 psychite tea, 200 beer, 200 smokeleaf joints, 200 flake, 200 yayo, 200 wake-up, 200 go juice",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentProstheticsDrop.label,Prosthetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ExcellentProstheticsDrop.description,Cargo pod drops random 10 bionic prosthetics,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechSerumHealerDrop.label,Healer serum drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechSerumHealerDrop.description,Cargo pod drops 5 Mechanoid healer serum,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomLegendaryDrop.label,Random Legendary reward,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomLegendaryDrop.description,"Instead of picking up a specific Excellent-level reward, obtain a completely random Legendary-level reward",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodPawnJoins.label,Pawns join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodPawnJoins.description,A group of 3 pawns worth a minimum 100 and up to 175 Combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodResourceDrop.label,Resource drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodResourceDrop.description,"Cargo pods drop 500 wood, 500 steel, 30 components and 200 plasteel",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodComponentDrop.label,Components drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodComponentDrop.description,"Cargo pods drop 60 components, 15 advanced components",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodFoodAndMedicineDrop.label,Food and medicine drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodFoodAndMedicineDrop.description,Cargo pods drop 100 survival meals and 100 medicine,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodFuelDrop.label,Fuel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodFuelDrop.description,"Cargo pods drop 800 chemfuel, 800 wood and 250 uranium",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodWeaponsDrop.label,Good weapons drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodWeaponsDrop.description,"Cargo pods 3 random weapons, quality is Good",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodArmorDrop.label,Good armor drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodArmorDrop.description,"Cargo pods 3 random pieces of armor, quality is Good",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodCashDrop.label,Cash,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodCashDrop.description,"Cargo pods drop 5000 silver, 250 gold",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_DelayBy7.label,Delay next wave,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_DelayBy7.description,Next wave is delayed by 7 days,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CombatAnimalDrop.label,Combat Animal drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CombatAnimalDrop.description,"Cargo pod drops 5 random, tamed combat animals",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodTextileDrop.label,Textile drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodTextileDrop.description,Cargo pod drops 1000 random pieces of leather or textile,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodSkillBoost.label,Skill boost,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodSkillBoost.description,Improve every skill of every pawn under your control by 2,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodReseachBoost.label,Research boost,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodReseachBoost.description,Instantly research 5 random research projects you meet prerequisites for,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Weaken50.label,Weaken next wave,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Weaken50.description,Next wave only has 50% Combat points it would normally have,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Allies.label,Allies!,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Allies.description,"Next wave also brings allies that are 2x the regular size, to help you",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodArchotechArtifactsDrop.label,Archotech artifacts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodArchotechArtifactsDrop.description,Receive 5 random archotech items (can be minified structures),description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_OrbitalTargeterPowerBeamDrop.label,Orbital beam targeter,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_OrbitalTargeterPowerBeamDrop.description,Receive an orbital beam targeter,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_OrbitalTargeterBombardmentDrop.label,Orbital bombardment targeter,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_OrbitalTargeterBombardmentDrop.description,Receive an orbital bombardment targeter,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_TornadoGeneratorDrop.label,Tornado generator,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_TornadoGeneratorDrop.description,Receive a tornado generator,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodDrugsDrop.label,Drugs drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodDrugsDrop.description,"Receive 10 Ambrosia, 10 psychite tea, 20 beer, 20 smokeleaf joints, 20 flake, 20 yayo, 20 wake-up, 20 go juice",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodProstheticsDrop.label,Prosthetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GoodProstheticsDrop.description,Cargo pod drops 5 random low-level prosthetics and 5 bionic prosthetics,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomExcellentDrop.label,Random Excellent reward,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomExcellentDrop.description,"Instead of picking up a specific Good-level reward, obtain a completely random Excellent-level reward",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_OrbitalTraderArrival.label,Orbital Trader Arrival,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_OrbitalTraderArrival.description,Send a random orbital trader,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MercenaryJoins.label,Pawns join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MercenaryJoins.description,A group of 5 mercenary PawnKindDef pawns join,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryResourceDrop.label,Resource drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryResourceDrop.description,"Cargo pods drop 3000 wood, 3000 steel, 100 components, 50 advanced components, 500 plasteel",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SurvivalMeansDrop.label,Survival means drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SurvivalMeansDrop.description,"Cargo pods drop 250 survival meals, 50 glitterworld medicine, 5 Mechanite healer mech serums and 200 medicine",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryFuelDrop.label,Fuel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryFuelDrop.description,"Cargo pods drop 2000 chemfuel, 2000 wood and 800 uranium",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryGearDrop.label,Legendary gear drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryGearDrop.description,"Cargo pods 5 random weapons and 5 random armors drop, quality is Legendary",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CashAndRiches.label,Cash and Riches,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CashAndRiches.description,"Cargo pods drop 25000 silver, 1000 gold, 1000 Jade",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ThrumboDrop.label,Thrumbo drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ThrumboDrop.description,Cargo pod drops 3 tamed thrumbos,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendarySkillBoost.label,Skill boost,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendarySkillBoost.description,Improve every skill of every pawn under your control by 5,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ArchotechProstheticsDrop.label,Archotech prosthetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ArchotechProstheticsDrop.description,Cargo pod drops random 10 archotech body parts,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MassHeal.label,Mass Heal,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MassHeal.description,Instantly heals all the wounds on all pawns under player control,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalPawnJoins.label,Pawn joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalPawnJoins.description,A single pawn worth minimum 50 and up to 125 Combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalResourceDrop.label,Resource drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalResourceDrop.description,"Cargo pods drop 250 wood, 250 steel, 10 components",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalComponentDrop.label,Component drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalComponentDrop.description,"Cargo pods drop 20 components, 5 advanced components",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalFoodAndMedicineDrop.label,Food and medicine drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalFoodAndMedicineDrop.description,Cargo pods drop 30 survival meals and 30 medicine,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_UraniumDrop.label,Uranium drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_UraniumDrop.description,Cargo pods drop 100 uranium,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalFuelDrop.label,Fuel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalFuelDrop.description,Cargo pods drop 500 chemfuel,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PlasteelDrop.label,Plasteel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PlasteelDrop.description,Cargo pods drop 100 plasteel,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalWeaponsDrop.label,Normal weapons drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalWeaponsDrop.description,"Cargo pods 3 random weapons, quality is normal",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalCashDrop.label,Cash,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalCashDrop.description,Cargo pods drop 3000 silver,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CaravanArrival.label,Caravan arrival,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CaravanArrival.description,A random caravan arrives,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_DelayBy3.label,Delay next wave,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_DelayBy3.description,Next wave is delayed by 3 days,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalAnimalDrop.label,Animal drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalAnimalDrop.description,"Cargo pod drops 2 random, tamed animals",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalTextileDrop.label,Textile drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalTextileDrop.description,Cargo pod drops 400 random pieces of leather or textile,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MiniturretDrop.label,Miniturret drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MiniturretDrop.description,Cargo pod drops 3 minified mini-turrets,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalReseachBoost.label,Research boost,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalReseachBoost.description,Instantly research 3 random research projects you meet prerequisites for,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalProstheticsDrop.label,Prosthetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_NormalProstheticsDrop.description,Cargo pod drops 5 random low-level prosthetics,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomGoodDrop.label,Random Good reward,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomGoodDrop.description,"Instead of picking up a specific Normal-level reward, obtain a completely random Good-level reward",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MeteoriteImpact.label,Meteorite impact,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MeteoriteImpact.description,Meteorite impact,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PsychicSoothe.label,Psychic Soothe,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PsychicSoothe.description,Psychic soothe,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SuperNanitesDrop.label,Super-nanites drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SuperNanitesDrop.description,Cargo pod drops 5 super-nanites.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomLabDrop.label,Lab part drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomLabDrop.description,Cargo pod drop one gene-tailoring lab part.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryRandomLabDrop.label,Lab parts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LegendaryRandomLabDrop.description,Cargo pod drops 3 random gene-tailoring lab parts.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_IncubatorDrop.label,Incubator drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_IncubatorDrop.description,Cargo pod drop one incubator.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GenomeDrop.label,Genomes drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GenomeDrop.description,Cargo pod drops 5 random genomes.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PlasmaWeaponsDrop.label,Plasma weapons drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PlasmaWeaponsDrop.description,Cargo pod drops 3 random plasma weapons.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CryoGearDrop.label,Crypto gears drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_CryoGearDrop.description,Cargo pod drops 3 random crypto gears.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LaserWeaponsDrop.label,Laser weapons drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LaserWeaponsDrop.description,Cargo pod drops 3 random laser weapons.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_HeavyWeaponDrop.label,Heavy weapon drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_HeavyWeaponDrop.description,Cargo pod drop one random heavy weapon and one exoskeleton frame.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_BooksDrop.label,Books drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_BooksDrop.description,Cargo pods 3 random books.,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorPawnJoins.label,Pawn joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorPawnJoins.description,A single pawn worth up to 50 Combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_WoodDrop.label,Wood drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_WoodDrop.description,Cargo pods drop 250 wood,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SteelDrop.label,Steel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SteelDrop.description,Cargo pods drop 250 steel,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_StoneDrop.label,Stone drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_StoneDrop.description,Cargo pods drop 250 stone blocks,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FoodDrop.label,Food drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FoodDrop.description,Cargo pods drop 30 survival meals,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MedicineDrop.label,Medicine drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MedicineDrop.description,Cargo pods drop 30 medicine,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorFuelDrop.label,Fuel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorFuelDrop.description,Cargo pods drop 200 chemfuel,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorWeaponsDrop.label,Poor weapons drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorWeaponsDrop.description,"Cargo pods 3 random weapons, maximum quality is poor",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorCashDrop.label,Cash,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorCashDrop.description,Cargo pods drop 1000 silver,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PoorAnimalDrop.label,Animal drop,label,VSEWW.RPawnRewardDef/VSEWW.RPawnRewardDef.xml,def
-VSEWW_PoorAnimalDrop.description,"Cargo pod drops a random, tamed animal",description,VSEWW.RPawnRewardDef/VSEWW.RPawnRewardDef.xml,def
-VSEWW_LeatherDrop.label,Leather drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_LeatherDrop.description,Cargo pod drops 300 random pieces of leather,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomNormalDrop.label,Random normal reward,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomNormalDrop.description,"Instead of picking up a specific Poor-level reward, obtain a completely random Normal-level reward",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FactoryStarterDrop.label,Factory starter drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FactoryStarterDrop.description,Cargo pod drops 150 steel and 5 mechanoid components,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FactoryExpansionDrop.label,Factory expansion drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FactoryExpansionDrop.description,Cargo pod drops 400 steel and 10 mechanoid components and 20 industrial components,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VESWW_OrbitalBombardement.label,Orbital bombardement,label,GameConditionDef/GameConditionDef.xml,def
-VESWW_OrbitalBombardement.description,Orbital bombardement target your colony map.,description,GameConditionDef/GameConditionDef.xml,def
-VESWW_OrbitalBombardement.endMessage,The orbital bombardement is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-VESWW_OrbitalBombardement.letterText,Orbital bombardement,letterText,GameConditionDef/GameConditionDef.xml,def
-VESWW_FullMapFlashstorm.label,Flashstorm,label,GameConditionDef/GameConditionDef.xml,def
-VESWW_FullMapFlashstorm.description,Flashstorm on your whole colony map.,description,GameConditionDef/GameConditionDef.xml,def
-VESWW_FullMapFlashstorm.endMessage,The flashstorm is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-VESWW_FullMapFlashstorm.letterText,Flashstorm,letterText,GameConditionDef/GameConditionDef.xml,def
-VESWW_MeteorStorm.label,meteor storm,label,GameConditionDef/GameConditionDef.xml,def
-VESWW_MeteorStorm.description,Meteor storm on your whole colony map.,description,GameConditionDef/GameConditionDef.xml,def
-VESWW_MeteorStorm.endMessage,The meteor storm is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-VESWW_MeteorStorm.letterText,Flashstorm,letterText,GameConditionDef/GameConditionDef.xml,def
-VSE_WinstonWave.label,Winston Wave,label,StorytellerDef/StorytellerDef.xml,def
-VSE_WinstonWave.description,"Winston is a battle-hardened combat expert, and he believes that through combat, one can find themselves for who they really are. Every day you will be attacked by enemy waves increasing in size, but you will be rewarded for each victory.",description,StorytellerDef/StorytellerDef.xml,def
-VESWW_RewardDropSpot.label,reward drop spot,label,ThingDef/ThingDef.xml,def
-VESWW_RewardDropSpot.description,Used to mark where rewards should drops,description,ThingDef/ThingDef.xml,def
-AA_NormalFleetDrop.label,Call fleet support,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_NormalFleetDrop.description,Cargo pod summons 5 tamed Aerofleet,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_NormalLiskSquad.label,Call lisk squad,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_NormalLiskSquad.description,Cargo pod summons 2 tamed 'lisks,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_GoodFleetDrop.label,Call fleet support,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_GoodFleetDrop.description,Cargo pod summons 10 tamed Aerofleet,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_GoodLiskSquad.label,Call lisk squad,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_GoodLiskSquad.description,Cargo pod summons 5 tamed 'lisks,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_ExcellentFleetDrop.label,Call fleet support,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_ExcellentFleetDrop.description,Cargo pod summons 10 tamed Aerofleet and 5 colossal Aerofleet,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_ExcellentLiskSquad.label,Call lisk squad,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_ExcellentLiskSquad.description,Cargo pod summons 8 tamed 'lisks,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_GallatrossDrop.label,Gallatross drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AA_GallatrossDrop.description,Cargo pod drops 1 tamed gallatross,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_NormalPrefabReward.label,Low value prefab,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_NormalPrefabReward.description,Cargo pod contains one low value prefab,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_GoodPrefabReward.label,Medium value prefab,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_GoodPrefabReward.description,Cargo pod contains one medium value prefab,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_ExcellentPrefabReward.label,High value prefab,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_ExcellentPrefabReward.description,Cargo pod contains one high value prefab,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_LegendaryPrefabReward.label,Legendary value prefab,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-AP_LegendaryPrefabReward.description,Cargo pod contains one legendary value prefab,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardNormal.label,Shard drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardNormal.description,Receive a single scavenged fragment of dark archotechnology,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardExcellent.label,Shard drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardExcellent.description,Receive five scavenged fragments of dark archotechnology,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GhoulNormal.label,Ghoul joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GhoulNormal.description,A single ghoul joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GhoulExcellent.label,Ghouls join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GhoulExcellent.description,A group of 5 ghouls joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShamblersNormal.label,Shamblers join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShamblersNormal.description,A horde of 10 shamblers joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShamblersExcellent.label,Shamblers join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShamblersExcellent.description,A horde of 30 shamblers joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardArtifactsDropGood.label,Shard artifacts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardArtifactsDropGood.description,Receive 4 random shard artifact items,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardArtifactsDropExcellent.label,Shard artifacts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_ShardArtifactsDropExcellent.description,Receive 7 random shard artifact items,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SerumsGood.label,Serum drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SerumsGood.description,Receive 5 random serums,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SerumsExcellent.label,Serum drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_SerumsExcellent.description,Receive 10 random serums,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsNormal.label,Genetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsNormal.description,Receive 3 random genepacks,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsGood.label,Genetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsGood.description,Receive 5 random genepacks,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsExcellent.label,Genetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsExcellent.description,"Receive 7 random genepacks, an archite capsule and three gene banks",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsLegendary.label,Genetics drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GeneticsLegendary.description,"Receive 20 random genepacks, 10 archite capsules and 10 gene banks",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorNormal.label,Mechanitor drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorNormal.description,Receive three random subcores and a random mech chip,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorGood.label,Mechanitor drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorGood.description,"Receive five random subcores, a random mech chip and a mech booster",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorExcellent.label,Mechanitor drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorExcellent.description,"Receive five random subcores, two random mech chips, three random mechanitor implants and an assortment of mech boosters",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorLegendary.label,Mechanitor drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_MechanitorLegendary.description,"Receive ten random subcores, five random mech chips, five random mechanitor implants and an assortment of mech boosters",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Poor.label,Xenohuman joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Poor.description,A single xenohuman worth up to 50 combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Normal.label,Xenohuman joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Normal.description,A single xenohuman worth minimum 50 and up to 125 Combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Good.label,Xenohumans join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Good.description,A group of 3 xenohumans worth a minimum 100 and up to 175 combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Excellent.label,Xenohumans join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Excellent.description,A group of 5 xenohumans worth a minimum of 175 combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Legendary.label,Xenohumans join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomXenotypeJoins_Legendary.description,A group of 5 mercenary xenohuman colonists join,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomSanguophage_Excellent.label,Sanguophage joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomSanguophage_Excellent.description,A single sanguophage worth a minimum of 225 combat points joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomSanguophage_Legendary.label,Sanguophages join,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RandomSanguophage_Legendary.description,Three sanguophages worth a minimum of 250 combat points join the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsPoor.label,Mechanoids drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsPoor.description,Receive a militor,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsNormal.label,Mechanoids drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsNormal.description,Receive 3 militors,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsGood.label,Mechanoids drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsGood.description,"Receive a lancer, a scyther and a scorcher",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsExcellent.label,Mechanoids drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsExcellent.description,"Receive a centipede burner, a centipede blaster and a tesseron",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsLegendary.label,Mechanoids drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_FriendlyMechanoidsLegendary.description,"Receive 2 centipede blasters, 5 militors, a centurion and a diabolus",description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GiverDrop.label,Giver drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_GiverDrop.description,Cargo pod drops a Giver to help your colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PsylinkNeuroformer.label,Psylink neuroformer,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PsylinkNeuroformer.description,Cargo pod drops a psylink neuroformer,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RetorePsyfocus.label,Recharge psyfocus,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_RetorePsyfocus.description,Fully recharge the psyfocus of all the colony's psycasters,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Honor_Good.label,Receive honor,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Honor_Good.description,A random colonist will receive 10 honor with the Empire,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Honor_Excellent.label,Receive honor,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Honor_Excellent.description,A random colonist will receive 25 honor with the Empire,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Honor_Legendary.label,Receive honor,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Honor_Legendary.description,A random colonist will receive 50 honor with the Empire,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_IntelDrop.label,Intel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_IntelDrop.description,Cargo pod drops 15 intel,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_IntelDropExcellent.label,Intel drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_IntelDropExcellent.description,Cargo pod drops 50 intel and 5 critical intel,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_InsectJellyNormal.label,Insect jelly drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_InsectJellyNormal.description,Cargo pod drops 1200 insect jelly,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_InsectJellyGood.label,Insect jelly drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_InsectJellyGood.description,Cargo pod drops 2000 insect jelly and 500 royal jelly,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PherocoreNormal.label,Pherocore drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PherocoreNormal.description,Cargo pod drops a random pherocore,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PherocoreExcellent.label,Pherocore drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PherocoreExcellent.description,Cargo pod drops 5 random pherocores,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PherocoreLegendary.label,Pherocore drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_PherocoreLegendary.description,Cargo pod drops 10 random pherocores,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Excellent.label,Warcasket joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Excellent.description,A colonist in a warcasket joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Legendary.label,Warcasket joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Legendary.description,A colonist in a heavy warcasket joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Legendary_Pyro.label,Warcasket joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Legendary_Pyro.description,A colonist in a pyro warcasket joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Legendary_Artillery.label,Warcasket joins,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_Warcasket_Legendary_Artillery.description,A colonist in an artillery warcasket joins the colony,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_VehiclePartsDrop.label,Vehicle parts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_VehiclePartsDrop.description,Cargo pod drops 10 of each tier 1 vehicle component,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_VehiclePartsDropLegendary.label,Vehicle parts drop,label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
-VSEWW_VehiclePartsDropLegendary.description,Cargo pod drops 40 of every vehicle component,description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VESWW.ModName,Winston Waves,VESWW.ModName,Misc.xml,keyed
+VSEWW_Removed,Invalid modifier (this was a modded item from a removed mod),VSEWW_Removed,Misc.xml,keyed
+VESWW.AllowSpaceRaids,[Odyssey] Allow raids on space maps:,VESWW.AllowSpaceRaids,Misc.xml,keyed
+VESWW.AllowSpaceRaidsTip,Allows raids to occur in Odyssey space biomes. Requires map reload to take effect.,VESWW.AllowSpaceRaidsTip,Misc.xml,keyed
+VESWW.FactionMultipliers,Faction weight and strength multipliers,VESWW.FactionMultipliers,Misc.xml,keyed
+VESWW.WeightMultiplier,Weight multiplier,VESWW.WeightMultiplier,Misc.xml,keyed
+VESWW.StrengthMultiplier,Strength multiplier,VESWW.StrengthMultiplier,Misc.xml,keyed
+VESWW.WeightMultiplierTip,Multiplier (0 to 10) applied to the chance of this faction being picked for a raid.,VESWW.WeightMultiplierTip,Misc.xml,keyed
+VESWW.StrengthMultiplierTip,Multiplier (0 to 10) applied to raid points if this faction is picked.,VESWW.StrengthMultiplierTip,Misc.xml,keyed
+VESWW.OpenFactionMultipliers,Configure faction weight and strength multipliers,VESWW.OpenFactionMultipliers,Misc.xml,keyed
+VESWW.Hostile,hostile,VESWW.Hostile,Misc.xml,keyed
+VESWW.Allied,allied,VESWW.Allied,Misc.xml,keyed
+VESWW.Neutral,neutral,VESWW.Neutral,Misc.xml,keyed
+VESWW.Unknown,unknown,VESWW.Unknown,Misc.xml,keyed
+VESWW.IgnoreBaseCommonality,Ignore base raid commonality curve,VESWW.IgnoreBaseCommonality,Misc.xml,keyed
+VESWW.IgnoreBaseCommonalityTip,"When enabled, the faction's built-in RaidCommonalityFromPoints curve is ignored entirely, and only your weight multiplier decides the chance of that faction raiding.",VESWW.IgnoreBaseCommonalityTip,Misc.xml,keyed
+VESWW_DeathSuperAcidifier.label,死亡超级酸化剂,label,HediffDef/BodyPart.xml,def
+VESWW_DeathSuperAcidifier.labelNoun,死亡超级酸化剂,labelNoun,HediffDef/BodyPart.xml,def
+VESWW_DeathSuperAcidifier.description,安装的死亡超级酸化器。,description,HediffDef/BodyPart.xml,def
+VESWW_DeathSuperAcidifier.label,death super acidifier,label,ThingDef/BodyPart.xml,def
+VESWW_DeathSuperAcidifier.description,"A chest implant for preventing enemy use of captured equipment and bionic. Upon the user's death, it releases powerful chemicals that dissolve the user. Sometimes used to prevent being captured.",description,ThingDef/BodyPart.xml,def
+VESWW_InstallDeathSuperAcidifier.label,安装死亡超级酸化器,label,RecipeDef/BodyPart.xml,def
+VESWW_InstallDeathSuperAcidifier.description,安装死亡超级酸化器。,description,RecipeDef/BodyPart.xml,def
+VESWW_InstallDeathSuperAcidifier.jobString,安装死亡超级酸化器。,jobString,RecipeDef/BodyPart.xml,def
+VESWW_IncreasedStats.label,增加统计数据,label,HediffDef/HediffStatIncrease.xml,def
+VESWW_IncreasedStats.description,作为温斯顿的对手，统计数据有所增加,description,HediffDef/HediffStatIncrease.xml,def
+VESWW_NoPain.label,没有疼痛,label,HediffDef/ModifiersHediffs.xml,def
+VESWW_NoPain.description,没有疼痛。,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_AdrenalineRush.label,adrenaline rush,label,HediffDef/ModifiersHediffs.xml,def
+VSEWW_AdrenalineRush.description,This person will become much more dangerous when below 75% health.,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_Regenerator.label,regenerator,label,HediffDef/ModifiersHediffs.xml,def
+VSEWW_Regenerator.description,This person regenerates their health at an increased rate.,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_Sprinter.label,短跑运动员,label,HediffDef/ModifiersHediffs.xml,def
+VSEWW_Sprinter.description,快速冲刺。,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_Boom.label,繁荣,label,HediffDef/ModifiersHediffs.xml,def
+VSEWW_Boom.description,繁荣！,description,HediffDef/ModifiersHediffs.xml,def
+VESWW_Veterans.label,老将,label,HediffDef/ModifiersHediffs.xml,def
+VESWW_Veterans.description,老将,description,HediffDef/ModifiersHediffs.xml,def
+VESWW_Ninja.label,忍者,label,HediffDef/ModifiersHediffs.xml,def
+VESWW_Ninja.description,忍者,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_BulletSponge.label,子弹海绵,label,HediffDef/ModifiersHediffs.xml,def
+VSEWW_BulletSponge.description,子弹海绵,description,HediffDef/ModifiersHediffs.xml,def
+VESWW_BulletProof.label,防弹,label,HediffDef/ModifiersHediffs.xml,def
+VESWW_BulletProof.description,防弹,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_GlassCannons.label,glass cannon,label,HediffDef/ModifiersHediffs.xml,def
+VSEWW_GlassCannons.description,This person deals greatly increased damage but also takes much higher damage.,description,HediffDef/ModifiersHediffs.xml,def
+VSEWW_DoubleTrouble.label,双重麻烦,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_DoubleTrouble.description,团队规模（以点为单位）增加了一倍,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BulletSponges.label,子弹海绵,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BulletSponges.description,敌人的生命值加倍,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Sprinters.label,短跑运动员,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Sprinters.description,所有敌人的移动速度加倍,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_AdrenalineRush.label,Adrenaline rush,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_AdrenalineRush.description,Enemies will become faster and more dangerous as their health decreases,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Veterans.label,退伍军人,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Veterans.description,敌人的所有统计数据（操控、视线等）乘以 x1.5,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Boom.label,Boom!,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Boom.description,All enemies explode when killed,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Regenerators.label,Regenerators,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Regenerators.description,All enemies regenerate their health at an increased rate,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Reinforcements.label,援军,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Reinforcements.description,在击败大约 20% 的团队规模后，敌人会收到来自同一阵营的增援，其价值相当于初始浪潮规模的 50%,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_OrbitalBombardment.label,轨道轰击,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_OrbitalBombardment.description,波动期间，轨道轰炸落在整个地图上,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Flashstorm.label,闪电风暴,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Flashstorm.description,在波浪期间，地图上会出现暴风雨，并且不会触发降雨来扑灭火焰,description,VSEWW.ModifierDef/Modifiers.xml,def
+VESWW_ToxicFallout.label,Toxic fallout,label,VSEWW.ModifierDef/Modifiers.xml,def
+VESWW_ToxicFallout.description,"During the wave, a toxic fallout is present on the map",description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Ninjas.label,忍者,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Ninjas.description,所有敌人在前 30 秒内都是 隐形,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Bulletproof.label,防弹,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Bulletproof.description,所有敌人的天生护甲增加 50%,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_GlassCannons.label,Glass cannons,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_GlassCannons.description,Enemies deal greatly increased damage but also take much higher damage. Lower raid size in points.,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_NoPainNoGain.label,没有痛苦就没有收获,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_NoPainNoGain.description,所有敌人都不会感到痛苦,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_NoRetreat.label,没有退路！,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_NoRetreat.description,敌人不会退却,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_AcidifiersForEveryone.label,适合所有人的酸化剂！,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_AcidifiersForEveryone.description,所有敌人都有死亡酸化剂,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BodyModder.label,身体改装者,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BodyModder.description,所有敌人都使用仿生部件。降低团队规模（以点数为单位）。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_SniperForEveryone.label,适合所有人的狙击手！,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_SniperForEveryone.description,所有敌人都会有一名狙击手。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ShotgunForEveryone.label,Shotguns for everyone!,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ShotgunForEveryone.description,All enemies get a pump shotgun.,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BulletHell.label,Bullet hell,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BulletHell.description,All enemies get a minigun. Lower raid size in points.,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_OnlyMelee.label,仅限近战！,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_OnlyMelee.description,所有的棋子都有近战武器和盾带。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ToxicSquad.label,Toxic squad,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ToxicSquad.description,All pawns get a a toxbomb launcher.,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ChargeForEveryone.label,为大家充电武器！,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ChargeForEveryone.description,所有敌人都有冲锋武器。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_StrategicApproach.label,战略方针,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_StrategicApproach.description,敌人使用手榴弹、火箭发射器和狙击手的组合。波袭点乘以 0.7。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_MeteorStorm.label,流星风暴,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_MeteorStorm.description,在波浪期间，流星落在地图上。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BigBosses.label,大老板,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_BigBosses.description,所有的敌人都是雇佣兵。波袭击点被除以二。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Animals.label,Combat animals,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Animals.description,Enemies will be assisted by several combat animals.,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Mystery.label,神秘,label,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_Mystery.description,已应用随机修改器。你很快就会发现它。,description,VSEWW.ModifierDef/Modifiers.xml,def
+VSEWW_ExcellentPawnJoins.label,棋子加入,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentPawnJoins.description,一组 5 个拥有至少 175 战斗点的棋子加入殖民地,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentResourceDrop.label,资源掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentResourceDrop.description,货舱掉落 1000 个木材、1000 个钢铁、60 个组件、20 个高级组件和 300 个塑料,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentFoodAndMedicineDrop.label,食物和药品掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentFoodAndMedicineDrop.description,货舱掉落 120 份生存餐食、20 份闪光世界药品和 100 份药品,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentFuelDrop.label,燃油下降,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentFuelDrop.description,货舱掉落 1000 化学燃料、1000 木材和 400 铀,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentWeaponDrop.label,优秀的武器掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentWeaponDrop.description,货舱5种随机武器，品质极佳,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentArmorDrop.label,优秀的护甲掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentArmorDrop.description,货舱 5 件随机装甲，质量极佳,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentCashDrop.label,现金,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentCashDrop.description,货舱掉落 10000 银、500 金,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_DelayBy15.label,延迟下一波,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_DelayBy15.description,下一波推迟15天,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_WargDrop.label,座狼掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_WargDrop.description,货舱掉落 10 只驯服的座狼,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentSkillBoost.label,技能提升,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentSkillBoost.description,将你控制下的每个 pawn 的每项技能提高 3 点,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentReseachBoost.label,研究推动,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentReseachBoost.description,立即研究您满足先决条件的 8 个随机研究项目,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentArchotechArtifactsDrop.label,Archotech 文物掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentArchotechArtifactsDrop.description,接收 8 个随机的考古科技物品（可以是缩小的结构）,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_TargetersDrop.label,目标下降,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_TargetersDrop.description,接收轨道光束瞄准器、轨道轰击瞄准器和龙卷风发生器,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentDrugsDrop.label,毒品掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentDrugsDrop.description,收到 100 仙草、100 精神茶、200 啤酒、200 烟叶烟叶、200 片、200 yayo、200 唤醒、200 go 果汁,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentProstheticsDrop.label,假肢掉落,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_ExcellentProstheticsDrop.description,货舱随机掉落 10 个仿生假肢,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_MechSerumHealerDrop.label,治疗血清滴,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_MechSerumHealerDrop.description,货舱掉落 5 种机械治疗者血清,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_RandomLegendaryDrop.label,随机传奇奖励,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_RandomLegendaryDrop.description,获得完全随机的传奇级奖励，而不是获得特定的卓越级奖励,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+VSEWW_GoodPawnJoins.label,棋子加入,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodPawnJoins.description,一组价值至少 100 点、最多 175 点战斗点的 3 个棋子加入殖民地,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodResourceDrop.label,资源掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodResourceDrop.description,货舱掉落 500 个木材、500 个钢铁、30 个部件和 200 个塑料,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodComponentDrop.label,元件掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodComponentDrop.description,货舱掉落 60 个组件、15 个高级组件,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodFoodAndMedicineDrop.label,食物和药品掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodFoodAndMedicineDrop.description,货舱掉落 100 份生存食物和 100 份药品,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodFuelDrop.label,燃油下降,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodFuelDrop.description,货舱掉落 800 化学燃料、800 木材和 250 铀,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodWeaponsDrop.label,好武器掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodWeaponsDrop.description,货舱3种随机武器，质量很好,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodArmorDrop.label,不错的护甲掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodArmorDrop.description,货舱 3 件随机装甲，质量很好,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodCashDrop.label,现金,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodCashDrop.description,货舱掉落 5000 银、250 金,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_DelayBy7.label,延迟下一波,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_DelayBy7.description,下一波推迟7天,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_CombatAnimalDrop.label,战斗动物掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_CombatAnimalDrop.description,货舱随机掉落 5 只驯服的战斗动物,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodTextileDrop.label,纺织滴,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodTextileDrop.description,货舱随机掉落 1000 块皮革或纺织品,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodSkillBoost.label,技能提升,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodSkillBoost.description,将你控制下的每个 pawn 的每项技能提高 2 点,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodReseachBoost.label,研究推动,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodReseachBoost.description,立即研究您满足先决条件的 5 个随机研究项目,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_Weaken50.label,下一波减弱,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_Weaken50.description,下一波只有正常情况下 50% 的战斗点数,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_Allies.label,盟国！,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_Allies.description,下一波还带来了两倍于常规尺寸的盟友来帮助你,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodArchotechArtifactsDrop.label,Archotech 文物掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodArchotechArtifactsDrop.description,收到 5 个随机的考古科技物品（可以是缩小的结构）,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_OrbitalTargeterPowerBeamDrop.label,轨道光束瞄准器,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_OrbitalTargeterPowerBeamDrop.description,接收轨道光束瞄准器,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_OrbitalTargeterBombardmentDrop.label,轨道轰击目标器,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_OrbitalTargeterBombardmentDrop.description,接收轨道轰炸目标器,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_TornadoGeneratorDrop.label,龙卷风发生器,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_TornadoGeneratorDrop.description,接收龙卷风发生器,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodDrugsDrop.label,毒品掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodDrugsDrop.description,收到 10 仙草、10 精神茶、20 啤酒、20 烟叶关节、20 片、20 野鱼、20 唤醒、20 果汁,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodProstheticsDrop.label,假肢掉落,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_GoodProstheticsDrop.description,货舱随机掉落 5 个低级假肢和 5 个仿生假肢,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_RandomExcellentDrop.label,随机优秀奖励,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_RandomExcellentDrop.description,获得完全随机的优秀级别奖励，而不是获得特定的良好级别奖励,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_OrbitalTraderArrival.label,轨道交易者抵达,label,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_OrbitalTraderArrival.description,随机发送一位轨道交易员,description,VSEWW.RewardDef/GoodRewards.xml,def
+VSEWW_MercenaryJoins.label,棋子加入,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_MercenaryJoins.description,一组 5 名雇佣兵 PawnKindDef 棋子加入,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendaryResourceDrop.label,资源掉落,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendaryResourceDrop.description,货舱掉落 3000 个木材、3000 个钢铁、100 个组件、50 个高级组件、500 个塑料,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_SurvivalMeansDrop.label,生存意味着掉落,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_SurvivalMeansDrop.description,货舱掉落 250 份生存餐、50 份闪光世界药品、5 份机械治疗机甲血清和 200 份药品,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendaryFuelDrop.label,燃油下降,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendaryFuelDrop.description,货舱掉落 2000 化学燃料、2000 木材和 800 铀,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendaryGearDrop.label,传奇装备掉落,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendaryGearDrop.description,货舱掉落 5 件随机武器和 5 件随机护甲，品质传奇,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_CashAndRiches.label,现金和财富,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_CashAndRiches.description,货舱掉落 25000 银、1000 金、1000 玉,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_ThrumboDrop.label,击球下降,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_ThrumboDrop.description,货舱掉落 3 个驯服的巨兽,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendarySkillBoost.label,技能提升,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_LegendarySkillBoost.description,将你控制下的每个 pawn 的每项技能提高 5 点,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_ArchotechProstheticsDrop.label,Archotech假肢掉落,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_ArchotechProstheticsDrop.description,货舱随机掉落 10 个 archotech 身体部位,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_MassHeal.label,集体治疗,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_MassHeal.description,立即治愈玩家控制下所有棋子的所有伤口,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+VSEWW_NormalPawnJoins.label,典当加盟,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalPawnJoins.description,一个价值最少 50 点、最多 125 点战斗点的 pawn 加入殖民地,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalResourceDrop.label,资源掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalResourceDrop.description,货舱掉落 250 个木头、250 个钢、10 个组件,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalComponentDrop.label,元件掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalComponentDrop.description,货舱掉落 20 个组件、5 个高级组件,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalFoodAndMedicineDrop.label,食物和药品掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalFoodAndMedicineDrop.description,货舱掉落 30 份生存餐食和 30 份药品,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_UraniumDrop.label,铀滴,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_UraniumDrop.description,货舱掉落 100 颗铀,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalFuelDrop.label,燃油下降,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalFuelDrop.description,货舱掉落 500 化学燃料,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_PlasteelDrop.label,塑钢滴,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_PlasteelDrop.description,货舱掉落 100 塑料,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalWeaponsDrop.label,普通武器掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalWeaponsDrop.description,货舱3个随机武器，质量一般,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalCashDrop.label,现金,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalCashDrop.description,货舱掉落 3000 银子,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_CaravanArrival.label,大篷车抵达,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_CaravanArrival.description,一支随机商队抵达,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_DelayBy3.label,延迟下一波,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_DelayBy3.description,下一波延迟 3 天,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalAnimalDrop.label,动物掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalAnimalDrop.description,货舱随机掉落 2 只已驯服的动物,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalTextileDrop.label,纺织滴,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalTextileDrop.description,货舱随机掉落 400 块皮革或纺织品,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_MiniturretDrop.label,微型炮塔掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_MiniturretDrop.description,货舱掉落 3 个小型炮塔,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalReseachBoost.label,研究推动,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalReseachBoost.description,立即研究您满足先决条件的 3 个随机研究项目,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalProstheticsDrop.label,假肢掉落,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_NormalProstheticsDrop.description,货舱随机掉落 5 个低级假肢,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_RandomGoodDrop.label,随机好奖励,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_RandomGoodDrop.description,不是获得特定的普通级别奖励，而是获得完全随机的良好级别奖励,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_MeteoriteImpact.label,陨石撞击,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_MeteoriteImpact.description,陨石撞击,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_PsychicSoothe.label,心灵抚慰,label,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_PsychicSoothe.description,心灵舒缓,description,VSEWW.RewardDef/NormalRewards.xml,def
+VSEWW_PoorPawnJoins.label,典当加盟,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorPawnJoins.description,一个价值高达 50 点战斗点的 pawn 加入殖民地,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_WoodDrop.label,木滴,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_WoodDrop.description,货舱掉落 250 木材,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_SteelDrop.label,钢滴,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_SteelDrop.description,货舱掉落 250 钢,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_StoneDrop.label,石滴,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_StoneDrop.description,货舱掉落 250 块石块,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_FoodDrop.label,食物掉落,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_FoodDrop.description,货舱掉落 30 份生存餐食,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_MedicineDrop.label,药滴,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_MedicineDrop.description,货舱掉落 30 药品,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorFuelDrop.label,燃油下降,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorFuelDrop.description,货舱掉落 200 化学燃料,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorWeaponsDrop.label,武器掉落很差,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorWeaponsDrop.description,货舱 3 种随机武器，最大质量很差,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorCashDrop.label,现金,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorCashDrop.description,货舱掉落 1000 银子,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorAnimalDrop.label,Animal drop,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_PoorAnimalDrop.description,"Cargo pod drops a random, tamed animal",description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_LeatherDrop.label,皮革水滴,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_LeatherDrop.description,货舱随机掉落 300 块皮革,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_BooksDrop.label,书籍掉落,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_BooksDrop.description,货舱 3 随机书籍。,description,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_RandomNormalDrop.label,随机正常奖励,label,VSEWW.RewardDef/PoorRewards.xml,def
+VSEWW_RandomNormalDrop.description,获得完全随机的正常级别奖励，而不是获得特定的低级奖励,description,VSEWW.RewardDef/PoorRewards.xml,def
+VESWW_OrbitalBombardement.label,轨道轰击,label,GameConditionDef/IncidentsMisc.xml,def
+VESWW_OrbitalBombardement.description,轨道轰炸瞄准你的殖民地地图。,description,GameConditionDef/IncidentsMisc.xml,def
+VESWW_OrbitalBombardement.endMessage,轨道轰炸即将结束。,endMessage,GameConditionDef/IncidentsMisc.xml,def
+VESWW_OrbitalBombardement.letterText,轨道轰击,letterText,GameConditionDef/IncidentsMisc.xml,def
+VESWW_OrbitalBombardement.label,orbital bombardement,label,IncidentDef/IncidentsMisc.xml,def
+VESWW_FullMapFlashstorm.label,闪电风暴,label,GameConditionDef/IncidentsMisc.xml,def
+VESWW_FullMapFlashstorm.description,整个殖民地地图上的闪电风暴。,description,GameConditionDef/IncidentsMisc.xml,def
+VESWW_FullMapFlashstorm.endMessage,闪电风暴即将结束。,endMessage,GameConditionDef/IncidentsMisc.xml,def
+VESWW_FullMapFlashstorm.letterText,闪电风暴,letterText,GameConditionDef/IncidentsMisc.xml,def
+VESWW_FullMapFlashstorm.label,full map flashstorm,label,IncidentDef/IncidentsMisc.xml,def
+VESWW_MeteorStorm.label,流星风暴,label,GameConditionDef/IncidentsMisc.xml,def
+VESWW_MeteorStorm.description,整个殖民地地图上都会出现流星风暴。,description,GameConditionDef/IncidentsMisc.xml,def
+VESWW_MeteorStorm.endMessage,流星风暴即将结束。,endMessage,GameConditionDef/IncidentsMisc.xml,def
+VESWW_MeteorStorm.letterText,闪电风暴,letterText,GameConditionDef/IncidentsMisc.xml,def
+VESWW_MeteorStorm.label,meteor storm,label,IncidentDef/IncidentsMisc.xml,def
+VESWW_ToxicFallout.label,toxic fallout,label,GameConditionDef/IncidentsMisc.xml,def
+VESWW_ToxicFallout.description,Toxic fallout targeting your colony map.,description,GameConditionDef/IncidentsMisc.xml,def
+VESWW_ToxicFallout.endMessage,The toxic fallout is ending.,endMessage,GameConditionDef/IncidentsMisc.xml,def
+VESWW_ToxicFallout.letterText,Toxic fallout,letterText,GameConditionDef/IncidentsMisc.xml,def
+VESWW_ToxicFallout.label,toxic fallout,label,IncidentDef/IncidentsMisc.xml,def
+VSE_WinstonWave.label,温斯顿波,label,StorytellerDef/Storytellers.xml,def
+VSE_WinstonWave.description,温斯顿是一位身经百战的战斗专家，他相信通过战斗，人们可以找到真正的自己。每天你都会受到越来越大的敌人的攻击，但每次胜利你都会得到奖励。,description,StorytellerDef/Storytellers.xml,def
+VESWW_RewardDropSpot.label,奖励掉落点,label,ThingDef/DropSpot.xml,def
+VESWW_RewardDropSpot.description,用于标记奖励应该掉落的位置,description,ThingDef/DropSpot.xml,def
+AA_NormalFleetDrop.label,呼叫车队支持,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_NormalFleetDrop.description,货运吊舱召唤 5 架驯服的 Aerofleet,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_NormalLiskSquad.label,呼叫链接小队,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_NormalLiskSquad.description,货舱召唤 2 个驯服的“lisk”,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_GoodFleetDrop.label,呼叫车队支持,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_GoodFleetDrop.description,货运吊舱召唤 10 架驯服的 Aerofleet,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_GoodLiskSquad.label,呼叫链接小队,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_GoodLiskSquad.description,货舱召唤 5 个驯服的“蜥蜴”,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_ExcellentFleetDrop.label,呼叫车队支持,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_ExcellentFleetDrop.description,货运吊舱召唤 10 架驯服的 Aerofleet 和 5 架巨型 Aerofleet,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_ExcellentLiskSquad.label,呼叫链接小队,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_ExcellentLiskSquad.description,货舱召唤 8 个驯服的“蜥蜴”,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_GallatrossDrop.label,加拉特罗斯掉落,label,VSEWW.RewardDef/AlphaAnimals.xml,def
+AA_GallatrossDrop.description,货舱掉落 1 只驯服的加拉罗斯,description,VSEWW.RewardDef/AlphaAnimals.xml,def
+AG_GeneTools.label,Gene tools drop,label,VSEWW.RewardDef/AlphaGenes.xml,def
+AG_GeneTools.description,Cargo pod drops 5 random gene tools,description,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Poor.label,Alpha Xenohuman joins,label,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Poor.description,A single alpha xenohuman worth up to 50 combat points joins the colony,description,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Normal.label,Alpha Xenohuman joins,label,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Normal.description,A single alpha xenohuman worth minimum 50 and up to 125 Combat points joins the colony,description,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Good.label,Alpha Xenohumans join,label,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Good.description,A group of 3 alpha xenohumans worth a minimum 100 and up to 175 combat points joins the colony,description,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Excellent.label,Alpha Xenohumans join,label,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Excellent.description,A group of 5 alpha xenohumans worth a minimum of 175 combat points joins the colony,description,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Legendary.label,Alpha Xenohumans join,label,VSEWW.RewardDef/AlphaGenes.xml,def
+VSEWW_RandomAlphaXenotypeJoins_Legendary.description,A group of 5 alpha mercenary xenohuman colonists join,description,VSEWW.RewardDef/AlphaGenes.xml,def
+AI_AnimaProsthetics.label,Animal prosthetics drop,label,VSEWW.RewardDef/AlphaImplants.xml,def
+AI_AnimaProsthetics.description,Cargo pod drops 3 random animal implants,description,VSEWW.RewardDef/AlphaImplants.xml,def
+AI_AnimaProsthetics_Excellent.label,Animal prosthetics drop,label,VSEWW.RewardDef/AlphaImplants.xml,def
+AI_AnimaProsthetics_Excellent.description,Cargo pod drops 5 random animal implants,description,VSEWW.RewardDef/AlphaImplants.xml,def
+AI_AnimaProsthetics_Legendary.label,Animal prosthetics drop,label,VSEWW.RewardDef/AlphaImplants.xml,def
+AI_AnimaProsthetics_Legendary.description,Cargo pod drops 10 random animal implants,description,VSEWW.RewardDef/AlphaImplants.xml,def
+VSEWW_FriendlyAlphaMechanoidsPoor.label,Alpha mechanoids drop,label,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsPoor.description,Receive a daggersnout,description,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsNormal.label,Alpha mechanoids drop,label,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsNormal.description,Receive 3 daggersnout,description,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsGood.label,Alpha mechanoids drop,label,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsGood.description,"Receive an aura, a fireworm and a goliath",description,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsExcellent.label,Alpha mechanoids drop,label,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsExcellent.description,"Receive a goliath, a phalanx and a two siegebreakers",description,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsLegendary.label,Alpha mechanoids drop,label,VSEWW.RewardDef/AlphaMechs.xml,def
+VSEWW_FriendlyAlphaMechanoidsLegendary.description,"Receive 2 siegemelters, a legate, 3 auras and a starfire",description,VSEWW.RewardDef/AlphaMechs.xml,def
+AP_NormalPrefabReward.label,低价值预制件,label,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_NormalPrefabReward.description,货舱包含一个低价值预制件,description,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_GoodPrefabReward.label,中等价值预制件,label,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_GoodPrefabReward.description,货舱包含一个中等价值的预制件,description,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_ExcellentPrefabReward.label,高价值预制件,label,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_ExcellentPrefabReward.description,货舱包含一个高价值的预制件,description,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_LegendaryPrefabReward.label,传奇价值预制件,label,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_LegendaryPrefabReward.description,货舱包含一个具有传奇色彩的预制件,description,VSEWW.RewardDef/AlphaPrefabs.xml,def
+AP_PoorAlphaRandomReward.label,Low value loot box,label,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_PoorAlphaRandomReward.description,Cargo pod contains one low value loot box,description,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_NormalAlphaRandomReward.label,Low value loot boxes,label,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_NormalAlphaRandomReward.description,Cargo pod contains two low value loot boxes,description,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_GoodAlphaRandomReward.label,High value loot box,label,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_GoodAlphaRandomReward.description,Cargo pod contains one high value loot box,description,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_ExcellentAlphaRandomReward.label,High value loot boxes,label,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_ExcellentAlphaRandomReward.description,Cargo pod contains three high value loot boxes,description,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_LegendaryAlphaRandomReward.label,Legendary value loot boxes,label,VSEWW.RewardDef/AlphaRandom.xml,def
+AP_LegendaryAlphaRandomReward.description,Cargo pod contains five very high value loot boxes,description,VSEWW.RewardDef/AlphaRandom.xml,def
+VSEWW_ShardNormal.label,碎片掉落,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardNormal.description,收到一个黑暗考古技术的碎片,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardExcellent.label,碎片掉落,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardExcellent.description,收到五个黑暗考古技术碎片,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_GhoulNormal.label,食尸鬼加入,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_GhoulNormal.description,一个食尸鬼加入了殖民地,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_GhoulExcellent.label,食尸鬼加入,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_GhoulExcellent.description,5 只食尸鬼加入殖民地,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShamblersNormal.label,流浪者加入,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShamblersNormal.description,10 只蹒跚者组成的部落加入了殖民地,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShamblersExcellent.label,流浪者加入,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShamblersExcellent.description,30 只漫步者加入了殖民地,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardArtifactsDropGood.label,碎片碎片掉落,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardArtifactsDropGood.description,接收 4 个随机碎片神器物品,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardArtifactsDropExcellent.label,碎片碎片掉落,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_ShardArtifactsDropExcellent.description,收到 7 个随机碎片神器物品,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_SerumsGood.label,血清滴,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_SerumsGood.description,随机收到 5 份血清,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_SerumsExcellent.label,血清滴,label,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_SerumsExcellent.description,收到 10 份随机血清,description,VSEWW.RewardDef/Anomaly.xml,def
+VSEWW_GeneticsNormal.label,遗传下降,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsNormal.description,接收 3 个随机基因包,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsGood.label,遗传下降,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsGood.description,接收 5 个随机基因包,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsExcellent.label,遗传下降,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsExcellent.description,接收 7 个随机基因包、一个 archite 胶囊和三个基因库,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsLegendary.label,遗传下降,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GeneticsLegendary.description,接收 20 个随机基因包、10 个 archite 胶囊和 10 个基因库,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorNormal.label,机械师掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorNormal.description,获得三个随机子核心和一个随机机甲芯片,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorGood.label,机械师掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorGood.description,接收五个随机子核心、一个随机机甲芯片和一个机甲助推器,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorExcellent.label,机械师掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorExcellent.description,接收五个随机子核心、两个随机机甲芯片、三个随机机械植入物和各种机甲助推器,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorLegendary.label,机械师掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_MechanitorLegendary.description,接收十个随机子核心、五个随机机甲芯片、五个随机机械植入物和各种机甲助推器,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Poor.label,异种人加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Poor.description,一名价值高达 50 点战斗点的异形人类加入殖民地,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Normal.label,异种人加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Normal.description,一名拥有最少 50 点、最多 125 点战斗点的异形人类加入殖民地,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Good.label,异形人类加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Good.description,一组价值最少 100 最多 175 战斗点的 3 名异形人类加入殖民地,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Excellent.label,异形人类加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Excellent.description,一支由 5 名至少拥有 175 战斗点的异人组成的团队加入了殖民地,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Legendary.label,异形人类加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomXenotypeJoins_Legendary.description,5 名雇佣兵异人殖民者加入,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomSanguophage_Excellent.label,三国噬菌加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomSanguophage_Excellent.description,一只价值至少 225 点战斗点的圣噬菌体加入群体,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomSanguophage_Legendary.label,三国噬菌体加入,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_RandomSanguophage_Legendary.description,三只价值至少 250 点战斗点的圣噬菌体加入殖民地,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsPoor.label,机械体掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsPoor.description,接收一个军事家,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsNormal.label,机械体掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsNormal.description,获得 3 米勒,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsGood.label,机械体掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsGood.description,获得长矛手、镰刀和灼热者,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsExcellent.label,机械体掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsExcellent.description,获得蜈蚣燃烧器、蜈蚣爆弹器和泰瑟龙,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsLegendary.label,机械体掉落,label,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_FriendlyMechanoidsLegendary.description,接收 2 个蜈蚣爆能枪、5 个战士、一个百夫长和一个恶魔,description,VSEWW.RewardDef/Biotech.xml,def
+VSEWW_GravlitePanelsNormal.label,Gravlite panels drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsNormal.description,Receive 50 gravlite panels,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsGood.label,Gravlite panels drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsGood.description,Receive 150 gravlite panels,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsExcellent.label,Gravlite panels drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsExcellent.description,Receive 300 gravlite panels,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsLegendary.label,Gravlite panels drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravlitePanelsLegendary.description,Receive 750 gravlite panels,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravCoreGood.label,Gravcore drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_GravCoreGood.description,Receive a gravcore,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_ShuttleEngineGood.label,Shuttle engine drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_ShuttleEngineGood.description,Receive a shuttle engine,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_UniqueWeaponsDrop.label,Unique weapon drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_UniqueWeaponsDrop.description,Cargo pod drops 1 unique weapon,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_UniqueWeaponsDrop_Excellent.label,Unique weapons drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_UniqueWeaponsDrop_Excellent.description,Cargo pods drop 3 unique weapons,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_UniqueWeaponsDrop_Legendary.label,Unique weapons drop,label,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_UniqueWeaponsDrop_Legendary.description,Cargo pods drop 5 unique weapons,description,VSEWW.RewardDef/Odyssey.xml,def
+VSEWW_NormalRandomLabDrop.label,Lab part drop,label,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_NormalRandomLabDrop.description,Cargo pod drop one gene-tailoring lab part.,description,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_RandomLabDrop.label,实验室零件掉落,label,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_RandomLabDrop.description,货舱掉落了一件基因定制实验室部件。,description,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_LegendaryRandomLabDrop.label,实验室零件掉落,label,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_LegendaryRandomLabDrop.description,货舱掉落 3 个随机基因定制实验室部件。,description,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_LaserWeaponsDrop.label,激光武器掉落,label,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_LaserWeaponsDrop.description,货舱随机掉落 3 件激光武器。,description,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_HeavyWeaponDrop.label,重型武器掉落,label,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_HeavyWeaponDrop.description,货舱随机掉落一件重型武器和一件外骨骼。,description,VSEWW.RewardDef/OtherMods.xml,def
+VSEWW_PsylinkNeuroformer.label,Psylink 神经形成剂,label,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_PsylinkNeuroformer.description,货舱掉落了一个 psylink 神经成形体,description,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_RetorePsyfocus.label,为精神焦点充电,label,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_RetorePsyfocus.description,为殖民地所有灵能施法者的灵能提供充分的能量,description,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_Honor_Good.label,获得荣誉,label,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_Honor_Good.description,随机殖民者将获得 10 点帝国荣誉,description,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_Honor_Excellent.label,获得荣誉,label,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_Honor_Excellent.description,随机殖民者将获得 25 点帝国荣誉,description,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_Honor_Legendary.label,获得荣誉,label,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_Honor_Legendary.description,随机殖民者将获得 50 点帝国荣誉,description,VSEWW.RewardDef/Royalty.xml,def
+VSEWW_IntelDrop.label,英特尔跌落,label,VSEWW.RewardDef/VEDeserters.xml,def
+VSEWW_IntelDrop.description,货舱掉落 15 条情报,description,VSEWW.RewardDef/VEDeserters.xml,def
+VSEWW_IntelDropExcellent.label,英特尔跌落,label,VSEWW.RewardDef/VEDeserters.xml,def
+VSEWW_IntelDropExcellent.description,货运吊舱掉落 50 条情报和 5 条关键情报,description,VSEWW.RewardDef/VEDeserters.xml,def
+VSEWW_InsectJellyNormal.label,昆虫果冻滴,label,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_InsectJellyNormal.description,货舱掉落 1200 个昆虫果冻,description,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_InsectJellyGood.label,昆虫果冻滴,label,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_InsectJellyGood.description,货舱掉落 2000 虫子和 500 蜂王浆,description,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_PherocoreNormal.label,菲洛核心掉落,label,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_PherocoreNormal.description,货舱掉落随机信息核,description,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_PherocoreExcellent.label,菲洛核心掉落,label,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_PherocoreExcellent.description,货舱随机掉落 5 个信息核心,description,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_PherocoreLegendary.label,菲洛核心掉落,label,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_PherocoreLegendary.description,货舱掉落 10 个随机信息核,description,VSEWW.RewardDef/VEInsectoids.xml,def
+VSEWW_Warcasket_Excellent.label,战棺加入,label,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Excellent.description,战棺中的殖民者加入殖民地,description,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Legendary.label,战棺加入,label,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Legendary.description,一个装着沉重战棺的殖民者加入了殖民地,description,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Legendary_Pyro.label,战棺加入,label,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Legendary_Pyro.description,一名穿着火药战棺的殖民者加入了殖民地,description,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Legendary_Artillery.label,战棺加入,label,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_Warcasket_Legendary_Artillery.description,装在火炮战匣中的殖民者加入了殖民地,description,VSEWW.RewardDef/VEPirates.xml,def
+VSEWW_VehiclePartsDrop.label,车辆零件掉落,label,VSEWW.RewardDef/VEVehicles.xml,def
+VSEWW_VehiclePartsDrop.description,货物吊舱掉落 10 个 1 级车辆部件,description,VSEWW.RewardDef/VEVehicles.xml,def
+VSEWW_VehiclePartsDropLegendary.label,车辆零件掉落,label,VSEWW.RewardDef/VEVehicles.xml,def
+VSEWW_VehiclePartsDropLegendary.description,货舱掉落 40 个车辆部件,description,VSEWW.RewardDef/VEVehicles.xml,def
+VESWW_FullMapFlashstorm.description,整个殖民地地图上的闪电风暴。,VESWW_FullMapFlashstorm.description,GameConditionDef/GameConditionDef.xml,def
+VESWW_FullMapFlashstorm.endMessage,闪电风暴即将结束。,VESWW_FullMapFlashstorm.endMessage,GameConditionDef/GameConditionDef.xml,def
+VESWW_FullMapFlashstorm.label,闪电风暴,VESWW_FullMapFlashstorm.label,GameConditionDef/GameConditionDef.xml,def
+VESWW_FullMapFlashstorm.letterText,闪电风暴,VESWW_FullMapFlashstorm.letterText,GameConditionDef/GameConditionDef.xml,def
+VESWW_MeteorStorm.description,整个殖民地地图上都会出现流星风暴。,VESWW_MeteorStorm.description,GameConditionDef/GameConditionDef.xml,def
+VESWW_MeteorStorm.endMessage,流星风暴即将结束。,VESWW_MeteorStorm.endMessage,GameConditionDef/GameConditionDef.xml,def
+VESWW_MeteorStorm.label,流星风暴,VESWW_MeteorStorm.label,GameConditionDef/GameConditionDef.xml,def
+VESWW_MeteorStorm.letterText,闪电风暴,VESWW_MeteorStorm.letterText,GameConditionDef/GameConditionDef.xml,def
+VESWW_OrbitalBombardement.description,轨道轰炸瞄准你的殖民地地图。,VESWW_OrbitalBombardement.description,GameConditionDef/GameConditionDef.xml,def
+VESWW_OrbitalBombardement.endMessage,轨道轰炸即将结束。,VESWW_OrbitalBombardement.endMessage,GameConditionDef/GameConditionDef.xml,def
+VESWW_OrbitalBombardement.label,轨道轰击,VESWW_OrbitalBombardement.label,GameConditionDef/GameConditionDef.xml,def
+VESWW_OrbitalBombardement.letterText,轨道轰击,VESWW_OrbitalBombardement.letterText,GameConditionDef/GameConditionDef.xml,def
+VESWW_BulletProof.description,防弹,VESWW_BulletProof.description,HediffDef/HediffDef.xml,def
+VESWW_BulletProof.label,防弹,VESWW_BulletProof.label,HediffDef/HediffDef.xml,def
+VESWW_DeathSuperAcidifier.description,安装的死亡超级酸化器。,VESWW_DeathSuperAcidifier.description,HediffDef/HediffDef.xml,def
+VESWW_DeathSuperAcidifier.label,死亡超级酸化剂,VESWW_DeathSuperAcidifier.label,HediffDef/HediffDef.xml,def
+VESWW_DeathSuperAcidifier.labelNoun,死亡超级酸化剂,VESWW_DeathSuperAcidifier.labelNoun,HediffDef/HediffDef.xml,def
+VESWW_IncreasedStats.description,作为温斯顿的对手，统计数据有所增加,VESWW_IncreasedStats.description,HediffDef/HediffDef.xml,def
+VESWW_IncreasedStats.label,增加统计数据,VESWW_IncreasedStats.label,HediffDef/HediffDef.xml,def
+VESWW_Ninja.description,忍者,VESWW_Ninja.description,HediffDef/HediffDef.xml,def
+VESWW_Ninja.label,忍者,VESWW_Ninja.label,HediffDef/HediffDef.xml,def
+VESWW_NoPain.description,没有疼痛。,VESWW_NoPain.description,HediffDef/HediffDef.xml,def
+VESWW_NoPain.label,没有疼痛,VESWW_NoPain.label,HediffDef/HediffDef.xml,def
+VESWW_Veterans.description,老将,VESWW_Veterans.description,HediffDef/HediffDef.xml,def
+VESWW_Veterans.label,老将,VESWW_Veterans.label,HediffDef/HediffDef.xml,def
+VSEWW_Boom.description,繁荣！,VSEWW_Boom.description,HediffDef/HediffDef.xml,def
+VSEWW_Boom.label,繁荣,VSEWW_Boom.label,HediffDef/HediffDef.xml,def
+VSEWW_BulletSponge.description,子弹海绵,VSEWW_BulletSponge.description,HediffDef/HediffDef.xml,def
+VSEWW_BulletSponge.label,子弹海绵,VSEWW_BulletSponge.label,HediffDef/HediffDef.xml,def
+VSEWW_Sprinter.description,快速冲刺。,VSEWW_Sprinter.description,HediffDef/HediffDef.xml,def
+VSEWW_Sprinter.label,短跑运动员,VSEWW_Sprinter.label,HediffDef/HediffDef.xml,def
+VESWW_InstallDeathSuperAcidifier.description,安装死亡超级酸化器。,VESWW_InstallDeathSuperAcidifier.description,RecipeDef/RecipeDef.xml,def
+VESWW_InstallDeathSuperAcidifier.jobString,安装死亡超级酸化器。,VESWW_InstallDeathSuperAcidifier.jobString,RecipeDef/RecipeDef.xml,def
+VESWW_InstallDeathSuperAcidifier.label,安装死亡超级酸化器,VESWW_InstallDeathSuperAcidifier.label,RecipeDef/RecipeDef.xml,def
+VSE_WinstonWave.description,温斯顿是一位身经百战的战斗专家，他相信通过战斗，人们可以找到真正的自己。每天你都会受到越来越大的敌人的攻击，但每次胜利你都会得到奖励。,VSE_WinstonWave.description,StorytellerDef/StorytellerDef.xml,def
+VSE_WinstonWave.label,温斯顿波,VSE_WinstonWave.label,StorytellerDef/StorytellerDef.xml,def
+VESWW_RewardDropSpot.description,用于标记奖励应该掉落的位置,VESWW_RewardDropSpot.description,ThingDef/ThingDef.xml,def
+VESWW_RewardDropSpot.label,奖励掉落点,VESWW_RewardDropSpot.label,ThingDef/ThingDef.xml,def
+VSEWW_AcidifiersForEveryone.description,所有敌人都有死亡酸化剂,VSEWW_AcidifiersForEveryone.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_AcidifiersForEveryone.label,适合所有人的酸化剂！,VSEWW_AcidifiersForEveryone.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_BigBosses.description,所有的敌人都是雇佣兵。波袭击点被除以二。,VSEWW_BigBosses.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_BigBosses.label,大老板,VSEWW_BigBosses.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_BodyModder.description,所有敌人都使用仿生部件。降低团队规模（以点数为单位）。,VSEWW_BodyModder.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_BodyModder.label,身体改装者,VSEWW_BodyModder.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_BulletSponges.description,敌人的生命值加倍,VSEWW_BulletSponges.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_BulletSponges.label,子弹海绵,VSEWW_BulletSponges.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Bulletproof.description,所有敌人的天生护甲增加 50%,VSEWW_Bulletproof.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Bulletproof.label,防弹,VSEWW_Bulletproof.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_ChargeForEveryone.description,所有敌人都有冲锋武器。,VSEWW_ChargeForEveryone.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_ChargeForEveryone.label,为大家充电武器！,VSEWW_ChargeForEveryone.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_DoubleTrouble.description,团队规模（以点为单位）增加了一倍,VSEWW_DoubleTrouble.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_DoubleTrouble.label,双重麻烦,VSEWW_DoubleTrouble.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Flashstorm.description,在波浪期间，地图上会出现暴风雨，并且不会触发降雨来扑灭火焰,VSEWW_Flashstorm.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Flashstorm.label,闪电风暴,VSEWW_Flashstorm.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_MeteorStorm.description,在波浪期间，流星落在地图上。,VSEWW_MeteorStorm.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_MeteorStorm.label,流星风暴,VSEWW_MeteorStorm.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Mystery.description,已应用随机修改器。你很快就会发现它。,VSEWW_Mystery.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Mystery.label,神秘,VSEWW_Mystery.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Ninjas.description,所有敌人在前 30 秒内都是 隐形,VSEWW_Ninjas.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Ninjas.label,忍者,VSEWW_Ninjas.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_NoPainNoGain.description,所有敌人都不会感到痛苦,VSEWW_NoPainNoGain.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_NoPainNoGain.label,没有痛苦就没有收获,VSEWW_NoPainNoGain.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_NoRetreat.description,敌人不会退却,VSEWW_NoRetreat.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_NoRetreat.label,没有退路！,VSEWW_NoRetreat.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_OnlyMelee.description,所有的棋子都有近战武器和盾带。,VSEWW_OnlyMelee.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_OnlyMelee.label,仅限近战！,VSEWW_OnlyMelee.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_OrbitalBombardment.description,波动期间，轨道轰炸落在整个地图上,VSEWW_OrbitalBombardment.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_OrbitalBombardment.label,轨道轰击,VSEWW_OrbitalBombardment.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Reinforcements.description,在击败大约 20% 的团队规模后，敌人会收到来自同一阵营的增援，其价值相当于初始浪潮规模的 50%,VSEWW_Reinforcements.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Reinforcements.label,援军,VSEWW_Reinforcements.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_SniperForEveryone.description,所有敌人都会有一名狙击手。,VSEWW_SniperForEveryone.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_SniperForEveryone.label,适合所有人的狙击手！,VSEWW_SniperForEveryone.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Sprinters.description,所有敌人的移动速度加倍,VSEWW_Sprinters.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Sprinters.label,短跑运动员,VSEWW_Sprinters.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_StrategicApproach.description,敌人使用手榴弹、火箭发射器和狙击手的组合。波袭点乘以 0.7。,VSEWW_StrategicApproach.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_StrategicApproach.label,战略方针,VSEWW_StrategicApproach.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Veterans.description,敌人的所有统计数据（操控、视线等）乘以 x1.5,VSEWW_Veterans.description,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+VSEWW_Veterans.label,退伍军人,VSEWW_Veterans.label,VSEWW.ModifierDef/VSEWW.ModifierDef.xml,def
+AA_ExcellentFleetDrop.description,货运吊舱召唤 10 架驯服的 Aerofleet 和 5 架巨型 Aerofleet,AA_ExcellentFleetDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_ExcellentFleetDrop.label,呼叫车队支持,AA_ExcellentFleetDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_ExcellentLiskSquad.description,货舱召唤 8 个驯服的“蜥蜴”,AA_ExcellentLiskSquad.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_ExcellentLiskSquad.label,呼叫链接小队,AA_ExcellentLiskSquad.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_GallatrossDrop.description,货舱掉落 1 只驯服的加拉罗斯,AA_GallatrossDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_GallatrossDrop.label,加拉特罗斯掉落,AA_GallatrossDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_GoodFleetDrop.description,货运吊舱召唤 10 架驯服的 Aerofleet,AA_GoodFleetDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_GoodFleetDrop.label,呼叫车队支持,AA_GoodFleetDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_GoodLiskSquad.description,货舱召唤 5 个驯服的“蜥蜴”,AA_GoodLiskSquad.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_GoodLiskSquad.label,呼叫链接小队,AA_GoodLiskSquad.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_NormalFleetDrop.description,货运吊舱召唤 5 架驯服的 Aerofleet,AA_NormalFleetDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_NormalFleetDrop.label,呼叫车队支持,AA_NormalFleetDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_NormalLiskSquad.description,货舱召唤 2 个驯服的“lisk”,AA_NormalLiskSquad.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AA_NormalLiskSquad.label,呼叫链接小队,AA_NormalLiskSquad.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_ExcellentPrefabReward.description,货舱包含一个高价值的预制件,AP_ExcellentPrefabReward.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_ExcellentPrefabReward.label,高价值预制件,AP_ExcellentPrefabReward.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_GoodPrefabReward.description,货舱包含一个中等价值的预制件,AP_GoodPrefabReward.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_GoodPrefabReward.label,中等价值预制件,AP_GoodPrefabReward.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_LegendaryPrefabReward.description,货舱包含一个具有传奇色彩的预制件,AP_LegendaryPrefabReward.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_LegendaryPrefabReward.label,传奇价值预制件,AP_LegendaryPrefabReward.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_NormalPrefabReward.description,货舱包含一个低价值预制件,AP_NormalPrefabReward.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+AP_NormalPrefabReward.label,低价值预制件,AP_NormalPrefabReward.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Allies.description,下一波还带来了两倍于常规尺寸的盟友来帮助你,VSEWW_Allies.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Allies.label,盟国！,VSEWW_Allies.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ArchotechProstheticsDrop.description,货舱随机掉落 10 个 archotech 身体部位,VSEWW_ArchotechProstheticsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ArchotechProstheticsDrop.label,Archotech假肢掉落,VSEWW_ArchotechProstheticsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_BooksDrop.description,货舱 3 随机书籍。,VSEWW_BooksDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_BooksDrop.label,书籍掉落,VSEWW_BooksDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CaravanArrival.description,一支随机商队抵达,VSEWW_CaravanArrival.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CaravanArrival.label,大篷车抵达,VSEWW_CaravanArrival.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CashAndRiches.description,货舱掉落 25000 银、1000 金、1000 玉,VSEWW_CashAndRiches.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CashAndRiches.label,现金和财富,VSEWW_CashAndRiches.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CombatAnimalDrop.description,货舱随机掉落 5 只驯服的战斗动物,VSEWW_CombatAnimalDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CombatAnimalDrop.label,战斗动物掉落,VSEWW_CombatAnimalDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CryoGearDrop.description,货舱掉落 3 个随机加密齿轮。,VSEWW_CryoGearDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_CryoGearDrop.label,加密货币齿轮掉落,VSEWW_CryoGearDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_DelayBy15.description,下一波推迟15天,VSEWW_DelayBy15.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_DelayBy15.label,延迟下一波,VSEWW_DelayBy15.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_DelayBy3.description,下一波延迟 3 天,VSEWW_DelayBy3.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_DelayBy3.label,延迟下一波,VSEWW_DelayBy3.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_DelayBy7.description,下一波推迟7天,VSEWW_DelayBy7.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_DelayBy7.label,延迟下一波,VSEWW_DelayBy7.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentArchotechArtifactsDrop.description,接收 8 个随机的考古科技物品（可以是缩小的结构）,VSEWW_ExcellentArchotechArtifactsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentArchotechArtifactsDrop.label,Archotech 文物掉落,VSEWW_ExcellentArchotechArtifactsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentArmorDrop.description,货舱 5 件随机装甲，质量极佳,VSEWW_ExcellentArmorDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentArmorDrop.label,优秀的护甲掉落,VSEWW_ExcellentArmorDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentCashDrop.description,货舱掉落 10000 银、500 金,VSEWW_ExcellentCashDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentCashDrop.label,现金,VSEWW_ExcellentCashDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentDrugsDrop.description,收到 100 仙草、100 精神茶、200 啤酒、200 烟叶烟叶、200 片、200 yayo、200 唤醒、200 go 果汁,VSEWW_ExcellentDrugsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentDrugsDrop.label,毒品掉落,VSEWW_ExcellentDrugsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentFoodAndMedicineDrop.description,货舱掉落 120 份生存餐食、20 份闪光世界药品和 100 份药品,VSEWW_ExcellentFoodAndMedicineDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentFoodAndMedicineDrop.label,食物和药品掉落,VSEWW_ExcellentFoodAndMedicineDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentFuelDrop.description,货舱掉落 1000 化学燃料、1000 木材和 400 铀,VSEWW_ExcellentFuelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentFuelDrop.label,燃油下降,VSEWW_ExcellentFuelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentPawnJoins.description,一组 5 个拥有至少 175 战斗点的棋子加入殖民地,VSEWW_ExcellentPawnJoins.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentPawnJoins.label,棋子加入,VSEWW_ExcellentPawnJoins.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentProstheticsDrop.description,货舱随机掉落 10 个仿生假肢,VSEWW_ExcellentProstheticsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentProstheticsDrop.label,假肢掉落,VSEWW_ExcellentProstheticsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentReseachBoost.description,立即研究您满足先决条件的 8 个随机研究项目,VSEWW_ExcellentReseachBoost.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentReseachBoost.label,研究推动,VSEWW_ExcellentReseachBoost.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentResourceDrop.description,货舱掉落 1000 个木材、1000 个钢铁、60 个组件、20 个高级组件和 300 个塑料,VSEWW_ExcellentResourceDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentResourceDrop.label,资源掉落,VSEWW_ExcellentResourceDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentSkillBoost.description,将你控制下的每个 pawn 的每项技能提高 3 点,VSEWW_ExcellentSkillBoost.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentSkillBoost.label,技能提升,VSEWW_ExcellentSkillBoost.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentWeaponDrop.description,货舱5种随机武器，品质极佳,VSEWW_ExcellentWeaponDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ExcellentWeaponDrop.label,优秀的武器掉落,VSEWW_ExcellentWeaponDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FactoryExpansionDrop.description,货舱掉落 400 个钢铁和 10 个机械部件以及 20 个工业部件,VSEWW_FactoryExpansionDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FactoryExpansionDrop.label,工厂扩张下降,VSEWW_FactoryExpansionDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FactoryStarterDrop.description,货舱掉落 150 个钢铁和 5 个机械部件,VSEWW_FactoryStarterDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FactoryStarterDrop.label,工厂启动器掉落,VSEWW_FactoryStarterDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FoodDrop.description,货舱掉落 30 份生存餐食,VSEWW_FoodDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FoodDrop.label,食物掉落,VSEWW_FoodDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsExcellent.description,获得蜈蚣燃烧器、蜈蚣爆弹器和泰瑟龙,VSEWW_FriendlyMechanoidsExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsExcellent.label,机械体掉落,VSEWW_FriendlyMechanoidsExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsGood.description,获得长矛手、镰刀和灼热者,VSEWW_FriendlyMechanoidsGood.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsGood.label,机械体掉落,VSEWW_FriendlyMechanoidsGood.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsLegendary.description,接收 2 个蜈蚣爆能枪、5 个战士、一个百夫长和一个恶魔,VSEWW_FriendlyMechanoidsLegendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsLegendary.label,机械体掉落,VSEWW_FriendlyMechanoidsLegendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsNormal.description,获得 3 米勒,VSEWW_FriendlyMechanoidsNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsNormal.label,机械体掉落,VSEWW_FriendlyMechanoidsNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsPoor.description,接收一个军事家,VSEWW_FriendlyMechanoidsPoor.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_FriendlyMechanoidsPoor.label,机械体掉落,VSEWW_FriendlyMechanoidsPoor.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsExcellent.description,接收 7 个随机基因包、一个 archite 胶囊和三个基因库,VSEWW_GeneticsExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsExcellent.label,遗传下降,VSEWW_GeneticsExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsGood.description,接收 5 个随机基因包,VSEWW_GeneticsGood.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsGood.label,遗传下降,VSEWW_GeneticsGood.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsLegendary.description,接收 20 个随机基因包、10 个 archite 胶囊和 10 个基因库,VSEWW_GeneticsLegendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsLegendary.label,遗传下降,VSEWW_GeneticsLegendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsNormal.description,接收 3 个随机基因包,VSEWW_GeneticsNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GeneticsNormal.label,遗传下降,VSEWW_GeneticsNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GenomeDrop.description,货舱掉落 5 个随机基因组。,VSEWW_GenomeDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GenomeDrop.label,基因组下降,VSEWW_GenomeDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GhoulExcellent.description,5 只食尸鬼加入殖民地,VSEWW_GhoulExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GhoulExcellent.label,食尸鬼加入,VSEWW_GhoulExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GhoulNormal.description,一个食尸鬼加入了殖民地,VSEWW_GhoulNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GhoulNormal.label,食尸鬼加入,VSEWW_GhoulNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GiverDrop.description,货运舱会掉落一名给予者来帮助您的殖民地,VSEWW_GiverDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GiverDrop.label,给予者掉落,VSEWW_GiverDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodArchotechArtifactsDrop.description,收到 5 个随机的考古科技物品（可以是缩小的结构）,VSEWW_GoodArchotechArtifactsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodArchotechArtifactsDrop.label,Archotech 文物掉落,VSEWW_GoodArchotechArtifactsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodArmorDrop.description,货舱 3 件随机装甲，质量很好,VSEWW_GoodArmorDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodArmorDrop.label,不错的护甲掉落,VSEWW_GoodArmorDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodCashDrop.description,货舱掉落 5000 银、250 金,VSEWW_GoodCashDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodCashDrop.label,现金,VSEWW_GoodCashDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodComponentDrop.description,货舱掉落 60 个组件、15 个高级组件,VSEWW_GoodComponentDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodComponentDrop.label,元件掉落,VSEWW_GoodComponentDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodDrugsDrop.description,收到 10 仙草、10 精神茶、20 啤酒、20 烟叶关节、20 片、20 野鱼、20 唤醒、20 果汁,VSEWW_GoodDrugsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodDrugsDrop.label,毒品掉落,VSEWW_GoodDrugsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodFoodAndMedicineDrop.description,货舱掉落 100 份生存食物和 100 份药品,VSEWW_GoodFoodAndMedicineDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodFoodAndMedicineDrop.label,食物和药品掉落,VSEWW_GoodFoodAndMedicineDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodFuelDrop.description,货舱掉落 800 化学燃料、800 木材和 250 铀,VSEWW_GoodFuelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodFuelDrop.label,燃油下降,VSEWW_GoodFuelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodPawnJoins.description,一组价值至少 100 点、最多 175 点战斗点的 3 个棋子加入殖民地,VSEWW_GoodPawnJoins.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodPawnJoins.label,棋子加入,VSEWW_GoodPawnJoins.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodProstheticsDrop.description,货舱随机掉落 5 个低级假肢和 5 个仿生假肢,VSEWW_GoodProstheticsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodProstheticsDrop.label,假肢掉落,VSEWW_GoodProstheticsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodReseachBoost.description,立即研究您满足先决条件的 5 个随机研究项目,VSEWW_GoodReseachBoost.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodReseachBoost.label,研究推动,VSEWW_GoodReseachBoost.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodResourceDrop.description,货舱掉落 500 个木材、500 个钢铁、30 个部件和 200 个塑料,VSEWW_GoodResourceDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodResourceDrop.label,资源掉落,VSEWW_GoodResourceDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodSkillBoost.description,将你控制下的每个 pawn 的每项技能提高 2 点,VSEWW_GoodSkillBoost.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodSkillBoost.label,技能提升,VSEWW_GoodSkillBoost.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodTextileDrop.description,货舱随机掉落 1000 块皮革或纺织品,VSEWW_GoodTextileDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodTextileDrop.label,纺织滴,VSEWW_GoodTextileDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodWeaponsDrop.description,货舱3种随机武器，质量很好,VSEWW_GoodWeaponsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_GoodWeaponsDrop.label,好武器掉落,VSEWW_GoodWeaponsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_HeavyWeaponDrop.description,货舱随机掉落一件重型武器和一件外骨骼。,VSEWW_HeavyWeaponDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_HeavyWeaponDrop.label,重型武器掉落,VSEWW_HeavyWeaponDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Honor_Excellent.description,随机殖民者将获得 25 点帝国荣誉,VSEWW_Honor_Excellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Honor_Excellent.label,获得荣誉,VSEWW_Honor_Excellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Honor_Good.description,随机殖民者将获得 10 点帝国荣誉,VSEWW_Honor_Good.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Honor_Good.label,获得荣誉,VSEWW_Honor_Good.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Honor_Legendary.description,随机殖民者将获得 50 点帝国荣誉,VSEWW_Honor_Legendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Honor_Legendary.label,获得荣誉,VSEWW_Honor_Legendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_IncubatorDrop.description,货物吊舱掉落一个孵化器。,VSEWW_IncubatorDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_IncubatorDrop.label,孵化器掉落,VSEWW_IncubatorDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_InsectJellyGood.description,货舱掉落 2000 虫子和 500 蜂王浆,VSEWW_InsectJellyGood.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_InsectJellyGood.label,昆虫果冻滴,VSEWW_InsectJellyGood.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_InsectJellyNormal.description,货舱掉落 1200 个昆虫果冻,VSEWW_InsectJellyNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_InsectJellyNormal.label,昆虫果冻滴,VSEWW_InsectJellyNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_IntelDrop.description,货舱掉落 15 条情报,VSEWW_IntelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_IntelDrop.label,英特尔跌落,VSEWW_IntelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_IntelDropExcellent.description,货运吊舱掉落 50 条情报和 5 条关键情报,VSEWW_IntelDropExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_IntelDropExcellent.label,英特尔跌落,VSEWW_IntelDropExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LaserWeaponsDrop.description,货舱随机掉落 3 件激光武器。,VSEWW_LaserWeaponsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LaserWeaponsDrop.label,激光武器掉落,VSEWW_LaserWeaponsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LeatherDrop.description,货舱随机掉落 300 块皮革,VSEWW_LeatherDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LeatherDrop.label,皮革水滴,VSEWW_LeatherDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryFuelDrop.description,货舱掉落 2000 化学燃料、2000 木材和 800 铀,VSEWW_LegendaryFuelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryFuelDrop.label,燃油下降,VSEWW_LegendaryFuelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryGearDrop.description,货舱掉落 5 件随机武器和 5 件随机护甲，品质传奇,VSEWW_LegendaryGearDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryGearDrop.label,传奇装备掉落,VSEWW_LegendaryGearDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryRandomLabDrop.description,货舱掉落 3 个随机基因定制实验室部件。,VSEWW_LegendaryRandomLabDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryRandomLabDrop.label,实验室零件掉落,VSEWW_LegendaryRandomLabDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryResourceDrop.description,货舱掉落 3000 个木材、3000 个钢铁、100 个组件、50 个高级组件、500 个塑料,VSEWW_LegendaryResourceDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendaryResourceDrop.label,资源掉落,VSEWW_LegendaryResourceDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendarySkillBoost.description,将你控制下的每个 pawn 的每项技能提高 5 点,VSEWW_LegendarySkillBoost.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_LegendarySkillBoost.label,技能提升,VSEWW_LegendarySkillBoost.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MassHeal.description,立即治愈玩家控制下所有棋子的所有伤口,VSEWW_MassHeal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MassHeal.label,集体治疗,VSEWW_MassHeal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechSerumHealerDrop.description,货舱掉落 5 种机械治疗者血清,VSEWW_MechSerumHealerDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechSerumHealerDrop.label,治疗血清滴,VSEWW_MechSerumHealerDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorExcellent.description,接收五个随机子核心、两个随机机甲芯片、三个随机机械植入物和各种机甲助推器,VSEWW_MechanitorExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorExcellent.label,机械师掉落,VSEWW_MechanitorExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorGood.description,接收五个随机子核心、一个随机机甲芯片和一个机甲助推器,VSEWW_MechanitorGood.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorGood.label,机械师掉落,VSEWW_MechanitorGood.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorLegendary.description,接收十个随机子核心、五个随机机甲芯片、五个随机机械植入物和各种机甲助推器,VSEWW_MechanitorLegendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorLegendary.label,机械师掉落,VSEWW_MechanitorLegendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorNormal.description,获得三个随机子核心和一个随机机甲芯片,VSEWW_MechanitorNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MechanitorNormal.label,机械师掉落,VSEWW_MechanitorNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MedicineDrop.description,货舱掉落 30 药品,VSEWW_MedicineDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MedicineDrop.label,药滴,VSEWW_MedicineDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MercenaryJoins.description,一组 5 名雇佣兵 PawnKindDef 棋子加入,VSEWW_MercenaryJoins.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MercenaryJoins.label,棋子加入,VSEWW_MercenaryJoins.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MeteoriteImpact.description,陨石撞击,VSEWW_MeteoriteImpact.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MeteoriteImpact.label,陨石撞击,VSEWW_MeteoriteImpact.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MiniturretDrop.description,货舱掉落 3 个小型炮塔,VSEWW_MiniturretDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_MiniturretDrop.label,微型炮塔掉落,VSEWW_MiniturretDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalAnimalDrop.description,货舱随机掉落 2 只已驯服的动物,VSEWW_NormalAnimalDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalAnimalDrop.label,动物掉落,VSEWW_NormalAnimalDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalCashDrop.description,货舱掉落 3000 银子,VSEWW_NormalCashDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalCashDrop.label,现金,VSEWW_NormalCashDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalComponentDrop.description,货舱掉落 20 个组件、5 个高级组件,VSEWW_NormalComponentDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalComponentDrop.label,元件掉落,VSEWW_NormalComponentDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalFoodAndMedicineDrop.description,货舱掉落 30 份生存餐食和 30 份药品,VSEWW_NormalFoodAndMedicineDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalFoodAndMedicineDrop.label,食物和药品掉落,VSEWW_NormalFoodAndMedicineDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalFuelDrop.description,货舱掉落 500 化学燃料,VSEWW_NormalFuelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalFuelDrop.label,燃油下降,VSEWW_NormalFuelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalPawnJoins.description,一个价值最少 50 点、最多 125 点战斗点的 pawn 加入殖民地,VSEWW_NormalPawnJoins.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalPawnJoins.label,典当加盟,VSEWW_NormalPawnJoins.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalProstheticsDrop.description,货舱随机掉落 5 个低级假肢,VSEWW_NormalProstheticsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalProstheticsDrop.label,假肢掉落,VSEWW_NormalProstheticsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalReseachBoost.description,立即研究您满足先决条件的 3 个随机研究项目,VSEWW_NormalReseachBoost.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalReseachBoost.label,研究推动,VSEWW_NormalReseachBoost.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalResourceDrop.description,货舱掉落 250 个木头、250 个钢、10 个组件,VSEWW_NormalResourceDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalResourceDrop.label,资源掉落,VSEWW_NormalResourceDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalTextileDrop.description,货舱随机掉落 400 块皮革或纺织品,VSEWW_NormalTextileDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalTextileDrop.label,纺织滴,VSEWW_NormalTextileDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalWeaponsDrop.description,货舱3个随机武器，质量一般,VSEWW_NormalWeaponsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_NormalWeaponsDrop.label,普通武器掉落,VSEWW_NormalWeaponsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_OrbitalTargeterBombardmentDrop.description,接收轨道轰炸目标器,VSEWW_OrbitalTargeterBombardmentDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_OrbitalTargeterBombardmentDrop.label,轨道轰击目标器,VSEWW_OrbitalTargeterBombardmentDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_OrbitalTargeterPowerBeamDrop.description,接收轨道光束瞄准器,VSEWW_OrbitalTargeterPowerBeamDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_OrbitalTargeterPowerBeamDrop.label,轨道光束瞄准器,VSEWW_OrbitalTargeterPowerBeamDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_OrbitalTraderArrival.description,随机发送一位轨道交易员,VSEWW_OrbitalTraderArrival.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_OrbitalTraderArrival.label,轨道交易者抵达,VSEWW_OrbitalTraderArrival.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PherocoreExcellent.description,货舱随机掉落 5 个信息核心,VSEWW_PherocoreExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PherocoreExcellent.label,菲洛核心掉落,VSEWW_PherocoreExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PherocoreLegendary.description,货舱掉落 10 个随机信息核,VSEWW_PherocoreLegendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PherocoreLegendary.label,菲洛核心掉落,VSEWW_PherocoreLegendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PherocoreNormal.description,货舱掉落随机信息核,VSEWW_PherocoreNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PherocoreNormal.label,菲洛核心掉落,VSEWW_PherocoreNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PlasmaWeaponsDrop.description,货舱随机掉落 3 件等离子武器。,VSEWW_PlasmaWeaponsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PlasmaWeaponsDrop.label,等离子武器掉落,VSEWW_PlasmaWeaponsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PlasteelDrop.description,货舱掉落 100 塑料,VSEWW_PlasteelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PlasteelDrop.label,塑钢滴,VSEWW_PlasteelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorCashDrop.description,货舱掉落 1000 银子,VSEWW_PoorCashDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorCashDrop.label,现金,VSEWW_PoorCashDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorFuelDrop.description,货舱掉落 200 化学燃料,VSEWW_PoorFuelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorFuelDrop.label,燃油下降,VSEWW_PoorFuelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorPawnJoins.description,一个价值高达 50 点战斗点的 pawn 加入殖民地,VSEWW_PoorPawnJoins.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorPawnJoins.label,典当加盟,VSEWW_PoorPawnJoins.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorWeaponsDrop.description,货舱 3 种随机武器，最大质量很差,VSEWW_PoorWeaponsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorWeaponsDrop.label,武器掉落很差,VSEWW_PoorWeaponsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PsychicSoothe.description,心灵舒缓,VSEWW_PsychicSoothe.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PsychicSoothe.label,心灵抚慰,VSEWW_PsychicSoothe.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PsylinkNeuroformer.description,货舱掉落了一个 psylink 神经成形体,VSEWW_PsylinkNeuroformer.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PsylinkNeuroformer.label,Psylink 神经形成剂,VSEWW_PsylinkNeuroformer.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomExcellentDrop.description,获得完全随机的优秀级别奖励，而不是获得特定的良好级别奖励,VSEWW_RandomExcellentDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomExcellentDrop.label,随机优秀奖励,VSEWW_RandomExcellentDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomGoodDrop.description,不是获得特定的普通级别奖励，而是获得完全随机的良好级别奖励,VSEWW_RandomGoodDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomGoodDrop.label,随机好奖励,VSEWW_RandomGoodDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomLabDrop.description,货舱掉落了一件基因定制实验室部件。,VSEWW_RandomLabDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomLabDrop.label,实验室零件掉落,VSEWW_RandomLabDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomLegendaryDrop.description,获得完全随机的传奇级奖励，而不是获得特定的卓越级奖励,VSEWW_RandomLegendaryDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomLegendaryDrop.label,随机传奇奖励,VSEWW_RandomLegendaryDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomNormalDrop.description,获得完全随机的正常级别奖励，而不是获得特定的低级奖励,VSEWW_RandomNormalDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomNormalDrop.label,随机正常奖励,VSEWW_RandomNormalDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomSanguophage_Excellent.description,一只价值至少 225 点战斗点的圣噬菌体加入群体,VSEWW_RandomSanguophage_Excellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomSanguophage_Excellent.label,三国噬菌加入,VSEWW_RandomSanguophage_Excellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomSanguophage_Legendary.description,三只价值至少 250 点战斗点的圣噬菌体加入殖民地,VSEWW_RandomSanguophage_Legendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomSanguophage_Legendary.label,三国噬菌体加入,VSEWW_RandomSanguophage_Legendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Excellent.description,一支由 5 名至少拥有 175 战斗点的异人组成的团队加入了殖民地,VSEWW_RandomXenotypeJoins_Excellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Excellent.label,异形人类加入,VSEWW_RandomXenotypeJoins_Excellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Good.description,一组价值最少 100 最多 175 战斗点的 3 名异形人类加入殖民地,VSEWW_RandomXenotypeJoins_Good.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Good.label,异形人类加入,VSEWW_RandomXenotypeJoins_Good.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Legendary.description,5 名雇佣兵异人殖民者加入,VSEWW_RandomXenotypeJoins_Legendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Legendary.label,异形人类加入,VSEWW_RandomXenotypeJoins_Legendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Normal.description,一名拥有最少 50 点、最多 125 点战斗点的异形人类加入殖民地,VSEWW_RandomXenotypeJoins_Normal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Normal.label,异种人加入,VSEWW_RandomXenotypeJoins_Normal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Poor.description,一名价值高达 50 点战斗点的异形人类加入殖民地,VSEWW_RandomXenotypeJoins_Poor.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RandomXenotypeJoins_Poor.label,异种人加入,VSEWW_RandomXenotypeJoins_Poor.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RetorePsyfocus.description,为殖民地所有灵能施法者的灵能提供充分的能量,VSEWW_RetorePsyfocus.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_RetorePsyfocus.label,为精神焦点充电,VSEWW_RetorePsyfocus.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SerumsExcellent.description,收到 10 份随机血清,VSEWW_SerumsExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SerumsExcellent.label,血清滴,VSEWW_SerumsExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SerumsGood.description,随机收到 5 份血清,VSEWW_SerumsGood.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SerumsGood.label,血清滴,VSEWW_SerumsGood.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShamblersExcellent.description,30 只漫步者加入了殖民地,VSEWW_ShamblersExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShamblersExcellent.label,流浪者加入,VSEWW_ShamblersExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShamblersNormal.description,10 只蹒跚者组成的部落加入了殖民地,VSEWW_ShamblersNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShamblersNormal.label,流浪者加入,VSEWW_ShamblersNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardArtifactsDropExcellent.description,收到 7 个随机碎片神器物品,VSEWW_ShardArtifactsDropExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardArtifactsDropExcellent.label,碎片碎片掉落,VSEWW_ShardArtifactsDropExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardArtifactsDropGood.description,接收 4 个随机碎片神器物品,VSEWW_ShardArtifactsDropGood.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardArtifactsDropGood.label,碎片碎片掉落,VSEWW_ShardArtifactsDropGood.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardExcellent.description,收到五个黑暗考古技术碎片,VSEWW_ShardExcellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardExcellent.label,碎片掉落,VSEWW_ShardExcellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardNormal.description,收到一个黑暗考古技术的碎片,VSEWW_ShardNormal.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ShardNormal.label,碎片掉落,VSEWW_ShardNormal.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SteelDrop.description,货舱掉落 250 钢,VSEWW_SteelDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SteelDrop.label,钢滴,VSEWW_SteelDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_StoneDrop.description,货舱掉落 250 块石块,VSEWW_StoneDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_StoneDrop.label,石滴,VSEWW_StoneDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SuperNanitesDrop.description,货舱掉落 5 个超级纳米机器人。,VSEWW_SuperNanitesDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SuperNanitesDrop.label,超级纳米人掉落,VSEWW_SuperNanitesDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SurvivalMeansDrop.description,货舱掉落 250 份生存餐、50 份闪光世界药品、5 份机械治疗机甲血清和 200 份药品,VSEWW_SurvivalMeansDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_SurvivalMeansDrop.label,生存意味着掉落,VSEWW_SurvivalMeansDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_TargetersDrop.description,接收轨道光束瞄准器、轨道轰击瞄准器和龙卷风发生器,VSEWW_TargetersDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_TargetersDrop.label,目标下降,VSEWW_TargetersDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ThrumboDrop.description,货舱掉落 3 个驯服的巨兽,VSEWW_ThrumboDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_ThrumboDrop.label,击球下降,VSEWW_ThrumboDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_TornadoGeneratorDrop.description,接收龙卷风发生器,VSEWW_TornadoGeneratorDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_TornadoGeneratorDrop.label,龙卷风发生器,VSEWW_TornadoGeneratorDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_UraniumDrop.description,货舱掉落 100 颗铀,VSEWW_UraniumDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_UraniumDrop.label,铀滴,VSEWW_UraniumDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_VehiclePartsDrop.description,货物吊舱掉落 10 个 1 级车辆部件,VSEWW_VehiclePartsDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_VehiclePartsDrop.label,车辆零件掉落,VSEWW_VehiclePartsDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_VehiclePartsDropLegendary.description,货舱掉落 40 个车辆部件,VSEWW_VehiclePartsDropLegendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_VehiclePartsDropLegendary.label,车辆零件掉落,VSEWW_VehiclePartsDropLegendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Excellent.description,战棺中的殖民者加入殖民地,VSEWW_Warcasket_Excellent.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Excellent.label,战棺加入,VSEWW_Warcasket_Excellent.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Legendary.description,一个装着沉重战棺的殖民者加入了殖民地,VSEWW_Warcasket_Legendary.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Legendary.label,战棺加入,VSEWW_Warcasket_Legendary.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Legendary_Artillery.description,装在火炮战匣中的殖民者加入了殖民地,VSEWW_Warcasket_Legendary_Artillery.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Legendary_Artillery.label,战棺加入,VSEWW_Warcasket_Legendary_Artillery.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Legendary_Pyro.description,一名穿着火药战棺的殖民者加入了殖民地,VSEWW_Warcasket_Legendary_Pyro.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Warcasket_Legendary_Pyro.label,战棺加入,VSEWW_Warcasket_Legendary_Pyro.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_WargDrop.description,货舱掉落 10 只驯服的座狼,VSEWW_WargDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_WargDrop.label,座狼掉落,VSEWW_WargDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Weaken50.description,下一波只有正常情况下 50% 的战斗点数,VSEWW_Weaken50.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_Weaken50.label,下一波减弱,VSEWW_Weaken50.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_WoodDrop.description,货舱掉落 250 木材,VSEWW_WoodDrop.description,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_WoodDrop.label,木滴,VSEWW_WoodDrop.label,VSEWW.RewardDef/VSEWW.RewardDef.xml,def
+VSEWW_PoorAnimalDrop.description,货舱随机掉落一只驯服的动物,VSEWW_PoorAnimalDrop.description,VSEWW.RPawnRewardDef/VSEWW.RPawnRewardDef.xml,def
+VSEWW_PoorAnimalDrop.label,动物掉落,VSEWW_PoorAnimalDrop.label,VSEWW.RPawnRewardDef/VSEWW.RPawnRewardDef.xml,def

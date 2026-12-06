@@ -1,61 +1,118 @@
 key,text,tag,file,type
-VQE_MakeStunAndParalizeAffectAnomalies,Allow stun and paralize damage to affect entities,VQE_MakeStunAndParalizeAffectAnomalies,Misc_Gameplay.xml,keyed
-VQE_MakeStunAndParalizeAffectAnomaliesDesc,"If disabled, stun and paralize damage from this mod will NOT affect entities from the Anomaly DLC",VQE_MakeStunAndParalizeAffectAnomaliesDesc,Misc_Gameplay.xml,keyed
-VQE_MakeStunAndParalizeAffectInsectoidBosses,Allow stun and paralize damage to affect insectoid bosses,VQE_MakeStunAndParalizeAffectInsectoidBosses,Misc_Gameplay.xml,keyed
-VQE_MakeStunAndParalizeAffectInsectoidBossesDesc,"If disabled, stun and paralize damage from this mod will NOT affect insectoid bosses from Vanilla Factions Expanded - Insectoids 2",VQE_MakeStunAndParalizeAffectInsectoidBossesDesc,Misc_Gameplay.xml,keyed
-VQE_MakeStunAndParalizeAffectXMLDefined,Allow stun and paralize damage to affect specific creatures,VQE_MakeStunAndParalizeAffectXMLDefined,Misc_Gameplay.xml,keyed
-VQE_MakeStunAndParalizeAffectXMLDefinedDesc,"If disabled, stun and paralize damage from this mod will NOT affect specific creatures that are defined via XML. These can be defined by other modders. Dy default this affects the Gallatross, Behemoth, Summit Crab, Fungal Husk and Archotech Centipede.",VQE_MakeStunAndParalizeAffectXMLDefinedDesc,Misc_Gameplay.xml,keyed
-VWE_AnestheticDart.label,anasthetic dart,label,DamageDef/DamageDef.xml,def
-VWE_AnestheticDart.deathMessage,{0} has been shot to death by an anesthetic dart.,deathMessage,DamageDef/DamageDef.xml,def
-VWE_TearGas.label,tear gas,label,HediffDef/HediffDef.xml,def
-VWE_TearGas.description,"Tear gas causing burning sensation in the eyes and nose, totally disabling the sight ability of the victim.",description,HediffDef/HediffDef.xml,def
-VWE_TearGas.stages.0.label,wearing off,label,HediffDef/HediffDef.xml,def
-VWE_TearGas.stages.1.label,teary,label,HediffDef/HediffDef.xml,def
-VWE_TearGas.stages.2.label,blinded,label,HediffDef/HediffDef.xml,def
-VWE_Anesthetic.label,anesthetic,label,HediffDef/HediffDef.xml,def
-VWE_Anesthetic.description,Sleep drugs in the bloodstream. Anesthetic renders creatures unconscious.,description,HediffDef/HediffDef.xml,def
-VWE_Anesthetic.stages.0.label,wearing off,label,HediffDef/HediffDef.xml,def
-VWE_Anesthetic.stages.1.label,woozy,label,HediffDef/HediffDef.xml,def
-VWE_Anesthetic.stages.2.label,sedated,label,HediffDef/HediffDef.xml,def
-VWE_Anesthetic.stages.3.label,sedative kicking in,label,HediffDef/HediffDef.xml,def
-VWENLBeamGraphic.label,taser beam,label,ThingDef/ThingDef.xml,def
-VWE_NonLethal.label,non-lethal weapons,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_NonLethal.description,"Craft a selection of non-lethal weapons, including tear gas launchers and tasers.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VanillaExpanded.label,Vanilla Expanded,label,ResearchTabDef/ResearchTabDef.xml,def
-VWE_Bullet_Taser.label,taser shot,label,LaserBeamDef/LaserBeamDef.xml,def
-VWE_Bullet_Taser.description,A high-voltage taser shot.,description,LaserBeamDef/LaserBeamDef.xml,def
-VWE_Gun_Taser.label,taser gun,label,ThingDef/ThingDef.xml,def
-VWE_Gun_Taser.description,An industrial tech short range taser pistol. It delivers an electric shock aimed at temporarily disrupting muscle functions and inflicting pain without usually causing significant injury.,description,ThingDef/ThingDef.xml,def
-VWE_Gun_Taser.verbs.0.label,Standard,label,ThingDef/ThingDef.xml,def
-VWE_Gun_Taser.tools.0.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_Gun_Taser.tools.1.label,grip,label,ThingDef/ThingDef.xml,def
-VWE_Gun_RubberBulletPistol.label,non-lethal pistol,label,ThingDef/ThingDef.xml,def
-VWE_Gun_RubberBulletPistol.description,"A modern design of a gas-operated pistol firing rubber pellets. While chances of serious injury are lower, there is still a chance blunt trauma will result in death.",description,ThingDef/ThingDef.xml,def
-VWE_Gun_RubberBulletPistol.tools.0.label,grip,label,ThingDef/ThingDef.xml,def
-VWE_Gun_RubberBulletPistol.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_Bullet_RubberPistol.label,rubber bullet,label,ThingDef/ThingDef.xml,def
-VWE_Gun_DartGun.label,dart gun,label,ThingDef/ThingDef.xml,def
-VWE_Gun_DartGun.description,A non-lethal air gun used to reduce irritability or agitation in animals or humans via anesthetic drugs commonly referred to as tranquilizers.,description,ThingDef/ThingDef.xml,def
-VWE_Gun_DartGun.tools.0.label,stock,label,ThingDef/ThingDef.xml,def
-VWE_Gun_DartGun.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_Bullet_DartGun.label,tranquilizer dart,label,ThingDef/ThingDef.xml,def
-VWE_Gun_TearGasLauncher.label,tear gas launcher,label,ThingDef/ThingDef.xml,def
-VWE_Gun_TearGasLauncher.description,A modern single-shell launcher loaded with tear gas canisters. Often used by riot police across almost all urbworlds.,description,ThingDef/ThingDef.xml,def
-VWE_Gun_TearGasLauncher.tools.0.label,stock,label,ThingDef/ThingDef.xml,def
-VWE_Gun_TearGasLauncher.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_MeleeWeapon_StunBaton.label,stun baton,label,ThingDef/ThingDef.xml,def
-VWE_MeleeWeapon_StunBaton.description,A short peacekeeping baton with electroshock prod that delivers an electric shock aimed at temporarily disrupting muscle functions.,description,ThingDef/ThingDef.xml,def
-VWE_MeleeWeapon_StunBaton.tools.0.label,handle,label,ThingDef/ThingDef.xml,def
-VWE_MeleeWeapon_StunBaton.tools.1.label,head,label,ThingDef/ThingDef.xml,def
-VWENL_TearGas.label,tear gas,label,DamageDef/DamageDef.xml,def
-VWENL_TearGasCloud.label,tear gas,label,ThingDef/ThingDef.xml,def
-VWE_TearGasGrenade.label,tear gas grenades,label,ThingDef/ThingDef.xml,def
-VWE_TearGasGrenade.description,Modern canister containing a special compound commonly referred to as tear gas. Temporarily blinds victims.,description,ThingDef/ThingDef.xml,def
-VWE_TearGasGrenade.verbs.0.label,throw smoke grenade,label,ThingDef/ThingDef.xml,def
-VWENL_Projectile_TearGasGrenade.label,tear gas grenade,label,ThingDef/ThingDef.xml,def
-VWE_ConditionalStun.label,stun,label,DamageDef/DamageDef.xml,def
-VWE_ConditionalStun.deathMessage,{0} has been stunned to death.,deathMessage,DamageDef/DamageDef.xml,def
-VWE_NonLethal.generalRules.rulesStrings.0,subject->the art of restraint,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_NonLethal.generalRules.rulesStrings.1,"subject_story->pioneered the development of weapons designed to incapacitate rather than kill, emphasizing the value of life and ethical engagement",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_NonLethal.generalRules.rulesStrings.2,"subject_story->crafted tools like tear gas launchers and tasers, providing options for control and defense without fatal outcomes",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_NonLethal.generalRules.rulesStrings.3,subject_gerund->advancing conflict resolution with humanity and compassion through non-lethal means,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_AnestheticDart.label,麻醉镖,label,DamageDef/Damages_RangedWeapon.xml,def
+VWE_AnestheticDart.deathMessage,{0}被麻醉镖射死。,deathMessage,DamageDef/Damages_RangedWeapon.xml,def
+VWE_ConditionalStun.label,击晕,label,DamageDef/Damages_RangedWeapon.xml,def
+VWE_ConditionalStun.deathMessage,{0} 已经昏迷不醒。,deathMessage,DamageDef/Damages_RangedWeapon.xml,def
+VWENL_TearGas.label,催泪瓦斯,label,DamageDef/Damages_RangedWeapon.xml,def
+VWE_TearGas.label,催泪瓦斯,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_TearGas.description,催泪瓦斯会使眼睛和鼻子产生灼烧感，并让受害者的视力完全丧失。,description,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_TearGas.stages.0.label,致盲,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_TearGas.stages.1.label,流泪,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_TearGas.stages.2.label,消退,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Anesthetic.label,麻醉剂,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Anesthetic.description,流淌在血液中的睡眠药物。麻醉剂会使生物失去知觉。,description,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Anesthetic.stages.0.label,镇静,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Anesthetic.stages.1.label,麻醉剂生效,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Anesthetic.stages.2.label,消退,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Anesthetic.stages.3.label,昏沉,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.label,dart wound,label,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.labelNoun,a dart wound,labelNoun,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.description,A dart wound.,description,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.comps.0.labelTendedWell,bandaged,labelTendedWell,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.comps.0.labelTendedWellInner,sutured,labelTendedWellInner,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.comps.0.labelSolidTendedWell,set,labelSolidTendedWell,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.comps.2.permanentLabel,old dart scar,permanentLabel,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.injuryProps.destroyedLabel,Shot off,destroyedLabel,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWE_Dart.injuryProps.destroyedOutLabel,Shot out,destroyedOutLabel,HediffDef/Hediffs_Global_NonLethal.xml,def
+VWENLBeamGraphic.label,激光束,label,ThingDef/VWE_Abstracts_Taser.xml,def
+VWE_NonLethal.label,非致命武器,label,ResearchProjectDef/ResearchProjects.xml,def
+VWE_NonLethal.description,解锁制作非致命性武器，包括催泪瓦斯发射器和泰瑟枪。,description,ResearchProjectDef/ResearchProjects.xml,def
+VWE_NonLethal.generalRules.rulesStrings.0,subject->控制的技艺,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_NonLethal.generalRules.rulesStrings.1,subject_story->开创了非致命武器的研发，不漠视生命与道德,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_NonLethal.generalRules.rulesStrings.2,subject_story->制造了催泪弹发射器和泰瑟枪，能在不造成致命后果的情况下控制和防御,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_NonLethal.generalRules.rulesStrings.3,subject_gerund->利用非致命的方法来推进人性化的冲突解决方案,li,ResearchProjectDef/ResearchProjects.xml,def
+VanillaExpanded.label,原版扩展,label,ResearchTabDef/ResearchTabs.xml,def
+VWE_Bullet_Taser.label,泰瑟弹,label,LaserBeamDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Bullet_Taser.description,一发高压泰瑟弹。,description,LaserBeamDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_Taser.label,泰瑟枪,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_Taser.description,一种工业时代的短程泰瑟枪。它提供的电击目的是暂时扰乱肌肉功能，并造成痛苦。通常不会产生重大伤害。,description,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_Taser.verbs.0.label,标准,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_Taser.tools.0.label,桶,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_Taser.tools.1.label,紧握,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_RubberBulletPistol.label,非致命手枪,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_RubberBulletPistol.description,一种现代化设计的橡胶子弹气动手枪。虽然重伤目标的几率较低，但钝伤仍是有可能致死的。,description,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_RubberBulletPistol.tools.0.label,紧握,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_RubberBulletPistol.tools.1.label,桶,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Bullet_RubberPistol.label,橡胶弹,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_DartGun.label,麻醉镖枪,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_DartGun.description,一种非致命性的气枪，通过一般被称为镇静剂的麻醉药物来减少动物或人类的烦躁或不安。,description,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_DartGun.tools.0.label,库存,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_DartGun.tools.1.label,桶,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Bullet_DartGun.label,麻醉镖,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_TearGasLauncher.label,催泪弹发射器,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_TearGasLauncher.description,现代化的单发催泪弹发射器。几乎所有的都市世界防暴警察都在使用这种武器。,description,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_TearGasLauncher.tools.0.label,库存,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_Gun_TearGasLauncher.tools.1.label,桶,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_MeleeWeapon_StunBaton.label,电棍,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_MeleeWeapon_StunBaton.description,一根带有电击棒的维和警棍，可通过电击目标来暂时扰乱其肌肉功能。,description,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_MeleeWeapon_StunBaton.tools.0.label,处理,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWE_MeleeWeapon_StunBaton.tools.1.label,头,label,ThingDef/VWE_Weapons_Ranged_NonLethal.xml,def
+VWENL_TearGasCloud.label,催泪瓦斯,label,ThingDef/Gas_Various.xml,def
+VWE_TearGasGrenade.label,催泪手榴弹,label,ThingDef/NonLethalGrenade.xml,def
+VWE_TearGasGrenade.description,填充了一种通常被称为催泪瓦斯的特殊化合物的罐状手榴弹。会致盲目标。,description,ThingDef/NonLethalGrenade.xml,def
+VWE_TearGasGrenade.verbs.0.label,投掷烟雾弹,label,ThingDef/NonLethalGrenade.xml,def
+VWENL_Projectile_TearGasGrenade.label,催泪手榴弹,label,ThingDef/NonLethalGrenade.xml,def
+VWENL_TearGas.label,催泪瓦斯,VWENL_TearGas.label,DamageDef/DamageDef.xml,def
+VWE_AnestheticDart.deathMessage,{0}被麻醉镖射死。,VWE_AnestheticDart.deathMessage,DamageDef/DamageDef.xml,def
+VWE_AnestheticDart.label,麻醉镖,VWE_AnestheticDart.label,DamageDef/DamageDef.xml,def
+VWE_ConditionalStun.deathMessage,{0} 已经昏迷不醒。,VWE_ConditionalStun.deathMessage,DamageDef/DamageDef.xml,def
+VWE_ConditionalStun.label,击晕,VWE_ConditionalStun.label,DamageDef/DamageDef.xml,def
+VWE_Anesthetic.description,流淌在血液中的睡眠药物。麻醉剂会使生物失去知觉。,VWE_Anesthetic.description,HediffDef/HediffDef.xml,def
+VWE_Anesthetic.label,麻醉剂,VWE_Anesthetic.label,HediffDef/HediffDef.xml,def
+VWE_Anesthetic.stages.0.label,镇静,VWE_Anesthetic.stages.0.label,HediffDef/HediffDef.xml,def
+VWE_Anesthetic.stages.1.label,麻醉剂生效,VWE_Anesthetic.stages.1.label,HediffDef/HediffDef.xml,def
+VWE_Anesthetic.stages.2.label,消退,VWE_Anesthetic.stages.2.label,HediffDef/HediffDef.xml,def
+VWE_Anesthetic.stages.3.label,昏沉,VWE_Anesthetic.stages.3.label,HediffDef/HediffDef.xml,def
+VWE_TearGas.description,催泪瓦斯会使眼睛和鼻子产生灼烧感，并让受害者的视力完全丧失。,VWE_TearGas.description,HediffDef/HediffDef.xml,def
+VWE_TearGas.label,催泪瓦斯,VWE_TearGas.label,HediffDef/HediffDef.xml,def
+VWE_TearGas.stages.0.label,致盲,VWE_TearGas.stages.0.label,HediffDef/HediffDef.xml,def
+VWE_TearGas.stages.1.label,流泪,VWE_TearGas.stages.1.label,HediffDef/HediffDef.xml,def
+VWE_TearGas.stages.2.label,消退,VWE_TearGas.stages.2.label,HediffDef/HediffDef.xml,def
+VWE_Bullet_Taser.description,一发高压泰瑟弹。,VWE_Bullet_Taser.description,LaserBeamDef/LaserBeamDef.xml,def
+VWE_Bullet_Taser.label,泰瑟弹,VWE_Bullet_Taser.label,LaserBeamDef/LaserBeamDef.xml,def
+VWE_NonLethal.description,解锁制作非致命性武器，包括催泪瓦斯发射器和泰瑟枪。,VWE_NonLethal.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_NonLethal.generalRules.rulesStrings.0,subject->控制的技艺,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_NonLethal.generalRules.rulesStrings.1,subject_story->开创了非致命武器的研发，不漠视生命与道德,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_NonLethal.generalRules.rulesStrings.2,subject_story->制造了催泪弹发射器和泰瑟枪，能在不造成致命后果的情况下控制和防御,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_NonLethal.generalRules.rulesStrings.3,subject_gerund->利用非致命的方法来推进人性化的冲突解决方案,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_NonLethal.label,非致命武器,VWE_NonLethal.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VanillaExpanded.label,原版扩展,VanillaExpanded.label,ResearchTabDef/ResearchTabDef.xml,def
+VWENLBeamGraphic.label,激光束,VWENLBeamGraphic.label,ThingDef/ThingDef.xml,def
+VWENL_Projectile_TearGasGrenade.label,催泪手榴弹,VWENL_Projectile_TearGasGrenade.label,ThingDef/ThingDef.xml,def
+VWENL_TearGasCloud.label,催泪瓦斯,VWENL_TearGasCloud.label,ThingDef/ThingDef.xml,def
+VWE_Bullet_DartGun.label,麻醉镖,VWE_Bullet_DartGun.label,ThingDef/ThingDef.xml,def
+VWE_Bullet_RubberPistol.label,橡胶弹,VWE_Bullet_RubberPistol.label,ThingDef/ThingDef.xml,def
+VWE_Gun_DartGun.description,一种非致命性的气枪，通过一般被称为镇静剂的麻醉药物来减少动物或人类的烦躁或不安。,VWE_Gun_DartGun.description,ThingDef/ThingDef.xml,def
+VWE_Gun_DartGun.label,麻醉镖枪,VWE_Gun_DartGun.label,ThingDef/ThingDef.xml,def
+VWE_Gun_DartGun.tools.0.label,库存,VWE_Gun_DartGun.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_DartGun.tools.1.label,桶,VWE_Gun_DartGun.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_Gun_RubberBulletPistol.description,一种现代化设计的橡胶子弹气动手枪。虽然重伤目标的几率较低，但钝伤仍是有可能致死的。,VWE_Gun_RubberBulletPistol.description,ThingDef/ThingDef.xml,def
+VWE_Gun_RubberBulletPistol.label,非致命手枪,VWE_Gun_RubberBulletPistol.label,ThingDef/ThingDef.xml,def
+VWE_Gun_RubberBulletPistol.tools.0.label,紧握,VWE_Gun_RubberBulletPistol.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_RubberBulletPistol.tools.1.label,桶,VWE_Gun_RubberBulletPistol.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_Gun_Taser.description,一种工业时代的短程泰瑟枪。它提供的电击目的是暂时扰乱肌肉功能，并造成痛苦。通常不会产生重大伤害。,VWE_Gun_Taser.description,ThingDef/ThingDef.xml,def
+VWE_Gun_Taser.label,泰瑟枪,VWE_Gun_Taser.label,ThingDef/ThingDef.xml,def
+VWE_Gun_Taser.tools.0.label,桶,VWE_Gun_Taser.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_Taser.tools.1.label,紧握,VWE_Gun_Taser.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_Gun_Taser.verbs.0.label,标准,VWE_Gun_Taser.verbs.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_TearGasLauncher.description,现代化的单发催泪弹发射器。几乎所有的都市世界防暴警察都在使用这种武器。,VWE_Gun_TearGasLauncher.description,ThingDef/ThingDef.xml,def
+VWE_Gun_TearGasLauncher.label,催泪弹发射器,VWE_Gun_TearGasLauncher.label,ThingDef/ThingDef.xml,def
+VWE_Gun_TearGasLauncher.tools.0.label,库存,VWE_Gun_TearGasLauncher.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_TearGasLauncher.tools.1.label,桶,VWE_Gun_TearGasLauncher.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_MeleeWeapon_StunBaton.description,一根带有电击棒的维和警棍，可通过电击目标来暂时扰乱其肌肉功能。,VWE_MeleeWeapon_StunBaton.description,ThingDef/ThingDef.xml,def
+VWE_MeleeWeapon_StunBaton.label,电棍,VWE_MeleeWeapon_StunBaton.label,ThingDef/ThingDef.xml,def
+VWE_MeleeWeapon_StunBaton.tools.0.label,处理,VWE_MeleeWeapon_StunBaton.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_MeleeWeapon_StunBaton.tools.1.label,头,VWE_MeleeWeapon_StunBaton.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_TearGasGrenade.description,填充了一种通常被称为催泪瓦斯的特殊化合物的罐状手榴弹。会致盲目标。,VWE_TearGasGrenade.description,ThingDef/ThingDef.xml,def
+VWE_TearGasGrenade.label,催泪手榴弹,VWE_TearGasGrenade.label,ThingDef/ThingDef.xml,def
+VWE_TearGasGrenade.verbs.0.label,投掷烟雾弹,VWE_TearGasGrenade.verbs.0.label,ThingDef/ThingDef.xml,def

@@ -1,238 +1,446 @@
 key,text,tag,file,type
-VTE.HasDestroyedItem,{PAWN_nameDef} has destroyed the item {PAWN_pronon} just crafted due to the item not being of sufficient quality,VTE.HasDestroyedItem,Keys.xml,keyed
-VTE.GotBruise,{PAWN_nameDef} got a bruise due to being clumsy,VTE.GotBruise,Keys.xml,keyed
-VTE.CantBeWokenUpHeavySleeper,{PAWN_nameDef} is too heavy of a sleeper to be drafted.,VTE.CantBeWokenUpHeavySleeper,Keys.xml,keyed
-VTE.DecisesInterruptCurrentCostructionJob,{PAWN_nameDef} has given up on {0} for now due to being a perfectionist,VTE.DecisesInterruptCurrentCostructionJob,Keys.xml,keyed
-VTE.CavaranSpeedIsDoubledWanderlusts,Wanderlust pawns will traverse to foreign locations at an increased speed,VTE.CavaranSpeedIsDoubledWanderlusts,Keys.xml,keyed
-VTE.KleptomaniacStealsItemFrom,"{PAWN_nameDef} has stolen a possession not belonging to their faction, this may damage relations between affiliated factions",VTE.KleptomaniacStealsItemFrom,Keys.xml,keyed
-VTE.KleptomaniacFailedToStealItemFrom,"{PAWN_nameDef} was caught trying to steal another factions possessions, this may damage relations between affiliated factions",VTE.KleptomaniacFailedToStealItemFrom,Keys.xml,keyed
-VTE.PawnBreaksChairs,{PAWN_nameDef} has damaged {0} due to their weight or strange posture,VTE.PawnBreaksChairs,Keys.xml,keyed
-VTE.PawnStoleItem,{PAWN_nameDef} stole {0} from {VICTIM_nameDef},VTE.PawnStoleItem,Keys.xml,keyed
-VTE.PawnFailedToStealItem,{PAWN_nameDef} failed to steal {0} from {VICTIM_nameDef}. This has angered the {VICTIM_nameDef} faction,VTE.PawnFailedToStealItem,Keys.xml,keyed
-VTE.PawnCowardlyFlees,{PAWN_nameDef} runs away from combat due to being a coward,VTE.PawnCowardlyFlees,Keys.xml,keyed
-VTE.PawnCowardlyExitMapHostile,{PAWN_nameDef} runs away from combat due to being a coward,VTE.PawnCowardlyExitMapHostile,Keys.xml,keyed
-VTE.PawnCowardlyExitMapAlly,{PAWN_nameDef} runs away from combat due to being a coward,VTE.PawnCowardlyExitMapAlly,Keys.xml,keyed
-VTE.PawnCowardlyExitMapNeutral,{PAWN_nameDef} runs away from combat due to being a coward,VTE.PawnCowardlyExitMapNeutral,Keys.xml,keyed
-VTE.PawnStopsForcedJob,{PAWN_nameDef} has defied or forgotten their orders and stopped working for the time being,VTE.PawnStopsForcedJob,Keys.xml,keyed
-VTE.VictimDropsEquipmentMartialArtist,{PAWN_nameDef} has disarmed {VICTIM_nameDef} in melee combat,VTE.VictimDropsEquipmentMartialArtist,Keys.xml,keyed
-VTE_SlowWorkSpeed.label,Rebelling,label,HediffDef/HediffDef.xml,def
-VTE_SlowWorkSpeed.labelNoun,Rebelling,labelNoun,HediffDef/HediffDef.xml,def
-VTE_SlowWorkSpeed.description,"Whether by sour mood or mental issues, rebelling means any forced work is met with snide comments and eyerolls, and taken less than seriously.",description,HediffDef/HediffDef.xml,def
-VTE_RestSlowFallFactor.label,Insomnia,label,HediffDef/HediffDef.xml,def
-VTE_RestSlowFallFactor.labelNoun,Insomnia,labelNoun,HediffDef/HediffDef.xml,def
-VTE_RestSlowFallFactor.description,"Pronounced mental or physical unrest causes insomnia, insomnia means one can often feel sluggish or exhausted and find themselves hardly ever capable of sleep.",description,HediffDef/HediffDef.xml,def
-VTE_SlowerBleedingRate.label,hyper-coagulant,label,HediffDef/HediffDef.xml,def
-VTE_SlowerBleedingRate.labelNoun,hyper-coagulation,labelNoun,HediffDef/HediffDef.xml,def
-VTE_SlowerBleedingRate.description,"Higher red blood-cell count means hyper-coagulation occurs, causing wounds to bleed much less profusely.",description,HediffDef/HediffDef.xml,def
-VTE_HigherBleedingRate.label,hemophilic,label,HediffDef/HediffDef.xml,def
-VTE_HigherBleedingRate.labelNoun,hemophilia,labelNoun,HediffDef/HediffDef.xml,def
-VTE_HigherBleedingRate.description,"Hemophilia is the inability for blood to clot properly, causing wounds to bleed much more profusely.",description,HediffDef/HediffDef.xml,def
-VTE_StealItems.reportString,stealing items from TargetA,reportString,JobDef/JobDef.xml,def
-VTE_TechnophobeTantrum.label,technophobe tantrum,label,MentalStateDef/MentalStateDef.xml,def
-VTE_TechnophobeTantrum.recoveryMessage,{0} is no longer in a technophobe tantrum.,recoveryMessage,MentalStateDef/MentalStateDef.xml,def
-VTE_TechnophobeTantrum.beginLetter,{0} has flown into a technophobe tantrum.\n\n[PAWN_pronoun] is going to vent [PAWN_possessive] anger on technology.,beginLetter,MentalStateDef/MentalStateDef.xml,def
-VTE_TechnophobeTantrum.baseInspectLine,Mental state: technophobe tantrum,baseInspectLine,MentalStateDef/MentalStateDef.xml,def
-VTE_PanicFreezing.label,panic freezing,label,MentalStateDef/MentalStateDef.xml,def
-VTE_PanicFreezing.beginLetterLabel,panic attack,beginLetterLabel,MentalStateDef/MentalStateDef.xml,def
-VTE_PanicFreezing.beginLetter,{0} is freezing in panic.,beginLetter,MentalStateDef/MentalStateDef.xml,def
-VTE_PanicFreezing.recoveryMessage,{0} is no longer freezing in panic.,recoveryMessage,MentalStateDef/MentalStateDef.xml,def
-VTE_PanicFreezing.baseInspectLine,Mental state: freezing in panic,baseInspectLine,MentalStateDef/MentalStateDef.xml,def
-VTE_Kleptomaniac.label,kleptomaniac,label,MentalStateDef/MentalStateDef.xml,def
-VTE_Kleptomaniac.beginLetterLabel,Kleptomaniac,beginLetterLabel,MentalStateDef/MentalStateDef.xml,def
-VTE_Kleptomaniac.beginLetter,{0} is stealing items from visitors.,beginLetter,MentalStateDef/MentalStateDef.xml,def
-VTE_Kleptomaniac.recoveryMessage,{0} is no longer stealing items from visitors.,recoveryMessage,MentalStateDef/MentalStateDef.xml,def
-VTE_Kleptomaniac.baseInspectLine,Mental state: Kleptomaniac,baseInspectLine,MentalStateDef/MentalStateDef.xml,def
-VTE_BondedAnimalDiedHater.stages.0.label,bonded animal {0} died,label,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalDiedHater.stages.0.description,"Such a gross, annoying animal. I'm glad it's gone!",description,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalLostHater.stages.0.label,bonded animal {0} lost,label,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalLostHater.stages.0.description,"Such a gross, annoying animal. I'm glad it's gone!",description,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalBanishedHater.stages.0.label,bonded animal {0} banished,label,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalBanishedHater.stages.0.description,"My bonded animal was banished, finally.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_NuzzledHater.stages.0.label,nuzzled,label,ThoughtDef/ThoughtDef.xml,def
-VTE_NuzzledHater.stages.0.description,A disgusting animal nuzzled me.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_KilledMyBondedAnimalHater.stages.0.label,killed my bonded animal,label,ThoughtDef/ThoughtDef.xml,def
-VTE_SoldMyBondedAnimalHater.stages.0.label,bonded animal given away.,label,ThoughtDef/ThoughtDef.xml,def
-VTE_SoldMyBondedAnimalHater.stages.0.description,"My nasty bonded animal was given away, about time!",description,ThoughtDef/ThoughtDef.xml,def
-VTE_SoldMyBondedAnimalMoodHater.stages.0.label,bonded animal given away,label,ThoughtDef/ThoughtDef.xml,def
-VTE_SoldMyBondedAnimalMoodHater.stages.0.description,"My nasty bonded animal was given away, about time!",description,ThoughtDef/ThoughtDef.xml,def
-VTE_KilledColonyAnimalHater.stages.0.label,killed colony animal,label,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalMasterHater.stages.0.label,{0}'s master,label,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalMasterHater.stages.0.description,Being around that nasty thing makes me hate life itself.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalMasterHater.stages.1.label,master of {0},label,ThoughtDef/ThoughtDef.xml,def
-VTE_BondedAnimalMasterHater.stages.1.description,Being around that nasty thing makes me hate life itself.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_NotBondedAnimalMasterHater.stages.0.label,not {0}'s master,label,ThoughtDef/ThoughtDef.xml,def
-VTE_NotBondedAnimalMasterHater.stages.0.description,"That thing may like me, but I certainly don't like it back - I'm glad somebody else took it.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_NotBondedAnimalMasterHater.stages.1.label,not master of {0},label,ThoughtDef/ThoughtDef.xml,def
-VTE_NotBondedAnimalMasterHater.stages.1.description,"That thing may like me, but I certainly don't like it back - I'm glad somebody else took it.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_CreatedLowQualityItem.stages.0.label,Created low quality item,label,ThoughtDef/ThoughtDef.xml,def
-VTE_CreatedLowQualityItem.stages.0.description,I crafted junk. I feel like I can't do anything right.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_CouldNotFinishItem.stages.0.label,Сould not finish item,label,ThoughtDef/ThoughtDef.xml,def
-VTE_CouldNotFinishItem.stages.0.description,"I couldn't finish my project, it just wasn't coming along correctly.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_PassionateCleaningWork.stages.0.label,Passionately cleaning,label,ThoughtDef/ThoughtDef.xml,def
-VTE_PassionateCleaningWork.stages.0.description,I actually really enjoy organizing and cleaning up the place.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_MyRivalsAreAlive.stages.0.label,My rivals are alive,label,ThoughtDef/ThoughtDef.xml,def
-VTE_MyRivalsAreAlive.stages.0.description,I hate them. Why should they deserve to live?,description,ThoughtDef/ThoughtDef.xml,def
-VTE_MechanoidIsKilled.stages.0.label,Mechanoid died,label,ThoughtDef/ThoughtDef.xml,def
-VTE_MechanoidIsKilled.stages.0.description,Those evil machines don't deserve to function.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_ObservedManyBlood.stages.0.label,observed much blood,label,ThoughtDef/ThoughtDef.xml,def
-VTE_ObservedManyBlood.stages.0.description,I saw so much blood and bits. Just remembering it makes me gag.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_WatchedTelevisor.stages.0.label,Watched television recently,label,ThoughtDef/ThoughtDef.xml,def
-VTE_WatchedTelevisor.stages.0.description,I got to laze around and catch up on my shows.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_NoDedicatedLaboratory.stages.0.label,No dedicated laboratory,label,ThoughtDef/ThoughtDef.xml,def
-VTE_NoDedicatedLaboratory.stages.0.description,"I have nowhere to study in peace, how annoying.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.0.label,No animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.0.description,We don't have a single animal.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.1.label,Hardly any animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.1.description,"We have hardly any animals in the colony, this sucks.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.2.label,Hardly any animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.2.description,"We have hardly any animals in the colony, it's something I guess.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.3.label,Hardly any animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.3.description,"We have hardly any animals in the colony, it's something I guess.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.4.label,A few animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.4.description,"We have a few animals in the colony, that's nice.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.5.label,A few animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.5.description,"We have a few animals in the colony, that's nice.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.6.label,Some animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.6.description,"We've got a decent amount of animals now, we're getting there.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.7.label,Some animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.7.description,"We've got a decent amount of animals now, we're getting there.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.8.label,Some animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.8.description,"We've got a decent amount of animals now, we're getting there.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.9.label,Some animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.9.description,"We've got a decent amount of animals now, we're getting there.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.10.label,Lots of animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.10.description,"We've got a lot of animals around the colony now, they're wonderful.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.11.label,Lots of animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.11.description,"We've got a lot of animals around the colony now, they're wonderful.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.12.label,Lots of animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.12.description,"We've got a lot of animals around the colony now, they're wonderful.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.13.label,A ton of animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.13.description,We've got so many animals now! It makes me so happy to see them all!,description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.14.label,A ton of animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.14.description,We've got so many animals now! It makes me so happy to see them all!,description,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.15.label,A ton of animals in the colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_AnimalsInColony.stages.15.description,We've got so many animals now! It makes me so happy to see them all!,description,ThoughtDef/ThoughtDef.xml,def
-VTE_ChildOfSea.stages.0.label,Ocean lover,label,ThoughtDef/ThoughtDef.xml,def
-VTE_ChildOfSea.stages.0.description,"I just love being around the ocean and rivers, water is beautiful.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_ChildOfMountain.stages.0.label,Mountain lover,label,ThoughtDef/ThoughtDef.xml,def
-VTE_ChildOfMountain.stages.0.description,"I just love being around the mountains, they take my breath away.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_HaventHarvestedOrgansForLongTime.stages.0.label,Hasn't harvested organs,label,ThoughtDef/ThoughtDef.xml,def
-VTE_HaventHarvestedOrgansForLongTime.stages.0.description,"I'm growing impatient and bored, I need more subjects.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_HarvestedOrgans.stages.0.label,Harvested organs,label,ThoughtDef/ThoughtDef.xml,def
-VTE_HarvestedOrgans.stages.0.description,"The operation went just as expected, my collection has grown.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_HaventExitedColonyForLongTime.stages.0.label,Has not left colony,label,ThoughtDef/ThoughtDef.xml,def
-VTE_HaventExitedColonyForLongTime.stages.0.description,"I haven't left home in a while, I'd really like to travel for a change.",description,ThoughtDef/ThoughtDef.xml,def
-VTE_SoakingWetChildOfTheSea.stages.0.label,soaking wet,label,ThoughtDef/ThoughtDef.xml,def
-VTE_SoakingWetChildOfTheSea.stages.0.description,I'm soaking wet. Love it.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_EnvironmentDark.stages.0.label,darkness,label,ThoughtDef/ThoughtDef.xml,def
-VTE_EnvironmentDark.stages.0.description,I've been in the dark for a while. I like it.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_Dunce.stages.0.label,Dunce,label,ThoughtDef/ThoughtDef.xml,def
-VTE_Dunce.stages.0.description,I don't really understand why everybody's so upset all the time.,description,ThoughtDef/ThoughtDef.xml,def
-VTE_AbsentMinded.degreeDatas.0.label,absent-minded,label,TraitDef/TraitDef.xml,def
-VTE_AbsentMinded.degreeDatas.0.description,"[PAWN_nameDef] tends to occasionally allow their mind to drift, even in the middle of working.",description,TraitDef/TraitDef.xml,def
-VTE_Eccentric.degreeDatas.0.label,eccentric,label,TraitDef/TraitDef.xml,def
-VTE_Eccentric.degreeDatas.0.description,"[PAWN_nameDef] has a loose screw or two, a small trade off for being naturally scientifically inclined.",description,TraitDef/TraitDef.xml,def
-VTE_Perfectionist.degreeDatas.0.label,perfectionist,label,TraitDef/TraitDef.xml,def
-VTE_Perfectionist.degreeDatas.0.description,"[PAWN_nameDef] strives for perfection in [PAWN_possessive] work. They will naturally produce better quality products at the expense of time. However, making a low quality product will upset them. Additionally, they may very rarely quit a project mid attempt if they don't like the direction its going in.",description,TraitDef/TraitDef.xml,def
-VTE_Coward.degreeDatas.0.label,coward,label,TraitDef/TraitDef.xml,def
-VTE_Coward.degreeDatas.0.description,"While fully capable of warfare in theory, [PAWN_nameDef]'s fight or flight instincts heavily lean towards flight, and [PAWN_pronoun] will try to hide or run as a first priority.",description,TraitDef/TraitDef.xml,def
-VTE_Brave.degreeDatas.0.label,brave,label,TraitDef/TraitDef.xml,def
-VTE_Brave.degreeDatas.0.description,[PAWN_nameDef] has a higher mental and physical fortitude compared to most and can more readily adapt to harsh environments in the rimworlds.,description,TraitDef/TraitDef.xml,def
-VTE_Clumsy.degreeDatas.0.label,clumsy,label,TraitDef/TraitDef.xml,def
-VTE_Clumsy.degreeDatas.0.description,"Minor bruises and scrapes plague [PAWN_nameDef] all too often, mostly due to uncoordinated tripping or falling.",description,TraitDef/TraitDef.xml,def
-VTE_HeatInclined.degreeDatas.0.label,heat inclined,label,TraitDef/TraitDef.xml,def
-VTE_HeatInclined.degreeDatas.0.description,[PAWN_nameDef] loves the brightness and heat of a dry summer day. They don't mind working up a sweat or sleeping in the warmth either.,description,TraitDef/TraitDef.xml,def
-VTE_ColdInclined.degreeDatas.0.label,cold inclined,label,TraitDef/TraitDef.xml,def
-VTE_ColdInclined.degreeDatas.0.description,[PAWN_nameDef] loves the overcast and cold of a brisk winter night. They don't mind getting chilly or sleeping in the cold either.,description,TraitDef/TraitDef.xml,def
-VTE_HeavySleeper.degreeDatas.0.label,heavy sleeper,label,TraitDef/TraitDef.xml,def
-VTE_HeavySleeper.degreeDatas.0.description,"A bomb could go off next to [PAWN_nameDef] while they sleep and they'd continue to do so. They can't be bothered to defend the colony mid catnap, either.",description,TraitDef/TraitDef.xml,def
-VTE_Neat.degreeDatas.0.label,neat,label,TraitDef/TraitDef.xml,def
-VTE_Neat.degreeDatas.0.description,"[PAWN_nameDef] is naturally hygenic and organized. They will not track in dirt or throw trash anywhere, and feel happy while cleaning.",description,TraitDef/TraitDef.xml,def
-VTE_Slob.degreeDatas.0.label,slob,label,TraitDef/TraitDef.xml,def
-VTE_Slob.degreeDatas.0.description,[PAWN_nameDef] is sloppy naturally and leaves trash and dirt everywhere it seems. At least they're not much bothered by messes.,description,TraitDef/TraitDef.xml,def
-VTE_Workaholic.degreeDatas.0.label,workaholic,label,TraitDef/TraitDef.xml,def
-VTE_Workaholic.degreeDatas.0.description,[PAWN_nameDef] has problems taking breaks or resting mid job. [PAWN_pronoun] will continue to work even sacrificing their health or sleep.,description,TraitDef/TraitDef.xml,def
-VTE_IronStomach.degreeDatas.0.label,iron stomach,label,TraitDef/TraitDef.xml,def
-VTE_IronStomach.degreeDatas.0.description,[PAWN_nameDef] has never felt nausea in [PAWN_possessive] life. Throwing up or food poisoning is foreign to [PAWN_objective].,description,TraitDef/TraitDef.xml,def
-VTE_AnimalLover.degreeDatas.0.label,animal lover,label,TraitDef/TraitDef.xml,def
-VTE_AnimalLover.degreeDatas.0.description,"[PAWN_nameDef] can't stand mistreatment of animals. [PAWN_pronoun] will feel happier being nuzzled or being a master to a bonded animal, but will be more deeply crushed when not master of a bonded animal or seeing one die. They also refuse to butcher.",description,TraitDef/TraitDef.xml,def
-VTE_AnimalHater.degreeDatas.0.label,animal hater,label,TraitDef/TraitDef.xml,def
-VTE_AnimalHater.degreeDatas.0.description,[PAWN_nameDef] believes deeply in human superiority. Killing animals will please them and the colony losing an animal is a cherry on top according to them.,description,TraitDef/TraitDef.xml,def
-VTE_BigBoned.degreeDatas.0.label,big-boned,label,TraitDef/TraitDef.xml,def
-VTE_BigBoned.degreeDatas.0.description,"Whether because they're a bit chunky or because they shift their weight oddly, [PAWN_nameDef] has broken a few chairs in their time and is likely to break more.",description,TraitDef/TraitDef.xml,def
-VTE_Rebel.degreeDatas.0.label,rebel,label,TraitDef/TraitDef.xml,def
-VTE_Rebel.degreeDatas.0.description,"[PAWN_nameDef] only plays by their own rules, and will roll their eyes and take it easy while doing any task they've been forced to do.",description,TraitDef/TraitDef.xml,def
-VTE_Submissive.degreeDatas.0.label,submissive,label,TraitDef/TraitDef.xml,def
-VTE_Submissive.degreeDatas.0.description,"[PAWN_nameDef] needs clear instructions on how, and when to do certain things and will only work at a normal speed when being forced to do something.",description,TraitDef/TraitDef.xml,def
-VTE_Vengeful.degreeDatas.0.label,vengeful,label,TraitDef/TraitDef.xml,def
-VTE_Vengeful.degreeDatas.0.description,[PAWN_nameDef] is fueled by spite. They can't stand walking on the same soil as their rivals and will be elated by news of their life ending.,description,TraitDef/TraitDef.xml,def
-VTE_Technophobe.degreeDatas.0.label,technophobe,label,TraitDef/TraitDef.xml,def
-VTE_Technophobe.degreeDatas.0.description,"Whether by past trauma or fear of change, [PAWN_nameDef] rejects modernity. They may randomly punch or attack mechanical devices and refuse to learn or research anything about them. They also love killing mechanoids.",description,TraitDef/TraitDef.xml,def
-VTE_FunLoving.degreeDatas.0.label,fun-loving,label,TraitDef/TraitDef.xml,def
-VTE_FunLoving.degreeDatas.0.description,"[PAWN_nameDef] always recalls the good times and lives to party, any party attended will be remembered for many times longer than most.",description,TraitDef/TraitDef.xml,def
-VTE_Dunce.degreeDatas.0.label,dunce,label,TraitDef/TraitDef.xml,def
-VTE_Dunce.degreeDatas.0.description,"[PAWN_nameDef] has hindered mental capacities. While slow to learn and hard to speak with, they tend to be much happier naturally.",description,TraitDef/TraitDef.xml,def
-VTE_MartialArtist.degreeDatas.0.label,martial artist,label,TraitDef/TraitDef.xml,def
-VTE_MartialArtist.degreeDatas.0.description,[PAWN_nameDef] learned a specific move in melee combat which allows them to disarm opponents and will use it frequently.,description,TraitDef/TraitDef.xml,def
-VTE_Snob.degreeDatas.0.label,snob,label,TraitDef/TraitDef.xml,def
-VTE_Snob.degreeDatas.0.description,"[PAWN_nameDef] believes they belong in high society, and loves nothing more than critiquing art and brushing elbows with royalty.",description,TraitDef/TraitDef.xml,def
-VTE_Squeamish.degreeDatas.0.label,squeamish,label,TraitDef/TraitDef.xml,def
-VTE_Squeamish.degreeDatas.0.description,Sour stomach plagues [PAWN_nameDef] any time they're around too much blood or rotting corpses. Vomiting is just part of life for {PAWN_objective}.,description,TraitDef/TraitDef.xml,def
-VTE_Anxious.degreeDatas.0.label,anxious,label,TraitDef/TraitDef.xml,def
-VTE_Anxious.degreeDatas.0.description,"[PAWN_nameDef] feels naturally anxious, but especially from social situations. They will not attend any gatherings and may occasionally need alone time in their room to breathe.",description,TraitDef/TraitDef.xml,def
-VTE_Insatiable.degreeDatas.0.label,insatiable,label,TraitDef/TraitDef.xml,def
-VTE_Insatiable.degreeDatas.0.description,No amount of lovin' is enough lovin' for [PAWN_nameDef]. [PAWN_pronoun] will tend to jump from partner to partner and tumble between the sheets with them frequently.,description,TraitDef/TraitDef.xml,def
-VTE_Prude.degreeDatas.0.label,prude,label,TraitDef/TraitDef.xml,def
-VTE_Prude.degreeDatas.0.description,[PAWN_nameDef] refuses to give their body to anybody but their spouse and would never fathom initiating a divorce. They also hate being nude much more than other pawns.,description,TraitDef/TraitDef.xml,def
-VTE_CouchPotato.degreeDatas.0.label,couch potato,label,TraitDef/TraitDef.xml,def
-VTE_CouchPotato.degreeDatas.0.description,"An armchair and flatscreen is all [PAWN_nameDef] needs to be happy. Even reruns or ancient commercials are entertaining to them, they will never grow bored of television and tend to watch it more, as well as feel pleased after doing so.",description,TraitDef/TraitDef.xml,def
-VTE_CatPerson.degreeDatas.0.label,cat person,label,TraitDef/TraitDef.xml,def
-VTE_CatPerson.degreeDatas.0.description,"[PAWN_nameDef] is mad for all things feline. They will naturally gravitate towards bonding with cats, however they're not a fan of dogs.",description,TraitDef/TraitDef.xml,def
-VTE_DogPerson.degreeDatas.0.label,dog person,label,TraitDef/TraitDef.xml,def
-VTE_DogPerson.degreeDatas.0.description,"[PAWN_nameDef] is mad for all things canine. They will naturally gravitate towards bonding with dogs, however they're not a fan of cats.",description,TraitDef/TraitDef.xml,def
-VTE_Prodigy.degreeDatas.0.label,prodigy,label,TraitDef/TraitDef.xml,def
-VTE_Prodigy.degreeDatas.0.description,"[PAWN_nameDef] is a natural scientist. They research much faster and recall things better. However, they'll be upset without a laboratory dedicated to their work and tend to stress out more frequently.",description,TraitDef/TraitDef.xml,def
-VTE_Menagerist.degreeDatas.0.label,menagerist,label,TraitDef/TraitDef.xml,def
-VTE_Menagerist.degreeDatas.0.description,[PAWN_nameDef] believes animals are integral to the way society and life functions from furry friends to sources of food. They love having as many as possible and are particularly good at taming and training them.,description,TraitDef/TraitDef.xml,def
-VTE_ChildOfSea.degreeDatas.0.label,Ocean lover,label,TraitDef/TraitDef.xml,def
-VTE_ChildOfSea.degreeDatas.0.description,The sea calls to [PAWN_nameDef]. [PAWN_pronoun] feels happier just being near the ocean or a deep river.,description,TraitDef/TraitDef.xml,def
-VTE_ChildOfMountain.degreeDatas.0.label,Mountain lover,label,TraitDef/TraitDef.xml,def
-VTE_ChildOfMountain.degreeDatas.0.description,The mountains call to [PAWN_nameDef]. [PAWN_pronoun] feels happier just being near a large mountain.,description,TraitDef/TraitDef.xml,def
-VTE_MadSurgeon.degreeDatas.0.label,mad surgeon,label,TraitDef/TraitDef.xml,def
-VTE_MadSurgeon.degreeDatas.0.description,"[PAWN_nameDef] has a twisted secret. [PAWN_pronoun] treats organ harvesting like a sick experiment, and does not even blink at the idea. While harvesting one will make them happy, going too long without giving in to their compulsion will upset them.",description,TraitDef/TraitDef.xml,def
-VTE_DrunkenMaster.degreeDatas.0.label,drunken master,label,TraitDef/TraitDef.xml,def
-VTE_DrunkenMaster.degreeDatas.0.description,"[PAWN_nameDef] is supposedly a hand-to-hand combat specialist, but only when inebriated. They claim to become more talented the more drunk they are.",description,TraitDef/TraitDef.xml,def
-VTE_Kleptomaniac.degreeDatas.0.label,kleptomaniac,label,TraitDef/TraitDef.xml,def
-VTE_Kleptomaniac.degreeDatas.0.description,"[PAWN_nameDef] is compulsed to steal and take things that don't belong to them, even if it means angering the other party.",description,TraitDef/TraitDef.xml,def
-VTE_Stoner.degreeDatas.0.label,stoner,label,TraitDef/TraitDef.xml,def
-VTE_Stoner.degreeDatas.0.description,Smokeleaf culture is just part of life for [PAWN_nameDef]. [PAWN_pronoun] absolutely adores smokeleaf and would rather die before giving it up.,description,TraitDef/TraitDef.xml,def
-VTE_Lush.degreeDatas.0.label,lush,label,TraitDef/TraitDef.xml,def
-VTE_Lush.degreeDatas.0.description,Alcohol culture is just part of life for [PAWN_nameDef]. [PAWN_pronoun] absolutely adores booze and would rather die before giving it up.,description,TraitDef/TraitDef.xml,def
-VTE_Wanderlust.degreeDatas.0.label,wanderlust,label,TraitDef/TraitDef.xml,def
-VTE_Wanderlust.degreeDatas.0.description,"[PAWN_nameDef] loves to travel and does so swiftly, but can grow upset if they haven't done so in a while. They are also quite adept at foraging while traveling.",description,TraitDef/TraitDef.xml,def
-VTE_Insomniac.degreeDatas.0.label,insomniac,label,TraitDef/TraitDef.xml,def
-VTE_Insomniac.degreeDatas.0.description,"[PAWN_nameDef] is never really asleep or awake. [PAWN_pronoun] is almost zombie like, lurching along and working very slowly, and will only sleep once every three days or so.",description,TraitDef/TraitDef.xml,def
-VTE_WorldWeary.degreeDatas.0.label,world weary,label,TraitDef/TraitDef.xml,def
-VTE_WorldWeary.degreeDatas.0.description,[PAWN_nameDef] has grown tired of the world and needs to be constantly distracted to stop dark thoughts. [PAWN_possessive] bleak personality is a big downer and therefore it is very hard to become friends with them.,description,TraitDef/TraitDef.xml,def
-VTE_Desensitized.degreeDatas.0.label,desensitized,label,TraitDef/TraitDef.xml,def
-VTE_Desensitized.degreeDatas.0.description,"[PAWN_nameDef] is hardened through what can only be presumed as old emotional trauma. They feel absolutely nothing from lost animals, colonists, family, prisoners or dead bodies.",description,TraitDef/TraitDef.xml,def
-VTE_RefinedPalate.degreeDatas.0.label,refined palate,label,TraitDef/TraitDef.xml,def
-VTE_RefinedPalate.degreeDatas.0.description,"Only the finest of culinary creations may grace the lips of [PAWN_nameDef]. They feel neutral towards mundane meals, but will laud and savour lavish meals down to the last bite.",description,TraitDef/TraitDef.xml,def
-VTE_Academian.degreeDatas.0.label,academian,label,TraitDef/TraitDef.xml,def
-VTE_Academian.degreeDatas.0.description,"Whether through studying ancient manuscripts or years of scholastic pursuit [PAWN_nameDef] is surprisingly well read on a variety of topics, particularly science and medical practice.",description,TraitDef/TraitDef.xml,def
-VTE_Groundbreaker.degreeDatas.0.label,groundbreaker,label,TraitDef/TraitDef.xml,def
-VTE_Groundbreaker.degreeDatas.0.description,[PAWN_nameDef] strongly believes infrastucture rules all and is a natural born stoneworker.,description,TraitDef/TraitDef.xml,def
-VTE_Gastronomist.degreeDatas.0.label,gastronomist,label,TraitDef/TraitDef.xml,def
-VTE_Gastronomist.degreeDatas.0.description,"In the eyes of [PAWN_nameDef] food is art, their culinary creations are incredibly beautiful, amazing to taste, and almost always safe to eat.",description,TraitDef/TraitDef.xml,def
-VTE_Ecologist.degreeDatas.0.label,ecologist,label,TraitDef/TraitDef.xml,def
-VTE_Ecologist.degreeDatas.0.description,Flora and fauna are both vital to [PAWN_nameDef]. They use all parts of plants and animals and strongly appreciate mother Gaia's blessings.,description,TraitDef/TraitDef.xml,def
-VTE_Tycoon.degreeDatas.0.label,tycoon,label,TraitDef/TraitDef.xml,def
-VTE_Tycoon.degreeDatas.0.description,[PAWN_nameDef] has an eye for silver and a tongue made from it. They believe their products are the best products and [PAWN_pronoun] will likely convince you if given the chance.,description,TraitDef/TraitDef.xml,def
-VTE_ThickSkinned.degreeDatas.0.label,thick skinned,label,TraitDef/TraitDef.xml,def
-VTE_ThickSkinned.degreeDatas.0.description,[PAWN_nameDef] is strangely hypercoagulating and will bleed much more slowly than most.,description,TraitDef/TraitDef.xml,def
-VTE_ThinSkinned.degreeDatas.0.label,thin skinned,label,TraitDef/TraitDef.xml,def
-VTE_ThinSkinned.degreeDatas.0.description,[PAWN_nameDef] is strangely hemophilic and tends to bleed much more profusely than others.,description,TraitDef/TraitDef.xml,def
-VTE_Schizoid.degreeDatas.0.label,schizoid,label,TraitDef/TraitDef.xml,def
-VTE_Schizoid.degreeDatas.0.description,"[PAWN_nameDef] has trouble expressing themselves until its all too much to bear, whereafter they will have an utter meltdown.",description,TraitDef/TraitDef.xml,def
-VTE_SlowWorkSpeed.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VTE_SlowWorkSpeed.stages.1.label,active,label,HediffDef/HediffDef.xml,def
+VTE.AnimalLoverRefusesToButcher,{PAWN_nameDef} is an animal lover,VTE.AnimalLoverRefusesToButcher,Keys.xml,keyed
+VTE.LushNeverRecovers,A lush person never recovers,VTE.LushNeverRecovers,Keys.xml,keyed
+VTE.StonerNeverRecovers,A stoner never recovers,VTE.StonerNeverRecovers,Keys.xml,keyed
+VTE_SlowWorkSpeed.label,叛逆,label,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowWorkSpeed.labelNoun,叛逆,labelNoun,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowWorkSpeed.description,无论是因情绪低落还是精神问题，叛逆意味着任何强制工作都遭到其鄙夷，且不会严肃对待。,description,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowWorkSpeed.stages.0.label,不活跃的,label,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowWorkSpeed.stages.1.label,积极的,label,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_RestSlowFallFactor.label,失眠,label,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_RestSlowFallFactor.labelNoun,失眠,labelNoun,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_RestSlowFallFactor.description,明显的精神或身体创伤导致失眠，失眠意味着一个人经常感到迟钝或疲惫，发现自己几乎无法入睡。,description,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowerBleedingRate.label,强凝血,label,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowerBleedingRate.labelNoun,强凝血,labelNoun,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_SlowerBleedingRate.description,较高的血细胞数意味着伤口能很快凝固，所以伤口出血少得多。,description,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_HigherBleedingRate.label,血友病,label,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_HigherBleedingRate.labelNoun,血友病,labelNoun,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_HigherBleedingRate.description,血友病患者的血液无法正常凝固，导致伤口出血更多。,description,HediffDef/Hediffs_Local_Misc.xml,def
+VTE_StealItems.reportString,从TargetA处窃取物品,reportString,JobDef/Jobs_Misc.xml,def
+VTE_TechnophobeTantrum.label,科技恐惧症暴怒,label,MentalStateDef/MentalStates_Mood.xml,def
+VTE_TechnophobeTantrum.recoveryMessage,{0}不再发科技恐惧症的脾气了。,recoveryMessage,MentalStateDef/MentalStates_Mood.xml,def
+VTE_TechnophobeTantrum.beginLetter,{0} 因科技恐惧症而陷入暴怒状态。\n\n[PAWN_pronoun] 想将[PAWN_possessive]怒火发泄在科技产品上,beginLetter,MentalStateDef/MentalStates_Mood.xml,def
+VTE_TechnophobeTantrum.baseInspectLine,精神状态: 科技恐惧症暴怒,baseInspectLine,MentalStateDef/MentalStates_Mood.xml,def
+VTE_PanicFreezing.label,恐慌性冻结,label,MentalStateDef/MentalStates_Mood.xml,def
+VTE_PanicFreezing.beginLetterLabel,惊恐症,beginLetterLabel,MentalStateDef/MentalStates_Mood.xml,def
+VTE_PanicFreezing.beginLetter,{0}正惊慌失措地愣在那里。,beginLetter,MentalStateDef/MentalStates_Mood.xml,def
+VTE_PanicFreezing.recoveryMessage,{0}不再惊慌失措地愣在那里了。,recoveryMessage,MentalStateDef/MentalStates_Mood.xml,def
+VTE_PanicFreezing.baseInspectLine,精神状态: 恐慌性冻结,baseInspectLine,MentalStateDef/MentalStates_Mood.xml,def
+VTE_Kleptomaniac.label,盗窃狂,label,MentalStateDef/MentalStates_Mood.xml,def
+VTE_Kleptomaniac.beginLetterLabel,盗窃狂,beginLetterLabel,MentalStateDef/MentalStates_Mood.xml,def
+VTE_Kleptomaniac.beginLetter,{0}正在窃取访客的物品。,beginLetter,MentalStateDef/MentalStates_Mood.xml,def
+VTE_Kleptomaniac.recoveryMessage,{0}不再窃取访客的物品了。,recoveryMessage,MentalStateDef/MentalStates_Mood.xml,def
+VTE_Kleptomaniac.baseInspectLine,精神状态:  盗窃癖,baseInspectLine,MentalStateDef/MentalStates_Mood.xml,def
+VTE_BondedAnimalDiedHater.stages.0.label,牵绊动物 {0} 死亡,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalDiedHater.stages.0.description,它真是又恶心又烦人。它终于不见了，我很高兴！,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalLostHater.stages.0.label,牵绊动物 {0} 失踪,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalLostHater.stages.0.description,它真是又恶心又烦人。它终于不见了，我很高兴！,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalBanishedHater.stages.0.label,牵绊动物 {0} 被放逐,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalBanishedHater.stages.0.description,我的牵绊动物总算被放逐了。,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_NuzzledHater.stages.0.label,被亲昵,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_NuzzledHater.stages.0.description,一个恶心的动物在蹭我。,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_KilledMyBondedAnimalHater.stages.0.label,杀了我的牵绊动物,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_SoldMyBondedAnimalHater.stages.0.label,牵绊动物被送走,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_SoldMyBondedAnimalHater.stages.0.description,总算把它送走了！,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_SoldMyBondedAnimalMoodHater.stages.0.label,牵绊动物被送走,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_SoldMyBondedAnimalMoodHater.stages.0.description,总算把它送走了！,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_KilledColonyAnimalHater.stages.0.label,杀死殖民地的动物,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalMasterHater.stages.0.label,{0}的主人,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalMasterHater.stages.0.description,在这个讨厌鬼旁边会让我厌生的。,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalMasterHater.stages.1.label,{0}的主人,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_BondedAnimalMasterHater.stages.1.description,在这个讨厌鬼旁边会让我厌生的。,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_NotBondedAnimalMasterHater.stages.0.label,不是{0}的主人,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_NotBondedAnimalMasterHater.stages.0.description,那玩意喜欢我，可我可不想让它回来。我很高兴有人把它带走了。,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_NotBondedAnimalMasterHater.stages.1.label,不是{0}的主人,label,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_NotBondedAnimalMasterHater.stages.1.description,那玩意喜欢我，可我可不想让它回来。我很高兴有人把它带走了。,description,ThoughtDef/Thoughts_Memory_Animals.xml,def
+VTE_CreatedLowQualityItem.stages.0.label,制作了低质量的物品,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_CreatedLowQualityItem.stages.0.description,我做了个垃圾出来。 我觉得自己什么都做不好。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_CouldNotFinishItem.stages.0.label,不能完成物品,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_CouldNotFinishItem.stages.0.description,我没能做完这个东西。它就是不能如我所愿。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_PassionateCleaningWork.stages.0.label,充满激情的清洁,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_PassionateCleaningWork.stages.0.description,其实我真的很喜欢清理这里。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_MyRivalsAreAlive.stages.0.label,我的对手还活着,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_MyRivalsAreAlive.stages.0.description,我讨厌他们。为什么要让他们活得好好的？,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_MechanoidIsKilled.stages.0.label,机械族死亡,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_MechanoidIsKilled.stages.0.description,那些邪恶的机器不配运行。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_ObservedManyBlood.stages.0.label,看到许多血,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_ObservedManyBlood.stages.0.description,我看到了许多的血和肉渣。光是回忆起来，我就觉得恶心。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_WatchedTelevisor.stages.0.label,最近看了电视,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_WatchedTelevisor.stages.0.description,我懒趴趴地看了会电视节目。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_NoDedicatedLaboratory.stages.0.label,没有专门的实验室,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_NoDedicatedLaboratory.stages.0.description,我无处安身学习，真烦。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.0.label,殖民地有一些动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.0.description,"我们殖民地有一些动物, 这很不错.",description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.1.label,殖民地有一些动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.1.description,"我们殖民地有一些动物, 这很不错.",description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.2.label,殖民地有数不清的动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.2.description,我们殖民地的动物多的数不胜数！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.3.label,殖民地有数不清的动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.3.description,我们殖民地的动物多的数不胜数！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.4.label,殖民地有数不清的动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.4.description,我们殖民地的动物多的数不胜数！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.5.label,殖民地里动物很少,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.5.description,我们殖民地几乎没有任何动物，这很糟糕。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.6.label,nauseating,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.6.description,我们殖民地几乎没有任何动物。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.7.label,殖民地里动物很少,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.7.description,我们殖民地几乎没有任何动物。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.8.label,殖民地有很多动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.8.description,我们殖民地现在有很多动物了，针不戳！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.9.label,殖民地有很多动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.9.description,我们殖民地现在有很多动物了，针不戳！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.10.label,殖民地有很多动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.10.description,我们殖民地现在有很多动物了，针不戳！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.11.label,殖民地里没有动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.11.description,我们一只动物也没有,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.12.label,殖民地有不少动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.12.description,我们现在已经有了相当数量的动物了。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.13.label,殖民地有不少动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.13.description,我们现在已经有了相当数量的动物了。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.14.label,殖民地有不少动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.14.description,我们现在已经有了相当数量的动物了。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.15.label,殖民地有不少动物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AnimalsInColony.stages.15.description,我们现在已经有了相当数量的动物了。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_ChildOfSea.stages.0.label,海洋爱好者,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_ChildOfSea.stages.0.description,我就喜欢待在大海和河流周围。水是美丽的。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_ChildOfMountain.stages.0.label,山地爱好者,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_ChildOfMountain.stages.0.description,我就是喜欢呆在山的周围，它们让我叹为观止。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_HaventHarvestedOrgansForLongTime.stages.0.label,没有采摘器官,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_HaventHarvestedOrgansForLongTime.stages.0.description,我越来越不耐烦，越来越无聊。我需要更多的实验！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_HarvestedOrgans.stages.0.label,采摘器官,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_HarvestedOrgans.stages.0.description,手术如期进行，我的藏品也越来越多。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_HaventExitedColonyForLongTime.stages.0.label,没有离开殖民地,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_HaventExitedColonyForLongTime.stages.0.description,我已经很久没有离开家了。真想去旅行换换口味。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_SoakingWetChildOfTheSea.stages.0.label,湿透了,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_SoakingWetChildOfTheSea.stages.0.description,我湿透了。爽到~,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_EnvironmentDark.stages.0.label,黑暗的环境,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_EnvironmentDark.stages.0.description,我已经在黑暗中待了一段时间了。我喜欢这样。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_Dunce.stages.0.label,真蠢,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_Dunce.stages.0.description,我真的不明白为什么其他人总是如此沮丧。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VTE_AbsentMinded.degreeDatas.0.label,恍惚,label,TraitDef/Traits_Singular.xml,def
+VTE_AbsentMinded.degreeDatas.0.description,[PAWN_nameDef] 偶尔会走神，即使是在工作过程中。,description,TraitDef/Traits_Singular.xml,def
+VTE_Eccentric.degreeDatas.0.label,偏心,label,TraitDef/Traits_Singular.xml,def
+VTE_Eccentric.degreeDatas.0.description,[PAWN_nameDef]有一两个松动的螺丝，为了自然的科学倾向而做出的一个小小的权衡。,description,TraitDef/Traits_Singular.xml,def
+VTE_Perfectionist.degreeDatas.0.label,完美主义者,label,TraitDef/Traits_Singular.xml,def
+VTE_Perfectionist.degreeDatas.0.description,[PAWN_nameDef] 在 [PAWN_possessive] 工作中力求完美。他们自然会以牺牲时间为代价生产出质量更好的产品。然而，生产低质量的产品会让他们感到不安。此外，如果他们不喜欢项目的发展方向，他们很少会在尝试过程中退出项目。,description,TraitDef/Traits_Singular.xml,def
+VTE_Coward.degreeDatas.0.label,懦夫,label,TraitDef/Traits_Singular.xml,def
+VTE_Coward.degreeDatas.0.description,虽然理论上完全有能力进行战争，但 [PAWN_nameDef] 的战斗或逃跑本能严重倾向于飞行，并且 [PAWN_pronoun] 会首先尝试隐藏或逃跑。,description,TraitDef/Traits_Singular.xml,def
+VTE_Brave.degreeDatas.0.label,勇敢的,label,TraitDef/Traits_Singular.xml,def
+VTE_Brave.degreeDatas.0.description,与大多数人相比，[PAWN_nameDef] 具有更高的精神和身体毅力，更容易适应边缘世界的恶劣环境。,description,TraitDef/Traits_Singular.xml,def
+VTE_Clumsy.degreeDatas.0.label,笨拙,label,TraitDef/Traits_Singular.xml,def
+VTE_Clumsy.degreeDatas.0.description,[PAWN_nameDef] 经常会出现轻微的瘀伤和擦伤，主要是由于不协调的绊倒或跌倒造成的。,description,TraitDef/Traits_Singular.xml,def
+VTE_HeatInclined.degreeDatas.0.label,热倾向,label,TraitDef/Traits_Singular.xml,def
+VTE_HeatInclined.degreeDatas.0.description,[PAWN_nameDef] 喜欢干燥夏日的明亮和炎热。他们也不介意出汗或在温暖的地方睡觉。,description,TraitDef/Traits_Singular.xml,def
+VTE_ColdInclined.degreeDatas.0.label,冷倾斜,label,TraitDef/Traits_Singular.xml,def
+VTE_ColdInclined.degreeDatas.0.description,[PAWN_nameDef] 喜欢阴冷寒冷的冬夜。他们也不介意变冷或在寒冷中睡觉。,description,TraitDef/Traits_Singular.xml,def
+VTE_HeavySleeper.degreeDatas.0.label,沉睡者,label,TraitDef/Traits_Singular.xml,def
+VTE_HeavySleeper.degreeDatas.0.description,当他们睡觉时，炸弹可能会在 [PAWN_nameDef] 旁边爆炸，而且他们会继续这样做。他们也懒得在小睡中保卫殖民地。,description,TraitDef/Traits_Singular.xml,def
+VTE_Neat.degreeDatas.0.label,整洁的,label,TraitDef/Traits_Singular.xml,def
+VTE_Neat.degreeDatas.0.description,[PAWN_nameDef] 自然卫生且井井有条。他们不会在任何地方留下污垢或乱扔垃圾，并且在清洁时感到快乐。,description,TraitDef/Traits_Singular.xml,def
+VTE_Slob.degreeDatas.0.label,邋遢的,label,TraitDef/Traits_Singular.xml,def
+VTE_Slob.degreeDatas.0.description,[PAWN_nameDef] 天生草率，看起来到处都是垃圾和污垢。至少他们不会被混乱所困扰。,description,TraitDef/Traits_Singular.xml,def
+VTE_Workaholic.degreeDatas.0.label,工作狂,label,TraitDef/Traits_Singular.xml,def
+VTE_Workaholic.degreeDatas.0.description,[PAWN_nameDef] 在工作中休息或休息时遇到问题。 [PAWN_pronoun] 即使牺牲健康或睡眠也会继续工作。,description,TraitDef/Traits_Singular.xml,def
+VTE_IronStomach.degreeDatas.0.label,铁胃,label,TraitDef/Traits_Singular.xml,def
+VTE_IronStomach.degreeDatas.0.description,[PAWN_nameDef] 一生中 [PAWN_possessive] 从未感到恶心。呕吐或食物中毒对 [PAWN_objective] 来说是陌生的。,description,TraitDef/Traits_Singular.xml,def
+VTE_AnimalLover.degreeDatas.0.label,动物爱好者,label,TraitDef/Traits_Singular.xml,def
+VTE_AnimalLover.degreeDatas.0.description,[PAWN_nameDef] 无法忍受虐待动物。 [PAWN_pronoun] 被依偎或成为束缚动物的主人时会感到更快乐，但当不是束缚动物的主人或看到一只动物死亡时，会感到更深刻的打击。他们也拒绝屠宰。,description,TraitDef/Traits_Singular.xml,def
+VTE_AnimalHater.degreeDatas.0.label,动物仇恨者,label,TraitDef/Traits_Singular.xml,def
+VTE_AnimalHater.degreeDatas.0.description,[PAWN_nameDef] 坚信人类的优越性。杀死动物会让他们感到高兴，而在他们看来，失去动物的殖民地是最重要的事情。,description,TraitDef/Traits_Singular.xml,def
+VTE_BigBoned.degreeDatas.0.label,骨架大,label,TraitDef/Traits_Singular.xml,def
+VTE_BigBoned.degreeDatas.0.description,无论是因为它们有点矮胖，还是因为它们的重量转移得很奇怪，[PAWN_nameDef] 曾经拥有 坏掉 几把椅子，而且很可能会坏掉更多。,description,TraitDef/Traits_Singular.xml,def
+VTE_Rebel.degreeDatas.0.label,反叛,label,TraitDef/Traits_Singular.xml,def
+VTE_Rebel.degreeDatas.0.description,[PAWN_nameDef] 只按照自己的规则行事，并且会翻白眼，轻松地完成他们 被迫 要做的任何任务。,description,TraitDef/Traits_Singular.xml,def
+VTE_Submissive.degreeDatas.0.label,顺从的,label,TraitDef/Traits_Singular.xml,def
+VTE_Submissive.degreeDatas.0.description,[PAWN_nameDef] 需要关于如何以及何时做某些事情的明确指示，并且只有在 被迫 做某事时才会以正常速度工作。,description,TraitDef/Traits_Singular.xml,def
+VTE_Vengeful.degreeDatas.0.label,复仇心强的,label,TraitDef/Traits_Singular.xml,def
+VTE_Vengeful.degreeDatas.0.description,[PAWN_nameDef] 是由怨恨助长的。他们无法忍受与对手走在同一块土地上，并会因自己生命终结的消息而感到高兴。,description,TraitDef/Traits_Singular.xml,def
+VTE_Technophobe.degreeDatas.0.label,技术恐惧者,label,TraitDef/Traits_Singular.xml,def
+VTE_Technophobe.degreeDatas.0.description,无论是过去的创伤还是对变化的恐惧，[PAWN_nameDef] 拒绝现代性。他们可能会随机殴打或攻击机械设备，并​​拒绝学习或研究有关它们的任何信息。他们也喜欢杀死机械人。,description,TraitDef/Traits_Singular.xml,def
+VTE_FunLoving.degreeDatas.0.label,爱玩的,label,TraitDef/Traits_Singular.xml,def
+VTE_FunLoving.degreeDatas.0.description,[PAWN_nameDef]总是会回忆起聚会的美好时光和生活，任何参加过的聚会都会比大多数人更长久地被记住。,description,TraitDef/Traits_Singular.xml,def
+VTE_Dunce.degreeDatas.0.label,笨蛋,label,TraitDef/Traits_Singular.xml,def
+VTE_Dunce.degreeDatas.0.description,[PAWN_nameDef] 阻碍了心智能力。虽然他们学得慢、很难沟通，但他们自然会更快乐。,description,TraitDef/Traits_Singular.xml,def
+VTE_MartialArtist.degreeDatas.0.label,武术家,label,TraitDef/Traits_Singular.xml,def
+VTE_MartialArtist.degreeDatas.0.description,[PAWN_nameDef] 学会了近战战斗中的特定动作，可以让他们解除对手的武装，并且会经常使用它。,description,TraitDef/Traits_Singular.xml,def
+VTE_Snob.degreeDatas.0.label,势利小人,label,TraitDef/Traits_Singular.xml,def
+VTE_Snob.degreeDatas.0.description,[PAWN_nameDef] 认为自己属于上流社会，最喜欢批评艺术和与皇室接触。,description,TraitDef/Traits_Singular.xml,def
+VTE_Squeamish.degreeDatas.0.label,娇气的,label,TraitDef/Traits_Singular.xml,def
+VTE_Squeamish.degreeDatas.0.description,每当他们周围有太多血或腐烂尸体时，胃酸就会困扰[PAWN_nameDef]。呕吐只是 {PAWN_objective} 生活的一部分。,description,TraitDef/Traits_Singular.xml,def
+VTE_Anxious.degreeDatas.0.label,焦虑的,label,TraitDef/Traits_Singular.xml,def
+VTE_Anxious.degreeDatas.0.description,[PAWN_nameDef] 自然地感到焦虑，尤其是在社交场合。他们不会参加任何聚会，有时可能需要在房间里独处喘口气。,description,TraitDef/Traits_Singular.xml,def
+VTE_Insatiable.degreeDatas.0.label,贪得无厌的,label,TraitDef/Traits_Singular.xml,def
+VTE_Insatiable.degreeDatas.0.description,对 [PAWN_nameDef] 的爱再多也不够。 [PAWN_pronoun] 会倾向于从一个伙伴跳到另一个伙伴，并经常与他们一起在床单之间翻滚。,description,TraitDef/Traits_Singular.xml,def
+VTE_Prude.degreeDatas.0.label,拘谨的,label,TraitDef/Traits_Singular.xml,def
+VTE_Prude.degreeDatas.0.description,[PAWN_nameDef] 拒绝将自己的身体交给配偶以外的任何人，并且永远不会提出离婚。他们也比其他棋子更讨厌裸体。,description,TraitDef/Traits_Singular.xml,def
+VTE_CouchPotato.degreeDatas.0.label,沙发土豆,label,TraitDef/Traits_Singular.xml,def
+VTE_CouchPotato.degreeDatas.0.description,扶手椅和平板电视就是 [PAWN_nameDef] 快乐所需要的一切。即使重播或古老的广告对他们来说都是有趣的，他们永远不会对电视感到厌倦，并且倾向于看更多，并且看后感到高兴。,description,TraitDef/Traits_Singular.xml,def
+VTE_CatPerson.degreeDatas.0.label,猫人,label,TraitDef/Traits_Singular.xml,def
+VTE_CatPerson.degreeDatas.0.description,[PAWN_nameDef] 对所有猫科动物都很着迷。他们自然会倾向于与猫建立联系，但他们不喜欢狗。,description,TraitDef/Traits_Singular.xml,def
+VTE_DogPerson.degreeDatas.0.label,狗人,label,TraitDef/Traits_Singular.xml,def
+VTE_DogPerson.degreeDatas.0.description,[PAWN_nameDef] 对所有与狗相关的事物感到疯狂。他们自然会倾向于与狗建立联系，但他们不喜欢猫。,description,TraitDef/Traits_Singular.xml,def
+VTE_Prodigy.degreeDatas.0.label,神童,label,TraitDef/Traits_Singular.xml,def
+VTE_Prodigy.degreeDatas.0.description,[PAWN_nameDef] 是一位自然科学家。他们的研究速度更快，记忆力也更好。然而，如果没有专门从事他们工作的实验室，他们会感到不安，并且往往会更频繁地感到压力。,description,TraitDef/Traits_Singular.xml,def
+VTE_Menagerist.degreeDatas.0.label,动物学家,label,TraitDef/Traits_Singular.xml,def
+VTE_Menagerist.degreeDatas.0.description,[PAWN_nameDef] 相信动物是社会和生活不可或缺的一部分，从 拟人化的动物角色，具有人的个性与特点。的 朋友到食物来源。他们喜欢拥有尽可能多的动物，并且特别擅长驯服和训练它们。,description,TraitDef/Traits_Singular.xml,def
+VTE_ChildOfSea.degreeDatas.0.label,海洋爱好者,label,TraitDef/Traits_Singular.xml,def
+VTE_ChildOfSea.degreeDatas.0.description,大海在召唤 [PAWN_nameDef]。 [PAWN_pronoun] 靠近海洋或深河会感觉更快乐。,description,TraitDef/Traits_Singular.xml,def
+VTE_ChildOfMountain.degreeDatas.0.label,山地爱好者,label,TraitDef/Traits_Singular.xml,def
+VTE_ChildOfMountain.degreeDatas.0.description,群山呼唤[PAWN_nameDef]。 [PAWN_pronoun] 靠近一座大山就会感觉更快乐。,description,TraitDef/Traits_Singular.xml,def
+VTE_MadSurgeon.degreeDatas.0.label,mad surgeon,label,TraitDef/Traits_Singular.xml,def
+VTE_MadSurgeon.degreeDatas.0.description,[PAWN_nameDef] 有一个扭曲的秘密。 [PAWN_pronoun] 将器官摘取视为一个病态的实验，甚至对这个想法都不眨眼。虽然收获一颗会让他们高兴，但长时间不屈服于他们的冲动会让他们心烦意乱。,description,TraitDef/Traits_Singular.xml,def
+VTE_DrunkenMaster.degreeDatas.0.label,醉大师,label,TraitDef/Traits_Singular.xml,def
+VTE_DrunkenMaster.degreeDatas.0.description,[PAWN_nameDef] 据称是肉搏战专家，但仅限于喝醉时。他们声称喝醉越多就越有才华。,description,TraitDef/Traits_Singular.xml,def
+VTE_Kleptomaniac.degreeDatas.0.label,盗窃狂,label,TraitDef/Traits_Singular.xml,def
+VTE_Kleptomaniac.degreeDatas.0.description,[PAWN_nameDef] 被迫偷窃和拿走不属于自己的东西，即使这意味着激怒对方。,description,TraitDef/Traits_Singular.xml,def
+VTE_Stoner.degreeDatas.0.label,斯托纳,label,TraitDef/Traits_Singular.xml,def
+VTE_Stoner.degreeDatas.0.description,Smokeleaf 文化只是 [PAWN_nameDef] 生活的一部分。 [PAWN_pronoun] 非常喜欢烟叶，宁愿死也不放弃它。,description,TraitDef/Traits_Singular.xml,def
+VTE_Lush.degreeDatas.0.label,郁郁葱葱,label,TraitDef/Traits_Singular.xml,def
+VTE_Lush.degreeDatas.0.description,酒精文化只是 [PAWN_nameDef] 生活的一部分。 [PAWN_pronoun] 绝对喜欢喝酒，宁愿死也不戒酒。,description,TraitDef/Traits_Singular.xml,def
+VTE_Wanderlust.degreeDatas.0.label,流浪癖,label,TraitDef/Traits_Singular.xml,def
+VTE_Wanderlust.degreeDatas.0.description,[PAWN_nameDef] 喜欢旅行，而且旅行速度很快，但如果他们有一段时间没有旅行，就会感到不安。它们也非常擅长在旅行时觅食。,description,TraitDef/Traits_Singular.xml,def
+VTE_Insomniac.degreeDatas.0.label,失眠者,label,TraitDef/Traits_Singular.xml,def
+VTE_Insomniac.degreeDatas.0.description,[PAWN_nameDef] 从未真正睡着或醒着。 [PAWN_pronoun] 几乎像僵尸一样，摇摇晃晃地前进，工作速度非常缓慢，大约每三天才睡一次。,description,TraitDef/Traits_Singular.xml,def
+VTE_WorldWeary.degreeDatas.0.label,厌世,label,TraitDef/Traits_Singular.xml,def
+VTE_WorldWeary.degreeDatas.0.description,[PAWN_nameDef]已经厌倦了这个世界，需要不断地分散注意力到停止黑暗的想法上。 [PAWN_possessive] 阴郁的性格让人很沮丧，因此很难与他们成为朋友。,description,TraitDef/Traits_Singular.xml,def
+VTE_Desensitized.degreeDatas.0.label,脱敏的,label,TraitDef/Traits_Singular.xml,def
+VTE_Desensitized.degreeDatas.0.description,[PAWN_nameDef] 因只能被认为是旧的情感创伤而变得坚强。他们对失踪的动物、殖民者、家人、囚犯或尸体毫无感觉。,description,TraitDef/Traits_Singular.xml,def
+VTE_RefinedPalate.degreeDatas.0.label,精致的口感,label,TraitDef/Traits_Singular.xml,def
+VTE_RefinedPalate.degreeDatas.0.description,只有最精美的烹饪作品才能为 [PAWN_nameDef] 的嘴唇增光添彩。他们对平凡的食物感到中立，但会称赞并品尝丰盛的食物直到最后一口。,description,TraitDef/Traits_Singular.xml,def
+VTE_Academian.degreeDatas.0.label,院士,label,TraitDef/Traits_Singular.xml,def
+VTE_Academian.degreeDatas.0.description,无论是通过研究古代手稿还是多年的学术追求，[PAWN_nameDef] 在各种主题上的阅读量都令人惊讶，尤其是科学和医学实践。,description,TraitDef/Traits_Singular.xml,def
+VTE_Groundbreaker.degreeDatas.0.label,开创者,label,TraitDef/Traits_Singular.xml,def
+VTE_Groundbreaker.degreeDatas.0.description,[PAWN_nameDef] 坚信基础设施决定一切，并且是天生的石匠。,description,TraitDef/Traits_Singular.xml,def
+VTE_Gastronomist.degreeDatas.0.label,美食家,label,TraitDef/Traits_Singular.xml,def
+VTE_Gastronomist.degreeDatas.0.description,在 [PAWN_nameDef] 的眼中，食物就是艺术，他们的烹饪作品非常美丽，味道令人惊叹，而且几乎总是可以安全食用。,description,TraitDef/Traits_Singular.xml,def
+VTE_Ecologist.degreeDatas.0.label,生态学家,label,TraitDef/Traits_Singular.xml,def
+VTE_Ecologist.degreeDatas.0.description,植物群和动物群对 [PAWN_nameDef] 都至关重要。他们使用植物和动物的所有部分，并强烈感谢母亲盖亚的祝福。,description,TraitDef/Traits_Singular.xml,def
+VTE_Tycoon.degreeDatas.0.label,巨头,label,TraitDef/Traits_Singular.xml,def
+VTE_Tycoon.degreeDatas.0.description,[PAWN_nameDef] 有一双银眼和由银制成的舌头。他们相信他们的产品是最好的产品，如果有机会的话，[PAWN_pronoun] 很可能会说服您。,description,TraitDef/Traits_Singular.xml,def
+VTE_ThickSkinned.degreeDatas.0.label,脸皮厚,label,TraitDef/Traits_Singular.xml,def
+VTE_ThickSkinned.degreeDatas.0.description,[PAWN_nameDef] 奇怪地处于高凝状态，并且出血速度比大多数情况慢得多。,description,TraitDef/Traits_Singular.xml,def
+VTE_ThinSkinned.degreeDatas.0.label,脸皮薄,label,TraitDef/Traits_Singular.xml,def
+VTE_ThinSkinned.degreeDatas.0.description,[PAWN_nameDef] 患有奇怪的血友病，并且比其他人流血更多。,description,TraitDef/Traits_Singular.xml,def
+VTE_Schizoid.degreeDatas.0.label,精神分裂症,label,TraitDef/Traits_Singular.xml,def
+VTE_Schizoid.degreeDatas.0.description,[PAWN_nameDef] 很难表达自己，直到一切都难以忍受，之后他们就会彻底崩溃。,description,TraitDef/Traits_Singular.xml,def
+VTE_HigherBleedingRate.description,血友病患者的血液无法正常凝固，导致伤口出血更多。,VTE_HigherBleedingRate.description,HediffDef/HediffDef.xml,def
+VTE_HigherBleedingRate.label,血友病,VTE_HigherBleedingRate.label,HediffDef/HediffDef.xml,def
+VTE_HigherBleedingRate.labelNoun,血友病,VTE_HigherBleedingRate.labelNoun,HediffDef/HediffDef.xml,def
+VTE_RestSlowFallFactor.description,明显的精神或身体创伤导致失眠，失眠意味着一个人经常感到迟钝或疲惫，发现自己几乎无法入睡。,VTE_RestSlowFallFactor.description,HediffDef/HediffDef.xml,def
+VTE_RestSlowFallFactor.label,失眠,VTE_RestSlowFallFactor.label,HediffDef/HediffDef.xml,def
+VTE_RestSlowFallFactor.labelNoun,失眠,VTE_RestSlowFallFactor.labelNoun,HediffDef/HediffDef.xml,def
+VTE_SlowWorkSpeed.description,无论是因情绪低落还是精神问题，叛逆意味着任何强制工作都遭到其鄙夷，且不会严肃对待。,VTE_SlowWorkSpeed.description,HediffDef/HediffDef.xml,def
+VTE_SlowWorkSpeed.label,叛逆,VTE_SlowWorkSpeed.label,HediffDef/HediffDef.xml,def
+VTE_SlowWorkSpeed.labelNoun,叛逆,VTE_SlowWorkSpeed.labelNoun,HediffDef/HediffDef.xml,def
+VTE_SlowWorkSpeed.stages.0.label,不活跃的,VTE_SlowWorkSpeed.stages.0.label,HediffDef/HediffDef.xml,def
+VTE_SlowWorkSpeed.stages.1.label,积极的,VTE_SlowWorkSpeed.stages.1.label,HediffDef/HediffDef.xml,def
+VTE_SlowerBleedingRate.description,较高的血细胞数意味着伤口能很快凝固，所以伤口出血少得多。,VTE_SlowerBleedingRate.description,HediffDef/HediffDef.xml,def
+VTE_SlowerBleedingRate.label,强凝血,VTE_SlowerBleedingRate.label,HediffDef/HediffDef.xml,def
+VTE_SlowerBleedingRate.labelNoun,强凝血,VTE_SlowerBleedingRate.labelNoun,HediffDef/HediffDef.xml,def
+VTE_StealItems.reportString,从TargetA处窃取物品,VTE_StealItems.reportString,JobDef/JobDef.xml,def
+VTE_Kleptomaniac.baseInspectLine,精神状态:  盗窃癖,VTE_Kleptomaniac.baseInspectLine,MentalStateDef/MentalStateDef.xml,def
+VTE_Kleptomaniac.beginLetter,{0}正在窃取访客的物品。,VTE_Kleptomaniac.beginLetter,MentalStateDef/MentalStateDef.xml,def
+VTE_Kleptomaniac.beginLetterLabel,盗窃狂,VTE_Kleptomaniac.beginLetterLabel,MentalStateDef/MentalStateDef.xml,def
+VTE_Kleptomaniac.label,盗窃狂,VTE_Kleptomaniac.label,MentalStateDef/MentalStateDef.xml,def
+VTE_Kleptomaniac.recoveryMessage,{0}不再窃取访客的物品了。,VTE_Kleptomaniac.recoveryMessage,MentalStateDef/MentalStateDef.xml,def
+VTE_PanicFreezing.baseInspectLine,精神状态: 恐慌性冻结,VTE_PanicFreezing.baseInspectLine,MentalStateDef/MentalStateDef.xml,def
+VTE_PanicFreezing.beginLetter,{0}正惊慌失措地愣在那里。,VTE_PanicFreezing.beginLetter,MentalStateDef/MentalStateDef.xml,def
+VTE_PanicFreezing.beginLetterLabel,惊恐症,VTE_PanicFreezing.beginLetterLabel,MentalStateDef/MentalStateDef.xml,def
+VTE_PanicFreezing.label,恐慌性冻结,VTE_PanicFreezing.label,MentalStateDef/MentalStateDef.xml,def
+VTE_PanicFreezing.recoveryMessage,{0}不再惊慌失措地愣在那里了。,VTE_PanicFreezing.recoveryMessage,MentalStateDef/MentalStateDef.xml,def
+VTE_TechnophobeTantrum.baseInspectLine,精神状态: 科技恐惧症暴怒,VTE_TechnophobeTantrum.baseInspectLine,MentalStateDef/MentalStateDef.xml,def
+VTE_TechnophobeTantrum.beginLetter,{0} 因科技恐惧症而陷入暴怒状态。\n\n[PAWN_pronoun] 想将[PAWN_possessive]怒火发泄在科技产品上,VTE_TechnophobeTantrum.beginLetter,MentalStateDef/MentalStateDef.xml,def
+VTE_TechnophobeTantrum.label,科技恐惧症暴怒,VTE_TechnophobeTantrum.label,MentalStateDef/MentalStateDef.xml,def
+VTE_TechnophobeTantrum.recoveryMessage,{0}不再发科技恐惧症的脾气了。,VTE_TechnophobeTantrum.recoveryMessage,MentalStateDef/MentalStateDef.xml,def
+VTE_AnimalsInColony.stages.0.description,"我们殖民地有一些动物, 这很不错.",VTE_AnimalsInColony.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.0.label,殖民地有一些动物,VTE_AnimalsInColony.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.1.description,"我们殖民地有一些动物, 这很不错.",VTE_AnimalsInColony.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.1.label,殖民地有一些动物,VTE_AnimalsInColony.stages.1.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.10.description,我们殖民地现在有很多动物了，针不戳！,VTE_AnimalsInColony.stages.10.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.10.label,殖民地有很多动物,VTE_AnimalsInColony.stages.10.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.11.description,我们一只动物也没有,VTE_AnimalsInColony.stages.11.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.11.label,殖民地里没有动物,VTE_AnimalsInColony.stages.11.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.12.description,我们现在已经有了相当数量的动物了。,VTE_AnimalsInColony.stages.12.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.12.label,殖民地有不少动物,VTE_AnimalsInColony.stages.12.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.13.description,我们现在已经有了相当数量的动物了。,VTE_AnimalsInColony.stages.13.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.13.label,殖民地有不少动物,VTE_AnimalsInColony.stages.13.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.14.description,我们现在已经有了相当数量的动物了。,VTE_AnimalsInColony.stages.14.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.14.label,殖民地有不少动物,VTE_AnimalsInColony.stages.14.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.15.description,我们现在已经有了相当数量的动物了。,VTE_AnimalsInColony.stages.15.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.15.label,殖民地有不少动物,VTE_AnimalsInColony.stages.15.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.2.description,我们殖民地的动物多的数不胜数！,VTE_AnimalsInColony.stages.2.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.2.label,殖民地有数不清的动物,VTE_AnimalsInColony.stages.2.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.3.description,我们殖民地的动物多的数不胜数！,VTE_AnimalsInColony.stages.3.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.3.label,殖民地有数不清的动物,VTE_AnimalsInColony.stages.3.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.4.description,我们殖民地的动物多的数不胜数！,VTE_AnimalsInColony.stages.4.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.4.label,殖民地有数不清的动物,VTE_AnimalsInColony.stages.4.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.5.description,我们殖民地几乎没有任何动物，这很糟糕。,VTE_AnimalsInColony.stages.5.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.5.label,殖民地里动物很少,VTE_AnimalsInColony.stages.5.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.6.description,我们殖民地几乎没有任何动物。,VTE_AnimalsInColony.stages.6.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.6.label,nauseating,VTE_AnimalsInColony.stages.6.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.7.description,我们殖民地几乎没有任何动物。,VTE_AnimalsInColony.stages.7.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.7.label,殖民地里动物很少,VTE_AnimalsInColony.stages.7.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.8.description,我们殖民地现在有很多动物了，针不戳！,VTE_AnimalsInColony.stages.8.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.8.label,殖民地有很多动物,VTE_AnimalsInColony.stages.8.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.9.description,我们殖民地现在有很多动物了，针不戳！,VTE_AnimalsInColony.stages.9.description,ThoughtDef/ThoughtDef.xml,def
+VTE_AnimalsInColony.stages.9.label,殖民地有很多动物,VTE_AnimalsInColony.stages.9.label,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalBanishedHater.stages.0.description,我的牵绊动物总算被放逐了。,VTE_BondedAnimalBanishedHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalBanishedHater.stages.0.label,牵绊动物 {0} 被放逐,VTE_BondedAnimalBanishedHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalDiedHater.stages.0.description,它真是又恶心又烦人。它终于不见了，我很高兴！,VTE_BondedAnimalDiedHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalDiedHater.stages.0.label,牵绊动物 {0} 死亡,VTE_BondedAnimalDiedHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalLostHater.stages.0.description,它真是又恶心又烦人。它终于不见了，我很高兴！,VTE_BondedAnimalLostHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalLostHater.stages.0.label,牵绊动物 {0} 失踪,VTE_BondedAnimalLostHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalMasterHater.stages.0.description,在这个讨厌鬼旁边会让我厌生的。,VTE_BondedAnimalMasterHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalMasterHater.stages.0.label,{0}的主人,VTE_BondedAnimalMasterHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalMasterHater.stages.1.description,在这个讨厌鬼旁边会让我厌生的。,VTE_BondedAnimalMasterHater.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VTE_BondedAnimalMasterHater.stages.1.label,{0}的主人,VTE_BondedAnimalMasterHater.stages.1.label,ThoughtDef/ThoughtDef.xml,def
+VTE_ChildOfMountain.stages.0.description,我就是喜欢呆在山的周围，它们让我叹为观止。,VTE_ChildOfMountain.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_ChildOfMountain.stages.0.label,山地爱好者,VTE_ChildOfMountain.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_ChildOfSea.stages.0.description,我就喜欢待在大海和河流周围。水是美丽的。,VTE_ChildOfSea.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_ChildOfSea.stages.0.label,海洋爱好者,VTE_ChildOfSea.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_CouldNotFinishItem.stages.0.description,我没能做完这个东西。它就是不能如我所愿。,VTE_CouldNotFinishItem.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_CouldNotFinishItem.stages.0.label,不能完成物品,VTE_CouldNotFinishItem.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_CreatedLowQualityItem.stages.0.description,我做了个垃圾出来。 我觉得自己什么都做不好。,VTE_CreatedLowQualityItem.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_CreatedLowQualityItem.stages.0.label,制作了低质量的物品,VTE_CreatedLowQualityItem.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_Dunce.stages.0.description,我真的不明白为什么其他人总是如此沮丧。,VTE_Dunce.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_Dunce.stages.0.label,真蠢,VTE_Dunce.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_EnvironmentDark.stages.0.description,我已经在黑暗中待了一段时间了。我喜欢这样。,VTE_EnvironmentDark.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_EnvironmentDark.stages.0.label,黑暗的环境,VTE_EnvironmentDark.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_HarvestedOrgans.stages.0.description,手术如期进行，我的藏品也越来越多。,VTE_HarvestedOrgans.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_HarvestedOrgans.stages.0.label,采摘器官,VTE_HarvestedOrgans.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_HaventExitedColonyForLongTime.stages.0.description,我已经很久没有离开家了。真想去旅行换换口味。,VTE_HaventExitedColonyForLongTime.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_HaventExitedColonyForLongTime.stages.0.label,没有离开殖民地,VTE_HaventExitedColonyForLongTime.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_HaventHarvestedOrgansForLongTime.stages.0.description,我越来越不耐烦，越来越无聊。我需要更多的实验！,VTE_HaventHarvestedOrgansForLongTime.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_HaventHarvestedOrgansForLongTime.stages.0.label,没有采摘器官,VTE_HaventHarvestedOrgansForLongTime.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_KilledColonyAnimalHater.stages.0.label,杀死殖民地的动物,VTE_KilledColonyAnimalHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_KilledMyBondedAnimalHater.stages.0.label,杀了我的牵绊动物,VTE_KilledMyBondedAnimalHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_MechanoidIsKilled.stages.0.description,那些邪恶的机器不配运行。,VTE_MechanoidIsKilled.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_MechanoidIsKilled.stages.0.label,机械族死亡,VTE_MechanoidIsKilled.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_MyRivalsAreAlive.stages.0.description,我讨厌他们。为什么要让他们活得好好的？,VTE_MyRivalsAreAlive.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_MyRivalsAreAlive.stages.0.label,我的对手还活着,VTE_MyRivalsAreAlive.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_NoDedicatedLaboratory.stages.0.description,我无处安身学习，真烦。,VTE_NoDedicatedLaboratory.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_NoDedicatedLaboratory.stages.0.label,没有专门的实验室,VTE_NoDedicatedLaboratory.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_NotBondedAnimalMasterHater.stages.0.description,那玩意喜欢我，可我可不想让它回来。我很高兴有人把它带走了。,VTE_NotBondedAnimalMasterHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_NotBondedAnimalMasterHater.stages.0.label,不是{0}的主人,VTE_NotBondedAnimalMasterHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_NotBondedAnimalMasterHater.stages.1.description,那玩意喜欢我，可我可不想让它回来。我很高兴有人把它带走了。,VTE_NotBondedAnimalMasterHater.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VTE_NotBondedAnimalMasterHater.stages.1.label,不是{0}的主人,VTE_NotBondedAnimalMasterHater.stages.1.label,ThoughtDef/ThoughtDef.xml,def
+VTE_NuzzledHater.stages.0.description,一个恶心的动物在蹭我。,VTE_NuzzledHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_NuzzledHater.stages.0.label,被亲昵,VTE_NuzzledHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_ObservedManyBlood.stages.0.description,我看到了许多的血和肉渣。光是回忆起来，我就觉得恶心。,VTE_ObservedManyBlood.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_ObservedManyBlood.stages.0.label,看到许多血,VTE_ObservedManyBlood.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_PassionateCleaningWork.stages.0.description,其实我真的很喜欢清理这里。,VTE_PassionateCleaningWork.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_PassionateCleaningWork.stages.0.label,充满激情的清洁,VTE_PassionateCleaningWork.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_SoakingWetChildOfTheSea.stages.0.description,我湿透了。爽到~,VTE_SoakingWetChildOfTheSea.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_SoakingWetChildOfTheSea.stages.0.label,湿透了,VTE_SoakingWetChildOfTheSea.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_SoldMyBondedAnimalHater.stages.0.description,总算把它送走了！,VTE_SoldMyBondedAnimalHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_SoldMyBondedAnimalHater.stages.0.label,牵绊动物被送走,VTE_SoldMyBondedAnimalHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_SoldMyBondedAnimalMoodHater.stages.0.description,总算把它送走了！,VTE_SoldMyBondedAnimalMoodHater.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_SoldMyBondedAnimalMoodHater.stages.0.label,牵绊动物被送走,VTE_SoldMyBondedAnimalMoodHater.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_WatchedTelevisor.stages.0.description,我懒趴趴地看了会电视节目。,VTE_WatchedTelevisor.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VTE_WatchedTelevisor.stages.0.label,最近看了电视,VTE_WatchedTelevisor.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VTE_AbsentMinded.degreeDatas.0.description,[PAWN_nameDef] 偶尔会走神，即使是在工作过程中。,VTE_AbsentMinded.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_AbsentMinded.degreeDatas.0.label,恍惚,VTE_AbsentMinded.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Academian.degreeDatas.0.description,无论是通过研究古代手稿还是多年的学术追求，[PAWN_nameDef] 在各种主题上的阅读量都令人惊讶，尤其是科学和医学实践。,VTE_Academian.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Academian.degreeDatas.0.label,院士,VTE_Academian.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_AnimalHater.degreeDatas.0.description,[PAWN_nameDef] 坚信人类的优越性。杀死动物会让他们感到高兴，而在他们看来，失去动物的殖民地是最重要的事情。,VTE_AnimalHater.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_AnimalHater.degreeDatas.0.label,动物仇恨者,VTE_AnimalHater.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_AnimalLover.degreeDatas.0.description,[PAWN_nameDef] 无法忍受虐待动物。 [PAWN_pronoun] 被依偎或成为束缚动物的主人时会感到更快乐，但当不是束缚动物的主人或看到一只动物死亡时，会感到更深刻的打击。他们也拒绝屠宰。,VTE_AnimalLover.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_AnimalLover.degreeDatas.0.label,动物爱好者,VTE_AnimalLover.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Anxious.degreeDatas.0.description,[PAWN_nameDef] 自然地感到焦虑，尤其是在社交场合。他们不会参加任何聚会，有时可能需要在房间里独处喘口气。,VTE_Anxious.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Anxious.degreeDatas.0.label,焦虑的,VTE_Anxious.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_BigBoned.degreeDatas.0.description,无论是因为它们有点矮胖，还是因为它们的重量转移得很奇怪，[PAWN_nameDef] 曾经拥有 坏掉 几把椅子，而且很可能会坏掉更多。,VTE_BigBoned.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_BigBoned.degreeDatas.0.label,骨架大,VTE_BigBoned.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Brave.degreeDatas.0.description,与大多数人相比，[PAWN_nameDef] 具有更高的精神和身体毅力，更容易适应边缘世界的恶劣环境。,VTE_Brave.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Brave.degreeDatas.0.label,勇敢的,VTE_Brave.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_CatPerson.degreeDatas.0.description,[PAWN_nameDef] 对所有猫科动物都很着迷。他们自然会倾向于与猫建立联系，但他们不喜欢狗。,VTE_CatPerson.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_CatPerson.degreeDatas.0.label,猫人,VTE_CatPerson.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_ChildOfMountain.degreeDatas.0.description,群山呼唤[PAWN_nameDef]。 [PAWN_pronoun] 靠近一座大山就会感觉更快乐。,VTE_ChildOfMountain.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_ChildOfMountain.degreeDatas.0.label,山地爱好者,VTE_ChildOfMountain.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_ChildOfSea.degreeDatas.0.description,大海在召唤 [PAWN_nameDef]。 [PAWN_pronoun] 靠近海洋或深河会感觉更快乐。,VTE_ChildOfSea.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_ChildOfSea.degreeDatas.0.label,海洋爱好者,VTE_ChildOfSea.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Clumsy.degreeDatas.0.description,[PAWN_nameDef] 经常会出现轻微的瘀伤和擦伤，主要是由于不协调的绊倒或跌倒造成的。,VTE_Clumsy.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Clumsy.degreeDatas.0.label,笨拙,VTE_Clumsy.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_ColdInclined.degreeDatas.0.description,[PAWN_nameDef] 喜欢阴冷寒冷的冬夜。他们也不介意变冷或在寒冷中睡觉。,VTE_ColdInclined.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_ColdInclined.degreeDatas.0.label,冷倾斜,VTE_ColdInclined.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_CouchPotato.degreeDatas.0.description,扶手椅和平板电视就是 [PAWN_nameDef] 快乐所需要的一切。即使重播或古老的广告对他们来说都是有趣的，他们永远不会对电视感到厌倦，并且倾向于看更多，并且看后感到高兴。,VTE_CouchPotato.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_CouchPotato.degreeDatas.0.label,沙发土豆,VTE_CouchPotato.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Coward.degreeDatas.0.description,虽然理论上完全有能力进行战争，但 [PAWN_nameDef] 的战斗或逃跑本能严重倾向于飞行，并且 [PAWN_pronoun] 会首先尝试隐藏或逃跑。,VTE_Coward.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Coward.degreeDatas.0.label,懦夫,VTE_Coward.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Desensitized.degreeDatas.0.description,[PAWN_nameDef] 因只能被认为是旧的情感创伤而变得坚强。他们对失踪的动物、殖民者、家人、囚犯或尸体毫无感觉。,VTE_Desensitized.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Desensitized.degreeDatas.0.label,脱敏的,VTE_Desensitized.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_DogPerson.degreeDatas.0.description,[PAWN_nameDef] 对所有与狗相关的事物感到疯狂。他们自然会倾向于与狗建立联系，但他们不喜欢猫。,VTE_DogPerson.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_DogPerson.degreeDatas.0.label,狗人,VTE_DogPerson.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_DrunkenMaster.degreeDatas.0.description,[PAWN_nameDef] 据称是肉搏战专家，但仅限于喝醉时。他们声称喝醉越多就越有才华。,VTE_DrunkenMaster.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_DrunkenMaster.degreeDatas.0.label,醉大师,VTE_DrunkenMaster.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Dunce.degreeDatas.0.description,[PAWN_nameDef] 阻碍了心智能力。虽然他们学得慢、很难沟通，但他们自然会更快乐。,VTE_Dunce.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Dunce.degreeDatas.0.label,笨蛋,VTE_Dunce.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Eccentric.degreeDatas.0.description,[PAWN_nameDef]有一两个松动的螺丝，为了自然的科学倾向而做出的一个小小的权衡。,VTE_Eccentric.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Eccentric.degreeDatas.0.label,偏心,VTE_Eccentric.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Ecologist.degreeDatas.0.description,植物群和动物群对 [PAWN_nameDef] 都至关重要。他们使用植物和动物的所有部分，并强烈感谢母亲盖亚的祝福。,VTE_Ecologist.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Ecologist.degreeDatas.0.label,生态学家,VTE_Ecologist.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_FunLoving.degreeDatas.0.description,[PAWN_nameDef]总是会回忆起聚会的美好时光和生活，任何参加过的聚会都会比大多数人更长久地被记住。,VTE_FunLoving.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_FunLoving.degreeDatas.0.label,爱玩的,VTE_FunLoving.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Gastronomist.degreeDatas.0.description,在 [PAWN_nameDef] 的眼中，食物就是艺术，他们的烹饪作品非常美丽，味道令人惊叹，而且几乎总是可以安全食用。,VTE_Gastronomist.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Gastronomist.degreeDatas.0.label,美食家,VTE_Gastronomist.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Groundbreaker.degreeDatas.0.description,[PAWN_nameDef] 坚信基础设施决定一切，并且是天生的石匠。,VTE_Groundbreaker.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Groundbreaker.degreeDatas.0.label,开创者,VTE_Groundbreaker.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_HeatInclined.degreeDatas.0.description,[PAWN_nameDef] 喜欢干燥夏日的明亮和炎热。他们也不介意出汗或在温暖的地方睡觉。,VTE_HeatInclined.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_HeatInclined.degreeDatas.0.label,热倾向,VTE_HeatInclined.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_HeavySleeper.degreeDatas.0.description,当他们睡觉时，炸弹可能会在 [PAWN_nameDef] 旁边爆炸，而且他们会继续这样做。他们也懒得在小睡中保卫殖民地。,VTE_HeavySleeper.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_HeavySleeper.degreeDatas.0.label,沉睡者,VTE_HeavySleeper.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Insatiable.degreeDatas.0.description,对 [PAWN_nameDef] 的爱再多也不够。 [PAWN_pronoun] 会倾向于从一个伙伴跳到另一个伙伴，并经常与他们一起在床单之间翻滚。,VTE_Insatiable.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Insatiable.degreeDatas.0.label,贪得无厌的,VTE_Insatiable.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Insomniac.degreeDatas.0.description,[PAWN_nameDef] 从未真正睡着或醒着。 [PAWN_pronoun] 几乎像僵尸一样，摇摇晃晃地前进，工作速度非常缓慢，大约每三天才睡一次。,VTE_Insomniac.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Insomniac.degreeDatas.0.label,失眠者,VTE_Insomniac.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_IronStomach.degreeDatas.0.description,[PAWN_nameDef] 一生中 [PAWN_possessive] 从未感到恶心。呕吐或食物中毒对 [PAWN_objective] 来说是陌生的。,VTE_IronStomach.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_IronStomach.degreeDatas.0.label,铁胃,VTE_IronStomach.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Kleptomaniac.degreeDatas.0.description,[PAWN_nameDef] 被迫偷窃和拿走不属于自己的东西，即使这意味着激怒对方。,VTE_Kleptomaniac.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Kleptomaniac.degreeDatas.0.label,盗窃狂,VTE_Kleptomaniac.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Lush.degreeDatas.0.description,酒精文化只是 [PAWN_nameDef] 生活的一部分。 [PAWN_pronoun] 绝对喜欢喝酒，宁愿死也不戒酒。,VTE_Lush.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Lush.degreeDatas.0.label,郁郁葱葱,VTE_Lush.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_MadSurgeon.degreeDatas.0.description,[PAWN_nameDef] 有一个扭曲的秘密。 [PAWN_pronoun] 将器官摘取视为一个病态的实验，甚至对这个想法都不眨眼。虽然收获一颗会让他们高兴，但长时间不屈服于他们的冲动会让他们心烦意乱。,VTE_MadSurgeon.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_MadSurgeon.degreeDatas.0.label,mad surgeon,VTE_MadSurgeon.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_MartialArtist.degreeDatas.0.description,[PAWN_nameDef] 学会了近战战斗中的特定动作，可以让他们解除对手的武装，并且会经常使用它。,VTE_MartialArtist.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_MartialArtist.degreeDatas.0.label,武术家,VTE_MartialArtist.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Menagerist.degreeDatas.0.description,[PAWN_nameDef] 相信动物是社会和生活不可或缺的一部分，从 拟人化的动物角色，具有人的个性与特点。的 朋友到食物来源。他们喜欢拥有尽可能多的动物，并且特别擅长驯服和训练它们。,VTE_Menagerist.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Menagerist.degreeDatas.0.label,动物学家,VTE_Menagerist.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Neat.degreeDatas.0.description,[PAWN_nameDef] 自然卫生且井井有条。他们不会在任何地方留下污垢或乱扔垃圾，并且在清洁时感到快乐。,VTE_Neat.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Neat.degreeDatas.0.label,整洁的,VTE_Neat.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Perfectionist.degreeDatas.0.description,[PAWN_nameDef] 在 [PAWN_possessive] 工作中力求完美。他们自然会以牺牲时间为代价生产出质量更好的产品。然而，生产低质量的产品会让他们感到不安。此外，如果他们不喜欢项目的发展方向，他们很少会在尝试过程中退出项目。,VTE_Perfectionist.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Perfectionist.degreeDatas.0.label,完美主义者,VTE_Perfectionist.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Prodigy.degreeDatas.0.description,[PAWN_nameDef] 是一位自然科学家。他们的研究速度更快，记忆力也更好。然而，如果没有专门从事他们工作的实验室，他们会感到不安，并且往往会更频繁地感到压力。,VTE_Prodigy.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Prodigy.degreeDatas.0.label,神童,VTE_Prodigy.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Prude.degreeDatas.0.description,[PAWN_nameDef] 拒绝将自己的身体交给配偶以外的任何人，并且永远不会提出离婚。他们也比其他棋子更讨厌裸体。,VTE_Prude.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Prude.degreeDatas.0.label,拘谨的,VTE_Prude.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Rebel.degreeDatas.0.description,[PAWN_nameDef] 只按照自己的规则行事，并且会翻白眼，轻松地完成他们 被迫 要做的任何任务。,VTE_Rebel.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Rebel.degreeDatas.0.label,反叛,VTE_Rebel.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_RefinedPalate.degreeDatas.0.description,只有最精美的烹饪作品才能为 [PAWN_nameDef] 的嘴唇增光添彩。他们对平凡的食物感到中立，但会称赞并品尝丰盛的食物直到最后一口。,VTE_RefinedPalate.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_RefinedPalate.degreeDatas.0.label,精致的口感,VTE_RefinedPalate.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Schizoid.degreeDatas.0.description,[PAWN_nameDef] 很难表达自己，直到一切都难以忍受，之后他们就会彻底崩溃。,VTE_Schizoid.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Schizoid.degreeDatas.0.label,精神分裂症,VTE_Schizoid.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Slob.degreeDatas.0.description,[PAWN_nameDef] 天生草率，看起来到处都是垃圾和污垢。至少他们不会被混乱所困扰。,VTE_Slob.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Slob.degreeDatas.0.label,邋遢的,VTE_Slob.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Snob.degreeDatas.0.description,[PAWN_nameDef] 认为自己属于上流社会，最喜欢批评艺术和与皇室接触。,VTE_Snob.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Snob.degreeDatas.0.label,势利小人,VTE_Snob.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Squeamish.degreeDatas.0.description,每当他们周围有太多血或腐烂尸体时，胃酸就会困扰[PAWN_nameDef]。呕吐只是 {PAWN_objective} 生活的一部分。,VTE_Squeamish.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Squeamish.degreeDatas.0.label,娇气的,VTE_Squeamish.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Stoner.degreeDatas.0.description,Smokeleaf 文化只是 [PAWN_nameDef] 生活的一部分。 [PAWN_pronoun] 非常喜欢烟叶，宁愿死也不放弃它。,VTE_Stoner.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Stoner.degreeDatas.0.label,斯托纳,VTE_Stoner.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Submissive.degreeDatas.0.description,[PAWN_nameDef] 需要关于如何以及何时做某些事情的明确指示，并且只有在 被迫 做某事时才会以正常速度工作。,VTE_Submissive.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Submissive.degreeDatas.0.label,顺从的,VTE_Submissive.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Technophobe.degreeDatas.0.description,无论是过去的创伤还是对变化的恐惧，[PAWN_nameDef] 拒绝现代性。他们可能会随机殴打或攻击机械设备，并​​拒绝学习或研究有关它们的任何信息。他们也喜欢杀死机械人。,VTE_Technophobe.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Technophobe.degreeDatas.0.label,技术恐惧者,VTE_Technophobe.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_ThickSkinned.degreeDatas.0.description,[PAWN_nameDef] 奇怪地处于高凝状态，并且出血速度比大多数情况慢得多。,VTE_ThickSkinned.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_ThickSkinned.degreeDatas.0.label,脸皮厚,VTE_ThickSkinned.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_ThinSkinned.degreeDatas.0.description,[PAWN_nameDef] 患有奇怪的血友病，并且比其他人流血更多。,VTE_ThinSkinned.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_ThinSkinned.degreeDatas.0.label,脸皮薄,VTE_ThinSkinned.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Tycoon.degreeDatas.0.description,[PAWN_nameDef] 有一双银眼和由银制成的舌头。他们相信他们的产品是最好的产品，如果有机会的话，[PAWN_pronoun] 很可能会说服您。,VTE_Tycoon.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Tycoon.degreeDatas.0.label,巨头,VTE_Tycoon.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Vengeful.degreeDatas.0.description,[PAWN_nameDef] 是由怨恨助长的。他们无法忍受与对手走在同一块土地上，并会因自己生命终结的消息而感到高兴。,VTE_Vengeful.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Vengeful.degreeDatas.0.label,复仇心强的,VTE_Vengeful.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Wanderlust.degreeDatas.0.description,[PAWN_nameDef] 喜欢旅行，而且旅行速度很快，但如果他们有一段时间没有旅行，就会感到不安。它们也非常擅长在旅行时觅食。,VTE_Wanderlust.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Wanderlust.degreeDatas.0.label,流浪癖,VTE_Wanderlust.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_Workaholic.degreeDatas.0.description,[PAWN_nameDef] 在工作中休息或休息时遇到问题。 [PAWN_pronoun] 即使牺牲健康或睡眠也会继续工作。,VTE_Workaholic.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_Workaholic.degreeDatas.0.label,工作狂,VTE_Workaholic.degreeDatas.0.label,TraitDef/TraitDef.xml,def
+VTE_WorldWeary.degreeDatas.0.description,[PAWN_nameDef]已经厌倦了这个世界，需要不断地分散注意力到停止黑暗的想法上。 [PAWN_possessive] 阴郁的性格让人很沮丧，因此很难与他们成为朋友。,VTE_WorldWeary.degreeDatas.0.description,TraitDef/TraitDef.xml,def
+VTE_WorldWeary.degreeDatas.0.label,厌世,VTE_WorldWeary.degreeDatas.0.label,TraitDef/TraitDef.xml,def

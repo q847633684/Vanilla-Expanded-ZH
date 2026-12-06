@@ -388,14 +388,6 @@
     <!--EN: arcName->prototype generator-->
     <li>arcName-&gt;原型生成器</li>
   </VQE_ArcSite.questNameRules.rulesStrings>
-  <!--EN: Quest expired: [resolvedQuestName]-->
-  <VQE_ArcSite.root.nodes.2.node.nodes.0.label>任务已过期：[resolvedQuestName]</VQE_ArcSite.root.nodes.2.node.nodes.0.label>
-  <!--EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired.-->
-  <VQE_ArcSite.root.nodes.2.node.nodes.0.text>强盗营地已经收拾行装，继续前行。任务 [resolvedQuestName] 已过期。</VQE_ArcSite.root.nodes.2.node.nodes.0.text>
-  <!--EN: Quest failed: [resolvedQuestName]-->
-  <VQE_ArcSite.root.nodes.3.node.nodes.0.label>任务失败：[resolvedQuestName]</VQE_ArcSite.root.nodes.3.node.nodes.0.label>
-  <!--EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended.-->
-  <VQE_ArcSite.root.nodes.3.node.nodes.0.text>被发现后，土匪阵营已经散去。任务 [resolvedQuestName] 已结束。</VQE_ArcSite.root.nodes.3.node.nodes.0.text>
   <VQE_GeothermalArcSite.questDescriptionRules.rulesStrings>
     <!--EN: questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. A group of [siteFaction_pawnsPlural] has taken control of an abandoned geothermal ARC site. The camp is under the control of [siteFaction_name].\n\n[asker_nameDef] is requesting that we clear out the area by eliminating all enemies and defenses. Securing the site will allow us to study the geothermal ARC and recover valuable components for future use. Additionally, [sitePart0_description].-->
     <li>[asker_faction_name] 的 questDescription(asker_factionLeader==True)-&gt;[asker_nameFull]、[asker_faction_leaderTitle] 已向我们发送消息。一群 [siteFaction_pawnsPlural] 已控制了一个废弃的 ARC 地热站点。该营地由[siteFaction_name]控制。
@@ -468,14 +460,6 @@
     <!--EN: siteType->station-->
     <li>siteType-&gt;站</li>
   </VQE_GeothermalArcSite.questNameRules.rulesStrings>
-  <!--EN: Quest expired: [resolvedQuestName]-->
-  <VQE_GeothermalArcSite.root.nodes.2.node.nodes.0.label>任务已过期：[resolvedQuestName]</VQE_GeothermalArcSite.root.nodes.2.node.nodes.0.label>
-  <!--EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired.-->
-  <VQE_GeothermalArcSite.root.nodes.2.node.nodes.0.text>强盗营地已经收拾行装，继续前行。任务 [resolvedQuestName] 已过期。</VQE_GeothermalArcSite.root.nodes.2.node.nodes.0.text>
-  <!--EN: Quest failed: [resolvedQuestName]-->
-  <VQE_GeothermalArcSite.root.nodes.3.node.nodes.0.label>任务失败：[resolvedQuestName]</VQE_GeothermalArcSite.root.nodes.3.node.nodes.0.label>
-  <!--EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended.-->
-  <VQE_GeothermalArcSite.root.nodes.3.node.nodes.0.text>被发现后，土匪阵营已经散去。任务 [resolvedQuestName] 已结束。</VQE_GeothermalArcSite.root.nodes.3.node.nodes.0.text>
   <VQE_InventorShelter.questDescriptionRules.rulesStrings>
     <!--EN: questDescription->[dataDiscovery] revealed the location of a [adj] underground [structureType] where [inventor_nameFull] rests in cryptosleep. The journey will be grueling, as the site is afflicted by a[coldSnapDesc], bringing the region into unnaturally low temperatures. \n\nInside the bunker, a few [turretDefense] still guard the interior, powered by an ancient [arcName]. The ARC cannot be studied but can be deconstructed for [arcComponents]. Your primary task, however, is to reach the casket and release the inventor. Prepare carefully for the extreme cold or risk severe [hypothermiaDanger].-->
     <li>questDescription-&gt;[dataDiscovery]揭示了[adj]地下[structureType]的位置，其中[inventor_nameFull]处于加密睡眠状态。这段旅程将非常艰苦，因为该地点受到[coldSnapDesc]的影响，使该地区陷入不自然的低温。 
@@ -684,14 +668,6 @@
     <!--EN: nuclearArcName->Generator Site-->
     <li>nuclearArcName-&gt;生成器站点</li>
   </VQE_NuclearArcSite.questNameRules.rulesStrings>
-  <!--EN: Quest expired: [resolvedQuestName]-->
-  <VQE_NuclearArcSite.root.nodes.2.node.nodes.0.label>任务已过期：[resolvedQuestName]</VQE_NuclearArcSite.root.nodes.2.node.nodes.0.label>
-  <!--EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired.-->
-  <VQE_NuclearArcSite.root.nodes.2.node.nodes.0.text>强盗营地已经收拾行装，继续前行。任务 [resolvedQuestName] 已过期。</VQE_NuclearArcSite.root.nodes.2.node.nodes.0.text>
-  <!--EN: Quest failed: [resolvedQuestName]-->
-  <VQE_NuclearArcSite.root.nodes.3.node.nodes.0.label>任务失败：[resolvedQuestName]</VQE_NuclearArcSite.root.nodes.3.node.nodes.0.label>
-  <!--EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended.-->
-  <VQE_NuclearArcSite.root.nodes.3.node.nodes.0.text>被发现后，土匪阵营已经散去。任务 [resolvedQuestName] 已结束。</VQE_NuclearArcSite.root.nodes.3.node.nodes.0.text>
   <VQE_PrototypeARC.questContentRules.rulesStrings>
     <!--EN: terminalStudiedMessage->Terminal studied. You've collected the information and can now leave.-->
     <li>terminalStudiedMessage-&gt;终端已研究。您已经收集了信息，现在可以离开了。</li>

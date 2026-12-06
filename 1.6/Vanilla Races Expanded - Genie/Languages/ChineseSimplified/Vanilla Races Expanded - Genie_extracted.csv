@@ -1,60 +1,120 @@
 key,text,tag,file,type
-VRE_Antibiotics.label,antibiotics,label,ThingDef/ThingDef.xml,def
-VRE_Antibiotics.description,"A drug for boosting the immune system after infections take hold. Helps against diseases, such as malaria and plague, as well as infections due to unclean wounds. Lasts 12 hours.\n\nThis drug doesn’t prevent new infections. It does cure existing infections - even those that are not yet discovered, however excessive usage of antibiotics can render a person temporarily resistant to the effect of them.",description,ThingDef/ThingDef.xml,def
-VRE_AntibioticsHigh.label,antibiotics,label,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh.description,"A drug for boosting the immune system after infections take hold. Helps against diseases, such as malaria and plague, as well as infections due to unclean wounds. Lasts 12 hours. Effect is stronger depending on the severity of the immunity genes of the ingester (stronger for less immune subjects), and it is modified by the person's tolerance to the drug.",description,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh_NoImmunity.label,antibiotics,label,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh_NoImmunity.description,"A drug for boosting the immune system after infections take hold. Helps against diseases, such as malaria and plague, as well as infections due to unclean wounds. Lasts 12 hours. Effect is stronger depending on the severity of the immunity genes of the ingester (stronger for less immune subjects), and it is modified by the person's tolerance to the drug.",description,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh_VeryWeak.label,antibiotics,label,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh_VeryWeak.description,"A drug for boosting the immune system after infections take hold. Helps against diseases, such as malaria and plague, as well as infections due to unclean wounds. Lasts 12 hours. Effect is stronger depending on the severity of the immunity genes of the ingester (stronger for less immune subjects), and it is modified by the person's tolerance to the drug.",description,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh_Weak.label,antibiotics,label,HediffDef/HediffDef.xml,def
-VRE_AntibioticsHigh_Weak.description,"A drug for boosting the immune system after infections take hold. Helps against diseases, such as malaria and plague, as well as infections due to unclean wounds. Lasts 12 hours. Effect is stronger depending on the severity of the immunity genes of the ingester (stronger for less immune subjects), and it is modified by the person's tolerance to the drug.",description,HediffDef/HediffDef.xml,def
-VRE_Chemical_Antibiotics.label,antibiotics,label,NeedDef/NeedDef.xml,def
-VRE_Chemical_Antibiotics.description,"Because of an antibiotics addiction, this person needs to regularly consume antibiotics to avoid withdrawal symptoms.",description,NeedDef/NeedDef.xml,def
-VRE_AntibioticsTolerance.label,antibiotics tolerance,label,HediffDef/HediffDef.xml,def
-VRE_AntibioticsTolerance.description,"A built-up tolerance to antibiotics. The more severe this tolerance is, the more antibiotics it takes to get the same effect.",description,HediffDef/HediffDef.xml,def
-VRE_AntibioticsAddiction.label,antibiotics addiction,label,HediffDef/HediffDef.xml,def
-VRE_AntibioticsAddiction.description,"A chemical addiction to antibiotics. Long-term presence of antibiotics has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.
-\nWithout regular doses of antibiotics, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction.",description,HediffDef/HediffDef.xml,def
-VRE_AntibioticsAddiction.stages.1.label,withdrawal,label,HediffDef/HediffDef.xml,def
-VRE_Curiosity.label,curiosity,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_Hemophiliac.label,hemophiliac,label,GeneDef/GeneDef.xml,def
-VRE_Hemophiliac.description,"Carriers of this gene suffer from a bleeding disorder that stops coagulating factors in their blood, resulting in much faster bleed out rate when wounded.",description,GeneDef/GeneDef.xml,def
-VRE_BlueBlood.label,blue blood,label,GeneDef/GeneDef.xml,def
-VRE_BlueBlood.description,"Carriers of this gene have low levels of certain minerals in their blood, which results in it having a dark blue color.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Shooting.label,shooting curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Shooting.description,"The carrier has a natural curiosity for Shooting which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Shooting completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Melee.label,melee curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Melee.description,"The carrier has a natural curiosity for Melee which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Melee completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Construction.label,construction curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Construction.description,"The carrier has a natural curiosity for Construction which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Construction completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Mining.label,mining curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Mining.description,"The carrier has a natural curiosity for Mining which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Mining completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Cooking.label,cooking curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Cooking.description,"The carrier has a natural curiosity for Cooking which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Cooking completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Plants.label,plants curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Plants.description,"The carrier has a natural curiosity for Plants which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Plants completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Animals.label,animals curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Animals.description,"The carrier has a natural curiosity for Animals which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Animals completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Crafting.label,crafting curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Crafting.description,"The carrier has a natural curiosity for Crafting which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Crafting completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Artistic.label,artistic curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Artistic.description,"The carrier has a natural curiosity for Artistic which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Artistic completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Medicine.label,medicine curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Medicine.description,"The carrier has a natural curiosity for Medicine which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Medical completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Social.label,social curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Social.description,"The carrier has a natural curiosity for Social which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Social completely.",description,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Intellectual.label,intellectual curiosity,label,GeneDef/GeneDef.xml,def
-VRE_Curiosity_Intellectual.description,"The carrier has a natural curiosity for Intellectual which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Intellectual completely.",description,GeneDef/GeneDef.xml,def
-VRE_ElongatedHead.label,elongated head,label,GeneDef/GeneDef.xml,def
-VRE_ElongatedHead.description,"Carriers of this gene have an elongated, almost alien appearance in their face and head.",description,GeneDef/GeneDef.xml,def
-VRE_WoundHealing_VerySlow.label,very slow wound healing,label,GeneDef/GeneDef.xml,def
-VRE_WoundHealing_VerySlow.description,Carriers of this gene take a very long time to heal from even the most basic wounds.,description,GeneDef/GeneDef.xml,def
-VRE_Immunity_VeryWeak.label,no immunity,label,GeneDef/GeneDef.xml,def
-VRE_Immunity_VeryWeak.description,"Carriers of this gene lack any sort of immune system, and will gain almost no immunity to any diseases or infections through natural ways. They will die from even the smallest infection or disease.",description,GeneDef/GeneDef.xml,def
-VRE_Slow_Diseases.label,slow diseases,label,GeneDef/GeneDef.xml,def
-VRE_Slow_Diseases.description,"Carriers of this gene create special anti-bodies in their blood that slow down progress of any infection and disease, giving them more time to obtain medical care.",description,GeneDef/GeneDef.xml,def
-VRE_AptitudePhenomenal.label,phenomenal {0},label,GeneTemplateDef/GeneTemplateDef.xml,def
-VRE_AptitudePhenomenal.description,"The carrier's aptitude in {0} is increased by 12. Aptitude acts like an offset on skill level. Additionally, a passion level is added to {0}.",description,GeneTemplateDef/GeneTemplateDef.xml,def
-VRE_Filth_BlueBlood.label,blue blood,label,ThingDef/ThingDef.xml,def
-VRE_Filth_BloodSmear_Blue.label,blue blood smear,label,ThingDef/ThingDef.xml,def
+VRE_Antibiotics.label,抗生素,label,ThingDef/Antibiotics.xml,def
+VRE_Antibiotics.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。\n\n这种药物无法预防新的感染。它确实可以治愈现有的感染——即使是那些尚未被发现的感染，但过度使用抗生素会使人暂时对抗生素产生耐药性。,description,ThingDef/Antibiotics.xml,def
+VRE_AntibioticsHigh.label,抗生素,label,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,description,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh_NoImmunity.label,抗生素,label,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh_NoImmunity.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,description,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh_VeryWeak.label,抗生素,label,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh_VeryWeak.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,description,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh_Weak.label,抗生素,label,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsHigh_Weak.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,description,HediffDef/Antibiotics.xml,def
+VRE_Antibiotics.label,antibiotics,label,ChemicalDef/Antibiotics.xml,def
+VRE_Chemical_Antibiotics.label,抗生素,label,NeedDef/Antibiotics.xml,def
+VRE_Chemical_Antibiotics.description,由于抗生素成瘾，此人需要定期服用抗生素来避免戒断反应。,description,NeedDef/Antibiotics.xml,def
+VRE_AntibioticsTolerance.label,抗生素耐受,label,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsTolerance.description,对抗生素的长期耐受性。耐受性越严重，想达到和之前同样的效果所需要的抗生素也就越多。,description,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsAddiction.label,抗生素成瘾,label,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsAddiction.description,长期过量的食用抗生素已经造成了神经系统的适应。\n\n如果没有定期食用合适数量的抗生素，戒断反应就会开始。长时间的戒断会迫使大脑适应并恢复到正常状态，从而戒除抗生素成瘾。,description,HediffDef/Antibiotics.xml,def
+VRE_AntibioticsAddiction.stages.1.label,提款,label,HediffDef/Antibiotics.xml,def
+VRE_Curiosity.label,求知欲,label,GeneCategoryDef/GeneCategoryDefs.xml,def
+VRE_Hemophiliac.label,血友病,label,GeneDef/GeneDefs_Bleeding.xml,def
+VRE_Hemophiliac.description,这种基因的携带者患有出血障碍，血液中的凝血因子不工作，无法凝结成血块来止血，导致受伤时出血速度变快。,description,GeneDef/GeneDefs_Bleeding.xml,def
+VRE_BlueBlood.label,蓝色血液,label,GeneDef/GeneDefs_Blood.xml,def
+VRE_BlueBlood.description,这种基因的携带者的血液里某些矿物质含量很低，因此血液呈深蓝色。,description,GeneDef/GeneDefs_Blood.xml,def
+VRE_Curiosity_Shooting.label,射击求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Shooting.description,这种基因的携带者天生对射击有着求知欲，使得他们在学习射击技能时候会获得娱乐。同时求知欲会防止射击等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Melee.label,格斗求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Melee.description,这种基因的携带者天生对格斗有着求知欲，使得他们在学习格斗技能时候会获得娱乐。同时求知欲会防止格斗等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Construction.label,建造求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Construction.description,这种基因的携带者天生对建造有着求知欲，使得他们在学习建造技能时候会获得娱乐。同时求知欲会防止建造等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Mining.label,采矿求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Mining.description,这种基因的携带者天生对采矿有着求知欲，使得他们在学习采矿技能时候会获得娱乐。同时求知欲会防止采矿等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Cooking.label,烹饪求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Cooking.description,这种基因的携带者天生对烹饪有着求知欲，使得他们在学习烹饪技能时候会获得娱乐。同时求知欲会防止烹饪等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Plants.label,种植求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Plants.description,这种基因的携带者天生对种植有着求知欲，使得他们在学习种植技能时候会获得娱乐。同时求知欲会防止种植等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Animals.label,驯兽求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Animals.description,这种基因的携带者天生对驯兽有着求知欲，使得他们在学习驯兽技能时候会获得娱乐。同时求知欲会防止驯兽等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Crafting.label,手工求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Crafting.description,这种基因的携带者天生对手工有着求知欲，使得他们在学习手工技能时候会获得娱乐。同时求知欲会防止手工等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Artistic.label,艺术求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Artistic.description,这种基因的携带者天生对艺术有着求知欲，使得他们在学习艺术技能时候会获得娱乐。同时求知欲会防止艺术等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Medicine.label,医疗求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Medicine.description,这种基因的携带者天生对医疗有着求知欲，使得他们在学习医疗技能时候会获得娱乐。同时求知欲会防止医疗等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Social.label,社交求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Social.description,这种基因的携带者天生对社交有着求知欲，使得他们在学习社交技能时候会获得娱乐。同时求知欲会防止社交等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Intellectual.label,智识求知欲,label,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_Curiosity_Intellectual.description,这种基因的携带者天生对智识有着求知欲，使得他们在学习智识技能时候会获得娱乐。同时求知欲会防止智识等级下降。,description,GeneDef/GeneDefs_Curiosity.xml,def
+VRE_ElongatedHead.label,细长头型,label,GeneDef/GeneDefs_Heads.xml,def
+VRE_ElongatedHead.description,这种基因的携带者头部与面部非常细长，如同经典的外星人形象。,description,GeneDef/GeneDefs_Heads.xml,def
+VRE_WoundHealing_VerySlow.label,超慢愈合,label,GeneDef/GeneDefs_Health.xml,def
+VRE_WoundHealing_VerySlow.description,这种基因的携带者相较正常人伤口愈合的速度超级慢，哪怕是微小的伤口，也需要很长时间才能愈合。,description,GeneDef/GeneDefs_Health.xml,def
+VRE_Immunity_VeryWeak.label,无免疫力,label,GeneDef/GeneDefs_Health.xml,def
+VRE_Immunity_VeryWeak.description,这种基因的携带者缺乏任何类型的免疫系统，几乎不会通过自然途径获得任何感染或疾病的免疫力。他们甚至会死于很小的感染或疾病。,description,GeneDef/GeneDefs_Health.xml,def
+VRE_Slow_Diseases.label,疾病减缓,label,GeneDef/GeneDefs_Health.xml,def
+VRE_Slow_Diseases.description,这种基因的携带者血液里有着特殊的抗体，能够减缓任何感染和疾病的进度，使他们有更多时间来获得治疗。,description,GeneDef/GeneDefs_Health.xml,def
+VRE_AptitudePhenomenal.label,{0}非凡,label,GeneTemplateDef/GeneTemplateDefs.xml,def
+VRE_AptitudePhenomenal.description,这种基因的携带者的{0}天赋增加12个技能等级，会根据天赋提升或降低技能等级。同时为基因携带者的{0}技能增加一个兴趣度。,description,GeneTemplateDef/GeneTemplateDefs.xml,def
+VRE_Hemophiliac.label,hemophiliac,label,HediffDef/Hediffs_Health.xml,def
+VRE_Hemophiliac.description,"A bleeding disorder that stops coagulating factors in blood, resulting in much faster bleed out rate when wounded.",description,HediffDef/Hediffs_Health.xml,def
+VRE_Filth_BlueBlood.label,蓝色血液,label,ThingDef/Filth_Various.xml,def
+VRE_Filth_BloodSmear_Blue.label,蓝色血涂片,label,ThingDef/Filth_Various.xml,def
+VRE_Curiosity.label,求知欲,VRE_Curiosity.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VRE_BlueBlood.description,这种基因的携带者的血液里某些矿物质含量很低，因此血液呈深蓝色。,VRE_BlueBlood.description,GeneDef/GeneDef.xml,def
+VRE_BlueBlood.label,蓝色血液,VRE_BlueBlood.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Animals.description,这种基因的携带者天生对驯兽有着求知欲，使得他们在学习驯兽技能时候会获得娱乐。同时求知欲会防止驯兽等级下降。,VRE_Curiosity_Animals.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Animals.label,驯兽求知欲,VRE_Curiosity_Animals.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Artistic.description,这种基因的携带者天生对艺术有着求知欲，使得他们在学习艺术技能时候会获得娱乐。同时求知欲会防止艺术等级下降。,VRE_Curiosity_Artistic.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Artistic.label,艺术求知欲,VRE_Curiosity_Artistic.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Construction.description,这种基因的携带者天生对建造有着求知欲，使得他们在学习建造技能时候会获得娱乐。同时求知欲会防止建造等级下降。,VRE_Curiosity_Construction.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Construction.label,建造求知欲,VRE_Curiosity_Construction.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Cooking.description,这种基因的携带者天生对烹饪有着求知欲，使得他们在学习烹饪技能时候会获得娱乐。同时求知欲会防止烹饪等级下降。,VRE_Curiosity_Cooking.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Cooking.label,烹饪求知欲,VRE_Curiosity_Cooking.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Crafting.description,这种基因的携带者天生对手工有着求知欲，使得他们在学习手工技能时候会获得娱乐。同时求知欲会防止手工等级下降。,VRE_Curiosity_Crafting.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Crafting.label,手工求知欲,VRE_Curiosity_Crafting.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Intellectual.description,这种基因的携带者天生对智识有着求知欲，使得他们在学习智识技能时候会获得娱乐。同时求知欲会防止智识等级下降。,VRE_Curiosity_Intellectual.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Intellectual.label,智识求知欲,VRE_Curiosity_Intellectual.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Medicine.description,这种基因的携带者天生对医疗有着求知欲，使得他们在学习医疗技能时候会获得娱乐。同时求知欲会防止医疗等级下降。,VRE_Curiosity_Medicine.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Medicine.label,医疗求知欲,VRE_Curiosity_Medicine.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Melee.description,这种基因的携带者天生对格斗有着求知欲，使得他们在学习格斗技能时候会获得娱乐。同时求知欲会防止格斗等级下降。,VRE_Curiosity_Melee.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Melee.label,格斗求知欲,VRE_Curiosity_Melee.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Mining.description,这种基因的携带者天生对采矿有着求知欲，使得他们在学习采矿技能时候会获得娱乐。同时求知欲会防止采矿等级下降。,VRE_Curiosity_Mining.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Mining.label,采矿求知欲,VRE_Curiosity_Mining.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Plants.description,这种基因的携带者天生对种植有着求知欲，使得他们在学习种植技能时候会获得娱乐。同时求知欲会防止种植等级下降。,VRE_Curiosity_Plants.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Plants.label,种植求知欲,VRE_Curiosity_Plants.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Shooting.description,这种基因的携带者天生对射击有着求知欲，使得他们在学习射击技能时候会获得娱乐。同时求知欲会防止射击等级下降。,VRE_Curiosity_Shooting.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Shooting.label,射击求知欲,VRE_Curiosity_Shooting.label,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Social.description,这种基因的携带者天生对社交有着求知欲，使得他们在学习社交技能时候会获得娱乐。同时求知欲会防止社交等级下降。,VRE_Curiosity_Social.description,GeneDef/GeneDef.xml,def
+VRE_Curiosity_Social.label,社交求知欲,VRE_Curiosity_Social.label,GeneDef/GeneDef.xml,def
+VRE_ElongatedHead.description,这种基因的携带者头部与面部非常细长，如同经典的外星人形象。,VRE_ElongatedHead.description,GeneDef/GeneDef.xml,def
+VRE_ElongatedHead.label,细长头型,VRE_ElongatedHead.label,GeneDef/GeneDef.xml,def
+VRE_Hemophiliac.description,这种基因的携带者患有出血障碍，血液中的凝血因子不工作，无法凝结成血块来止血，导致受伤时出血速度变快。,VRE_Hemophiliac.description,GeneDef/GeneDef.xml,def
+VRE_Hemophiliac.label,血友病,VRE_Hemophiliac.label,GeneDef/GeneDef.xml,def
+VRE_Immunity_VeryWeak.description,这种基因的携带者缺乏任何类型的免疫系统，几乎不会通过自然途径获得任何感染或疾病的免疫力。他们甚至会死于很小的感染或疾病。,VRE_Immunity_VeryWeak.description,GeneDef/GeneDef.xml,def
+VRE_Immunity_VeryWeak.label,无免疫力,VRE_Immunity_VeryWeak.label,GeneDef/GeneDef.xml,def
+VRE_Slow_Diseases.description,这种基因的携带者血液里有着特殊的抗体，能够减缓任何感染和疾病的进度，使他们有更多时间来获得治疗。,VRE_Slow_Diseases.description,GeneDef/GeneDef.xml,def
+VRE_Slow_Diseases.label,疾病减缓,VRE_Slow_Diseases.label,GeneDef/GeneDef.xml,def
+VRE_WoundHealing_VerySlow.description,这种基因的携带者相较正常人伤口愈合的速度超级慢，哪怕是微小的伤口，也需要很长时间才能愈合。,VRE_WoundHealing_VerySlow.description,GeneDef/GeneDef.xml,def
+VRE_WoundHealing_VerySlow.label,超慢愈合,VRE_WoundHealing_VerySlow.label,GeneDef/GeneDef.xml,def
+VRE_AptitudePhenomenal.description,这种基因的携带者的{0}天赋增加12个技能等级，会根据天赋提升或降低技能等级。同时为基因携带者的{0}技能增加一个兴趣度。,VRE_AptitudePhenomenal.description,GeneTemplateDef/GeneTemplateDef.xml,def
+VRE_AptitudePhenomenal.label,{0}非凡,VRE_AptitudePhenomenal.label,GeneTemplateDef/GeneTemplateDef.xml,def
+VRE_AntibioticsAddiction.description,长期过量的食用抗生素已经造成了神经系统的适应。\n\n如果没有定期食用合适数量的抗生素，戒断反应就会开始。长时间的戒断会迫使大脑适应并恢复到正常状态，从而戒除抗生素成瘾。,VRE_AntibioticsAddiction.description,HediffDef/HediffDef.xml,def
+VRE_AntibioticsAddiction.label,抗生素成瘾,VRE_AntibioticsAddiction.label,HediffDef/HediffDef.xml,def
+VRE_AntibioticsAddiction.stages.1.label,提款,VRE_AntibioticsAddiction.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,VRE_AntibioticsHigh.description,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh.label,抗生素,VRE_AntibioticsHigh.label,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh_NoImmunity.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,VRE_AntibioticsHigh_NoImmunity.description,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh_NoImmunity.label,抗生素,VRE_AntibioticsHigh_NoImmunity.label,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh_VeryWeak.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,VRE_AntibioticsHigh_VeryWeak.description,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh_VeryWeak.label,抗生素,VRE_AntibioticsHigh_VeryWeak.label,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh_Weak.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。药效会根据使用者免疫基因的等级而增强（对弱免疫基因的携带者效果会强），也会被该人的抗生素耐受所影响。,VRE_AntibioticsHigh_Weak.description,HediffDef/HediffDef.xml,def
+VRE_AntibioticsHigh_Weak.label,抗生素,VRE_AntibioticsHigh_Weak.label,HediffDef/HediffDef.xml,def
+VRE_AntibioticsTolerance.description,对抗生素的长期耐受性。耐受性越严重，想达到和之前同样的效果所需要的抗生素也就越多。,VRE_AntibioticsTolerance.description,HediffDef/HediffDef.xml,def
+VRE_AntibioticsTolerance.label,抗生素耐受,VRE_AntibioticsTolerance.label,HediffDef/HediffDef.xml,def
+VRE_Chemical_Antibiotics.description,由于抗生素成瘾，此人需要定期服用抗生素来避免戒断反应。,VRE_Chemical_Antibiotics.description,NeedDef/NeedDef.xml,def
+VRE_Chemical_Antibiotics.label,抗生素,VRE_Chemical_Antibiotics.label,NeedDef/NeedDef.xml,def
+VRE_Antibiotics.description,一种感染后增强免疫的药物。有助于预防疾病，如疟疾和瘟疫，以及不洁伤口引起的感染。持续12小时。\n\n这种药物无法预防新的感染。它确实可以治愈现有的感染——即使是那些尚未被发现的感染，但过度使用抗生素会使人暂时对抗生素产生耐药性。,VRE_Antibiotics.description,ThingDef/ThingDef.xml,def
+VRE_Antibiotics.label,抗生素,VRE_Antibiotics.label,ThingDef/ThingDef.xml,def
+VRE_Filth_BloodSmear_Blue.label,蓝色血涂片,VRE_Filth_BloodSmear_Blue.label,ThingDef/ThingDef.xml,def
+VRE_Filth_BlueBlood.label,蓝色血液,VRE_Filth_BlueBlood.label,ThingDef/ThingDef.xml,def

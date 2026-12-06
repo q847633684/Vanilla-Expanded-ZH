@@ -1,0 +1,780 @@
+key,text,tag,file,type
+VGE_TargetingTerminalCanOnlyLinkWithGravshipArtillery,Targeting terminal can only link with gravship artillery.,VGE_TargetingTerminalCanOnlyLinkWithGravshipArtillery,Keys.xml,keyed
+VGE_NeedsLinkedTargetingTerminal,Needs a linked targeting terminal.,VGE_NeedsLinkedTargetingTerminal,Keys.xml,keyed
+VGE_LinkWithTerminal,Link with a terminal,VGE_LinkWithTerminal,Keys.xml,keyed
+VGE_LinkWithTerminalDesc,Select a targeting terminal to link with. A targeting terminal is required to operate gravship artillery.,VGE_LinkWithTerminalDesc,Keys.xml,keyed
+VGE_UnlinkWithTerminal,Unlink with a terminal,VGE_UnlinkWithTerminal,Keys.xml,keyed
+VGE_UnlinkWithTerminalDesc,"Break the current link to a targeting terminal, allowing you to link with a different one.",VGE_UnlinkWithTerminalDesc,Keys.xml,keyed
+VGE_SelectLinkedTerminal,Select linked terminal,VGE_SelectLinkedTerminal,Keys.xml,keyed
+VGE_SelectLinkedTerminalDesc,Show the linked targeting terminal.,VGE_SelectLinkedTerminalDesc,Keys.xml,keyed
+VGE_SetWorldTarget,Set world target,VGE_SetWorldTarget,Keys.xml,keyed
+VGE_SetWorldTargetDesc,Set the target on the world map for the gravship artillery to fire at. Shots fired over the world map are less accurate. Can only fire at revealed locations.,VGE_SetWorldTargetDesc,Keys.xml,keyed
+VGE_NeedsMannedTargetingTerminal,Needs a manned targeting terminal.,VGE_NeedsMannedTargetingTerminal,Keys.xml,keyed
+VGE_LinkWithTurret,Link with a turret,VGE_LinkWithTurret,Keys.xml,keyed
+VGE_LinkWithTurretDesc,Select a turret to link with. This targeting terminal will be used to operate that turret.,VGE_LinkWithTurretDesc,Keys.xml,keyed
+VGE_UnlinkWithTurret,Unlink {0},VGE_UnlinkWithTurret,Keys.xml,keyed
+VGE_UnlinkWithTurretDesc,"Break the current link to a turret, allowing you to link with a different turret.",VGE_UnlinkWithTurretDesc,Keys.xml,keyed
+VGE_SelectLinkedTurret,Select linked {0},VGE_SelectLinkedTurret,Keys.xml,keyed
+VGE_SelectLinkedTurretDesc,Show the linked turret.,VGE_SelectLinkedTurretDesc,Keys.xml,keyed
+VGE_GravshipArtilleryNeedsVisibleMap,"Gravship artillery needs to target a visible, explored map.",VGE_GravshipArtilleryNeedsVisibleMap,Keys.xml,keyed
+VGE_TargetOutOfRange,Target is out of range.,VGE_TargetOutOfRange,Keys.xml,keyed
+VGE_MustBeAimedViaEquippedTargeter,Must be aimed using an equipped targeting device.,VGE_MustBeAimedViaEquippedTargeter,Keys.xml,keyed
+VGE_GravshipArtilleryInvalidFiringMode,Artillery cannot fire in this direction.,VGE_GravshipArtilleryInvalidFiringMode,Keys.xml,keyed
+VGE_GravshipArtilleryInvalidGroundToSpace,Artillery cannot fire from planet to space.,VGE_GravshipArtilleryInvalidGroundToSpace,Keys.xml,keyed
+VGE_GravshipArtilleryInvalidSpaceToSpace,Artillery cannot fire from space to space.,VGE_GravshipArtilleryInvalidSpaceToSpace,Keys.xml,keyed
+VGE_GravshipArtilleryInvalidSpaceToGround,Artillery cannot fire from space to ground.,VGE_GravshipArtilleryInvalidSpaceToGround,Keys.xml,keyed
+VGE_GravshipArtilleryInvalidGroundToGround,Artillery cannot fire from ground to ground,VGE_GravshipArtilleryInvalidGroundToGround,Keys.xml,keyed
+VGE_ConfirmCrashLanding,Landing on this location will be considered a crash. Any highlighted structures underneath the gravship will damage any structures on the gravship in corresponding locations.\n\nThe substructure may also become damaged and will need replacing before the next launch.\n\nSome indestructible objects underneath may completely destroy the substructure and any objects on it.\n\nConsider picking a different landing zone.,VGE_ConfirmCrashLanding,Keys.xml,keyed
+VGE_CrashLandingWarning,Landing on this location will be considered a crash and will damage the gravship.,VGE_CrashLandingWarning,Keys.xml,keyed
+VGE_CannotLandIndestructibleObstacles,Can’t land here due to indestructible obstacles present. Choose another landing location.,VGE_CannotLandIndestructibleObstacles,Keys.xml,keyed
+VGE_VacCheckpoint_SetVacuumResistance,Set desired vacuum resistance,VGE_VacCheckpoint_SetVacuumResistance,Keys.xml,keyed
+VGE_VacCheckpoint_SetVacuumResistanceDesc,Set the percentage of vacuum resistance required to cross through this checkpoint. Colonists without sufficient vacuum resistance will not naturally path through this checkpoint. Does not affect drafted colonists.,VGE_VacCheckpoint_SetVacuumResistanceDesc,Keys.xml,keyed
+VGE_VacCheckpoint_VacuumResistancePercent,Vacuum resistance: {0_percentage},VGE_VacCheckpoint_VacuumResistancePercent,Keys.xml,keyed
+VGE_VacCheckpoint_MinimumVacuumResistance,Minimum vacuum resistance: {0_percentage},VGE_VacCheckpoint_MinimumVacuumResistance,Keys.xml,keyed
+VGE_VacCheckpoint_AllowDrafted,Drafted colonists always allowed passage,VGE_VacCheckpoint_AllowDrafted,Keys.xml,keyed
+VGE_VacCheckpoint_DisallowDrafted,Drafted colonists check for vacuum resistance,VGE_VacCheckpoint_DisallowDrafted,Keys.xml,keyed
+VGE_VacCheckpoint_AllowDraftedCheckbox,Always allow drafted,VGE_VacCheckpoint_AllowDraftedCheckbox,Keys.xml,keyed
+VGE_OxygenPackInactive,inactive,VGE_OxygenPackInactive,Keys.xml,keyed
+VGE_OxygenUnits,oxygen u³,VGE_OxygenUnits,Keys.xml,keyed
+VGE_OxygenDrainIfActive,Oxygen drain per day (if active): {0} u³,VGE_OxygenDrainIfActive,Keys.xml,keyed
+VGE_OxygenReplenishAt,Replenish oxygen at: {0} u³,VGE_OxygenReplenishAt,Keys.xml,keyed
+VGE_OxygenReplenishDisabled,Automatic replenishment of oxygen disabled.,VGE_OxygenReplenishDisabled,Keys.xml,keyed
+VGE_OxygenReplenishOnOffDesc,This determines whether {PAWN_nameDef} will automatically replenish oxygen canisters when oxygen in {PAWN_possessive} equipment is below {MIN} u³.\n\nAutomatic oxygen replenishment is currently {ONOFF}.,VGE_OxygenReplenishOnOffDesc,Keys.xml,keyed
+VGE_OxygenReplenishOnOffNoWearerDesc,This determines whether the wearer will automatically replenish oxygen canisters when oxygen in their equipment is below {MIN} u³.\n\nAutomatic oxygen replenishment is currently {ONOFF}.,VGE_OxygenReplenishOnOffNoWearerDesc,Keys.xml,keyed
+VGE_IneffectiveOxygenPack,Ineffective oxygen pack,VGE_IneffectiveOxygenPack,Keys.xml,keyed
+VGE_IneffectiveOxygenPackDesc,Someone is wearing an oxygen pack without any vacuum-protective apparel. The oxygen pack will not work. Consider equipping other vacuum-resistant apparel.\n\nColonists without vacuum-protective apparel:,VGE_IneffectiveOxygenPackDesc,Keys.xml,keyed
+VGE_EquippingIneffectiveOxygenPack,{PAWN} is equipping an oxygen pack without wearing vacuum resistant gear. {APPAREL_labelNoParenthesis} will not work.,VGE_EquippingIneffectiveOxygenPack,Keys.xml,keyed
+VGE_EquippingOnOtherIneffectiveOxygenPack,{PAWN} is equipping an oxygen pack on {TARGET} without wearing vacuum resistant gear. {APPAREL_labelNoParenthesis} will not work.,VGE_EquippingOnOtherIneffectiveOxygenPack,Keys.xml,keyed
+VGE_Refill,Reload {GEAR_labelShort} with {AMMO_label},VGE_Refill,Keys.xml,keyed
+VGE_RefillCannotCarryEnough,Cannot carry enough {AMMO_label} to refill 1 charge.,VGE_RefillCannotCarryEnough,Keys.xml,keyed
+VGE_Alert_LowOxygen,Low oxygen,VGE_Alert_LowOxygen,Keys.xml,keyed
+VGE_Alert_LowOxygenExplanation,"You are dangerously low on oxygen.\n\n    Oxygen in storage: {0}u³\n    Colonists and prisoners breathing oxygen: {1}\n\nWhen oxygen runs out, the gravship will start filling with vacuum.",VGE_Alert_LowOxygenExplanation,Keys.xml,keyed
+VGE_ResistantToVacuumExposure,resistant to vacuum,VGE_ResistantToVacuumExposure,Keys.xml,keyed
+VGE_TimeUntilVacuumExposureDeath,death from vacuum exposure in {0},VGE_TimeUntilVacuumExposureDeath,Keys.xml,keyed
+VGE_HeatsinkHeatStored,{0} / {1} heat units,VGE_HeatsinkHeatStored,Keys.xml,keyed
+VGE_AbsorbGravheat,Absorb gravheat,VGE_AbsorbGravheat,Keys.xml,keyed
+VGE_AbsorbGravheatDesc,"Flush any remaining structural heat from the grav engine onto this gravheat absorber, allowing for an immediate gravship launch. Gravheat absorber will enter a long cooldown period during which it can't absorb any more heat.",VGE_AbsorbGravheatDesc,Keys.xml,keyed
+VGE_NoGravEngine,No grav engine found,VGE_NoGravEngine,Keys.xml,keyed
+VGE_NoCooldownToAbsorb,No cooldown to absorb,VGE_NoCooldownToAbsorb,Keys.xml,keyed
+VGE_GravheatAbsorberCoolingDown,Gravheat absorber is cooling down. Available in: {0},VGE_GravheatAbsorberCoolingDown,Keys.xml,keyed
+VGE_LaunchGravAnchorCooldownInfo,"However, landing in a location containing a grav anchor will completely remove the launch cooldown.",VGE_LaunchGravAnchorCooldownInfo,Keys.xml,keyed
+VGE_LaunchHeatsinkCooldownInfo,The heatsinks will reduce the launch cooldown time by {0}.,VGE_LaunchHeatsinkCooldownInfo,Keys.xml,keyed
+VGE_LaunchHeatUnitsInfo,"This launch will generate about {0} heat units, raising the temperature across the gravship.",VGE_LaunchHeatUnitsInfo,Keys.xml,keyed
+VGE_LaunchFuelInfo,This launch will consume the following fuel:,VGE_LaunchFuelInfo,Keys.xml,keyed
+VGE_DesignatorRemoveSubstructure,Remove substructure,VGE_DesignatorRemoveSubstructure,Keys.xml,keyed
+VGE_DesignatorRemoveSubstructureDesc,Remove substructure from the gravship.,VGE_DesignatorRemoveSubstructureDesc,Keys.xml,keyed
+VGE_MapDecisionText,"Your gravship has launched. You can now decide whether you want to keep the previous map around, or if you want to discard it.
+
+If you keep it around, it will still be present as a colony map until you abandon it.
+
+If you discard it, it may be replaced by an abandoned settlement, returned to its original owner, turned back into a special/quest location, or destroyed.
+Please note that keeping several maps open may affect your performance.",VGE_MapDecisionText,Keys.xml,keyed
+VGE_MapDecisionSettleText,"Your gravship has launched. You can now decide whether you want to settle the previous map.
+
+If you settle it, it will still be present as a colony map until you abandon it.
+
+If you decide to not settle it, the map will still be kept around until it is discarded automatically. It is currently kept around due to you having colonists in there, a shuttle or drop pods travelling there, or some special building present on the map.
+Please note that keeping several maps open may affect your performance.",VGE_MapDecisionSettleText,Keys.xml,keyed
+VGE_KeepMap,Keep the map,VGE_KeepMap,Keys.xml,keyed
+VGE_DiscardMap,Discard the map,VGE_DiscardMap,Keys.xml,keyed
+VGE_SettleMap,Settle map,VGE_SettleMap,Keys.xml,keyed
+VGE_DontSettle,Don't settle,VGE_DontSettle,Keys.xml,keyed
+VGE_RapidlyDeterioratingInSpace,Rapidly deteriorating due to the vacuum of space.,VGE_RapidlyDeterioratingInSpace,Keys.xml,keyed
+ConfirmGravEngineLaunch,"Are you sure you want to launch?\n\nYou will be given a choice to keep the current map as well as anything not on gravship substructure, but if you choose to discard it, it will be permanently lost.",ConfirmGravEngineLaunch,Keys.xml,keyed
+VGE_BuildSingleGravEngineOnly,You can't build {0} if you already have another grav engine.,VGE_BuildSingleGravEngineOnly,Keys.xml,keyed
+VGE_BuildSingleGravEngineBuildBlueprintOnly,You can't build {0} if you already have another grav engine under construction.,VGE_BuildSingleGravEngineBuildBlueprintOnly,Keys.xml,keyed
+VGE_InstallSingleGravEngineOnMap,You can't install {0} if there's another grav engine present nearby.,VGE_InstallSingleGravEngineOnMap,Keys.xml,keyed
+VGE_InstallSingleGravEngineBuildBlueprintOnly,You can't install {0} if you already have another grav engine under construction nearby.,VGE_InstallSingleGravEngineBuildBlueprintOnly,Keys.xml,keyed
+VGE_InstallSingleGravEngineInstallBlueprintOnly,You can't install {0} if there's another grav engine blueprint nearby.,VGE_InstallSingleGravEngineInstallBlueprintOnly,Keys.xml,keyed
+VGE_GravEngineDisabled,Grav engine disabled:,VGE_GravEngineDisabled,Keys.xml,keyed
+VGE_MultipleGravEnginesPresent,multiple grav engines present,VGE_MultipleGravEnginesPresent,Keys.xml,keyed
+VGE_GravshipCurrentlyActive,another gravship is currently active,VGE_GravshipCurrentlyActive,Keys.xml,keyed
+VGE_GravshipLaunchCurrentlyActive,another gravship is currently preparing to launch,VGE_GravshipLaunchCurrentlyActive,Keys.xml,keyed
+VGE_OrbitObjectsMultiplier,Orbital objects multiplier,VGE_OrbitObjectsMultiplier,Keys.xml,keyed
+VGE_OrbitObjectsMultiplierDesc,"By default the game will try to keep 3,8,12 or 20 locations in orbit (depending on globe coverage of the planet). With this slider you can apply a multiplier to this number, making your planet orbits super sparse or very cluttered!",VGE_OrbitObjectsMultiplierDesc,Keys.xml,keyed
+VGE_MaintenanceMultiplier,Maintenance loss multiplier (higher is faster maintennace loss),VGE_MaintenanceMultiplier,Keys.xml,keyed
+VGE_MaintenanceMultiplierDesc,The amount of maintenance lost both over time and when travelling with the gravship will be multiplied by this number. So 2 means you'll lose maintenance twice as fast. Added due to Sam Streamer being an insufferable crybaby.,VGE_MaintenanceMultiplierDesc,Keys.xml,keyed
+VGE_Reset,Reset,VGE_Reset,Keys.xml,keyed
+VGE_More,More,VGE_More,Keys.xml,keyed
+VGE_SoildIceAsteroid,Solid ice with traces of {RESOURCE_label},VGE_SoildIceAsteroid,Keys.xml,keyed
+VGE_CannotLaunchGravAnomaly,Can’t launch the gravship due to a gravitational anomaly,VGE_CannotLaunchGravAnomaly,Keys.xml,keyed
+VGE_Maintenance,Part maintenance: {0},VGE_Maintenance,Keys.xml,keyed
+VGE_Maintain,Maintain part,VGE_Maintain,Keys.xml,keyed
+VGE_Alert_LowMaintenance,Gravship maintenance low,VGE_Alert_LowMaintenance,Keys.xml,keyed
+VGE_Alert_LowMaintenance_Desc,Some gravship components have low maintenance. This can result in negative launch outcomes and eventual break downs. Consider assigning a colonist to maintain them. Gravship components with low maintenance:\n\n {0},VGE_Alert_LowMaintenance_Desc,Keys.xml,keyed
+VGE_StatsReport_GravEngineGlobalMaintenanceSensitivity,Global maintenance sensitivity,VGE_StatsReport_GravEngineGlobalMaintenanceSensitivity,Keys.xml,keyed
+VGE_SetDesiredMaintenance,Set desired maintenance,VGE_SetDesiredMaintenance,Keys.xml,keyed
+VGE_SetDesiredMaintenanceDesc,Set the desired maintenance for all gravship components on this gravship. Colonists assigned to construction will maintain the structures if they fall below the set level.,VGE_SetDesiredMaintenanceDesc,Keys.xml,keyed
+VGE_ToggleMaintainBuilding,Automatic maintenance,VGE_ToggleMaintainBuilding,Keys.xml,keyed
+VGE_ToggleMaintainBuildingDesc,This determines whether colonists will automatically maintain this building.,VGE_ToggleMaintainBuildingDesc,Keys.xml,keyed
+VGE_GravdataYieldInfo,Estimated gravdata yield: {0},VGE_GravdataYieldInfo,Keys.xml,keyed
+VGE_NoGravtechProjectSelected,No gravtech research project selected. Launching will not yield any gravdata.,VGE_NoGravtechProjectSelected,Keys.xml,keyed
+VGE_LaunchBoonChanceInfo,"With the current predictions, there is a {0}% chance for a positive boon to happen.",VGE_LaunchBoonChanceInfo,Keys.xml,keyed
+VGE_LaunchBoonOutcomeChanceLetterExtra,"Based on the gravship's launch, there was a {0_percentage} chance of a positive outcome.",VGE_LaunchBoonOutcomeChanceLetterExtra,Keys.xml,keyed
+VGE_GravdataStored,Gravdata stored: {0},VGE_GravdataStored,Keys.xml,keyed
+VGE_GravdataStoredInfo,Stored gravdata will automatically be applied to the selected gravtech research project on next landing.,VGE_GravdataStoredInfo,Keys.xml,keyed
+VGE_ConvertGravdata,Convert gravdata,VGE_ConvertGravdata,Keys.xml,keyed
+VGE_ConvertGravdataDesc,Convert stored gravdata into points towards the chosen non-gravtech research project. Conversion rate is one to one.,VGE_ConvertGravdataDesc,Keys.xml,keyed
+VGE_NoNonGravtechProjectSelected,No non-gravtech research project selected.,VGE_NoNonGravtechProjectSelected,Keys.xml,keyed
+VGE_ConvertedGravdataToResearch,Converted {0} gravdata to research points for {1}.,VGE_ConvertedGravdataToResearch,Keys.xml,keyed
+VGE_EscapePodCrash,Escape pod crash,VGE_EscapePodCrash,Keys.xml,keyed
+VGE_EscapePodCrashDesc,A damaged escape pod has crashed on the map. It can be hacked open to reveal what's inside.,VGE_EscapePodCrashDesc,Keys.xml,keyed
+VGE_LaunchToOrbit,Launch to orbit,VGE_LaunchToOrbit,Keys.xml,keyed
+VGE_LaunchToOrbitDesc,"Launch the gravship directly upwards and stabilize it in orbit. This is still considered a gravship journey and the grav engine will enter cooldown, potentially leaving you stranded in orbit.",VGE_LaunchToOrbitDesc,Keys.xml,keyed
+VGE_CantLaunchAlreadyInOrbit,Can't use: already in orbit.,VGE_CantLaunchAlreadyInOrbit,Keys.xml,keyed
+VGE_MechanoidPodGestation,{0} pod gestation completes in: {1}.,VGE_MechanoidPodGestation,Keys.xml,keyed
+VGE_MechanoidPodsLeft,Remaining mechanoid pods to complete: {0}.,VGE_MechanoidPodsLeft,Keys.xml,keyed
+VGE_RemainingShieldTime,Remaining shield time: {0},VGE_RemainingShieldTime,Keys.xml,keyed
+VGE_CooldownRemaining,Cooldown remaining: {0},VGE_CooldownRemaining,Keys.xml,keyed
+VGE_ResourceProcessorInfo,{0} {1} production completes in: {2}\nRemaining production processes to complete: {3},VGE_ResourceProcessorInfo,Keys.xml,keyed
+VGE_AstrofireInHomeArea,Astrofire!,VGE_AstrofireInHomeArea,Keys.xml,keyed
+VGE_AstrofireInHomeAreaDesc,There is an astrofire in the home area.,VGE_AstrofireInHomeAreaDesc,Keys.xml,keyed
+VGE_ReportBeatAstrofire,beating astrofire out.,VGE_ReportBeatAstrofire,Keys.xml,keyed
+VGE_ReportExtinguishAstrofiresNearby,extinguishing astrofires nearby.,VGE_ReportExtinguishAstrofiresNearby,Keys.xml,keyed
+VGE_RequiresSubstructureOrScaffolding,Requires substructure or scaffold to be build on.,VGE_RequiresSubstructureOrScaffolding,Keys.xml,keyed
+VGE_NoAvailableDesignators,No available designators,VGE_NoAvailableDesignators,Keys.xml,keyed
+VGE_ColorPickerValue,brightness,VGE_ColorPickerValue,Keys.xml,keyed
+VGE_ColorPickerValueTooltip,"Choose a color by setting the color brightness.\n\nBrightness refers to ""value"" from HSV color model - hue, saturation, and value/brightness.",VGE_ColorPickerValueTooltip,Keys.xml,keyed
+VGE_MustBePlacedInRangeOfGravSource,Must be placed in range of a grav engine or grav field amplifier.,VGE_MustBePlacedInRangeOfGravSource,Keys.xml,keyed
+VGE_DesignatorAreaBuildVacBarrierRoofExpand,Build vac barrier roof area,VGE_DesignatorAreaBuildVacBarrierRoofExpand,Keys.xml,keyed
+VGE_DesignatorAreaBuildVacBarrierRoofExpandDesc,Colonists will build vac barrier roofs in this area.,VGE_DesignatorAreaBuildVacBarrierRoofExpandDesc,Keys.xml,keyed
+VGE_DesignatorAreaNoVacBarrierRoofExpand,Remove vac barrier roof area,VGE_DesignatorAreaNoVacBarrierRoofExpand,Keys.xml,keyed
+VGE_DesignatorAreaNoVacBarrierRoofExpandDesc,Colonists will remove vac barrier roofs in this area.,VGE_DesignatorAreaNoVacBarrierRoofExpandDesc,Keys.xml,keyed
+VGE_DesignatorRecolorVacBarrierRoof,Recolor vac barrier roofs...,VGE_DesignatorRecolorVacBarrierRoof,Keys.xml,keyed
+VGE_DesignatorRecolorVacBarrierRoofDesc,Immediately recolor any vac barrier roofs.,VGE_DesignatorRecolorVacBarrierRoofDesc,Keys.xml,keyed
+VGE_ColorPickerMenu,Select any color using a color picker menu.,VGE_ColorPickerMenu,Keys.xml,keyed
+VGE_DesignatorEyeDropperDesc_Universal,"Grab a color from an existing vac barrier roof, building, or a floor.",VGE_DesignatorEyeDropperDesc_Universal,Keys.xml,keyed
+VGE_GrabVacBarrierRoofColor,Grab vac barrier roof color,VGE_GrabVacBarrierRoofColor,Keys.xml,keyed
+VGE_GrabBuildingColor,Grab {BUILDING_labelNoParenthesis} color: {COLOR},VGE_GrabBuildingColor,Keys.xml,keyed
+VGE_GrabFloorColor,Grab floor color: {COLOR},VGE_GrabFloorColor,Keys.xml,keyed
+VGE_SelectColorFromTile,Select specific color from tile,VGE_SelectColorFromTile,Keys.xml,keyed
+GravEngineInspectedLetterContents,"Amongst the remnants of the crashed gravship, a still-intact gravjumper engine hums with energy.\n\nIt is possible to repair the substructure, but various components of the gravship are beyond saving. The engine pushes against gravity, levitating the ship and allowing long-distance travel. By travelling, you may unlock the technology that will give you an opportunity to rebuild these systems and more.\n\nLaunch a gravship by scaling it down, fixing damaged substructure and replacing damaged thrusters and astrofuel tanks. Refine more astrofuel in the biofuel refinery and select a gravtech research project to progress as you travel and stress the grav engine.\n\nLaunching a gravship will give you an option to abandon your current map.\n\n  - Research project completed: Basic gravtech\n  - Flooring unlocked: Gravship substructure\n  - Wall unlocked: Gravship hull\n  - Structures unlocked: Pilot cockpit, Gravjumper engine, Small thruster, Small astrofuel tank, Astrofuel pipe, Astrofuel valve, Astrofuel tap, Astrofuel drain, Grav field extender, Small heatsink\n  - Recipe unlocked: Make astrofuel from chemfuel",GravEngineInspectedLetterContents,Keys.xml,keyed
+VGE_AgrocellSunLampEnable,Turn sun lamp on,VGE_AgrocellSunLampEnable,Keys.xml,keyed
+VGE_AgrocellSunLampDisable,Turn sun lamp off,VGE_AgrocellSunLampDisable,Keys.xml,keyed
+VGE_AgrocellSunLampDesc,"Keeping the sun lamp on will make the agrocell produce light during the day, increasing power usage and allowing most plants to grow. However, disabling it allows for plants that require darkness to grow while saving some power at the same time.",VGE_AgrocellSunLampDesc,Keys.xml,keyed
+VGE_MustTargetPilotConsole,This ability needs to target a pilot console.,VGE_MustTargetPilotConsole,Keys.xml,keyed
+VGE_RenameAsteroid,A new discovery!,VGE_RenameAsteroid,Keys.xml,keyed
+VGE_RenameAsteroidDesc,"Since {0} was the first to discover the {1} nearby, they get to name it.",VGE_RenameAsteroidDesc,Keys.xml,keyed
+VGE_IsIncapableOfIntellectualLower,{1_labelShort} is incapable of intellectual work,VGE_IsIncapableOfIntellectualLower,Keys.xml,keyed
+VGE_PilotGravjumper,Launch gravjumper,VGE_PilotGravjumper,Keys.xml,keyed
+VGE_PilotGravhulk,Launch gravhulk,VGE_PilotGravhulk,Keys.xml,keyed
+VGE_GravtechNeedsGravdata,{0} needs gravdata to complete. Obtain gravdata by travelling with your gravship.,VGE_GravtechNeedsGravdata,Keys.xml,keyed
+VGE_LetterTextMechanoidThreat,"The mechhive's scanning process is close to determining your location. When it locates your {GRAVSHIP}, it will send a massive mechanoid force to kill you.\n\nGather your supplies, then flee the map by selecting the {CONSOLE}, and selecting launch.",VGE_LetterTextMechanoidThreat,Keys.xml,keyed
+VGE_Gravjumper,gravjumper,VGE_Gravjumper,Keys.xml,keyed
+VGE_Gravship,gravship,VGE_Gravship,Keys.xml,keyed
+VGE_Gravhulk,gravhulk,VGE_Gravhulk,Keys.xml,keyed
+VGE_ScannerCluster_TunedToNothing,Nothing,VGE_ScannerCluster_TunedToNothing,Keys.xml,keyed
+VGE_ScannerCluster_RandomResource,Random deep resource,VGE_ScannerCluster_RandomResource,Keys.xml,keyed
+VGE_ScannerCluster_TunedToOrbitalScanning,Passive orbital scanning,VGE_ScannerCluster_TunedToOrbitalScanning,Keys.xml,keyed
+VGE_ScannerCluster_UndergroundResource,Deep {RESOURCE},VGE_ScannerCluster_UndergroundResource,Keys.xml,keyed
+VGE_ScannerCluster_LongRangeResource,Long-range {RESOURCE},VGE_ScannerCluster_LongRangeResource,Keys.xml,keyed
+VGE_ScannerCluster_MissingResearchPrerequisite,Missing {RESEARCH_label} research,VGE_ScannerCluster_MissingResearchPrerequisite,Keys.xml,keyed
+VGE_GravshipFuelTab,Fuel,VGE_GravshipFuelTab,Keys.xml,keyed
+VGE_FuelTab_ThrustersTitle,{RESOURCE} thrusters,VGE_FuelTab_ThrustersTitle,Keys.xml,keyed
+VGE_FuelTab_Thrusters,connected thrusters,VGE_FuelTab_Thrusters,Keys.xml,keyed
+VGE_FuelTab_OtherFuelTitle,other fuel,VGE_FuelTab_OtherFuelTitle,Keys.xml,keyed
+VGE_FuelTab_OtherFuel,fuel,VGE_FuelTab_OtherFuel,Keys.xml,keyed
+VGE_FuelTab_Range,range,VGE_FuelTab_Range,Keys.xml,keyed
+VGE_FuelTab_UsagePerTile,fuel consumption: {COST} {RESOURCE} per tile,VGE_FuelTab_UsagePerTile,Keys.xml,keyed
+VGE_OtherFuel,other fuel,VGE_OtherFuel,Keys.xml,keyed
+VGE_ProtectingFromSpaceSolarFlare,Protecting from space solar flare,VGE_ProtectingFromSpaceSolarFlare,Keys.xml,keyed
+VGE_GravcoreTax,gravcore tax,VGE_GravcoreTax,Keys.xml,keyed
+VGE_PermanentlyDisabled,Permanently disabled (warcomputer destroyed),VGE_PermanentlyDisabled,Keys.xml,keyed
+VGE_ChooseAStartingGravship,Choose a starting gravship,VGE_ChooseAStartingGravship,Keys.xml,keyed
+VGE_ChooseAStartingGravshipDesc,Choose which gravship you’d like to start the scenario with. Starting resources will be deposited on that gravship. Different gravships may start with different structures.,VGE_ChooseAStartingGravshipDesc,Keys.xml,keyed
+VGE_SourceMod,Source: {0},VGE_SourceMod,Keys.xml,keyed
+VGE_GravshipRangeCurrentLayer,gravship range ({0}),VGE_GravshipRangeCurrentLayer,Keys.xml,keyed
+VGE_PlayerOwnedOrbitalColonyDesc,An orbital colony owned by player faction.,VGE_PlayerOwnedOrbitalColonyDesc,Keys.xml,keyed
+VGE_ExtractOxygen,Extract {THINGEXTRACTCOUNT} oxygen canisters,VGE_ExtractOxygen,PipeSystem.xml,keyed
+VGE_ExtractOxygenDesc,Extract {THINGEXTRACTCOUNT} oxygen canisters from the tank. A pawn will come to extract it.,VGE_ExtractOxygenDesc,PipeSystem.xml,keyed
+VGE_ExtractOxygenDisabled,you need at least {RESOURCEMIN}u³ of oxygen in the tank,VGE_ExtractOxygenDisabled,PipeSystem.xml,keyed
+VSGE_OxygenValve,Switches oxygen flow on/off.,VSGE_OxygenValve,PipeSystem.xml,keyed
+VSGE_OxygenValveDesc,Switches oxygen flow on/off. A pawn will come open/close the valve.,VSGE_OxygenValveDesc,PipeSystem.xml,keyed
+VGE_DisabledNoAtmosphere,Can’t harvest oxygen: No atmosphere.,VGE_DisabledNoAtmosphere,PipeSystem.xml,keyed
+VGE_DisabledNoFuel,Requires a connection to the astrofuel network and astrofuel in the tank to work.,VGE_DisabledNoFuel,PipeSystem.xml,keyed
+VGE_ExtractAstrofuel,Extract astrofuel,VGE_ExtractAstrofuel,PipeSystem.xml,keyed
+VGE_ExtractAstrofuelDesc,Extract all astrofuel from the tank. A pawn will come to extract it.,VGE_ExtractAstrofuelDesc,PipeSystem.xml,keyed
+VGE_ExtractAstrofuelDisabled,you need at least {RESOURCEMIN}l of astrofuel in the tank,VGE_ExtractAstrofuelDisabled,PipeSystem.xml,keyed
+VGE_AstrofuelValve,Switches astrofuel flow on/off.,VGE_AstrofuelValve,PipeSystem.xml,keyed
+VGE_AstrofuelValveDesc,Switches astrofuel flow on/off. A pawn will come open/close the valve.,VGE_AstrofuelValveDesc,PipeSystem.xml,keyed
+VGE_ValidThing,a valid {THING_label},VGE_ValidThing,Rituals.xml,keyed
+TerrainTagSpace,space,TerrainTagSpace,TerrainTags.xml,keyed
+VGE_Astropede.label,mechanical astropede,label,BodyDef/Bodies_Mechanoid.xml,def
+VGE_Astropede.corePart.parts.0.parts.1.customLabel,left sight sensor,customLabel,BodyDef/Bodies_Mechanoid.xml,def
+VGE_Astropede.corePart.parts.0.parts.2.customLabel,right sight sensor,customLabel,BodyDef/Bodies_Mechanoid.xml,def
+VGE_Astropede.corePart.parts.0.parts.3.customLabel,left hearing sensor,customLabel,BodyDef/Bodies_Mechanoid.xml,def
+VGE_Astropede.corePart.parts.0.parts.4.customLabel,right hearing sensor,customLabel,BodyDef/Bodies_Mechanoid.xml,def
+VGE_Astropede.corePart.parts.2.customLabel,mechanical tail,customLabel,BodyDef/Bodies_Mechanoid.xml,def
+VGE_MechanicalTail.label,tail,label,BodyPartDef/BodyParts_Mechanoid.xml,def
+VGE_SealantPopper.label,sealant popper,label,DamageDef/Damages.xml,def
+VGE_ExtinguishAstrofire.label,extinguish,label,DamageDef/Damages.xml,def
+VGE_AstrofireDamage.label,astrofire,label,DamageDef/Damages.xml,def
+VGE_AstrofireDamage.deathMessage,{0} has burned to death.,deathMessage,DamageDef/Damages.xml,def
+VGE_Platform.label,Platform,label,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Platform.description,Manage the gravship's essential functions.,description,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Vacuum.label,Vacuum,label,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Vacuum.description,Manage the gravship's vacuum functions.,description,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Fuel.label,Fuel,label,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Fuel.description,Manage fuel on the gravship.,description,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Combat.label,Combat,label,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Combat.description,Manage weapons on the gravship.,description,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_SpaceSolarFlare.label,solar flare,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceSolarFlare.description,"A solar flare has begun.\n\nWhile this solar flare will not disable electronic devices, it will quickly heat all exposed surfaces, potentially causing heatstroke and fires.\n\nIt should pass in about a day.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceSolarFlare.endMessage,The solar flare is ending.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceSolarFlare.letterText,"A solar flare has begun.\n\nWhile this solar flare will not disable electronic devices, it will quickly heat all exposed surfaces, potentially causing heatstroke and fires.\n\nIt should pass in about a day.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_GravitationalAnomaly.label,gravitational anomaly,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_GravitationalAnomaly.description,"A powerful gravity distortion has enveloped your gravship, preventing any kind of launch until it subsides. The anomaly will remain for the next few days before naturally fading away. Until then, all gravship launch rituals are unavailable and the ship will be unable to move from this location.\n\nWhile the anomaly persists, your systems will passively collect gravdata, but only if an active gravship research project is selected.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_GravitationalAnomaly.endMessage,The gravitational anomaly is dissipating.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_GravitationalAnomaly.letterText,"A powerful gravity distortion has enveloped your gravship, preventing any kind of launch until it subsides. The anomaly will remain for the next few days before naturally fading away. Until then, all gravship launch rituals are unavailable and the ship will be unable to move from this location.\n\nWhile the anomaly persists, your systems will passively collect gravdata, but only if an active gravship research project is selected.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_Comet.label,comet,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_Comet.description,"A massive comet is passing nearby, its brilliant tail lighting up the void around your gravship. The spectacle inspires awe among the crew, raising their spirits until it will fade from view.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_Comet.endMessage,The comet has passed.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_Comet.letterText,"A massive comet is passing nearby, its brilliant tail lighting up the void around your gravship. The spectacle inspires awe among the crew, raising their spirits until it will fade from view.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_MicrometeorStorm.label,micrometeor storm,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_MicrometeorStorm.description,"A micrometeor storm is pelting the area with tiny, high-velocity debris. Exposed structures and people are slowly damaged by the constant bombardment.\n\nThe storm is expected to last about a day.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_MicrometeorStorm.endMessage,The micrometeor storm has ended.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_MicrometeorStorm.letterText,"A micrometeor storm is pelting the area with tiny, high-velocity debris. Exposed structures and people are slowly damaged by the constant bombardment.\n\nThe storm is expected to last about a day.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceDebris.label,space debris,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceDebris.description,"A drifting cloud of ancient wreckage has crossed our flight path. Pieces of metal and scrap hurtle past the ship. Some will miss, others might not.\n\nThe debris will pass us by in about 12 hours.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceDebris.endMessage,The space debris has passed.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_SpaceDebris.letterText,"A drifting cloud of ancient wreckage has crossed our flight path. Pieces of metal and scrap hurtle past the ship. Some will miss, others might not.\n\nThe debris will pass us by in about 12 hours.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_AsteroidShower.label,asteroid shower,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_AsteroidShower.description,"An asteroid shower has crossed into your gravship’s sector. Countless fragments of vacstone streak across the void, some slamming into the hull with explosive force. Most will burn away or miss, but not all.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_AsteroidShower.endMessage,The asteroid shower has passed.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_AsteroidShower.letterText,"An asteroid shower has crossed into your gravship’s sector. Countless fragments of vacstone streak across the void, some slamming into the hull with explosive force. Most will burn away or miss, but not all.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_DustCloud.label,dust cloud,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_DustCloud.description,"A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_DustCloud.endMessage,The dust cloud started to disperse.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_DustCloud.letterText,"A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_ToxicDustCloud.label,toxic dust cloud,label,GameConditionDef/GameConditions_Misc.xml,def
+VGE_ToxicDustCloud.description,"A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew. The dust cloud will persist only briefly, but its effects are immediate and dangerous.",description,GameConditionDef/GameConditions_Misc.xml,def
+VGE_ToxicDustCloud.endMessage,The toxic dust cloud started to disperse.,endMessage,GameConditionDef/GameConditions_Misc.xml,def
+VGE_ToxicDustCloud.letterText,"A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew. The dust cloud will persist only briefly, but its effects are immediate and dangerous.",letterText,GameConditionDef/GameConditions_Misc.xml,def
+VGE_OxygenGenerator.label,oxygen generator,label,GravshipComponentTypeDef/GravshipComponentType.xml,def
+VGE_Heatsink.label,heatsink,label,GravshipComponentTypeDef/GravshipComponentType.xml,def
+VGE_InspectMechanoidGravEngine.reportString,inspecting TargetA.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_MaintainGrav.reportString,maintaining TargetA.,reportString,JobDef/Jobs_Work.xml,def
+VGE_CollectGravdata.reportString,collecting gravdata.,reportString,JobDef/Jobs_Work.xml,def
+VGE_ReplenishOxygenPack.reportString,refilling TargetA.,reportString,JobDef/Jobs_Work.xml,def
+VGE_BuildVacBarrierRoofs.reportString,building vac barrier roof.,reportString,JobDef/Jobs_Work.xml,def
+VGE_LandmarkSpotted.label,landmark spotted,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_LandmarkSpotted.letterLabel,landmark spotted,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_LandmarkSpotted.letterText,"While landing {GRAVSHIP}, your crew noticed unusual location in the surrounding area. Their curiosity might lead to valuable discoveries. {LANDMARK} has been spotted nearby.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_RichDepositDetected.label,rich deposit detected,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_RichDepositDetected.letterLabel,rich deposit detected,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_RichDepositDetected.letterText,"While landing {GRAVSHIP}, automated sensors picked up strong readings of rare and valuable resources deep beneath the surface.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CaravanEncounter.label,caravan encounter,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CaravanEncounter.letterLabel,caravan encounter,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CaravanEncounter.letterText,"While landing {GRAVSHIP}, a nearby travelling caravan noticed the ship and approached out of curiosity. They're looking to trade.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_PerfectTrajectory.label,perfect trajectory,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_PerfectTrajectory.letterLabel,perfect trajectory,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_PerfectTrajectory.letterText,"During the launch of {GRAVSHIP}, {PILOT} executed a flawless flight path calculation, ensuring the ship wasted no motion on its journey. The precise maneuvering drastically reduced fuel usage.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_AsteroidDiscovery.label,asteroid discovery,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_AsteroidDiscovery.letterLabel,asteroid discovery,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_AsteroidDiscovery.letterText,"While traveling, {GRAVSHIP}'s sensors picked up a drifting asteroid rich in valuable materials.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CrewEuphoria.label,crew euphoria,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CrewEuphoria.letterLabel,crew euphoria,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CrewEuphoria.letterText,The launch of {GRAVSHIP} was so smooth that it left the crew in high spirits. Laughter and celebration echo through the ship's corridors.,letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_GravframeHarmony.label,gravframe harmony,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_GravframeHarmony.letterLabel,gravframe harmony,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_GravframeHarmony.letterText,"{GRAVSHIP}’s structural frame experienced minimal stress during launch. The gravfield alignment was perfect, placing no extra strain on the ship’s components.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_QuestOffered.label,quest offered,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_QuestOffered.letterLabel,quest offered,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_QuestOffered.letterText,"As {GRAVSHIP} executed its landing sequence, it was spotted by {LEADER}, a leader from the friendly {FACTION}. Impressed by the display of technology, they reached out and offered a quest.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_OxygenLeak.letterLabel,oxygen leak,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_OxygenLeak.letterText,"While landing {GRAVSHIP}, a small breach opened in one of the oxygen tanks, venting the entirety of the tank's supply. Until the leak is repaired, the oxygen tank will not work.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_VacBarrierFlicker.letterLabel,vac barrier flicker,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_VacBarrierFlicker.letterText,"While landing {GRAVSHIP}, a power fluctuation caused one of the vac barriers to fail, depressurizing a small section of the ship. It will need to be repaired for it to work again.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_GravdataCorruption.letterLabel,gravdata corruption,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_GravdataCorruption.letterText,An unexpected electromagnetic spike during landing corrupted all of the gravdata collected on this trip.,letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_AstrofuelPipeRupture.letterLabel,astrofuel pipe rupture,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_AstrofuelPipeRupture.letterText,"During {GRAVSHIP}'s landing, a damaged fuel line sprayed astrofuel into the room. A stray spark set it ablaze in a sudden astrofire.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_UnwantedAttention.letterLabel,unwanted attention,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_UnwantedAttention.letterText,"As {GRAVSHIP} descended, its heat signature was spotted by nearby raiders. They've rallied and are moving in to attack before the dust settles.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_VerminInfestation.letterLabel,vermin infestation,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_VerminInfestation.letterText,"Shortly after {GRAVSHIP} touched down, swarms of manhunting rats poured out of ventilation shafts across the ship. No one knows how they got in.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_CriticalHeatSpike.letterLabel,critical heat spike,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_CriticalHeatSpike.letterText,"While bringing {GRAVSHIP} down, the grav engine's heat control system malfunctioned, causing structural heat to surge far beyond safe limits.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_GravTurbulence.letterLabel,grav turbulence,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_GravTurbulence.letterText,"An unexpected gravitic vibration during {GRAVSHIP}’s descent shook every component on board, loosening bolts and wearing joints.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_IceAsteroid.label,ice asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_AsteroidCluster.label,asteroid cluster,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_AsteroidField.label,asteroid field,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_PorousAsteroid.label,porous asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_GiantAsteroid.label,giant asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_ShatteredAsteroid.label,shattered asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_DenseAsteroid.label,dense asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_SmallAsteroid.label,small asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_AsteroidWithRuins.label,asteroid with ruins,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_DerelictStation.label,derelict station,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_CoreAsteroidMiningSite.label,core asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_AstrofuelPipe.label,astrofuel pipe,label,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelPipe.description,"A large pipe for transporting high-grade astrofuel around. Unlike other pipes, it’s big, bulky and acts as cover.",description,ThingDef/AstrofuelNet.xml,def
+VGE_HiddenAstrofuelPipe.label,hidden astrofuel pipe,label,ThingDef/AstrofuelNet.xml,def
+VGE_HiddenAstrofuelPipe.description,"A hidden, reinforced tube for transporting high-grade astrofuel around. While it’s not visible, it is much more expensive to construct.",description,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelValve.label,astrofuel valve,label,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelValve.description,Switches astrofuel flow on and off.,description,ThingDef/AstrofuelNet.xml,def
+VGE_GiantAstrofuelTank.label,giant astrofuel tank,label,ThingDef/AstrofuelNet.xml,def
+VGE_GiantAstrofuelTank.description,A monumental astrofuel storage tank that supplies fuel for thrusters on a gravship.,description,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelTap.label,astrofuel tap,label,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelTap.description,A hopper-like storage device meant to hold dispensed astrofuel for use later.,description,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelDrain.label,astrofuel drain,label,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelDrain.description,"A hopper-like storage structure meant to input astrofuel into the network, filling up connected tanks.",description,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelGenerator.label,astrofuel generator,label,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelGenerator.description,Produces power by consuming astrofuel. Marginally more efficient than chemfuel generators.,description,ThingDef/AstrofuelNet.xml,def
+VGE_IndustrialAstrofuelGenerator.label,industrial astrofuel generator,label,ThingDef/AstrofuelNet.xml,def
+VGE_IndustrialAstrofuelGenerator.description,Produces a large amount of power by consuming astrofuel. Much more efficient than chemfuel generators.,description,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelSynthesizer.label,astrofuel synthesizer,label,ThingDef/AstrofuelNet.xml,def
+VGE_AstrofuelSynthesizer.description,"A specialized structure that refines chemfuel into high-grade astrofuel. It must be connected to the astrofuel pipe network and linked to at least one astrofuel tank to operate. Once connected, it automatically converts inserted chemfuel into astrofuel for use in engines and systems.",description,ThingDef/AstrofuelNet.xml,def
+VGE_Astropurifier.label,astropurifier,label,ThingDef/AstrofuelNet.xml,def
+VGE_Astropurifier.description,"A gravtech unit that enhances the precision and stability of astrofuel refinement. When placed next to an astrofuel synthesizer, it enables perfect 1:1 conversion from chemfuel to astrofuel, though the process takes twice as long.",description,ThingDef/AstrofuelNet.xml,def
+VGE_GiantThruster.label,giant thruster,label,ThingDef/AstrofuelNet.xml,def
+VGE_GiantThruster.description,"A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to four giant thrusters.",description,ThingDef/AstrofuelNet.xml,def
+VGE_OxygenPipe.label,oxygen pipe,label,ThingDef/OxygenNet.xml,def
+VGE_OxygenPipe.description,A reinforced tube for moving oxygen around. Can be placed under walls and other buildings.,description,ThingDef/OxygenNet.xml,def
+VGE_HiddenOxygenPipe.label,hidden oxygen pipe,label,ThingDef/OxygenNet.xml,def
+VGE_HiddenOxygenPipe.description,"A hidden, reinforced tube for moving oxygen around. While it’s not visible, it is much more expensive to construct.",description,ThingDef/OxygenNet.xml,def
+VGE_OxygenValve.label,oxygen valve,label,ThingDef/OxygenNet.xml,def
+VGE_OxygenValve.description,Switches oxygen flow on and off.,description,ThingDef/OxygenNet.xml,def
+VGE_SmallOxygenTank.label,small oxygen tank,label,ThingDef/OxygenNet.xml,def
+VGE_SmallOxygenTank.description,An oxygen tank that supplies oxygen to pumps throughout the gravship.,description,ThingDef/OxygenNet.xml,def
+VGE_LargeOxygenTank.label,large oxygen tank,label,ThingDef/OxygenNet.xml,def
+VGE_LargeOxygenTank.description,A large oxygen tank that supplies oxygen to pumps throughout the gravship.,description,ThingDef/OxygenNet.xml,def
+VGE_OxygenCanisterFiller.label,oxygen canister filler,label,ThingDef/OxygenNet.xml,def
+VGE_OxygenCanisterFiller.description,A hopper-like storage device meant to hold dispensed oxygen in canisters for use later.,description,ThingDef/OxygenNet.xml,def
+VGE_OxygenCanisterEmptier.label,oxygen canister emptier,label,ThingDef/OxygenNet.xml,def
+VGE_OxygenCanisterEmptier.description,"A hopper-like storage structure meant to input oxygen from canisters into the network, filling up connected tanks.",description,ThingDef/OxygenNet.xml,def
+VGE_OxygenHarvester.label,oxygen harvester,label,ThingDef/OxygenNet.xml,def
+VGE_OxygenHarvester.description,A device that draws in breathable oxygen from the surrounding atmosphere and stores it in the oxygen network. It functions only on planetary surfaces with an atmosphere and will not operate in vacuum or low-oxygen environments.,description,ThingDef/OxygenNet.xml,def
+VGE_LifeSupportSystem.label,algae oxygenator,label,ThingDef/OxygenNet.xml,def
+VGE_LifeSupportSystem.description,A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment.,description,ThingDef/OxygenNet.xml,def
+VGE_IndustrialOxygenPump.label,industrial oxygen pump,label,ThingDef/OxygenNet.xml,def
+VGE_IndustrialOxygenPump.description,"A powerful unit that releases large amounts of oxygen into the surrounding room, allowing enclosed areas to repressurize in space. Essential for long stays in orbit.",description,ThingDef/OxygenNet.xml,def
+VGE_OxygenReclaimer.label,oxygen reclaimer,label,ThingDef/OxygenNet.xml,def
+VGE_OxygenReclaimer.description,"A self-contained atmospheric unit that extracts trace oxygen from surrounding gases. It produces oxygen at a slow, steady rate, but requires no input materials. Needs to be connected to an oxygen tank via oxygen pipes to work.",description,ThingDef/OxygenNet.xml,def
+VGE_GravjumperLaunch.label,gravjumper launch,label,PreceptDef/Precept_Rituals.xml,def
+VGE_GravjumperLaunch.description,"Travel to a remote destination using your gravjumper. The pilot’s skill is the most important factor for a successful launch, with the co-pilot also providing a strong boost. Additional crew can help, but only to a small degree compared to a standard gravship. At the end, you can choose to keep the old map open or abandon it.",description,PreceptDef/Precept_Rituals.xml,def
+VGE_GravhulkLaunch.label,gravhulk launch,label,PreceptDef/Precept_Rituals.xml,def
+VGE_GravhulkLaunch.description,"Travel to a remote destination using your gravship. Every crewmember aboard contributes greatly to launch success, making a full crew highly valuable. However, smaller thrusters provide no benefit to the launch. You’ll also gather gravdata during the journey to advance research. At the end, you can choose to keep the old map open or abandon it.",description,PreceptDef/Precept_Rituals.xml,def
+VGE_OpportunitySite_SolidCoreAsteroid.questNameRules.rulesStrings.0,questName->Solid [resource] Asteroid,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_SolidCoreAsteroid.questDescriptionRules.rulesStrings.0,"questDescription-> [discoveryMethod] the location of a solid-core asteroid orbiting the planet. Its shell is dense vacstone, but within lies a core of [resource] waiting to be mined.\n\nAsteroids like these usually remain in deep space, but this one has drifted into low orbit. It is only a matter of time before someone else claims it.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_Make_AstrofuelFromChemfuel.label,make astrofuel from chemfuel,label,RecipeDef/Recipes_Production.xml,def
+VGE_Make_AstrofuelFromChemfuel.description,Make a batch of high-grade astrofuel by refining chemfuel.,description,RecipeDef/Recipes_Production.xml,def
+VGE_Make_AstrofuelFromChemfuel.jobString,Refining astrofuel from chemfuel.,jobString,RecipeDef/Recipes_Production.xml,def
+VGE_GravshipWeaponry.label,gravship weaponry,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipWeaponry.description,Construct gravship artillery and point defense turrets to fight other ships in orbit or provide bombardments from the sky.,description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_CompactWorkspaces.label,compact workspaces,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_CompactWorkspaces.description,Unlock smaller variants of workbenches designed for gravships. Compact enough to fit into tight quarters without sacrificing essential functions.,description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_OxygenNetwork.label,oxygen network,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_OxygenNetwork.description,Harvest and store oxygen for use on gravships. Unlocks construction of vacsuits and other survival gear needed to operate in vacuum.,description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_AstrofuelRefining.label,astrofuel refining,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_AstrofuelRefining.description,Construct astrofuel synthesizers that automatically convert chemfuel into astrofuel for gravship use.,description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipPower.label,gravship power,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipPower.description,"Construct gravship solar panelling, gravcore power cells, and astrofuel generators to supply energy for gravship systems.",description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_HeatDissipation.label,heat dissipation,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_HeatDissipation.description,Harvest structural heat generated during gravship launches and dissipate it safely. Excess heat can be converted into usable power. Heatsink capacity and power output is increased.,description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipLiving.label,gravship living,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipLiving.description,"Build gravship-exclusive furniture such as bunk beds, lockers, and medbay beds to keep crew comfortable and functional in long voyages.",description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_Gravtech.label,gravtech,label,ResearchTabDef/ResearchTabs.xml,def
+VGE_GravjumperLaunch.roles.0.label,pilot,label,RitualBehaviorDef/Ritual_Behaviors.xml,def
+VGE_GravjumperLaunch.roles.1.label,copilot,label,RitualBehaviorDef/Ritual_Behaviors.xml,def
+VGE_GravhulkLaunch.roles.0.label,pilot,label,RitualBehaviorDef/Ritual_Behaviors.xml,def
+VGE_GravhulkLaunch.roles.1.label,copilot,label,RitualBehaviorDef/Ritual_Behaviors.xml,def
+VGE_GravhulkLaunch.roles.2.label,gravtech researcher,label,RitualBehaviorDef/Ritual_Behaviors.xml,def
+VGE_GravhulkLaunch.roles.3.label,gravtech engineer,label,RitualBehaviorDef/Ritual_Behaviors.xml,def
+VGE_GravjumperLaunch.extraOutcomeDescriptions.0.description,"At the current quality, the gravjumper won't be able to launch again for {0_time} after landing.",description,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.extraOutcomeDescriptions.1.description,"Additionally, there's a {0_percentage} chance of having a minor incident when landing the gravjumper.",description,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.0.label,{PAWN_labelShort}'s piloting ability,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.1.label,{PAWN_labelShort}'s piloting ability,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.2.label,Average maintenance of the gravship,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.3.label,crew count,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.4.label,small thrusters,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.5.label,large thrusters,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.6.label,giant thrusters,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.7.label,pilot subpersona core,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravjumperLaunch.comps.8.label,landing near grav anchor,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.extraOutcomeDescriptions.0.description,"At the current quality, the gravhulk won't be able to launch again for {0_time} after landing.",description,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.extraOutcomeDescriptions.1.description,"Additionally, there's a {0_percentage} chance of having a minor incident when landing the gravhulk.",description,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.0.label,{PAWN_labelShort}'s piloting ability,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.1.label,{PAWN_labelShort}'s piloting ability,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.2.label,{PAWN_labelShort}'s research ability,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.3.label,{PAWN_labelShort}'s maintenance ability,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.4.label,Average maintenance of the gravship,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.5.label,crew count,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.6.label,small thrusters,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.7.label,large thrusters,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.8.label,giant thrusters,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.9.label,manned copilot console,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.10.label,pilot subpersona core,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_GravhulkLaunch.comps.11.label,landing near grav anchor,label,RitualOutcomeEffectDef/Ritual_Outcomes.xml,def
+VGE_VacBarrierRoof.label,vac barrier roof,label,RoofDef/Roofs.xml,def
+VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings.0,terrain_word(p=4)->ice asteroid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings.1,terrain_word->icy rock,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings.2,terrain_word->frozen satellite,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings.3,terrain_word->frigid planetoid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_IceAsteroid.rulePack.rulesStrings.4,terrain_word->gelid moon,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings.0,terrain_word(p=4)->asteroid cluster,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings.1,terrain_word->rock cluster,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings.2,terrain_word->scattered satellites,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings.3,terrain_word->dispersed planetoids,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_AsteroidCluster.rulePack.rulesStrings.4,terrain_word->minor moons,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_AsteroidField.rulePack.rulesStrings.0,terrain_word(p=4)->asteroid field,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_PorousAsteroid.rulePack.rulesStrings.0,terrain_word(p=4)->porous asteroid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_PorousAsteroid.rulePack.rulesStrings.1,terrain_word->honeycombed rock,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_PorousAsteroid.rulePack.rulesStrings.2,terrain_word->perforated satellite,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings.0,terrain_word(p=4)->giant asteroid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings.1,terrain_word->giant rock,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings.2,terrain_word->giant satellite,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings.3,terrain_word->giant planetoid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_GiantAsteroid.rulePack.rulesStrings.4,terrain_word->giant moon,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings.0,terrain_word(p=4)->shattered asteroid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings.1,terrain_word->shattered rock,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings.2,terrain_word->fractured satellite,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings.3,terrain_word->sundered planetoid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_ShatteredAsteroid.rulePack.rulesStrings.4,terrain_word->ruptured moon,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings.0,terrain_word(p=4)->dense asteroid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings.1,terrain_word->dense rock,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings.2,terrain_word->dense satellite,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings.3,terrain_word->dense planetoid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_DenseAsteroid.rulePack.rulesStrings.4,terrain_word->dense moon,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings.0,terrain_word(p=4)->small asteroid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings.1,terrain_word->small rock,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings.2,terrain_word->small satellite,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings.3,terrain_word->small planetoid,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_NamerWorldObject_SmallAsteroid.rulePack.rulesStrings.4,terrain_word->small moon,li,RulePackDef/RulePacks_Namers_OrbitalLocations.xml,def
+VGE_ChooseStartingGravship.label,choose starting gravship,label,ScenPartDef/ScenPartDefs.xml,def
+VGE_StartingGravjumper_Default.label,Default,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Default.description,The default starting gravjumper from Vanilla Gravships Expanded - Chapter 1.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_OdysseyDLC.label,Odysseus,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_OdysseyDLC.description,The Odyssey DLC-inspired starting gravjumper.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Runaway.label,Runaway,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Runaway.description,A large but heavily damaged runaway gravjumper.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Fighter.label,Fighter,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Fighter.description,A small combat gravjumper with defensive turrets.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Trader.label,Trading vessel,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_Trader.description,A trade-capable gravjumper with large storage space.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_TransportBarge.label,Transport barge,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_TransportBarge.description,A transport barge with a small pilot cabin.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_PersonnelTransport.label,Personnel transport,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_PersonnelTransport.description,A long personnel transport with a sleeping cabin.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_AccuracyGlobal.label,global accuracy,label,StatDef/Stats.xml,def
+VGE_AccuracyGlobal.description,Accuracy when firing at targets on the world map. Multiplied by the operator's gravship targeting skill.,description,StatDef/Stats.xml,def
+VGE_SubstructureSupportMultiplier.label,substructure support multiplier,label,StatDef/Stats.xml,def
+VGE_SubstructureSupportMultiplier.description,A multiplier to the maximum substructure supported by the gravship.,description,StatDef/Stats.xml,def
+VGE_MaintenanceSensitivity.label,maintenance sensitivity,label,StatDef/Stats.xml,def
+VGE_MaintenanceSensitivity.description,"A factor of the difficulty to maintain this structure, as well as the speed at which its maintenance will deplete.",description,StatDef/Stats.xml,def
+VGE_MaintenanceDifficulty.label,maintenance difficulty,label,StatDef/Stats.xml,def
+VGE_MaintenanceDifficulty.description,A offset to the difficulty to maintain this structure. It has no effect on maintenance depletion rate.,description,StatDef/Stats.xml,def
+VGE_GravPowerAdjacency.label,grav power adjacency,label,StatDef/Stats.xml,def
+VGE_GravPowerAdjacency.description,"A factor on the power produced, influenced by the amount of other gravcore power cells or coils around.",description,StatDef/Stats.xml,def
+VGE_GlobalMaintenanceSensitivity.label,global maintenance sensitivity,label,StatDef/Stats.xml,def
+VGE_GlobalMaintenanceSensitivity.description,An offset to the maintenance sensitivity of the grav engine and all its linked facilities.,description,StatDef/Stats.xml,def
+VGE_GravshipTargeting.label,gravship targeting,label,StatDef/Stats_Pawns_Combat.xml,def
+VGE_GravshipTargeting.description,How well this person operates the targeting terminal and how accurate their shots with gravship weaponry will be.,description,StatDef/Stats_Pawns_Combat.xml,def
+VGE_GravshipResearch.label,gravship research,label,StatDef/Stats_Pawns_Work.xml,def
+VGE_GravshipResearch.description,How well this person understands the raw gravdata.,description,StatDef/Stats_Pawns_Work.xml,def
+VGE_GravshipMaintenance.label,gravship maintenance,label,StatDef/Stats_Pawns_Work.xml,def
+VGE_GravshipMaintenance.description,How well this person can maintain gravship components.,description,StatDef/Stats_Pawns_Work.xml,def
+VGE_SpaceSolarFlare.label,solar flare,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_SpaceSolarFlare.letterLabel,Solar flare,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_GravitationalAnomaly.label,gravitational anomaly,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_GravitationalAnomaly.letterLabel,Gravitational anomaly,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_Comet.label,comet,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_Comet.letterLabel,comet,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_MicrometeorStorm.label,micrometeor storm,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_MicrometeorStorm.letterLabel,Micrometeor storm,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_SpaceDebris.label,space debris,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_SpaceDebris.letterLabel,Space debris,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_SpaceDebris.letterText,"A drifting cloud of ancient wreckage has crossed our flight path. Pieces of metal and scrap hurtle past the ship. Some will miss, others might not.\n\nThe debris will pass us by in about 12 hours.",letterText,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_AsteroidShower.label,asteroid shower,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_AsteroidShower.letterLabel,Asteroid shower,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_DustCloud.label,dust cloud,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_DustCloud.letterLabel,Dust cloud,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_ToxicDustCloud.label,toxic dust cloud,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_ToxicDustCloud.letterLabel,Toxic dust cloud,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_EscapePodCrash.label,escape pod crash,label,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_EscapePodCrash.letterLabel,Escape pod crash,letterLabel,IncidentDef/Incidents_Space_Conditions.xml,def
+VGE_DamagedSubstructure.label,damaged gravship substructure,label,TerrainDef/Terrains.xml,def
+VGE_DamagedSubstructure.description,"A warped and twisted section of gravship substructure. Once a solid truss with decking, it has been bent out of shape by heavy stress or impact. The grav engine’s levitation field still grips it, but its integrity is compromised: any further damage will cause this piece of substructure to collapse completely.",description,TerrainDef/Terrains.xml,def
+VGE_AsteroidIce.label,asteroid ice,label,TerrainDef/Terrains.xml,def
+VGE_GravshipSubscaffold.label,gravship subscaffold,label,TerrainDef/Terrains.xml,def
+VGE_GravshipSubscaffold.description,"A scaffold layer built to support the framework of gravships. While part of the gravship’s structure, it cannot support buildings and slows movement significantly. It does not count toward the gravship’s substructure limit, making it ideal for walkways, access paths, or expansion staging areas.",description,TerrainDef/Terrains.xml,def
+VGE_AncientOrbitalPlatform.label,ancient orbital platform,label,TerrainDef/Terrains.xml,def
+VGE_Compressed_Vacstone_Floor.label,compressed vacstone,label,TerrainDef/Terrains.xml,def
+VGE_MechanoidSubstructure.label,mechanoid substructure,label,TerrainDef/Terrains.xml,def
+VGE_MechanoidSubstructure.description,A mechanoid-made lightweight truss structure with flooring on top that forms the deck of a swarmship. Only things on top of this substructure can be lifted by the grav engine's levitation field.,description,TerrainDef/Terrains.xml,def
+VGE_FakeTerrain.label,fake terrain,label,TerrainDef/Terrains.xml,def
+VGE_FakeTerrain.description,fake terrain,description,TerrainDef/Terrains.xml,def
+VGE_Agrocell.label,agrocell,label,ThingDef/Buildings_Agriculture.xml,def
+VGE_Agrocell.description,"An enclosed, space-efficient growing unit designed for use on gravships. Built into the floor for unobstructed movement, it features integrated sunlamps and a nutrient system that must remain powered, as plants will die if power is cut.",description,ThingDef/Buildings_Agriculture.xml,def
+VGE_TargetingTerminal.label,targeting terminal,label,ThingDef/Buildings_Artillery.xml,def
+VGE_TargetingTerminal.description,A control station dedicated to operating a single gravship artillery piece. Requires a crew member to manually aim and fire the weapon. It draws power directly from the grav engine.,description,ThingDef/Buildings_Artillery.xml,def
+VGE_PointDefenseTurret.label,point defense turret,label,ThingDef/Buildings_Artillery.xml,def
+VGE_PointDefenseTurret.description,"A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity.",description,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_PointDefense.label,point defense gun,label,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_PointDefense.description,A rapid-fire gun for point-defense applications.,description,ThingDef/Buildings_Artillery.xml,def
+VGE_AmmoBox_GaussShell.label,gauss shell ammo box,label,ThingDef/Buildings_Artillery.xml,def
+VGE_AmmoBox_GaussShell.description,A small-sized box containing large uranium shells. Used by different gauss artillery turrets to reload. A box is fed directly into an adjacent gravship artillery when it needs to be reloaded.,description,ThingDef/Buildings_Artillery.xml,def
+VGE_GaussGun.label,gauss gun,label,ThingDef/Buildings_Artillery.xml,def
+VGE_GaussGun.description,"A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.",description,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_GaussGun.label,gauss gun,label,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_GaussGun.description,"A small, single-barrel electromagnetic cannon.",description,ThingDef/Buildings_Artillery.xml,def
+VGE_Bullet_GaussGun.label,Gauss gun shot,label,ThingDef/Buildings_Artillery.xml,def
+VGE_JavelinPod.label,javelin pod,label,ThingDef/Buildings_Artillery.xml,def
+VGE_JavelinPod.description,"A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.",description,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_JavelinPod.label,javelin pod,label,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_JavelinPod.description,A compact multi-tube missile platform.,description,ThingDef/Buildings_Artillery.xml,def
+VGE_Rocket_JavelinRocket.label,Javelin rocket,label,ThingDef/Buildings_Artillery.xml,def
+VGE_AnticraftCaster.label,anticraft caster,label,ThingDef/Buildings_Artillery.xml,def
+VGE_AnticraftCaster.description,"A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. Requires a linked targeting terminal with an operator to function. Uses a lot of power to fire.",description,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_AnticraftCaster.label,anticraft caster,label,ThingDef/Buildings_Artillery.xml,def
+VGE_Gun_AnticraftCaster.description,A medium gravship-mounted energy weapon.,description,ThingDef/Buildings_Artillery.xml,def
+VGE_Bullet_AnticraftCaster.label,anticraft caster beam,label,ThingDef/Buildings_Artillery.xml,def
+VGE_CompactStove.label,compact stove,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactStove.description,"A space-efficient, gravship-powered stove designed for use aboard gravships. Despite its smaller frame, it contains a high-efficiency cooktop and integrated prep surface, as well as a butchering slate. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_CompactDrugLab.label,compact drug lab,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactDrugLab.description,"A space-efficient, gravship-powered drug lab designed for use aboard gravships. Despite its smaller frame, it’s equipped with containers, heaters, and measurement devices for producing various drugs. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_CompactMachiningTable.label,compact machining table,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactMachiningTable.description,"A space-efficient, gravship-powered machining table designed for use aboard gravships. Despite its smaller frame, it’s ideal for assembling machinery like guns and ammunition, or breaking down dead mechanoids. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_CompactSmithy.label,compact smithy,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactSmithy.description,"A space-efficient, gravship-powered smithy designed for use aboard gravships. Despite its smaller frame, it can be used to smith non-mechanical weapons and tools, as well as extract usable metal from slag chunks. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_CompactTailor.label,compact tailor bench,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactTailor.description,"A space-efficient, gravship-powered tailor bench designed for use aboard gravships. Despite its smaller frame, this workbench comes with a sewing machine for rapid tailoring of clothes. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_CompactRefinery.label,compact biofuel refinery,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactRefinery.description,"A space-efficient, gravship-powered biofuel refinery designed for use aboard gravships. Despite its smaller frame, it refines biological matter like wood or plant matter into chemfuel. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_CompactFabBench.label,compact fabrication bench,label,ThingDef/Buildings_Compact.xml,def
+VGE_CompactFabBench.description,"A space-efficient, gravship-powered fabrication bench designed for use aboard gravships. Despite its smaller frame, it’s equipped with advanced tools for producing technological marvels from simpler materials. It draws power directly from the grav engine.",description,ThingDef/Buildings_Compact.xml,def
+VGE_WallToolCabinet.label,wall tool cabinet,label,ThingDef/Buildings_Compact.xml,def
+VGE_WallToolCabinet.description,A wall-mounted version of a tool cabinet. Increases work speed when placed near a workbench. One workbench can use up to two tool cabinets.,description,ThingDef/Buildings_Compact.xml,def
+VQEA_DestroyedSmallOxygenTank.label,destroyed small oxygen tank,label,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallOxygenTank.description,"This tank once supplied oxygen to the gravship, but it’s now broken and useless. Some steel can still be salvaged from it.",description,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallAstrofuelTank.label,destroyed small astrofuel tank,label,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallAstrofuelTank.description,"This tank once stored astrofuel for thrusters, but it has been destroyed. Its frame still holds recoverable materials.",description,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedGravExtender.label,destroyed grav field extender,label,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedGravExtender.description,"This device once expanded a gravship’s build area, but it is now shattered. Some valuable parts can still be reclaimed.",description,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallThruster.label,destroyed small thruster,label,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallThruster.description,"This thruster once powered the gravship, but it is now wrecked beyond use. Scraps of metal and components can still be taken.",description,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedLargeThruster.label,destroyed large thruster,label,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedLargeThruster.description,"This powerful thruster once pushed gravships across space, but now it lies broken. Even ruined, it holds some useful salvage.",description,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallHeatsink.label,destroyed small heatsink,label,ThingDef/Buildings_Damaged.xml,def
+VQEA_DestroyedSmallHeatsink.description,"This heatsink once cooled the gravship’s systems, but it has burned out. Some steel can still be recovered from the wreck.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DamagedEscapePod.label,damaged escape pod,label,ThingDef/Buildings_EscapePod.xml,def
+VGE_DamagedEscapePod.description,"A crashlanded, damaged escape pod. Can be hacked open to reveal what's inside.",description,ThingDef/Buildings_EscapePod.xml,def
+VGE_EscapePodSkyfaller.label,escape pod (incoming),label,ThingDef/Buildings_EscapePod.xml,def
+VGE_GravjumperEngine.label,gravjumper engine,label,ThingDef/Buildings_GravEngines.xml,def
+VGE_GravjumperEngine.description,"A compact gravtech engine designed for short-range jumps within a planet’s atmosphere. The gravjumper engine creates a brief, localized distortion in gravitational flow, allowing rapid vertical lift, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map.\n\nOften used by explorers, scouts, and smugglers, gravjumper engines are prized for their agility and minimal power requirements. They are simpler to produce than full gravship engines, but still rely on high-grade materials and advanced fabrication.",description,ThingDef/Buildings_GravEngines.xml,def
+VGE_GravhulkEngine.label,gravhulk engine,label,ThingDef/Buildings_GravEngines.xml,def
+VGE_GravhulkEngine.description,"The gravhulk is a colossal class of gravship, engineered to transport entire megacolonies, orbital platforms, or mobile city-cores across the skies of a planet. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map.\n\nGravhulks are the pride of glitterworld infrastructure fleets, often used to deploy prefabricated settlements, floating arcologies, or deep-strata excavation hubs. Their sheer scale demands enormous production facilities and crew specialization, making them one of the rarest and most powerful gravships ever built.",description,ThingDef/Buildings_GravEngines.xml,def
+VGE_GravFieldAmplifier.label,grav field amplifier,label,ThingDef/Buildings_GravExtenders.xml,def
+VGE_GravFieldAmplifier.description,"An advanced ultratech device that dramatically increases the size of a gravship.  It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support. Must be built near a grav engine. A gravship can support up to four grav field amplifiers.",description,ThingDef/Buildings_GravExtenders.xml,def
+VGE_CrewBunkBed.label,crew bunk bed,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CrewBunkBed.description,A compact double-tiered bed designed for gravship use. Maximizes limited space by allowing two crew members to rest in the footprint of one bed.,description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_MedbayBed.label,medbay bed,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_MedbayBed.description,"A specialized gravship bed equipped with an integrated vitals monitor. Designed for medbays, it improves medical outcomes over normal beds. It draws power directly from the grav engine.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CrewLockers.label,crew lockers,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CrewLockers.description,A set of compact lockers designed for gravship crew quarters. Provides a small comfort bonus to all nearby bunk beds. Placing more than one locker near the same bed has no effect.,description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_GravshipShelf.label,gravship shelf,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_GravshipShelf.description,"A reinforced storage shelf designed for use aboard gravships. Items stored in this will not affect room beauty and they won't deteriorate, even if outside.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_WallFirefoamPopper.label,wall firefoam popper,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_WallFirefoamPopper.description,"A wall-mounted variant of the firefoam popper. When it detects fire, it bursts and sprays fire-retardant foam in a circular area around itself. Can also be triggered manually.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_WallFirefoamPopper.comps.1.useLabel,Trigger {0_label},useLabel,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CommsTerminal.label,comms terminal,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CommsTerminal.description,A compact version of a comms console that allows radio contact with other factions and orbital traders. It draws power directly from the grav engine.,description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CommsTerminal.comps.3.useLabel,Summon diabolus threat,useLabel,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_WallOrbitalTradeBeacon.label,wall orbital trade beacon,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_WallOrbitalTradeBeacon.description,"A wall-mounted version of an orbital trade beacon, required for orbital trading. You can only sell goods to orbital traders if they're near an orbital trade beacon. Can be placed indoors.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_FauxPlant.label,faux plant,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_FauxPlant.description,"An artificial plant in a sturdy metal pot. It requires no light, water, or air, making it perfect for adding beauty to even the most inhospitable gravship environments.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_SealantPopper.label,sealant popper,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_SealantPopper.description,"When it detects vacuum levels above 25%, this safety device pops and releases a fast-expanding sealant goo. The substance quickly solidifies, sealing gaps and breaches to restore pressure in the room. Can also be triggered manually.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_SealantPopper.comps.1.useLabel,Trigger {0_label},useLabel,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_SealantGoop.label,sealant goop,label,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_SealantGoop.description,"A hardened mass of rapidly-expanding polymer foam. Produced by a sealant popper, it forms an airtight plug that seals breaches in gravship rooms exposed to vacuum. While effective at restoring pressure, it is brittle and easy to destroy.",description,ThingDef/Buildings_GravshipLiving.xml,def
+VGE_CopilotControls.label,copilot controls,label,GravshipComponentTypeDef/Buildings_GravshipSteering.xml,def
+VGE_PilotCockpit.label,pilot cockpit,label,ThingDef/Buildings_GravshipSteering.xml,def
+VGE_PilotCockpit.description,An interface that allows launching and piloting a gravjumper. It draws power directly from the grav engine.,description,ThingDef/Buildings_GravshipSteering.xml,def
+VGE_PilotBridge.label,pilot bridge,label,ThingDef/Buildings_GravshipSteering.xml,def
+VGE_PilotBridge.description,An interface that allows launching and piloting a gravhulk. It draws power directly from the gravhulk engine.,description,ThingDef/Buildings_GravshipSteering.xml,def
+VGE_CopilotConsole.label,copilot console,label,ThingDef/Buildings_GravshipSteering.xml,def
+VGE_CopilotConsole.description,An auxiliary interface that allows a copilot to assist in launching and piloting a gravship. It draws power directly from the grav engine.,description,ThingDef/Buildings_GravshipSteering.xml,def
+VGE_SmallHeatsink.label,small heatsink,label,ThingDef/Buildings_HeatDissipation.xml,def
+VGE_SmallHeatsink.description,A compact thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. A gravship can support up to ten small heatsinks.,description,ThingDef/Buildings_HeatDissipation.xml,def
+VGE_LargeHeatsink.label,large heatsink,label,ThingDef/Buildings_HeatDissipation.xml,def
+VGE_LargeHeatsink.description,A large thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. A gravship can support up to six large heatsinks.,description,ThingDef/Buildings_HeatDissipation.xml,def
+VGE_GravheatAbsorber.label,gravheat absorber,label,ThingDef/Buildings_HeatDissipation.xml,def
+VGE_GravheatAbsorber.description,"A specialized thermal sink that draws all residual heat from the grav engine, instantly clearing its cooldown. The absorbed heat leaves the gravheat absorber inoperable for an extended period while it safely dissipates the stored energy. Furthermore, the specialized design provides protection from the heat of solar flares encountered in space, preventing excessive heat from bleeding into the gravship's interior.",description,ThingDef/Buildings_HeatDissipation.xml,def
+VGE_EngineeringConsole.label,engineering console,label,ThingDef/Buildings_Maintenance.xml,def
+VGE_EngineeringConsole.description,An interface used to monitor the maintenance status of all gravship components. It draws power directly from the grav engine.\n\n<color=#E5E54C>Gameplay impact:</color> Reduces maintenance sensitivity of all gravship structures on this gravship by 0.5.,description,ThingDef/Buildings_Maintenance.xml,def
+VGE_MassDriver.label,mass driver,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MassDriver.description,"A triple-barrel electromagnetic artillery system built into mechanoid defense platforms. It fires dense slugs at incredible velocities, tearing through both armored gravships in orbit and ground targets with equal ease. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_MassDriver.label,mass driver,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_MassDriver.description,A triple-barrel electromagnetic artillery system.,description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Bullet_MassDriver.label,mass driver shot,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_HeavyChargeAnnihilator.label,heavy charge annihilator,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_HeavyChargeAnnihilator.description,"A heavy pulse-charged weapon, designed for sustained suppressive fire in defense of mechanoid orbital platforms. Its upgraded capacitors and cooling systems allow it to unleash longer, more devastating bursts than standard charge blasters, saturating entire areas with surprisingly accurate shots.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_HeavyChargeAnnihilator.label,heavy charge annihilator,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_HeavyChargeAnnihilator.description,A heavy pulse-charged weapon for mechanoid defense.,description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravEngine.label,mechanoid grav engine,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravEngine.description,"The cold, artificial heart of a mechanoid orbital platform. Unlike human-built grav engines, these are constructed by the mechanoid core itself, optimized for ruthless efficiency and unending operation. They generate immense lift and stabilization fields that allow entire platforms to remain suspended in orbit, forming the backbone of mechanoid dominance in space. While largely incompatible with human systems and not usable for gravship construction, they can be destroyed to yield a gravcore, a rare and valuable prize for any who dare to challenge them.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_LargeMechanoidThruster.label,large mechanoid thruster,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_LargeMechanoidThruster.description,"A massive astrofuel thruster built by the mechanoid core to propel their orbital platforms. Its construction mirrors human design but is reinforced with mechanical precision and efficiency, lined with thick vacstone plating that shrugs off extreme heat and stress. These thrusters allow mechanoid platforms to maneuver and maintain position in orbit. While unusable for human gravships, destroying one will yield a small supply of precious vacstone blocks.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidResourceProcessor.label,resource processor,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidResourceProcessor.description,"A machine-built structure that sustains mechanoid platforms by breaking down cosmic debris and wreckage into usable resources. It operates at regular intervals, steadily producing metals and fuels needed to keep their orbiting strongholds supplied.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidPodLauncher.label,mechanoid pod launcher,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidPodLauncher.description,"A mechanized launch bay that periodically fires drop pods packed with mechanoids. These pods strike distant targets or nearby ships, allowing the platform to project its forces far beyond its hull.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidTempShield.label,mechanoid temp shield,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidTempShield.description,"A compact defense unit that projects a localized shield around itself. The barrier activates only for a short time before collapsing, after which the device must cool down before it can deploy again.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidAstrofuelNode.label,astrofuel node,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidAstrofuelNode.description,"A compact fuel reservoir integrated into mechanoid platforms. It stores refined astrofuel for their systems, but when damaged it is highly unstable and prone to violent explosions.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Compressed_Vacstone.label,compressed vacstone,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Vacstone.description,"An ultra-dense mass of asteroid rock and dust, compacted over millennia into a near-indestructible block. Found only in deep space.",description,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Steel.label,compressed steel,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Steel.description,"Ancient structural mass fused into a single, ultra-dense vacstone-steel deposit. Found only in deep space.",description,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Silver.label,compressed silver ore,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Silver.description,"Silver-bearing rock compacted under extreme pressure into a dense, uniform seam. Found only in deep space.",description,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Gold.label,compressed gold ore,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Gold.description,"Gold-rich strata crushed and recrystallized into a tight, resilient vein. Found only in deep space.",description,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Uranium.label,compressed uranium ore,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Uranium.description,"Uranium-laden rock sintered into a nearly monolithic deposit, difficult to fracture. Found only in deep space.",description,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Plasteel.label,compressed plasteel,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Plasteel.description,Ultra-dense plasteel conglomerate formed in vacuum over generations; brutally tough to mine. Found only in deep space.,description,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Jade.label,compressed jade,label,ThingDef/Buildings_Natural.xml,def
+VGE_Compressed_Jade.description,"Jade-bearing vacstone compacted into a rigid, fine-grained mass. Found only in deep space.",description,ThingDef/Buildings_Natural.xml,def
+VGE_GravcorePowerCoil.label,gravcore power coil,label,ThingDef/Buildings_Power.xml,def
+VGE_GravcorePowerCoil.description,"A massive gravtech reactor that channels and amplifies gravitational wave energy into immense electrical output. Its reinforced coils can handle extreme flux, making it one of the most potent power sources available for gravships. Adjacent gravcore power cells will increase the power output by 15% for each gravcore power cell.",description,ThingDef/Buildings_Power.xml,def
+VGE_GravshipCapacitor.label,gravship capacitor,label,ThingDef/Buildings_Power.xml,def
+VGE_GravshipCapacitor.description,"Stores high amounts of electricity for later use. Constructed in the gravship substructure, gravship capacitors do not obstruct movement.",description,ThingDef/Buildings_Power.xml,def
+VGE_SolarPanelling.label,solar panelling,label,ThingDef/Buildings_Power.xml,def
+VGE_SolarPanelling.description,"Produces electricity from sunlight. Does not work in the dark or under artificial light. Does not obstruct movement or provide cover, but can only be constructed on the gravship substructure.",description,ThingDef/Buildings_Power.xml,def
+VGE_GravtechConsole.label,gravtech console,label,ThingDef/Buildings_Research.xml,def
+VGE_GravtechConsole.description,"An interface used to analyze gravdata gathered from gravship launches and travel. In orbit, gravtech researcher can work the console to generate a continuous stream of gravdata. It draws power directly from the grav engine.",description,ThingDef/Buildings_Research.xml,def
+VGE_GravshipBlackBox.label,gravship black box,label,ThingDef/Buildings_Research.xml,def
+VGE_GravshipBlackBox.description,"An indestructible advanced recorder integrated into the gravship’s systems. It greatly increases gravdata yield, captures any overflow that would normally be wasted, and allows stored gravdata to be converted directly into research points. A gravship can support only one black box.",description,ThingDef/Buildings_Research.xml,def
+VGE_FlightComputer.label,flight computer,label,ThingDef/Buildings_Research.xml,def
+VGE_FlightComputer.description,An advanced computational unit that optimizes data collection during gravship travel. Increases the amount of gravdata gained from each launch.,description,ThingDef/Buildings_Research.xml,def
+VGE_CompactResearchBench.label,compact research bench,label,ThingDef/Buildings_Research.xml,def
+VGE_CompactResearchBench.description,"A miniaturized version of the high-tech research bench, designed to fit within the confined spaces of a gravship. Despite its compact size, it features the same computers and electronic equipment, providing the same research capabilities and unlocking advanced projects as its larger counterpart. It draws power directly from the grav engine.",description,ThingDef/Buildings_Research.xml,def
+VGE_CompactMultiAnalyzer.label,compact multi-analyzer,label,ThingDef/Buildings_Research.xml,def
+VGE_CompactMultiAnalyzer.description,"A miniaturized version of the multi-analyzer, designed to work aboard a gravship. While taking up less space, it performs the same essential function: increasing research speed when placed near a high-tech research bench and unlocking advanced projects. Each bench can only benefit from one multi-analyzer. It draws power directly from the grav engine.",description,ThingDef/Buildings_Research.xml,def
+VGE_GravshipScannerCluster.label,gravship scanner cluster,label,ThingDef/Buildings_Scanner.xml,def
+VGE_GravshipScannerCluster.description,"An advanced multi-frequency sensor cluster used by researchers to detect resources underground, across the planet, or in orbit. The scanner can be tuned to target specific minerals underground, or over long range, or set to scan for orbital objects. Detection rates depend on the operator's research ability. Buried resources will require deep drills to extract, while distant mineral deposits and orbital objects must be visited to be collected. Building multiple units does not increase the frequency of orbital detections. It draws power directly from the grav engine.",description,ThingDef/Buildings_Scanner.xml,def
+VGE_GravshipStructuralBeam.label,gravship structural beam,label,ThingDef/Buildings_StructuralBeam.xml,def
+VGE_GravshipStructuralBeam.description,"A structural beam around which a gravship can be constructed. It extends the area in which substructure can be built in a 5x5 square. If destroyed, it causes adjacent beams to collapse.",description,ThingDef/Buildings_StructuralBeam.xml,def
+VGE_GunnerSubpersonaCore.label,gunner subpersona core,label,ThingDef/Buildings_Uncraftables.xml,def
+VGE_GunnerSubpersonaCore.description,A low-grade subpersona specialized in gravship combat. It can link with a single gravship artillery piece and control it the same way a crewmember manning a targeting terminal can. It's combat capabilities are beyond that of even the best human gunner. A gravship can support up to two gunner subpersona cores.,description,ThingDef/Buildings_Uncraftables.xml,def
+VGE_MaintenanceHub.label,maintenance hub,label,ThingDef/Buildings_Uncraftables.xml,def
+VGE_MaintenanceHub.description,A centralized system that optimizes and automates routine upkeep across the gravship. It passively reduces the maintenance decay rate of all connected machinery. Requires power to work.,description,ThingDef/Buildings_Uncraftables.xml,def
+VGE_CapacitorHarmonizer.label,capacitor harmonizer,label,ThingDef/Buildings_Uncraftables.xml,def
+VGE_CapacitorHarmonizer.description,A specialized device that balances and synchronizes energy flow between nearby capacitors. It passively boosts their charge and discharge efficiency to peak performance. Requires power to operate.,description,ThingDef/Buildings_Uncraftables.xml,def
+VGE_Gravlift.label,gravlift,label,ThingDef/Buildings_Uncraftables.xml,def
+VGE_Gravlift.description,"A complex vertical launch and stabilization platform integrated into the gravship’s core structure. The gravlift provides the immense thrust required for vertical takeoff from planetary surfaces and stabilizes orbital insertion, allowing the gravship to remain suspended in space. It also softens the crash landing greatly, reducing the damage taken and ensuring substructure does not suffer critical damage.",description,ThingDef/Buildings_Uncraftables.xml,def
+VGE_VacBarrierDouble.label,vac barrier (2x1),label,ThingDef/Buildings_VacBarriers.xml,def
+VGE_VacBarrierTriple.label,vac barrier (3x1),label,ThingDef/Buildings_VacBarriers.xml,def
+VGE_VacBarrierQuintuple.label,vac barrier (5x1),label,ThingDef/Buildings_VacBarriers.xml,def
+VGE_VacCheckpoint.label,vac checkpoint,label,ThingDef/Buildings_VacCheckpoint.xml,def
+VGE_VacCheckpoint.description,A safety checkpoint indicating the entrance to vacuum environment. Colonists will not cross it without required vacuum resistance.,description,ThingDef/Buildings_VacCheckpoint.xml,def
+VGE_OxygenCanister.label,oxygen canister,label,ThingDef/Items_Resource_Manufactured.xml,def
+VGE_OxygenCanister.description,"A life-sustaining gas. Used to pressurize rooms, supply breathable air, or fuel specialized equipment and survival gear. Volatile when damaged.",description,ThingDef/Items_Resource_Manufactured.xml,def
+VGE_Astrofuel.label,astrofuel,label,ThingDef/Items_Resource_Manufactured.xml,def
+VGE_Astrofuel.description,"A high-energy synthetic fuel. Used to power gravship thrusters and boosters, or to generate electricity in specialized systems. Extremely combustible, it burns violently even in low-oxygen environments.",description,ThingDef/Items_Resource_Manufactured.xml,def
+VGE_Oxyalgae.label,oxyalgae,label,ThingDef/Items_Resource_RawPlant.xml,def
+VGE_Oxyalgae.description,"A dense mat of harvested aquatic algae, cultivated for use in life support systems. Oxyalgae provides steady oxygen generation but spoils quickly if not processed.",description,ThingDef/Items_Resource_RawPlant.xml,def
+VGE_Apparel_OxygenPack.label,oxygen pack,label,ThingDef/Apparel_Packs.xml,def
+VGE_Apparel_OxygenPack.description,"A utility pack containing a large supply of compressed oxygen. When worn with vacuum-sealed apparel, it provides full immunity to vacuum by supplying breathable air. The pack only consumes oxygen while in vacuum and must be periodically reloaded. It also dramatically reduces exposure to pollution through the lungs.",description,ThingDef/Apparel_Packs.xml,def
+VGE_Filth_Astrofuel.label,astrofuel puddle,label,ThingDef/Filth_Various.xml,def
+VGE_Filth_Astrofuel.description,A puddle of flammable astrofuel.,description,ThingDef/Filth_Various.xml,def
+VGE_Filth_DamagedSubstructure.label,damaged substructure debris,label,ThingDef/Filth_Various.xml,def
+VGE_Filth_DamagedSubstructure.description,Debris from damaged gravship substructure.,description,ThingDef/Filth_Various.xml,def
+VGE_SmallDebris.label,small debris,label,ThingDef/Things_Space.xml,def
+VGE_MediumDebris.label,medium debris,label,ThingDef/Things_Space.xml,def
+VGE_LargeDebris.label,large debris,label,ThingDef/Things_Space.xml,def
+VGE_SmallAsteroid_Projectile.label,small asteroid,label,ThingDef/Things_Space.xml,def
+VGE_MediumAsteroid.label,medium asteroid,label,ThingDef/Things_Space.xml,def
+VGE_LargeAsteroid.label,large asteroid,label,ThingDef/Things_Space.xml,def
+VGE_Astrofire.label,astrofire,label,VEF.Things.CustomFireDef/Things_Special.xml,def
+VGE_AstrofireSpark.label,astrofire spark,label,ThingDef/Things_Special.xml,def
+VGE_LandingStructure.label,landing structure,label,ThingDef/Things_Special.xml,def
+VGE_OxyalgaePlant.label,oxyalgae plant,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VGE_OxyalgaePlant.description,"A fast-growing aquatic plant cultivated in hydroponics and used to generate oxygen when converted in algae oxygenator. Rots quickly when harvested, making immediate processing essential.",description,ThingDef/Plants_Cultivated_Farm.xml,def
+VGE_Astropede.label,astropede,label,ThingDef/Races_Astropede.xml,def
+VGE_Astropede.description,"Heavily armored mechanoids adapted for zero-G warfare. Astropedes drift silently through space using gravitic stabilizers, unleashing explosive kinetic barrages from their minified mass lances. Their hovering profile makes them ideal for shipboard assaults and station breaches, though their slow movement speed leaves them vulnerable to concentrated fire.",description,ThingDef/Races_Astropede.xml,def
+VGE_Astropede.label,astropede,label,PawnKindDef/Races_Astropede.xml,def
+VGE_Hunter.label,hunter,label,ThingDef/Races_Hunter.xml,def
+VGE_Hunter.description,"A fast, human-sized combat mechanoid designed for zero-gravity warfare. It drifts effortlessly through space, closing in on the target before unleashing devastating salvos from the twin-linked javelin launcher. While the missiles strike with lethal precision, their short range forces hunters into dangerous proximity with the enemy.",description,ThingDef/Races_Hunter.xml,def
+VGE_Hunter.tools.0.label,head,label,ThingDef/Races_Hunter.xml,def
+VGE_Hunter.label,hunter,label,PawnKindDef/Races_Hunter.xml,def
+VGE_CrewEuphoria.stages.0.label,crew euphoria,label,ThoughtDef/Thoughts_Mood.xml,def
+VGE_CrewEuphoria.stages.0.description,Our latest gravship launch was just perfect. I will remember it for a long time.,description,ThoughtDef/Thoughts_Mood.xml,def
+VGE_Comet_Thought.stages.0.label,beautiful comet,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VGE_Comet_Thought.stages.0.description,The view is amazing.,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VGE_ToxicHaze.stages.0.label,toxic haze,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VGE_ToxicHaze.stages.0.description,This toxic dust is unnerving and physically irritating. I want to get inside.,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VGE_DustCloud.label,dust cloud,label,WeatherDef/Weathers.xml,def
+VGE_DustCloud.description,"A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away.",description,WeatherDef/Weathers.xml,def
+VGE_ToxicDustCloud.label,toxic dust cloud,label,WeatherDef/Weathers.xml,def
+VGE_ToxicDustCloud.description,"A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew.",description,WeatherDef/Weathers.xml,def
+VGE_DoBillsCook.label,cook meals,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsCook.verb,cook,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsCook.gerund,cooking at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsProduceDrugs.label,synthesize drugs,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsProduceDrugs.verb,produce drugs at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsProduceDrugs.gerund,producing drugs at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMachiningTable.label,make things at machining table,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMachiningTable.verb,work at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMachiningTable.gerund,working at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMakeWeapons.label,make weapons,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMakeWeapons.verb,smith at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMakeWeapons.gerund,smithing at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMakeApparel.label,make apparel,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMakeApparel.verb,tailor at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsMakeApparel.gerund,tailoring at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsRefinery.label,work at refinery,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsRefinery.verb,refine chemicals at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsRefinery.gerund,refining chemicals at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsFabricationBench.label,fabricate things,label,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsFabricationBench.verb,fabricate things at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_DoBillsFabricationBench.gerund,fabricating things at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_MaintainGrav.label,maintain gravship structure,label,WorkGiverDef/WorkGivers.xml,def
+VGE_MaintainGrav.verb,maintain,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_MaintainGrav.gerund,maintaining,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_CollectGravdata.label,collect gravdata,label,WorkGiverDef/WorkGivers.xml,def
+VGE_CollectGravdata.verb,collect,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_CollectGravdata.gerund,collecting,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_OperateScannerCluster.label,operate gravship scanner cluster,label,WorkGiverDef/WorkGivers.xml,def
+VGE_OperateScannerCluster.verb,scan at,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_OperateScannerCluster.gerund,scanning at,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_BuildVacBarrierRoofs.label,build vac barrier roofs,label,WorkGiverDef/WorkGivers.xml,def
+VGE_BuildVacBarrierRoofs.verb,build vac barrier roof,verb,WorkGiverDef/WorkGivers.xml,def
+VGE_BuildVacBarrierRoofs.gerund,building vac barrier roof,gerund,WorkGiverDef/WorkGivers.xml,def
+VGE_ArtilleryProjectile.label,artillery shot,label,WorldObjectDef/WorldObjects.xml,def
+VGE_IceAsteroid.description,"An ice asteroid that was captured and maneuvered into orbit around the planet during an early colonization effort. Its surface is entirely covered in frozen layers, giving it a reflective, pale appearance unlike most other asteroids.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_IceAsteroid.label,ice asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_AsteroidCluster.description,"A vacstone asteroid cluster orbiting the planet, consisting of several fragments drifting in close formation. It may have once been a larger body that broke apart, or a group of smaller asteroids captured together by gravity.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_AsteroidCluster.label,asteroid cluster,label,WorldObjectDef/WorldObjects.xml,def
+VGE_AsteroidField.description,"A dense cluster of countless small vacstone asteroids and rock fragments, slowly drifting together in a loose orbit. While too small to host major mining operations, the field poses a notable navigational challenge.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_AsteroidField.label,asteroid field,label,WorldObjectDef/WorldObjects.xml,def
+VGE_PorousAsteroid.description,"A vacstone asteroid riddled with countless cavities and hollow chambers, formed by ages of impacts and erosion. Its honeycombed structure makes it fragile and unstable, with many of its tunnels collapsing into each other over time.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_PorousAsteroid.label,porous asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_GiantAsteroid.description,"A massive vacstone asteroid, far larger than the typical fragments found in orbit. Its sheer bulk makes it a landmark in space, dominating its surroundings with its presence.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_GiantAsteroid.label,giant asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_ShatteredAsteroid.description,"A vacstone asteroid broken apart by a massive impact. Its pieces remain loosely bound, forming a jagged and uneven shape with wide gaps between its fragments.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_ShatteredAsteroid.label,giant asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_DenseAsteroid.description,"A vacstone asteroid so tightly packed and solid that it leaves little usable surface. Its sheer density makes it difficult to find safe or practical landing zones.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_DenseAsteroid.label,dense asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_SmallAsteroid.description,"A very small vacstone asteroid drifting through orbit. Asteroids of this size are often unstable and eventually fall as meteors, striking surfaces below.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_SmallAsteroid.label,small asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_AsteroidWithRuins.description,"A vacstone asteroid with the shattered remains of an old orbital station clinging to its surface. Twisted beams, broken modules, and drifting debris hint at a structure long abandoned. Most of the station has collapsed into the asteroid itself, leaving only fragments scattered across its exterior.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_AsteroidWithRuins.label,asteroid with ruins,label,WorldObjectDef/WorldObjects.xml,def
+VGE_DerelictStation.label,derelict station,label,WorldObjectDef/WorldObjects.xml,def
+VGE_DerelictStation.description,"A derelict orbital station, long since abandoned and stripped of anything valuable. Only its skeletal frame drifts silently through space, a reminder of what once was.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_CoreAsteroidMiningSite.label,solid core asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_CoreAsteroidMiningSite.description,"A vacstone asteroid with an unusually solid core of valuable minerals. Normally found far from planetary orbit, this one has shifted into a lower trajectory, making it a rare mining opportunity.\n\nThe vacstone is densely packed, and mining will take longer than normal. You detect no signs of life.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_GravshipGenerationSite.label,gravship generation site,label,WorldObjectDef/WorldObjects.xml,def
+VGE_GravshipGenerationSite.description,A temporary site used for generating gravship textures.,description,WorldObjectDef/WorldObjects.xml,def
+VGE_GravshipGeneration.label,temp map,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_MassLance.label,mass lance,label,ThingDef/RangedMechanoid.xml,def
+VGE_MassLance.description,"A mechanoid-mounted portable mass driver artillery. It fires dense slugs at incredible velocities, capable of destroying even heavily armored gravships.",description,ThingDef/RangedMechanoid.xml,def
+VGE_MassLance.tools.0.label,barrel,label,ThingDef/RangedMechanoid.xml,def
+VGE_RocketswarmPod.label,rocketswarm pod,label,ThingDef/RangedMechanoid.xml,def
+VGE_RocketswarmPod.description,"A mechanoid-mounted, minified, twin-linked rocketswarm launcher. It is very effective against large groups of weaker combatants, but less effective against small numbers of armored targets.",description,ThingDef/RangedMechanoid.xml,def
+VGE_RocketswarmPod.tools.0.label,barrel,label,ThingDef/RangedMechanoid.xml,def

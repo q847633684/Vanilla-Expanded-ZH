@@ -1,114 +1,229 @@
 key,text,tag,file,type
-VREW_Mutations.label,mutations,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_ToxAbsorption.label,tox absorption,label,GeneDef/GeneDef.xml,def
-VRE_ToxAbsorption.description,"Carriers of this gene have the extraordinary ability to directly absorb toxic gases through their skin. This gene does not have any effect in itself, but it does increase the speed at which pollution is satisfied for various pollution-related genes.",description,GeneDef/GeneDef.xml,def
-VRE_Instability_Nominal.label,nominal cell instability,label,GeneDef/GeneDef.xml,def
-VRE_Instability_Nominal.description,"Carriers of this gene need slightly less metabolic energy to stay alive, at the cost of reduced stability in their cell-replication machinery.",description,GeneDef/GeneDef.xml,def
-VRE_Instability_Extreme.label,extreme cell instability,label,GeneDef/GeneDef.xml,def
-VRE_Instability_Extreme.description,"Carriers of this gene need very little metabolic energy to stay alive, at the cost of extremely-reduced stability in their cell-replication machinery.",description,GeneDef/GeneDef.xml,def
-VRE_Instability_Progressive.label,progressive cell instability,label,GeneDef/GeneDef.xml,def
-VRE_Instability_Progressive.description,Carriers of this gene have their genetic code becoming progressively more unstable with every new generation.,description,GeneDef/GeneDef.xml,def
-VREW_Mutation_Randomizer.label,randomizer,label,GeneDef/GeneDef.xml,def
-VREW_Mutation_Randomizer.description,"Once a pawn receives this gene, it will transform itself into 1-3 random mutations.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionRush.label,pollution stimulus,label,GeneDef/GeneDef.xml,def
-VREW_PollutionRush.description,Carriers of this gene get a chemical rush from being exposed to pollution. This makes them move faster and helps them think clearer. A similar gene is found in combat-engineered mega-insects.,description,GeneDef/GeneDef.xml,def
-VREW_PollutionRegeneration.label,pollution regeneration,label,GeneDef/GeneDef.xml,def
-VREW_PollutionRegeneration.description,"Carriers of this gene benefit from accelerated natural healing in polluted environments. As pollution levels increase, their regenerative abilities are boosted, enabling them to recover from injuries and restore their vitality more rapidly.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionRage.label,pollution rage,label,GeneDef/GeneDef.xml,def
-VREW_PollutionRage.description,"Carriers of this gene experience amplified close-quarters damage output in polluted environments. As pollution levels escalate, their ferocity and strength intensify, allowing them to inflict greater harm on their adversaries.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionSustenance.label,pollution sustenance,label,GeneDef/GeneDef.xml,def
-VREW_PollutionSustenance.description,"Carriers of this gene possess the remarkable ability to derive nutrition from pollution. In polluted environments, they can absorb vital nutrients from the air, slowing down their hunger rate.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionCognition.label,pollution cognition,label,GeneDef/GeneDef.xml,def
-VREW_PollutionCognition.description,"Carriers of this gene exhibit enhanced focus and learning abilities in polluted environments. As pollution levels rise, their capacity to acquire new skills and retain knowledge expands.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionNumbness.label,pollution numbness,label,GeneDef/GeneDef.xml,def
-VREW_PollutionNumbness.description,Carriers of this gene experience reduced pain sensations in polluted environments as pollution levels increase.,description,GeneDef/GeneDef.xml,def
-VREW_PollutionHappiness.label,pollution happiness,label,GeneDef/GeneDef.xml,def
-VREW_PollutionHappiness.description,"Carriers of this gene enjoy heightened levels of happiness in polluted environments, experiencing increased joy and contentment as pollution levels rise, making them thrive in otherwise gloomy conditions.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionProductivity.label,pollution productivity,label,GeneDef/GeneDef.xml,def
-VREW_PollutionProductivity.description,"Carriers of this gene find their work speed significantly improved in polluted environments, allowing them to complete tasks more efficiently and swiftly as pollution levels increase.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionPsySensitivity.label,pollution psy-sensitivity,label,GeneDef/GeneDef.xml,def
-VREW_PollutionPsySensitivity.description,"Carriers of this gene experience amplified psychic sensitivity in polluted environments, leading to stronger intuition and telepathic skills as pollution levels increase.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionFertility.label,pollution fertility,label,GeneDef/GeneDef.xml,def
-VREW_PollutionFertility.description,"Carriers of this gene have a boost to fertility in polluted environments, allowing for increased offspring production and faster lineage expansion in hazardous conditions.",description,GeneDef/GeneDef.xml,def
-VREW_PollutionAccuracy.label,pollution accuracy,label,GeneDef/GeneDef.xml,def
-VREW_PollutionAccuracy.description,"Carriers of this gene achieve improved steadiness and precision in polluted environments. As pollution levels rise, their aiming capabilities are enhanced, allowing them to target and strike with remarkable accuracy.",description,GeneDef/GeneDef.xml,def
-VRE_PollutionRegeneration.label,pollution regeneration,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRegeneration.description,"Benefitting from accelerated natural healing in polluted environments. As pollution levels increase, regenerative abilities are boosted, recovering from injuries and restoring vitality more rapidly.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionRegeneration.descriptionShort,This creature is regenerating by exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionRegeneration.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRegeneration.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRegeneration.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRegeneration.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.label,pollution rage,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.description,"Experiencing amplified close-quarters damage output in polluted environments. As pollution levels escalate, ferocity and strength intensify, allowing to inflict greater harm on adversaries.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.descriptionShort,This creature is raging by exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionRage.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.label,pollution sustenance,label,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.description,"Deriving nutrition from pollution, slowing down hunger rate.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.descriptionShort,This creature is deriving nutrition from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionSustenance.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.label,pollution cognition,label,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.description,"Exhibiting enhanced focus and learning abilities in polluted environments. As pollution levels rise, capacity to acquire new skills and retain knowledge will expand.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.descriptionShort,This creature has enhanced learning from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionCognition.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.label,pollution numbness,label,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.description,Exhibiting reduced pain sensations in polluted environments as pollution levels increase.,description,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.descriptionShort,This creature has reduced pain sensations from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionNumbness.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.label,pollution happiness,label,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.description,"Enjoying heightened levels of happiness in polluted environments, experiencing increased joy and contentment as pollution levels rise.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.descriptionShort,This creature has increased mood from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionHappiness.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.label,pollution productivity,label,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.description,Having work speed significantly improved in polluted environments and completing tasks more efficiently and swiftly as pollution levels increase.,description,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.descriptionShort,This creature has enhanced productivity from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionProductivity.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.label,pollution psy-sensitivity,label,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.description,"Experiencing amplified psychic sensitivity in polluted environments, leading to stronger intuition and telepathic skills as pollution levels increase.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.descriptionShort,This creature has enhanced psychic sensitivity from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionPsySensitivity.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.label,pollution fertility,label,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.description,"Experiencing a boost to fertility in polluted environments, allowing for increased offspring production and faster lineage expansion in hazardous conditions.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.descriptionShort,This creature has enhanced fertility from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionFertility.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.label,pollution accuracy,label,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.description,Getting improved steadiness and precision in polluted environments.,description,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.descriptionShort,This creature has improved accuracy from their exposure to pollution.,descriptionShort,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.stages.0.label,inactive,label,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.stages.1.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.stages.2.label,moderate,label,HediffDef/HediffDef.xml,def
-VRE_PollutionAccuracy.stages.3.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_BurnBarrel.label,burn barrel,label,ThingDef/ThingDef.xml,def
-VRE_BurnBarrel.description,"A sturdy metal container designed for incinerating wastepacks. As it burns, it emits pollution and releases toxic gases, contaminating the surrounding area and creating an unfavorable environment for those sensitive to pollution, while proving advantageous for carriers of pollution-adaptive genes.",description,ThingDef/ThingDef.xml,def
-VRE_PollutionHappinessThoughts.stages.0.label,no pollution happiness,label,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.0.description,Meh.,description,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.1.label,minor pollution happiness,label,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.1.description,I can feel the tingling of pollution in my veins. I like it.,description,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.2.label,moderate pollution happiness,label,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.2.description,"Pollution is what I thrive on, and I love every minute of it.",description,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.3.label,extreme pollution happiness,label,ThoughtDef/ThoughtDef.xml,def
-VRE_PollutionHappinessThoughts.stages.3.description,"My body is tox, my blood is rotstink!",description,ThoughtDef/ThoughtDef.xml,def
+VREW_Mutations.label,突变,label,GeneCategoryDef/GeneCategoryDefs.xml,def
+VRE_ToxAbsorption.label,毒气吸收,label,GeneDef/GeneDefs_Misc.xml,def
+VRE_ToxAbsorption.description,这种基因的携带者有着可通过皮肤直接吸收毒气的奇特能力。这种基因本身并不具有任何效果，需要与突变类污染基因相搭配才能发挥作用。,description,GeneDef/GeneDefs_Misc.xml,def
+VRE_Instability_Nominal.label,细胞失稳,label,GeneDef/GeneDefs_Misc.xml,def
+VRE_Instability_Nominal.description,这种基因的携带者相较正常人维生所需进食量略微减少，但代价是其细胞复制能力轻微失稳。,description,GeneDef/GeneDefs_Misc.xml,def
+VRE_Instability_Extreme.label,细胞崩解,label,GeneDef/GeneDefs_Misc.xml,def
+VRE_Instability_Extreme.description,这种基因的携带者相较正常人维生所需进食量大幅减少，但代价是其细胞复制能力崩解失稳。,description,GeneDef/GeneDefs_Misc.xml,def
+VRE_Instability_Progressive.label,细胞渐溃,label,GeneDef/GeneDefs_Misc.xml,def
+VRE_Instability_Progressive.description,这种基因的携带者的遗传密码会随着后代不断诞生而变得愈发不稳定。,description,GeneDef/GeneDefs_Misc.xml,def
+VREW_Mutation_Randomizer.label,随机突变,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_Mutation_Randomizer.description,这种基因的携带者将会随机获得1-3个突变基因。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionRush.label,污染刺激,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionRush.description,这种基因的携带者在暴露于污染环境中时，其移动速度和意识将会得到强化。那些战斗用的基因改造巨型虫族身上也拥有类似的基因。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionRegeneration.label,污染再生,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionRegeneration.description,这种基因的携带者在暴露于污染环境中时，其伤口愈合速度将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionRage.label,污染狂怒,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionRage.description,这种基因的携带者在暴露于污染环境中时，其近战伤害将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionSustenance.label,污染给养,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionSustenance.description,这种基因的携带者在暴露于污染环境中时，能够直接从空气中补给养分，其饥饿速率将得到抑制。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionCognition.label,污染速学,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionCognition.description,这种基因的携带者在暴露于污染环境中时，其学习能力将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionNumbness.label,污染止痛,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionNumbness.description,这种基因的携带者在暴露于污染环境中时，其痛感将会得到抑制。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionHappiness.label,污染愉悦,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionHappiness.description,这种基因的携带者在暴露于污染环境中时，将会得到令人愉悦的心情加成。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionProductivity.label,污染勤工,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionProductivity.description,这种基因的携带者在暴露于污染环境中时，其工作速度将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionPsySensitivity.label,污染灵觉,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionPsySensitivity.description,这种基因的携带者在暴露于污染环境中时，其心灵敏感度将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionFertility.label,污染繁衍,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionFertility.description,这种基因的携带者在暴露于污染环境中时，其生育能力将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionAccuracy.label,污染神射,label,GeneDef/GeneDefs_Mutations.xml,def
+VREW_PollutionAccuracy.description,这种基因的携带者在暴露于污染环境中时，其射击精度将会得到强化。,description,GeneDef/GeneDefs_Mutations.xml,def
+VRE_ToxAbsorption.label,tox absorption,label,HediffDef/Hediffs.xml,def
+VRE_ToxAbsorption.description,"Directly absorbing toxic gases through the skin, increasing the speed at which pollution is satisfied for various pollution-related genes.",description,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.label,污染再生,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.description,由于暴露于污染环境中，此人的伤口愈合速度正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.descriptionShort,由于暴露于污染环境中，此人的伤口愈合速度正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRegeneration.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.label,污染狂怒,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.description,由于暴露于污染环境中，此人的近战伤害正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.descriptionShort,由于暴露于污染环境中，此人的近战伤害正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionRage.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.label,污染给养,label,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.description,由于暴露于污染环境中，此人的饥饿速率正逐渐得到抑制。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.descriptionShort,由于暴露于污染环境中，此人的饥饿速率正逐渐得到抑制。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionSustenance.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.label,污染速学,label,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.description,由于暴露于污染环境中，此人的全局学习速度正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.descriptionShort,由于暴露于污染环境中，此人的全局学习速度正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionCognition.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.label,污染止痛,label,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.description,由于暴露于污染环境中，此人的痛感正逐渐得到抑制。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.descriptionShort,由于暴露于污染环境中，此人的痛感正逐渐得到抑制。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionNumbness.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.label,污染愉悦,label,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.description,由于暴露于污染环境中，此人的心情正逐渐提高。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.descriptionShort,由于暴露于污染环境中，此人的心情正逐渐提高。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionHappiness.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.label,污染勤工,label,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.description,由于暴露于污染环境中，此人的全局工作速度正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.descriptionShort,由于暴露于污染环境中，此人的全局工作速度正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionProductivity.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.label,污染灵觉,label,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.description,由于暴露于污染环境中，此人的心灵敏感度正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.descriptionShort,由于暴露于污染环境中，此人的心灵敏感度正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionPsySensitivity.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.label,污染繁衍,label,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.description,由于暴露于污染环境中，此人的生育能力正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.descriptionShort,由于暴露于污染环境中，此人的生育能力正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionFertility.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.label,污染神射,label,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.description,由于暴露于污染环境中，此人的射击精度正逐渐得到强化。,description,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.descriptionShort,由于暴露于污染环境中，此人的射击精度正逐渐得到强化。,descriptionShort,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.stages.0.label,较轻,label,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.stages.1.label,中等,label,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.stages.2.label,严重,label,HediffDef/Hediffs.xml,def
+VRE_PollutionAccuracy.stages.3.label,失效,label,HediffDef/Hediffs.xml,def
+VRE_BurnBarrel.label,焚污桶,label,ThingDef/Buildings_Furniture.xml,def
+VRE_BurnBarrel.description,用于焚烧处理有毒垃圾的坚固金属桶。由于有毒垃圾会因高温而分解出毒气并污染周遭环境，污骸种很喜欢用它来创造出对自身有利的条件。,description,ThingDef/Buildings_Furniture.xml,def
+VRE_PollutionHappinessThoughts.stages.0.label,污染愉悦（最高）,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.0.description,身体发肤，受之污染。毒血腐精，奔流不息！,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.1.label,污染愉悦（轻微）,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.1.description,我喜欢这种污染与毒素随血液流经全身的感觉。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.2.label,污染愉悦（中等）,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.2.description,污染与毒素是我强大的泉源，沉浸于其中的感觉是如此美妙。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.3.label,污染愉悦（失效）,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VRE_PollutionHappinessThoughts.stages.3.description,真是无趣的环境。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREW_Mutations.label,突变,VREW_Mutations.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VREW_Mutation_Randomizer.description,这种基因的携带者将会随机获得1-3个突变基因。,VREW_Mutation_Randomizer.description,GeneDef/GeneDef.xml,def
+VREW_Mutation_Randomizer.label,随机突变,VREW_Mutation_Randomizer.label,GeneDef/GeneDef.xml,def
+VREW_PollutionAccuracy.description,这种基因的携带者在暴露于污染环境中时，其射击精度将会得到强化。,VREW_PollutionAccuracy.description,GeneDef/GeneDef.xml,def
+VREW_PollutionAccuracy.label,污染神射,VREW_PollutionAccuracy.label,GeneDef/GeneDef.xml,def
+VREW_PollutionCognition.description,这种基因的携带者在暴露于污染环境中时，其学习能力将会得到强化。,VREW_PollutionCognition.description,GeneDef/GeneDef.xml,def
+VREW_PollutionCognition.label,污染速学,VREW_PollutionCognition.label,GeneDef/GeneDef.xml,def
+VREW_PollutionFertility.description,这种基因的携带者在暴露于污染环境中时，其生育能力将会得到强化。,VREW_PollutionFertility.description,GeneDef/GeneDef.xml,def
+VREW_PollutionFertility.label,污染繁衍,VREW_PollutionFertility.label,GeneDef/GeneDef.xml,def
+VREW_PollutionHappiness.description,这种基因的携带者在暴露于污染环境中时，将会得到令人愉悦的心情加成。,VREW_PollutionHappiness.description,GeneDef/GeneDef.xml,def
+VREW_PollutionHappiness.label,污染愉悦,VREW_PollutionHappiness.label,GeneDef/GeneDef.xml,def
+VREW_PollutionNumbness.description,这种基因的携带者在暴露于污染环境中时，其痛感将会得到抑制。,VREW_PollutionNumbness.description,GeneDef/GeneDef.xml,def
+VREW_PollutionNumbness.label,污染止痛,VREW_PollutionNumbness.label,GeneDef/GeneDef.xml,def
+VREW_PollutionProductivity.description,这种基因的携带者在暴露于污染环境中时，其工作速度将会得到强化。,VREW_PollutionProductivity.description,GeneDef/GeneDef.xml,def
+VREW_PollutionProductivity.label,污染勤工,VREW_PollutionProductivity.label,GeneDef/GeneDef.xml,def
+VREW_PollutionPsySensitivity.description,这种基因的携带者在暴露于污染环境中时，其心灵敏感度将会得到强化。,VREW_PollutionPsySensitivity.description,GeneDef/GeneDef.xml,def
+VREW_PollutionPsySensitivity.label,污染灵觉,VREW_PollutionPsySensitivity.label,GeneDef/GeneDef.xml,def
+VREW_PollutionRage.description,这种基因的携带者在暴露于污染环境中时，其近战伤害将会得到强化。,VREW_PollutionRage.description,GeneDef/GeneDef.xml,def
+VREW_PollutionRage.label,污染狂怒,VREW_PollutionRage.label,GeneDef/GeneDef.xml,def
+VREW_PollutionRegeneration.description,这种基因的携带者在暴露于污染环境中时，其伤口愈合速度将会得到强化。,VREW_PollutionRegeneration.description,GeneDef/GeneDef.xml,def
+VREW_PollutionRegeneration.label,污染再生,VREW_PollutionRegeneration.label,GeneDef/GeneDef.xml,def
+VREW_PollutionRush.description,这种基因的携带者在暴露于污染环境中时，其移动速度和意识将会得到强化。那些战斗用的基因改造巨型虫族身上也拥有类似的基因。,VREW_PollutionRush.description,GeneDef/GeneDef.xml,def
+VREW_PollutionRush.label,污染刺激,VREW_PollutionRush.label,GeneDef/GeneDef.xml,def
+VREW_PollutionSustenance.description,这种基因的携带者在暴露于污染环境中时，能够直接从空气中补给养分，其饥饿速率将得到抑制。,VREW_PollutionSustenance.description,GeneDef/GeneDef.xml,def
+VREW_PollutionSustenance.label,污染给养,VREW_PollutionSustenance.label,GeneDef/GeneDef.xml,def
+VRE_Instability_Extreme.description,这种基因的携带者相较正常人维生所需进食量大幅减少，但代价是其细胞复制能力崩解失稳。,VRE_Instability_Extreme.description,GeneDef/GeneDef.xml,def
+VRE_Instability_Extreme.label,细胞崩解,VRE_Instability_Extreme.label,GeneDef/GeneDef.xml,def
+VRE_Instability_Nominal.description,这种基因的携带者相较正常人维生所需进食量略微减少，但代价是其细胞复制能力轻微失稳。,VRE_Instability_Nominal.description,GeneDef/GeneDef.xml,def
+VRE_Instability_Nominal.label,细胞失稳,VRE_Instability_Nominal.label,GeneDef/GeneDef.xml,def
+VRE_Instability_Progressive.description,这种基因的携带者的遗传密码会随着后代不断诞生而变得愈发不稳定。,VRE_Instability_Progressive.description,GeneDef/GeneDef.xml,def
+VRE_Instability_Progressive.label,细胞渐溃,VRE_Instability_Progressive.label,GeneDef/GeneDef.xml,def
+VRE_ToxAbsorption.description,这种基因的携带者有着可通过皮肤直接吸收毒气的奇特能力。这种基因本身并不具有任何效果，需要与突变类污染基因相搭配才能发挥作用。,VRE_ToxAbsorption.description,GeneDef/GeneDef.xml,def
+VRE_ToxAbsorption.label,毒气吸收,VRE_ToxAbsorption.label,GeneDef/GeneDef.xml,def
+VRE_PollutionAccuracy.description,由于暴露于污染环境中，此人的射击精度正逐渐得到强化。,VRE_PollutionAccuracy.description,HediffDef/HediffDef.xml,def
+VRE_PollutionAccuracy.descriptionShort,由于暴露于污染环境中，此人的射击精度正逐渐得到强化。,VRE_PollutionAccuracy.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionAccuracy.label,污染神射,VRE_PollutionAccuracy.label,HediffDef/HediffDef.xml,def
+VRE_PollutionAccuracy.stages.0.label,较轻,VRE_PollutionAccuracy.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionAccuracy.stages.1.label,中等,VRE_PollutionAccuracy.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionAccuracy.stages.2.label,严重,VRE_PollutionAccuracy.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionAccuracy.stages.3.label,失效,VRE_PollutionAccuracy.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.description,由于暴露于污染环境中，此人的全局学习速度正逐渐得到强化。,VRE_PollutionCognition.description,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.descriptionShort,由于暴露于污染环境中，此人的全局学习速度正逐渐得到强化。,VRE_PollutionCognition.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.label,污染速学,VRE_PollutionCognition.label,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.stages.0.label,较轻,VRE_PollutionCognition.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.stages.1.label,中等,VRE_PollutionCognition.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.stages.2.label,严重,VRE_PollutionCognition.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionCognition.stages.3.label,失效,VRE_PollutionCognition.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.description,由于暴露于污染环境中，此人的生育能力正逐渐得到强化。,VRE_PollutionFertility.description,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.descriptionShort,由于暴露于污染环境中，此人的生育能力正逐渐得到强化。,VRE_PollutionFertility.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.label,污染繁衍,VRE_PollutionFertility.label,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.stages.0.label,较轻,VRE_PollutionFertility.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.stages.1.label,中等,VRE_PollutionFertility.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.stages.2.label,严重,VRE_PollutionFertility.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionFertility.stages.3.label,失效,VRE_PollutionFertility.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.description,由于暴露于污染环境中，此人的心情正逐渐提高。,VRE_PollutionHappiness.description,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.descriptionShort,由于暴露于污染环境中，此人的心情正逐渐提高。,VRE_PollutionHappiness.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.label,污染愉悦,VRE_PollutionHappiness.label,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.stages.0.label,较轻,VRE_PollutionHappiness.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.stages.1.label,中等,VRE_PollutionHappiness.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.stages.2.label,严重,VRE_PollutionHappiness.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionHappiness.stages.3.label,失效,VRE_PollutionHappiness.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.description,由于暴露于污染环境中，此人的痛感正逐渐得到抑制。,VRE_PollutionNumbness.description,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.descriptionShort,由于暴露于污染环境中，此人的痛感正逐渐得到抑制。,VRE_PollutionNumbness.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.label,污染止痛,VRE_PollutionNumbness.label,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.stages.0.label,较轻,VRE_PollutionNumbness.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.stages.1.label,中等,VRE_PollutionNumbness.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.stages.2.label,严重,VRE_PollutionNumbness.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionNumbness.stages.3.label,失效,VRE_PollutionNumbness.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.description,由于暴露于污染环境中，此人的全局工作速度正逐渐得到强化。,VRE_PollutionProductivity.description,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.descriptionShort,由于暴露于污染环境中，此人的全局工作速度正逐渐得到强化。,VRE_PollutionProductivity.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.label,污染勤工,VRE_PollutionProductivity.label,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.stages.0.label,较轻,VRE_PollutionProductivity.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.stages.1.label,中等,VRE_PollutionProductivity.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.stages.2.label,严重,VRE_PollutionProductivity.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionProductivity.stages.3.label,失效,VRE_PollutionProductivity.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.description,由于暴露于污染环境中，此人的心灵敏感度正逐渐得到强化。,VRE_PollutionPsySensitivity.description,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.descriptionShort,由于暴露于污染环境中，此人的心灵敏感度正逐渐得到强化。,VRE_PollutionPsySensitivity.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.label,污染灵觉,VRE_PollutionPsySensitivity.label,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.stages.0.label,较轻,VRE_PollutionPsySensitivity.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.stages.1.label,中等,VRE_PollutionPsySensitivity.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.stages.2.label,严重,VRE_PollutionPsySensitivity.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionPsySensitivity.stages.3.label,失效,VRE_PollutionPsySensitivity.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.description,由于暴露于污染环境中，此人的近战伤害正逐渐得到强化。,VRE_PollutionRage.description,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.descriptionShort,由于暴露于污染环境中，此人的近战伤害正逐渐得到强化。,VRE_PollutionRage.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.label,污染狂怒,VRE_PollutionRage.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.stages.0.label,较轻,VRE_PollutionRage.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.stages.1.label,中等,VRE_PollutionRage.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.stages.2.label,严重,VRE_PollutionRage.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRage.stages.3.label,失效,VRE_PollutionRage.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.description,由于暴露于污染环境中，此人的伤口愈合速度正逐渐得到强化。,VRE_PollutionRegeneration.description,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.descriptionShort,由于暴露于污染环境中，此人的伤口愈合速度正逐渐得到强化。,VRE_PollutionRegeneration.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.label,污染再生,VRE_PollutionRegeneration.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.stages.0.label,较轻,VRE_PollutionRegeneration.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.stages.1.label,中等,VRE_PollutionRegeneration.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.stages.2.label,严重,VRE_PollutionRegeneration.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionRegeneration.stages.3.label,失效,VRE_PollutionRegeneration.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.description,由于暴露于污染环境中，此人的饥饿速率正逐渐得到抑制。,VRE_PollutionSustenance.description,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.descriptionShort,由于暴露于污染环境中，此人的饥饿速率正逐渐得到抑制。,VRE_PollutionSustenance.descriptionShort,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.label,污染给养,VRE_PollutionSustenance.label,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.stages.0.label,较轻,VRE_PollutionSustenance.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.stages.1.label,中等,VRE_PollutionSustenance.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.stages.2.label,严重,VRE_PollutionSustenance.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionSustenance.stages.3.label,失效,VRE_PollutionSustenance.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_BurnBarrel.description,用于焚烧处理有毒垃圾的坚固金属桶。由于有毒垃圾会因高温而分解出毒气并污染周遭环境，污骸种很喜欢用它来创造出对自身有利的条件。,VRE_BurnBarrel.description,ThingDef/ThingDef.xml,def
+VRE_BurnBarrel.label,焚污桶,VRE_BurnBarrel.label,ThingDef/ThingDef.xml,def
+VRE_PollutionHappinessThoughts.stages.0.description,身体发肤，受之污染。毒血腐精，奔流不息！,VRE_PollutionHappinessThoughts.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.0.label,污染愉悦（最高）,VRE_PollutionHappinessThoughts.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.1.description,我喜欢这种污染与毒素随血液流经全身的感觉。,VRE_PollutionHappinessThoughts.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.1.label,污染愉悦（轻微）,VRE_PollutionHappinessThoughts.stages.1.label,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.2.description,污染与毒素是我强大的泉源，沉浸于其中的感觉是如此美妙。,VRE_PollutionHappinessThoughts.stages.2.description,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.2.label,污染愉悦（中等）,VRE_PollutionHappinessThoughts.stages.2.label,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.3.description,真是无趣的环境。,VRE_PollutionHappinessThoughts.stages.3.description,ThoughtDef/ThoughtDef.xml,def
+VRE_PollutionHappinessThoughts.stages.3.label,污染愉悦（失效）,VRE_PollutionHappinessThoughts.stages.3.label,ThoughtDef/ThoughtDef.xml,def

@@ -1,324 +1,552 @@
 key,text,tag,file,type
-VRE_ManageGenelines,Manage genelines,VRE_ManageGenelines,Keys.xml,keyed
-VRE_ManageGenelinesDesc,Change the currently selected geneline or create new genelines.,VRE_ManageGenelinesDesc,Keys.xml,keyed
-VRE_EditGeneline,Edit geneline,VRE_EditGeneline,Keys.xml,keyed
-VRE_GenelineName,Geneline {0},VRE_GenelineName,Keys.xml,keyed
-VRE_DeleteThisGeneline,Delete this geneline. Removing it will result in all insectors with this geneline immediately entering the metapod stage and turning into baseline insectors.,VRE_DeleteThisGeneline,Keys.xml,keyed
-VRE_CreateGeneline,Create a new geneline,VRE_CreateGeneline,Keys.xml,keyed
-VRE_CreateGenelineExplanation,You can edit existing genelines or create a brand new geneline. Remember that changing a geneline will require your insectors to enter a metapod stage which will last 24 hours.,VRE_CreateGenelineExplanation,Keys.xml,keyed
-VRE_GenelineNameCannotBeEmpty,Geneline name cannot be empty.,VRE_GenelineNameCannotBeEmpty,Keys.xml,keyed
-VRE_MessageConflictingGenesPresent,Cannot save geneline with multiple conflicting genes.,VRE_MessageConflictingGenesPresent,Keys.xml,keyed
-VRE_Evolutions,Evolutions,VRE_Evolutions,Keys.xml,keyed
-VRE_EvolutionsDesc,Evolutions,VRE_EvolutionsDesc,Keys.xml,keyed
-VRE_Degrades,Degrades,VRE_Degrades,Keys.xml,keyed
-VRE_DegradesDesc,text.todo,VRE_DegradesDesc,Keys.xml,keyed
-VRE_SaveGeneline,Save geneline,VRE_SaveGeneline,Keys.xml,keyed
-VRE_NeedEqualAmount,Needs equal amount of evolutions and degrades.,VRE_NeedEqualAmount,Keys.xml,keyed
-VRE_ChangingGenelineExplanation,"Changing the genes of a geneline will cause all insectors that are a part of that geneline to enter the metapod stage. The metapod stage will last 24 hours, during which the insectors will be unavailable.",VRE_ChangingGenelineExplanation,Keys.xml,keyed
-VRE_CannotSave,Cannot save: {0},VRE_CannotSave,Keys.xml,keyed
-VRE_ChangeTo,Change to: {0},VRE_ChangeTo,Keys.xml,keyed
-VRE_DeleteGenelineConfirmation,"You are about to remove a geneline that’s used by some of your colonists. Removing it will result in these insectors immediately entering the metapod stage and turning into baseline insectors.
-Insector colonists that will be affected:
+VRE_DegradesDesc,"Drawbacks in the genetic composition, counterbalancing the strong evolutions.",VRE_DegradesDesc,Keys.xml,keyed
+VRE_EvolutionsDesc,"Improvements to the genetic composition, providing strong positive effects.",VRE_EvolutionsDesc,Keys.xml,keyed
+VRE_GenelinesDesc,Genetic blueprints with biologically coded evolutions and degrades.,VRE_GenelinesDesc,Keys.xml,keyed
+VREInsector_WingPoweredJump.label,振翅长跃,label,AbilityDef/Abilities.xml,def
+VREInsector_WingPoweredJump.description,使用背后的翅膀跳跃到远处。,description,AbilityDef/Abilities.xml,def
+VREInsector_WingPoweredJump.verbProperties.label,使用昆虫跳跃,label,AbilityDef/Abilities.xml,def
+VRE_InsectorPlayerTribe.label,新巢穴,label,FactionDef/Factions_Player.xml,def
+VRE_InsectorPlayerTribe.description,一个异虫种部落。,description,FactionDef/Factions_Player.xml,def
+VRE_InsectorPlayerTribe.pawnSingular,巢穴成员,pawnSingular,FactionDef/Factions_Player.xml,def
+VRE_InsectorPlayerTribe.pawnsPlural,巢穴成员,pawnsPlural,FactionDef/Factions_Player.xml,def
+VRE_BugBlood.label,虫族血液,label,GeneDef/GeneDefs_Blood.xml,def
+VRE_BugBlood.description,这种基因的携带者有着颜色泛绿的血液，看起来就像虫族一样。,description,GeneDef/GeneDefs_Blood.xml,def
+VRE_InsectSkin.label,虫族甲肤,label,GeneDef/GeneDefs_Bodies.xml,def
+VRE_InsectSkin.description,这种基因的携带者皮肤表层覆有较厚的外壳，虽然可以弹开利器攻击，但因质地脆弱而难以抵御钝器伤害。,description,GeneDef/GeneDefs_Bodies.xml,def
+VRE_InsectAntennae.label,虫族触角,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_InsectAntennae.description,这种基因的携带者额头上方会长出两根类似虫族的小触角，没有任何功能。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_EvolutionGene.label,异虫种进化,label,GeneCategoryDef/GeneDefs_Evolutions.xml,def
+VRE_Hiveglands.label,筑巢腺体,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Hiveglands.description,这种基因的携带者长有能大幅提高自身建造速度的特殊腺体。不过，他们在建造任何东西时都会产生满地的污物。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_CompoundEyes.label,复眼,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_CompoundEyes.description,这种基因的携带者感光器官由大量独立的小眼组成，他们不仅具有相当广阔的视界，还能察觉到极快的动作以及辨别远方物体的细节。他们的视觉能力和使用远程武器时的射程得到了大幅提高。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_VocalGlands.label,悦音腺体,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_VocalGlands.description,这种基因的携带者长有能完美模拟人类声音的特殊发声器，其韵调对大部分人而言都是相当悦耳动听的。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_AntimicrobialPeptides.label,抗菌肽,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_AntimicrobialPeptides.description,这种基因的携带者伤口愈合速度比正常人快两倍，且能更容易地从感染和疾病中恢复过来。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_InsectWings.label,虫族翼翅,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_InsectWings.description,这种基因的携带者背后长出了一对类似虫族的翅膀，这使得他们能以更快的速度移动，且不会受到地形带来的移动速度惩罚。他们还可以借助翅膀滑翔很长的距离。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_InsectMandibles.label,虫族钳颚,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_InsectMandibles.description,这种基因的携带者长有类似虫族的钳颚。这对咬合力相当出色的钳颚不仅可以大幅提高他们的进食速度，在手无寸铁时还能用来战斗。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_RobustMidgut.label,强健中肠,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_RobustMidgut.description,这种基因的携带者长有多褶中肠，其对生食的消化率远高于正常人。具体而言：他们进食生食所获得的营养等同于进食其烹饪产物。他们不在意生食的味道，也不会食物中毒。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_HighGreyMatter.label,灰质激增,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_HighGreyMatter.description,这种基因的携带者大脑灰质含量激增，能以极快的速度掌握新信息、分析过往经历以及从中吸取经验。他们的学习速度要比正常人快得多。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_MegaspiderHorns.label,巨型蜘蛛角,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_MegaspiderHorns.description,这种基因的携带者额头上方会长出两根类似巨型蜘蛛的角。这对威武有力的角不仅可以小幅提高他们的采矿速度，在手无寸铁时还能用来战斗。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_DetoxifierTubules.label,排毒小管,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_DetoxifierTubules.description,这种基因的携带者体内长有持续超频工作的马氏小管，能让他们在剧毒环境中自如行动，且不会受到任何相关负面效果的影响。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_HypothermicSlowdown.label,低温迟缓,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_HypothermicSlowdown.description,这种基因的携带者不会患上低温症，取而代之的是一种叫做“低温迟缓”的特殊生理状态，使他们能在极冷的环境中生存。尽管气温严寒，但他们的体内循环系统会自动适应这个环境，以防止自身的体液结冰。处于此状态的他们身体机能会减弱，直到气温回暖。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SlowedLifeCycle.label,长生命期,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SlowedLifeCycle.description,这种基因的携带者不会患上癌症肿瘤、背痛、白内障、阿尔茨海默症等老年疾病，且成年以后的衰老速度将减半。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_HardenedChitin.label,硬化甲壳,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_HardenedChitin.description,这种基因的携带者长有厚重的甲壳质外骨骼，他们不仅对各种伤害具有更高的抗性，遭受攻击后产生的抑止减速效果也将减半。作为代价，他们的移动速度要比正常人更慢。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SensitiveBrainGoop.label,敏感脑黏液,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SensitiveBrainGoop.description,这种基因的携带者大脑周围充盈着某种性质不稳定的黏液，能大幅提高他们的心灵敏感度。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Serotonin.label,血清素,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Serotonin.description,这种基因的携带者会大量分泌血清素。血清素能使他们沉浸于无穷的极乐中，不过代价则是会降低意识并变得更加好斗。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Heatshock.label,热休克,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Heatshock.description,这种基因的携带者暴露于高温时，体内会合成一种特殊的热休克蛋白。这使得他们可以在最为酷热的环境中生存和活动，但所需进食量也相应增加了。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_JellySacks.label,哺胶囊,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_JellySacks.description,这种基因的携带者下腹部长有巨大的虫胶囊，可以定期产出宝贵的虫胶。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SpawningSack.label,孕育囊,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SpawningSack.description,这种基因的携带者下腹部长有巨大的虫王胶囊。这会提高他们的生育能力，且可以像正常人一样怀孕。他们孕育后代的速度也要比正常人快一些。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Parthenogenesis.label,孤雌生殖,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_Parthenogenesis.description,这种基因的携带者能在不与异性结合的情况下自我受孕。他们会将由生殖器官创造的胎儿储存在与产卵器相似的生物结构中，一直到分娩前为止。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_CuticleShell.label,角质御疾,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_CuticleShell.description,这种基因的携带者长有较薄的角质外骨骼防护层，能阻止病原体侵入体内，由此免疫流感、疟疾等常见的疾病。对伤口感染无效。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SpelopedeHorn.label,洞穴阔步虫角,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_SpelopedeHorn.description,这种基因的携带者额头上方会长出类似洞穴阔步虫的独角。这根粗壮的角可以提高他们的采矿速度，但无法用来战斗。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_RipperBlades.label,撕裂镰刃,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_RipperBlades.description,这种基因的携带者双手被长长的镰刃所取代。这对如同刀锋般致命的镰刃会降低他们的操作能力，但在战斗中可以轻易地将身着装甲的敌人撕成碎片。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Evolutions.xml,def
+VRE_InsectorCosmeticGene.label,基因化妆品,label,GeneCategoryDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_CompoundEyes_Cosmetic.label,复眼、化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_CompoundEyes_Cosmetic.description,这种基因的携带者有许多独立的感光单元，使它们能够看到多个方向，注意到非常快速的运动并识别远处的细节。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_OcelliEyes_Cosmetic.label,单眼，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_OcelliEyes_Cosmetic.description,该基因的携带者具有由单个晶状体组成的光学装置，并且没有复杂的视网膜。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_InsectAntennae_Cosmetic.label,昆虫触角、化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_InsectAntennae_Cosmetic.description,这种基因的携带者在头顶长出小触角。这些触角没有任何已知的功能，可以安全地假设它们仅用于装饰。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_VatGrownInsectoidSkin_Cosmetic.label,缸内生长的类昆虫皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_VatGrownInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于缸中生长的昆虫的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_MegaspiderInsectoidSkin_Cosmetic.label,巨蜘蛛类昆虫皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_MegaspiderInsectoidSkin_Cosmetic.description,该基因的携带者会产生类似于大蜘蛛的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_MegascarabInsectoidSkin_Cosmetic.label,巨型圣甲虫类昆虫皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_MegascarabInsectoidSkin_Cosmetic.description,该基因的携带者会产生类似于巨型圣甲虫的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_SpelopedeInsectoidSkin_Cosmetic.label,斯佩洛德类昆虫皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_SpelopedeInsectoidSkin_Cosmetic.description,该基因的携带者会产生与黑斑足鱼类似的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_NuchadusInsectoidSkin_Cosmetic.label,努查德基因皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_NuchadusInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Nuchadus 基因系昆虫的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_ChelisInsectoidSkin_Cosmetic.label,整个唇部的皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_ChelisInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Chelis 基因系昆虫的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_KemiaInsectoidSkin_Cosmetic.label,凯米亚皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_KemiaInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Kemia 基因系昆虫的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_XanidesInsectoidSkin_Cosmetic.label,Xaniides 基因皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_XanidesInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Xanides 基因系昆虫的色素。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_InsectWings_Cosmetic.label,昆虫翅膀，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_InsectWings_Cosmetic.description,这种基因的携带者在躯干后面长出巨大的昆虫般的翅膀。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_InsectMandibles_Cosmetic.label,昆虫下颌骨，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_InsectMandibles_Cosmetic.description,这种基因的携带者有非常强壮的、类似昆虫的下颌骨。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_MegaspiderHorns_Cosmetic.label,巨型蜘蛛 角，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_MegaspiderHorns_Cosmetic.description,这种基因的携带者从额头上长出两个强大的角，类似于在生物工程巨蜘蛛上发现的。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_JellySacks_Cosmetic.label,果冻袋、化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_JellySacks_Cosmetic.description,该基因携带者的下腹部有巨大的果冻袋。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_SpawningSack_Cosmetic.label,产卵袋、化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_SpawningSack_Cosmetic.description,该基因携带者的下腹部有巨大的蜂王浆袋。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_SpelopedeHorn_Cosmetic.label,斜角喇叭，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_SpelopedeHorn_Cosmetic.description,这种基因的携带者在头骨中部长出一个独特的、厚实的角，类似于生物工程改造的坡足鱼上发现的角。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Eyes_Red_Cosmetic.label,红眼睛，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Eyes_Red_Cosmetic.description,这种基因的携带者有深红色的眼睛。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Eyes_Gray_Cosmetic.label,灰色的眼睛，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Eyes_Gray_Cosmetic.description,该基因的携带者有浅白灰色的眼睛。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Headbone_MiniHorns_Cosmetic.label,迷你 喇叭，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Headbone_MiniHorns_Cosmetic.description,该基因的携带者会从额头上长出两个小角。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Headbone_CenterHorn_Cosmetic.label,中心喇叭，化妆品,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_Headbone_CenterHorn_Cosmetic.description,这种基因的携带者会长出一个从前额中央突出的角。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_GenelineCosmetics.xml,def
+VRE_GenelineEvolution.label,基因种系进化,label,GeneDef/GeneDefs_GenelineEvolution.xml,def
+VRE_GenelineEvolution.description,这种基因的携带者可以按照自己的想法定制并形成具有独特进化/退化基因的不同种系。,description,GeneDef/GeneDefs_GenelineEvolution.xml,def
+VRE_InsectFlesh.label,虫族肉体,label,GeneDef/GeneDefs_Meats.xml,def
+VRE_InsectFlesh.description,这种基因的携带者被屠宰后将产出虫肉而不是人肉，食用虫肉对他们而言与吃人肉无异。,description,GeneDef/GeneDefs_Meats.xml,def
+VRE_InsectPheromones.label,虫族信息素,label,GeneDef/GeneDefs_Misc.xml,def
+VRE_InsectPheromones.description,这种基因的携带者可以向体外分泌特殊的信息素，使得他们能与野生的虫族和平共处。只要他们不主动激怒虫族，虫族也不会攻击他们。,description,GeneDef/GeneDefs_Misc.xml,def
+VRE_MutationGene.label,异虫种退化,label,GeneCategoryDef/GeneDefs_Mutations.xml,def
+VRE_OcelliEyes.label,单眼,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_OcelliEyes.description,这种基因的携带者感光器官仅由单一的晶状体组成，他们不具有结构精细的视网膜，几乎与盲人无异。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_VocalChitters.label,残音尖鸣,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_VocalChitters.description,这种基因的携带者声带结构收窄成小口，并附在了骨头上。他们丧失了正常的语言能力，只能发出难以理解的尖鸣声。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Immunodeficiency.label,免疫缺陷,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Immunodeficiency.description,这种基因的携带者伤口愈合速度只有正常人的一半，且因免疫能力较差而更容易死于感染和疾病。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_InflexibleJoints.label,关节僵化,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_InflexibleJoints.description,这种基因的携带者因关节僵化而无法灵活移动，且受地形带来的移动速度惩罚将变为原本的两倍。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_InefficientMidgut.label,虚弱中肠,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_InefficientMidgut.description,这种基因的携带者长有虚弱且低效的中肠，很难消化食物并吸收营养。他们比正常人饿的更快，但能吃下更多的食物。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_PorousSkin.label,坑洼皮肤,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_PorousSkin.description,这种基因的携带者皮肤表面布满了坑坑洼洼的毛孔，看起来丑陋至极。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_LowGreyMatter.label,灰质稀少,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_LowGreyMatter.description,这种基因的携带者大脑灰质含量稀少，难以接收新信息、评估自己做出的决定以及从中吸取经验。他们的学习速度要比正常人慢得多，且心灵敏感度也大幅降低了。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_VestigialTubules.label,萎缩小管,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_VestigialTubules.description,这种基因的携带者体内长有因萎缩退化而丧失机能的马氏小管，无法正常滤净毒素。他们身处有毒环境中时更容易死亡。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_HypothermicHibernation.label,低温冬眠,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_HypothermicHibernation.description,这种基因的携带者暴露于低温时，将陷入“低温冬眠”状态。他们的身体机能会逐渐丧失，直到完全沉睡。虽然能使他们不被冻伤，但也会失去行动能力。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_RapidLifeCycle.label,短生命期,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_RapidLifeCycle.description,这种基因的携带者会比正常人更早患上癌症肿瘤、背痛、白内障、阿尔茨海默症等老年疾病，且年龄越大，衰老速度就越快。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_WeakenedChitin.label,薄脆甲壳,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_WeakenedChitin.description,这种基因的携带者长有较薄、坑洼且脆弱的甲壳质外骨骼，他们对各种伤害的抗性大幅降低，但能以更快的速度移动。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Heatstress.label,热应激,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Heatstress.description,这种基因的携带者暴露于高温时，将陷入“热应激”状态。这不仅会引起蛋白质变性、烧伤、疼痛以及严重恐火，还会降低意识和移动能力。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Dormant.label,蛰眠,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Dormant.description,这种基因的携带者大部分时间都处于“蛰眠”状态。他们变得不再活跃和好斗，陷入精神崩溃时也必定为非暴力类型。他们的新陈代谢比正常人更慢，所需进食量也相应降低了。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_LowOctopamine.label,章胺稀少,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_LowOctopamine.description,这种基因的携带者只能分泌极少量的章胺。这不仅会使他们性欲衰退，还会感到非常抑郁。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_PollutionDependency.label,污染依赖,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_PollutionDependency.description,这种基因的携带者需定期暴露于污染环境中才能够生存。如果5天没有接触污染，他们就会因缺乏污染而感到痛苦。在30天后基因携带者会陷入昏迷。在60天后基因携带者会死亡。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_ProteinDenaturation.label,蛋白质变性,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_ProteinDenaturation.description,这种基因的携带者体内蛋白质极容易因紫外线照射而变性，从而扰乱细胞的生理过程。他们对日光非常敏感，且皮肤表面干燥轻薄的甲壳质更容易受火焰引燃。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Stenothermic.label,狭温生物,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_Stenothermic.description,这种基因的携带者最高/低舒适温度范围狭窄，很容易受到温度变化的影响。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_AcidBlood.label,酸毒血液,label,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_AcidBlood.description,这种基因的携带者血液中蕴含剧毒。当他们流血时会释放大量毒气，且死亡后会像质溶器一样溶解与身体接触的装备。,description,VanillaRacesExpandedInsector.GenelineGeneDef/GeneDefs_Mutations.xml,def
+VRE_InsectJellyDependency.label,虫胶依赖,label,GeneDef/GeneDefs_Needs.xml,def
+VRE_InsectJellyDependency.description,这种基因的携带者需定期摄取虫胶才能够生存。如果5天没有摄入虫胶，他们就会因缺乏虫胶而感到痛苦。在30天后基因携带者会陷入昏迷。在60天后基因携带者会死亡。,description,GeneDef/GeneDefs_Needs.xml,def
+VRE_ChestburstPregnancy.label,破胸妊娠,label,GeneDef/GeneDefs_Reproduction.xml,def
+VRE_ChestburstPregnancy.description,这种基因的携带者不会在自己的体内孕育后代。他们会将胎儿植入其他生物体内，无论对方是否愿意。当胎儿发育完全后，便会从胸口处破体而出，被植入者将在痛苦中死去。,description,GeneDef/GeneDefs_Reproduction.xml,def
+VRE_VatGrownInsectoidSkin.label,人工孵化虫族皮肤,label,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_VatGrownInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与人工孵化虫族极为相似的颜色。,description,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_MegaspiderInsectoidSkin.label,巨型蜘蛛皮肤,label,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_MegaspiderInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与巨型蜘蛛极为相似的颜色。,description,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_MegascarabInsectoidSkin.label,巨型甲虫皮肤,label,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_MegascarabInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与巨型甲虫极为相似的颜色。,description,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_SpelopedeInsectoidSkin.label,洞穴阔步虫皮肤,label,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_SpelopedeInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与洞穴阔步虫极为相似的颜色。,description,GeneDef/GeneDefs_SkinColors.xml,def
+VRE_Insector.label,异虫种,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Insector.description,异虫种是某项军方计划的基因改造产物，其目的是为了研究如何让人类也能在环境恶劣且虫族横行的星球上顺利扩张。他们可以按照自己的想法定制并形成能应对各种境况的基因种系，因而具有极强的自给与适应力。他们能与虫族和平共处，并通过将破胸胎儿植入到其他生物体内来繁衍生息。\n\n甲壳质外骨骼、复眼、节肢...异虫种有着许多奇特的生理结构，看起来就像是人类与虫族的杂交体一样。避世孤僻的天性和古怪的外貌让许多人觉得他们是难以沟通的高冷存在。虽然事实并非如此，但异虫种却欣然接受了众多误解与畏惧——毕竟这可以帮助他们在外交与战争中占据有利地位，即使面对最险恶的境况也有机会生存下去。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Insector.descriptionShort,异虫种是某项军方计划的基因改造产物。他们可以按照自己的想法定制并形成能应对各种境况的基因种系，因而具有极强的自给与适应力。他们能与虫族和平共处，并通过将破胸胎儿植入到其他生物体内来繁衍生息。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_InsectMandibles.label,虫族钳颚,label,HediffDef/Hediffs_Attacks.xml,def
+VRE_InsectMandibles.description,这种基因的携带者长有类似虫族的钳颚。这对咬合力相当出色的钳颚不仅可以大幅提高他们的进食速度，在手无寸铁时还能用来战斗。,description,HediffDef/Hediffs_Attacks.xml,def
+VRE_InsectMandibles.comps.0.tools.0.label,昆虫下颌骨,label,HediffDef/Hediffs_Attacks.xml,def
+VRE_HornAttack.label,巨型蜘蛛角,label,HediffDef/Hediffs_Attacks.xml,def
+VRE_HornAttack.description,这对威武有力的角不仅可以小幅提高采矿速度，在手无寸铁时还能用来战斗。,description,HediffDef/Hediffs_Attacks.xml,def
+VRE_HornAttack.comps.0.tools.0.label,巨蜘蛛角,label,HediffDef/Hediffs_Attacks.xml,def
+VRE_RipperBlades.label,撕裂镰刃,label,HediffDef/Hediffs_Attacks.xml,def
+VRE_RipperBlades.description,这种基因的携带者双手被长长的镰刃所取代。这对如同刀锋般致命的镰刃会降低他们的操作能力，但在战斗中可以轻易地将身着装甲的敌人撕成碎片。,description,HediffDef/Hediffs_Attacks.xml,def
+VRE_RipperBlades.comps.0.tools.0.label,裂土刀片,label,HediffDef/Hediffs_Attacks.xml,def
+VRE_AcidBlood.label,酸毒血液,label,HediffDef/Hediffs_Health.xml,def
+VRE_AcidBlood.description,这种基因的携带者血液中蕴含剧毒。当他们流血时会释放大量毒气，且死亡后会像质溶器一样溶解与身体接触的装备。,description,HediffDef/Hediffs_Health.xml,def
+VRE_InefficientMidgut.label,虚弱中肠,label,HediffDef/Hediffs_Hunger.xml,def
+VRE_InefficientMidgut.description,这种基因的携带者长有虚弱且低效的中肠，很难消化食物并吸收营养。他们比正常人饿的更快，但能吃下更多的食物。,description,HediffDef/Hediffs_Hunger.xml,def
+VRE_Dormant.label,蛰眠,label,HediffDef/Hediffs_Hunger.xml,def
+VRE_Dormant.description,这种基因的携带者大部分时间都处于“蛰眠”状态。他们变得不再活跃和好斗，陷入精神崩溃时也必定为非暴力类型。他们的新陈代谢比正常人更慢，所需进食量也相应降低了。,description,HediffDef/Hediffs_Hunger.xml,def
+VRE_Serotonin.label,血清素,label,HediffDef/Hediffs_Mental.xml,def
+VRE_Serotonin.description,这种基因的携带者会大量分泌血清素。血清素能使他们沉浸于无穷的极乐中，不过代价则是会降低意识并变得更加好斗。,description,HediffDef/Hediffs_Mental.xml,def
+VRE_LowOctopamine.label,章胺稀少,label,HediffDef/Hediffs_Mental.xml,def
+VRE_LowOctopamine.description,这种基因的携带者只能分泌极少量的章胺。这不仅会使他们性欲衰退，还会感到非常抑郁。,description,HediffDef/Hediffs_Mental.xml,def
+VREInsector_Hover.label,滑翔,label,HediffDef/Hediffs_Movement.xml,def
+VREInsector_Hover.description,背后的翅膀使此人能以更快的速度移动，且不会受到地形带来的移动速度惩罚。,description,HediffDef/Hediffs_Movement.xml,def
+VRE_PollutionDependencyHediff.label,污染依赖,label,HediffDef/Hediffs_Needs.xml,def
+VRE_PollutionDependencyHediff.description,此人对污染有着基因性化学依赖。如果不定期接触污染，其身体将无法维持健康状态，健康与心情都会持续恶化，直至死亡。,description,HediffDef/Hediffs_Needs.xml,def
+VRE_PollutionDependencyHediff.stages.2.label,不足,label,HediffDef/Hediffs_Needs.xml,def
+VRE_PollutionDependencyHediff.stages.3.overrideLabel,昏迷,overrideLabel,HediffDef/Hediffs_Needs.xml,def
+VRE_InsectJellyDependencyHediff.label,虫胶依赖,label,HediffDef/Hediffs_Needs.xml,def
+VRE_InsectJellyDependencyHediff.description,此人对虫胶有着基因性化学依赖。如果不定期服用虫胶，其身体将无法维持健康状态，健康与心情都会持续恶化，直至死亡。,description,HediffDef/Hediffs_Needs.xml,def
+VRE_InsectJellyDependencyHediff.stages.2.label,不足,label,HediffDef/Hediffs_Needs.xml,def
+VRE_InsectJellyDependencyHediff.stages.3.overrideLabel,昏迷,overrideLabel,HediffDef/Hediffs_Needs.xml,def
+VRE_ChestburstPregnancyHediff.label,破胸胎儿（待植入）,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancyHediff.description,此人在拥有“破胸妊娠”基因的情况下怀孕，需要将胎儿植入其他生物体内。当胎儿发育完全后，便会从胸口处破体而出，被植入者将在痛苦中死去。如果胎儿长时间未被植入（6天），则此状态会自动终止。,description,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim.label,破胸胎儿,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim.description,此单位体内已被植入了破胸胎儿。如果胎儿的妊娠进度达到100%，或此单位在妊娠进度达到90%以上时死亡，胎儿便会从胸口处破体而出。胎儿发育完全需要15天。,description,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim.stages.0.label,卵,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim.stages.1.label,成体,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim.stages.2.label,幼体,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim.stages.3.label,结蛹,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.label,破胸胎儿,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.description,此单位体内已被植入了破胸胎儿。如果胎儿的妊娠进度达到100%，或此单位在妊娠进度达到90%以上时死亡，胎儿便会从胸口处破体而出。胎儿发育完全需要15天。\n\n由于已发育到中晚期阶段，破胸胎儿现在无法通过手术移除了。,description,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.0.label,卵,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.1.label,成体,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.2.label,幼体,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.3.label,结蛹,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_Parthenogenesis.label,孤雌生殖,label,HediffDef/Hediffs_Reproduction.xml,def
+VRE_Parthenogenesis.description,这种基因的携带者能在不与异性结合的情况下自我受孕。他们会将由生殖器官创造的胎儿储存在与产卵器相似的生物结构中，一直到分娩前为止。,description,HediffDef/Hediffs_Reproduction.xml,def
+VRE_InsectJellyProduction.label,虫胶产出,label,HediffDef/Hediffs_ResourceProduction.xml,def
+VRE_InsectJellyProduction.description,此人下腹部长有巨大的虫胶囊，可以定期产出宝贵的虫胶。,description,HediffDef/Hediffs_ResourceProduction.xml,def
+VREInsector_TempSterile.label,不育疲劳期,label,HediffDef/Hediffs_Sterile.xml,def
+VREInsector_TempSterile.description,在准备好进行破胸胎儿植入后，此人会暂时陷入无法生育的疲劳期，需要一定的时间来恢复。不会造成长期伤害。,description,HediffDef/Hediffs_Sterile.xml,def
+VRE_HeatshockHediff.label,热休克,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatshockHediff.description,长时间暴露于高温和日晒的环境下导致的患者体内温度平衡失调状态。此时的患者会合成一种特殊的热休克蛋白，使其可以在最为酷热的环境中生存和活动，但所需进食量也相应增加了。热休克会在患者进入凉快的地方后随着时间的推移自然恢复。,description,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatshockHediff.stages.0.label,中等,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatshockHediff.stages.1.label,极重,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatshockHediff.stages.2.label,轻微,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatshockHediff.stages.3.label,较轻,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatshockHediff.stages.4.label,严重,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.label,低温冬眠,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.description,此人因暴露于低温中而陷入了“低温冬眠”状态，其身体机能会逐渐丧失，直到完全沉睡。虽然能使此人不被冻伤，但也会失去行动能力。,description,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.stages.0.label,沉睡,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.stages.1.label,倦乏,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.stages.2.label,较轻,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.stages.3.label,轻微,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HypothermicHibernationHediff.stages.4.label,昏睡,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.label,热应激,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.description,长时间暴露于高温和日晒的环境下导致的患者体内温度平衡失调状态。这不仅会引起蛋白质变性、烧伤、疼痛以及严重恐火，还会降低意识和移动能力。,description,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.stages.0.label,中等,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.stages.1.label,极重,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.stages.2.label,轻微,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.stages.3.label,较轻,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_HeatstressHediff.stages.4.label,严重,label,HediffDef/Hediffs_Temperature.xml,def
+VRE_ChestburstImplantationJob.reportString,注入破胸胎儿。,reportString,JobDef/Jobs_Work.xml,def
+VRE_ConsumeInsectJelly.reportString,享用TargetA。,reportString,JobDef/Jobs_Work.xml,def
+VRE_Pollution.label,污染,label,NeedDef/Needs.xml,def
+VRE_Pollution.description,“污染依赖”基因的携带者需定期暴露于污染环境中才能够生存。如果5天没有接触污染，基因携带者就会因缺乏污染而感到痛苦。在30天后基因携带者会陷入昏迷。在60天后基因携带者会死亡。,description,NeedDef/Needs.xml,def
+VRE_TribalInsector.label,部落异虫种,label,PawnKindDef/PawnKinds_Player.xml,def
+VRE_ChestburstWandererJoinQuest.questNameRules.rulesStrings.0,questName->流浪者加入,li,QuestScriptDef/Script_ChestburstWandererJoins.xml,def
+VRE_ChestburstWandererJoinQuest.questDescriptionRules.rulesStrings.0,questDescription->,li,QuestScriptDef/Script_ChestburstWandererJoins.xml,def
+VRE_RemoveChestburstPregnancy_Victim.label,移除破胸胎儿,label,RecipeDef/Surgery.xml,def
+VRE_RemoveChestburstPregnancy_Victim.description,移除并杀死被植入体内的破胸胎儿。,description,RecipeDef/Surgery.xml,def
+VRE_RemoveChestburstPregnancy_Victim.jobString,正在移除破胸胎儿。,jobString,RecipeDef/Surgery.xml,def
+VRE_PlayerPawnsArriveCrash.label,抵达方式,label,ScenPartDef/Scenario.xml,def
+VRE_InfestedCrash.label,感染的飞船,label,ScenarioDef/Scenario.xml,def
+VRE_InfestedCrash.description,当破旧的飞船驶入近地轨道航行时，突如其来的系统故障引起了灾难性的事故。飞船年龄太过古老、重要硬件损坏、AI核心被长期潜伏的病毒劫持...这些可能性在脑海中迅速闪过，但你很快便意识到这已经无关紧要了。你和其他几名异虫种船员长期以来遭人误解，为活下去而吃尽了苦头。在惊恐与混乱之中，求生的本能驱使你们冲向了救生舱。\n\n等回过神来，你发现有人提前按下了救生舱内的“弹射”按钮，然而还有许多处于低温休眠室内的船员未被唤醒，只能被留在里面等死。飞船在坠毁过程中变得四分五裂，但好在你们平安着陆了。为了今后的生存，你们打量起了散落在附近的飞船残骸。也许仍能从中搜出些有价值的东西？\n\n注意：由于开局是以迫降的方式抵达的，这些可拆除的飞船残骸和少量物资便是你仅有的资源。这是个高难度的剧本。,description,ScenarioDef/Scenario.xml,def
+VRE_InfestedCrash.scenario.summary,一群在荒无人烟之地迫降的异虫种 - VE异虫种扩展经典的开局模式。,summary,ScenarioDef/Scenario.xml,def
+VRE_InfestedCrash.scenario.parts.0.customSummary,从六只昆虫开始。,customSummary,ScenarioDef/Scenario.xml,def
+VRE_InfestedCrash.scenario.parts.0.xenotypeCounts.0.description,成人昆虫,description,ScenarioDef/Scenario.xml,def
+VRE_InfestedCrash.scenario.parts.7.text,"当这艘废弃的旧飞船进入较低轨道时，突然的系统故障引发了灾难性的故障。不确定这是否是由于飞船年事已高、严重的硬件故障或人工智能核心中长期休眠的病毒所致，但我们很快意识到这并不重要。我们的昆虫群体长期被误解并努力生存，陷入了混乱。在恐慌中，我们本能地涌向逃生舱，不顾一切地想要逃离即将到来的灾难。
 
-{0}",VRE_DeleteGenelineConfirmation,Keys.xml,keyed
-VRE_Genelines,Genelines,VRE_Genelines,Keys.xml,keyed
-VRE_GenelinesDesc,text.todo,VRE_GenelinesDesc,Keys.xml,keyed
-VRE_MetapodTimer,Time until {PAWN_nameDef} emerges: {1}\nInsert insect jelly into the metapod to speed up the process significantly.,VRE_MetapodTimer,Keys.xml,keyed
-VRE_MetapodSicknessCannotChangeGeneline,Cannot change genelines due to metapod sickness.,VRE_MetapodSicknessCannotChangeGeneline,Keys.xml,keyed
-VRE_ChestburstPregnancyReady,Chestburst pregnancy,VRE_ChestburstPregnancyReady,Keys.xml,keyed
-VRE_ChestburstPregnancyReadyDesc,"When a colonist with chestburst pregnancy gene becomes pregnant, they need to designate another willing or unwilling individual to implant the fetus. Once the fetus matures, it will burst out of the ribcage of the victim, killing the host. If they don’t do it before the second trimester begins (6 days), the pregnancy will be terminated.",VRE_ChestburstPregnancyReadyDesc,Keys.xml,keyed
-VRE_ChestburstImplantationNeeded,Chestburst implantation needed,VRE_ChestburstImplantationNeeded,Keys.xml,keyed
-VRE_ChestburstImplantationNeededDesc,"When a colonist with chestburst pregnancy gene becomes pregnant, they need to designate another willing or unwilling individual to implant the fetus. Once the fetus matures, it will burst out of the ribcage of the victim, killing the host. If they don’t do it before the second trimester begins (6 days), the pregnancy will be terminated. These colonists need to implant a fetus:\n\n{0}",VRE_ChestburstImplantationNeededDesc,Keys.xml,keyed
-VRE_InjectChestburstFetus,Inject chestburst fetus,VRE_InjectChestburstFetus,Keys.xml,keyed
-VRE_InjectChestburstFetusDesc,"Inject the victim with the fetus, which will burst out of the victim’s chest when mature, killing the host.",VRE_InjectChestburstFetusDesc,Keys.xml,keyed
-VRE_NeedsHumanoidOrAnimal,Needs to be injected on a humanoid target or adult animal with body size higher than 1,VRE_NeedsHumanoidOrAnimal,Keys.xml,keyed
-VRE_CantImplantOnGhoul,Can't be injected on ghouls,VRE_CantImplantOnGhoul,Keys.xml,keyed
-VRE_CantImplantOnShambler,Can't be injected on shamblers,VRE_CantImplantOnShambler,Keys.xml,keyed
-VRE_ChestburstBirthLabel,Chestburst birth,VRE_ChestburstBirthLabel,Keys.xml,keyed
-VRE_ChestburstBirth,"A newborn, {0}, has hatched from a host, killing it in the process",VRE_ChestburstBirth,Keys.xml,keyed
-VRE_ChestburstBirthHiddenLabel,Chestburst birth!,VRE_ChestburstBirthHiddenLabel,Keys.xml,keyed
-VRE_ChestburstBirthHidden,"{0} was unknowingly carrying a chestburst pregnancy! A newborn Insector, {1}, has hatched from the host, killing it in the process!",VRE_ChestburstBirthHidden,Keys.xml,keyed
-VRE_SelfImpregnate,Self-impregnate,VRE_SelfImpregnate,Keys.xml,keyed
-VRE_SelfImpregnateDesc,"Female individual self-impregnates, creating a fetus that’s a perfect copy of the parent.",VRE_SelfImpregnateDesc,Keys.xml,keyed
-VRE_PawnIsMale,Only available for females,VRE_PawnIsMale,Keys.xml,keyed
-VRE_OnlyOnSelf,Parthenogenesis can only be targeted on self,VRE_OnlyOnSelf,Keys.xml,keyed
-VRE_AlreadyPregnant,Individual is already pregnant,VRE_AlreadyPregnant,Keys.xml,keyed
-VRE_GotPregnant,{0} has self-impregnated!,VRE_GotPregnant,Keys.xml,keyed
-VRE_PawnIsTooYoung,{0} is too young!,VRE_PawnIsTooYoung,Keys.xml,keyed
-VRE_TempSterile,{0} is still suffering from implantation fatigue,VRE_TempSterile,Keys.xml,keyed
-VRE_SwarmSynapseOffset,Swarm synapse gene,VRE_SwarmSynapseOffset,Keys.xml,keyed
-VRE_IngestPherocore,Consume {0} to unlock a new mutation / evolution,VRE_IngestPherocore,Keys.xml,keyed
-VRE_PherocoreConsumed,Consuming {0} has unlocked the {1} {2} for all carriers of the geneline evolution gene,VRE_PherocoreConsumed,Keys.xml,keyed
-VRE_NoUnlockableGenes,No more genes can be unlocked with the {0},VRE_NoUnlockableGenes,Keys.xml,keyed
-VREInsector_WingPoweredJump.label,insectleap,label,AbilityDef/AbilityDef.xml,def
-VREInsector_WingPoweredJump.description,Jump to a distant location using insect wings.,description,AbilityDef/AbilityDef.xml,def
-VREInsector_WingPoweredJump.verbProperties.label,use insectleap,label,AbilityDef/AbilityDef.xml,def
-VRE_InsectorPlayerTribe.label,New Hive,label,FactionDef/FactionDef.xml,def
-VRE_InsectorPlayerTribe.description,An insector tribe.,description,FactionDef/FactionDef.xml,def
-VRE_InsectorPlayerTribe.pawnSingular,hivemember,pawnSingular,FactionDef/FactionDef.xml,def
-VRE_InsectorPlayerTribe.pawnsPlural,hivemembers,pawnsPlural,FactionDef/FactionDef.xml,def
-VRE_BugBlood.label,bugblood,label,GeneDef/GeneDef.xml,def
-VRE_BugBlood.description,"Carriers of this gene have greenish blood color, just like insects.",description,GeneDef/GeneDef.xml,def
-VRE_InsectSkin.label,insectskin,label,GeneDef/GeneDef.xml,def
-VRE_InsectSkin.description,"Carriers of this gene have a slightly thicker carapace as their skin. Chitin plating is capable of deflecting sharp attacks, but is quite brittle and not as defensive against blunt trauma.",description,GeneDef/GeneDef.xml,def
-VRE_InsectAntennae.label,insect antennae,label,GeneDef/GeneDef.xml,def
-VRE_InsectAntennae.description,"Carriers of this gene grow small antennae at the top of their head. These antennae do not serve any known function, and can be safely assumed to be cosmetic-only.",description,GeneDef/GeneDef.xml,def
-VRE_EvolutionGene.label,Insector evolutions,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_Hiveglands.label,hiveglands,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Hiveglands.description,Carriers of this gene have special glands that allow them to greatly increase construction speed. They do however generate filth every time they construct anything.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_CompoundEyes.label,compound eyes,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_CompoundEyes.description,"Carriers of this gene have numerous independent photoreception units allowing them to see in many directions, notice very fast movements and recognize details from afar. Their sight and effective shooting range is greatly increased.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VocalGlands.label,vocal glands,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VocalGlands.description,"Carriers of this gene have a special vocal organ that can emulate human voice perfectly, and emit a melodic tone that for most people can be described as beautiful.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_AntimicrobialPeptides.label,antimicrobial peptides,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_AntimicrobialPeptides.description,"Carriers of this gene regenerate their tissue at a much faster rate than normal, and are much more capable of fighting off any infections and illnesses.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectWings.label,insect wings,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectWings.description,"Carriers of this gene grow large insect-like wings at the back of their torso, allowing them to move quicker, glide through difficult terrain with ease, and from time to time enable them to leap into the air.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectMandibles.label,insect mandibles,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectMandibles.description,"Carriers of this gene have very strong, insect-like mandibles, allowing them to consume food significantly quicker. They will also be able to use these mandibles in combat if unarmed.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_RobustMidgut.label,robust midgut,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_RobustMidgut.description,"Carriers of this gene grow a multi-fold midgut, allowing them to digest raw foods more efficiently than baseline humans. In general, they get the same nutrition from raw food as from if it is cooked. They also don't mind the taste of raw food at all. Prevents food poisoning.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HighGreyMatter.label,high grey matter,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HighGreyMatter.description,"Carriers of this gene are capable of absorbing new information at an incredible rate, analyzing their experiences and learning from them with ease. They are incredibly good at learning new skills and knowledge.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegaspiderHorns.label,megaspider horns,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegaspiderHorns.description,"Carriers of this gene grow two strong horns from their forehead, similar to those found on bioengineered megaspiders. These horns can be used to maul enemies in combat if unarmed, but they also increase mining speed slightly.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_DetoxifierTubules.label,detoxifier tubules,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_DetoxifierTubules.description,Carriers of this gene have their Malpighian tubules set to overdrive and are capable of withstanding extreme amounts of toxicity without any ill effects.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HypothermicSlowdown.label,hypothermic slowdown,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HypothermicSlowdown.description,"Carriers of this gene do not suffer hypothermia. Instead, they enter hypothermic slowdown - a special biological state that allows them to survive extreme cold. Instead of trying to stay warm, the carrier’s body chemistry adapts to prevent internal freezing despite very low temperature. Bodily functions are slowed and capacities are reduced, but the cold does no permanent damage.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SlowedLifeCycle.label,slowed life cycle,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SlowedLifeCycle.description,"Carriers of this gene do not go through senescence in the normal way. They never get chronic age-related diseases like cancer, bad back, cataracts, or dementia, and age much slower.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HardenedChitin.label,hardened chitin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HardenedChitin.description,"Carriers of this gene have their exoskeleton consisting of thick, hardened chitin, and are much more resistant to damage and stagger effects. This comes at the cost of slowing them down slightly due to the sheer weight of the carapace.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SensitiveBrainGoop.label,sensitive brain goop,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SensitiveBrainGoop.description,"Carriers of this gene have a volatile substance surrounding their brain, greatly increasing their psychic sensitivity.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Serotonin.label,serotonin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Serotonin.description,"Carriers of this gene produce large amounts of serotonin, keeping them in a continuous state of bliss while also affecting their consciousness. The presence of this neurotransmitter will also make them more aggressive.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Heatshock.label,heatshock,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Heatshock.description,"Carriers of this gene produce a special kind of heatshock proteins when hot, allowing them to survive even the most extreme temperatures, but causing them to consume a lot more nutrition.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_JellySacks.label,jelly sacks,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_JellySacks.description,"Carriers of this gene have large jelly sacks present on their lower abdomen, allowing them to periodically produce valuable insect jelly.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpawningSack.label,spawning sack,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpawningSack.description,"Carriers of this gene have large royal jelly sacks present on their lower abdomen. It increases their fertility and allows them to rapidly progress their pregnancy, and in case of chestburst pregnancies, it allows the carrier to carry their own spawn inside of them without the risk of death upon giving birth.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Parthenogenesis.label,parthenogenesis,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Parthenogenesis.description,"Carriers of this gene can self-impregnate, creating offspring without a second parent. Specialized reproductive organs generate a fetus internally, which is stored in an ovipositor-like structure until ready to be birthed. It enables carriers to rapidly propagate their species autonomously.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_CuticleShell.label,cuticle shell,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_CuticleShell.description,Carriers of this gene grow a thin cuticle exoskeleton shielding protecting them from any pathogens. This provides them with immunity to common illnesses such as malaria or flu. Does nothing to prevent the infection.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpelopedeHorn.label,spelopede horn,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpelopedeHorn.description,"Carriers of this gene grow a singular, thick horn in the middle of their headbone, similar to the ones found on bioengineered spelopedes. Unlike the megaspider horns, spelopede horn cannot be used in combat, but it does increase mining speed greatly.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_RipperBlades.label,ripper-blades,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_RipperBlades.description,"Carriers of this gene have long and deadly ripper-blades instead of hands. While the blades greatly lower work speed, they can be used in melee combat and are capable of ripping even armored enemies in half.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectorCosmeticGene.label,geneline cosmetics,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_CompoundEyes_Cosmetic.label,"compound eyes, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_CompoundEyes_Cosmetic.description,"Carriers of this gene have numerous independent photoreception units allowing them to see in many directions, notice very fast movements and recognize details from afar.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_OcelliEyes_Cosmetic.label,"ocelli eyes, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_OcelliEyes_Cosmetic.description,Carriers of this gene have an optical arrangement composed of a single lens and without an elaborate retina.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectAntennae_Cosmetic.label,"insect antennae, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectAntennae_Cosmetic.description,"Carriers of this gene grow small antennae at the top of their head. These antennae do not serve any known function, and can be safely assumed to be cosmetic-only.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VatGrownInsectoidSkin_Cosmetic.label,vat-grown insectoid skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VatGrownInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of vat-grown insectoids.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegaspiderInsectoidSkin_Cosmetic.label,megaspider insectoid skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegaspiderInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of megaspiders.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegascarabInsectoidSkin_Cosmetic.label,megascarab insectoid skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegascarabInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of megascarabs.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpelopedeInsectoidSkin_Cosmetic.label,spelopede insectoid skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpelopedeInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of spelopedes.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_NuchadusInsectoidSkin_Cosmetic.label,nuchadus geneline skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_NuchadusInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of insectoids of the Nuchadus geneline.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_ChelisInsectoidSkin_Cosmetic.label,chelis geneline skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_ChelisInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of insectoids of the Chelis geneline.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_KemiaInsectoidSkin_Cosmetic.label,kemia geneline skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_KemiaInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of insectoids of the Kemia geneline.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_XanidesInsectoidSkin_Cosmetic.label,xanides geneline skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_XanidesInsectoidSkin_Cosmetic.description,Carriers of this gene produce a pigment similar to that of insectoids of the Xanides geneline.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectWings_Cosmetic.label,"insect wings, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectWings_Cosmetic.description,Carriers of this gene grow large insect-like wings at the back of their torso.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectMandibles_Cosmetic.label,"insect mandibles, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectMandibles_Cosmetic.description,"Carriers of this gene have very strong, insect-like mandibles.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegaspiderHorns_Cosmetic.label,"megaspider horns, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_MegaspiderHorns_Cosmetic.description,"Carriers of this gene grow two strong horns from their forehead, similar to those found on bioengineered megaspiders.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_JellySacks_Cosmetic.label,"jelly sacks, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_JellySacks_Cosmetic.description,Carriers of this gene have large jelly sacks present on their lower abdomen.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpawningSack_Cosmetic.label,"spawning sack, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpawningSack_Cosmetic.description,Carriers of this gene have large royal jelly sacks present on their lower abdomen.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpelopedeHorn_Cosmetic.label,"spelopede horn, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_SpelopedeHorn_Cosmetic.description,"Carriers of this gene grow a singular, thick horn in the middle of their headbone, similar to the ones found on bioengineered spelopedes.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Eyes_Red_Cosmetic.label,"red eyes, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Eyes_Red_Cosmetic.description,Carriers of this gene have deeply red-pigmented eyes.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Eyes_Gray_Cosmetic.label,"gray eyes, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Eyes_Gray_Cosmetic.description,Carriers of this gene have pale white-gray eyes.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Headbone_MiniHorns_Cosmetic.label,"mini horns, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Headbone_MiniHorns_Cosmetic.description,Carriers of this gene grow two small horns protruding from the forehead.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Headbone_CenterHorn_Cosmetic.label,"center horn, cosmetic",label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Headbone_CenterHorn_Cosmetic.description,Carriers of this gene grow a single horn protruding from the center of the forehead.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_GenelineEvolution.label,geneline evolution,label,GeneDef/GeneDef.xml,def
-VRE_GenelineEvolution.description,"Carriers of this gene are capable of adapting their geneline at will. They may form different castes and obtain numerous new, geneline-exclusive evolutions and degrades.",description,GeneDef/GeneDef.xml,def
-VRE_InsectFlesh.label,insect flesh,label,GeneDef/GeneDef.xml,def
-VRE_InsectFlesh.description,"Carriers of this gene have insect tissue for flesh. Consuming insect meat by them is classed as cannibalism. When butchered, they will yield insect meat instead of human meat.\n\nIf VFE - Insectoids 2 is present, this gene will negate the movement penalty on Creep.",description,GeneDef/GeneDef.xml,def
-VRE_InsectPheromones.label,insect pheromones,label,GeneDef/GeneDef.xml,def
-VRE_InsectPheromones.description,"Carriers of this gene emit special pheromones, allowing them to co-exist with wild insectoids. They will not be attacked by insectoids unless they are provoked.",description,GeneDef/GeneDef.xml,def
-VRE_MutationGene.label,Insector degrades,label,GeneCategoryDef/GeneCategoryDef.xml,def
-VRE_OcelliEyes.label,ocelli eyes,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_OcelliEyes.description,"Carriers of this gene have an optical arrangement composed of a single lens and without an elaborate retina, making them almost blind.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VocalChitters.label,vocal chitters,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VocalChitters.description,"Carriers of this gene have their vocal cords changed into little openings in the bones, resulting in them being unable to speak, unless someone understands the loud whistling that they can now produce.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Immunodeficiency.label,immunodeficiency,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Immunodeficiency.description,Carriers of this gene regenerate their tissue half as fast as normal and are much more likely to die from infection due to low immunity.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InflexibleJoints.label,inflexible joints,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InflexibleJoints.description,"Carriers of this gene have hardened, less flexible joints, making it much harder to move and even harder to navigate difficult terrain.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InefficientMidgut.label,inefficient midgut,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InefficientMidgut.description,"Carriers of this gene have a very inefficient acid in their midgut, making it harder to absorb nutrients. They will become hungry significantly faster, but they will be able to consume more.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_PorousSkin.label,porous skin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_PorousSkin.description,"Carriers of this gene have hollow pores in their skin, making them look extremely unappealing.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_LowGreyMatter.label,low grey matter,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_LowGreyMatter.description,"Carriers of this gene are unable to process new information and are incapable of evaluating their decisions and learning from them. They are incredibly slow at learning new skills and knowledge, and have greatly lowered psychic sensitivity.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VestigialTubules.label,vestigial tubules,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_VestigialTubules.description,Carriers of this gene lack any capability to filter out toxins as their tubules have become functionless. They are much more likely to die due to any sort of toxicity in their environment.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HypothermicHibernation.label,hypothermic hibernation,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_HypothermicHibernation.description,"Carriers of this gene enter a hibernation if their temperatures drop below a certain point for too long. They will rapidly lose their body functions and fall into a deep sleep, which prevents any sort of frostbite damages but also makes them unable to do anything.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_RapidLifeCycle.label,rapid life cycle,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_RapidLifeCycle.description,"Carriers of this gene have a short life cycle and will suffer age related illnesses sooner than others. The older they get, the more rapidly they will age.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_WeakenedChitin.label,weakened chitin,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_WeakenedChitin.description,"Carriers of this gene have their exoskeleton consisting of thin, porous and brittle chitin, and are prone to damage. The light weight of their carapace, however, allows for a slightly faster movement speed.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Heatstress.label,heatstress,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Heatstress.description,"Carriers of this gene experience heat stress when temperatures exceed their optimal range for physiological processes. This can lead to cellular damage, including denaturation of proteins, burn damage and a severe fear of fire. They will lose consciousness when exposed to extreme heat even for a short duration.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Dormant.label,dormant,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Dormant.description,"Carriers of this gene have reduced activity and aggression and spend most of their time in a dormant state. Metabolism of such an individual is also reduced, allowing them to consume less nutrition to keep themselves alive.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_LowOctopamine.label,low octopamine,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_LowOctopamine.description,"Carriers of this gene produce very little octopamine, causing decreased arousal and reducing their activity level. The lack of this neurotransmitter will also make them much more depressed.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_PollutionDependency.label,pollution dependency,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_PollutionDependency.description,"Carriers of this gene need to be affected by pollution on a regular basis to survive. After 5 days without pollution, carriers will suffer from pollution deficiency. After 30 days, they will fall into a coma. After 60 days, they will die.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_ProteinDenaturation.label,protein denaturation,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_ProteinDenaturation.description,Carriers of this gene have disrupted cellular processes caused by denatured proteins that react dangerously to UV radiation. They are intensely sensitive to sunlight and have very dry chitin that’s susceptible to fire.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Stenothermic.label,stenothermic,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_Stenothermic.description,Carriers of this gene can only tolerate a very narrow range of temperatures.,description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_AcidBlood.label,acid blood,label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_AcidBlood.description,"Carriers of this gene have a highly concentrated toxin in their blood. When bleeding, they emit large amounts of tox gas, and upon death, their gear will be destroyed by acid.",description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
-VRE_InsectJellyDependency.label,insect jelly dependency,label,GeneDef/GeneDef.xml,def
-VRE_InsectJellyDependency.description,"Carriers of this gene need to ingest insect jelly on a regular basis to survive. After 5 days without insect jelly, carriers will suffer from insect jelly deficiency. After 30 days, they will fall into a coma. After 60 days, they will die.",description,GeneDef/GeneDef.xml,def
-VRE_ChestburstPregnancy.label,chestburst pregnancy,label,GeneDef/GeneDef.xml,def
-VRE_ChestburstPregnancy.description,"Carriers of this gene do not carry their own fetus. Instead, fetus needs to be implanted in another willing or unwilling individual or animal. Once the fetus matures, it will burst out of the ribcage of the victim, killing the host.",description,GeneDef/GeneDef.xml,def
-VRE_VatGrownInsectoidSkin.label,vat-grown insectoid skin,label,GeneDef/GeneDef.xml,def
-VRE_VatGrownInsectoidSkin.description,Carriers of this gene produce a pigment similar to that of vat-grown insectoids.,description,GeneDef/GeneDef.xml,def
-VRE_MegaspiderInsectoidSkin.label,megaspider insectoid skin,label,GeneDef/GeneDef.xml,def
-VRE_MegaspiderInsectoidSkin.description,Carriers of this gene produce a pigment similar to that of megaspiders.,description,GeneDef/GeneDef.xml,def
-VRE_MegascarabInsectoidSkin.label,megascarab insectoid skin,label,GeneDef/GeneDef.xml,def
-VRE_MegascarabInsectoidSkin.description,Carriers of this gene produce a pigment similar to that of megascarabs.,description,GeneDef/GeneDef.xml,def
-VRE_SpelopedeInsectoidSkin.label,spelopede insectoid skin,label,GeneDef/GeneDef.xml,def
-VRE_SpelopedeInsectoidSkin.description,Carriers of this gene produce a pigment similar to that of spelopedes.,description,GeneDef/GeneDef.xml,def
-VRE_Insector.label,insector,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Insector.description,"Insectors were engineered as a military project to thrive on planets with harsh, insectoid environments. They can edit their genes to form various castes suited to different conditions, making them highly adaptable and self-sufficient. Living in symbiosis with insectoids, they reproduce by implanting a chestburster larva into a host.\n\nWith chitinous exoskeletons, multifaceted eyes, and segmented limbs, Insectors resemble a blend of humans and insects. Their isolationist nature and unsettling appearance often lead others to see them as cold and unapproachable. However, their society is complex and strategic, using fear and misunderstanding to their advantage in diplomacy and warfare, ensuring their survival in the harshest conditions.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Insector.descriptionShort,"Engineered for harsh insectoid worlds, Insectors can adapt their genes to form specialized castes and reproduce through chestburster larvae. With chitinous exoskeletons and multifaceted eyes, they live in symbiosis with insectoids.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_InsectMandibles.label,insect mandibles,label,HediffDef/HediffDef.xml,def
-VRE_InsectMandibles.description,"Very strong, insect-like mandibles, allowing this person to consume food significantly quicker. They will also be able to use these mandibles in combat if unarmed.",description,HediffDef/HediffDef.xml,def
-VRE_InsectMandibles.comps.0.tools.0.label,insect mandibles,label,HediffDef/HediffDef.xml,def
-VRE_HornAttack.label,megaspider horns,label,HediffDef/HediffDef.xml,def
-VRE_HornAttack.description,These horns can be used to maul enemies in combat if unarmed.,description,HediffDef/HediffDef.xml,def
-VRE_HornAttack.comps.0.tools.0.label,megaspider horns,label,HediffDef/HediffDef.xml,def
-VRE_RipperBlades.label,ripper-blade,label,HediffDef/HediffDef.xml,def
-VRE_RipperBlades.description,"A long and deadly ripper-blade that greatly lowers work speed, while being able to be used in melee combat to rip even armored enemies in half.",description,HediffDef/HediffDef.xml,def
-VRE_RipperBlades.comps.0.tools.0.label,ripper-blade,label,HediffDef/HediffDef.xml,def
-VRE_AcidBlood.label,acid blood,label,HediffDef/HediffDef.xml,def
-VRE_AcidBlood.description,"This person has a highly concentrated toxin in their blood. When bleeding, they emit large amounts of tox gas, and upon death, their gear will be destroyed by acid.",description,HediffDef/HediffDef.xml,def
-VRE_InefficientMidgut.label,inefficient midgut,label,HediffDef/HediffDef.xml,def
-VRE_InefficientMidgut.description,"This person has a very inefficient acid in their midgut, making it harder to absorb nutrients. They will become hungry significantly faster, but they will be able to consume more.",description,HediffDef/HediffDef.xml,def
-VRE_Dormant.label,dormant,label,HediffDef/HediffDef.xml,def
-VRE_Dormant.description,"This person has reduced activity and aggression and spend most of their time in a dormant state. Metabolism of such an individual is also reduced, allowing them to consume less nutrition to keep themselves alive.",description,HediffDef/HediffDef.xml,def
-VRE_Serotonin.label,serotonin-buzz,label,HediffDef/HediffDef.xml,def
-VRE_Serotonin.description,Large amounts of serotonin cause great happiness at the cost of reduced consciousness.,description,HediffDef/HediffDef.xml,def
-VRE_LowOctopamine.label,octopamine-down,label,HediffDef/HediffDef.xml,def
-VRE_LowOctopamine.description,"Low amounts of octopamine cause decreased arousal and activity levels, as well as depression.",description,HediffDef/HediffDef.xml,def
-VREInsector_Hover.label,glide,label,HediffDef/HediffDef.xml,def
-VREInsector_Hover.description,Limited flight that allows this colonist to hop and glide small distances over terrain. They will ignore terrain movement costs when moving.,description,HediffDef/HediffDef.xml,def
-VRE_PollutionDependencyHediff.label,pollution dependency,label,HediffDef/HediffDef.xml,def
-VRE_PollutionDependencyHediff.description,"This person has a genetically-induced biochemical dependency on pollution. After 5 days without pollution, carriers will suffer from pollution deficiency. After 30 days, they will fall into a coma. After 60 days, they will die.",description,HediffDef/HediffDef.xml,def
-VRE_PollutionDependencyHediff.stages.2.label,deficiency,label,HediffDef/HediffDef.xml,def
-VRE_PollutionDependencyHediff.stages.3.overrideLabel,deficiency coma,overrideLabel,HediffDef/HediffDef.xml,def
-VRE_InsectJellyDependencyHediff.label,insect jelly dependency,label,HediffDef/HediffDef.xml,def
-VRE_InsectJellyDependencyHediff.description,"This person has a genetically-induced biochemical dependency on insect jelly. After 5 days without insect jelly, carriers will suffer from insect jelly deficiency. After 30 days, they will fall into a coma. After 60 days, they will die.",description,HediffDef/HediffDef.xml,def
-VRE_InsectJellyDependencyHediff.stages.2.label,deficiency,label,HediffDef/HediffDef.xml,def
-VRE_InsectJellyDependencyHediff.stages.3.overrideLabel,deficiency coma,overrideLabel,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancyHediff.label,chestburst pregnancy needs implantation,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancyHediff.description,"When a colonist with chestburst pregnancy gene becomes pregnant, they need to designate another willing or unwilling individual to implant the fetus. Once the fetus matures, it will burst out of the ribcage of the victim, killing the host. If they don’t do it before the second trimester begins (6 days), the pregnancy will be terminated.",description,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim.label,chestburst pregnancy,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim.description,"Affected by a chestburst pregnancy. If the implantation advances to severity 1, or if the creature dies when it is sufficiently advanced (more than 90%), the fetus will devour the victim from inside and hatch from its corpse. Gestation time is 15 days.",description,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim.stages.0.label,egg,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim.stages.1.label,larva,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim.stages.2.label,pupa,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim.stages.3.label,juvenile,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim_Hidden.label,chestburst pregnancy,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim_Hidden.description,"Affected by a chestburst pregnancy. If the implantation advances to severity 1, or if the creature dies when it is sufficiently advanced (more than 90%), the fetus will devour the victim from inside and hatch from its corpse. Gestation time is 15 days. This chestburst pregnancy is too advanced to remove surgically.",description,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim_Hidden.stages.0.label,egg,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim_Hidden.stages.1.label,larva,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim_Hidden.stages.2.label,pupa,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstPregnancy_Victim_Hidden.stages.3.label,juvenile,label,HediffDef/HediffDef.xml,def
-VRE_Parthenogenesis.label,parthenogenesis,label,HediffDef/HediffDef.xml,def
-VRE_Parthenogenesis.description,"This person can self-impregnate, creating offspring without a second parent. Specialized reproductive organs generate a fetus internally, which is stored in an ovipositor-like structure until ready to be birthed. It enables carriers to rapidly propagate their species autonomously.",description,HediffDef/HediffDef.xml,def
-VRE_InsectJellyProduction.label,jelly production,label,HediffDef/HediffDef.xml,def
-VRE_InsectJellyProduction.description,"This person has large jelly sacks present on their lower abdomen, allowing them to periodically produce valuable insect jelly.",description,HediffDef/HediffDef.xml,def
-VREInsector_TempSterile.label,chestburst implantation fatigue,label,HediffDef/HediffDef.xml,def
-VREInsector_TempSterile.description,"After being ready to do a chestburst implantation, the person with the chestburst pregnancy gene goes through a short period of sterility till they are capable of producing another. This is only a temporary condition and causes no long term effects.",description,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.label,heatshock,label,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.description,"A generalized disruption to body functioning caused by excessive exposure to heat and sun. The victim can produce heat shock proteins in response to high temperatures, which will prevent them from dying but will make them require more nutrition. Recovery is quick once in a cool area.",description,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.stages.0.label,initial,label,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.stages.1.label,initial,label,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.stages.2.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.stages.3.label,serious,label,HediffDef/HediffDef.xml,def
-VRE_HeatshockHediff.stages.4.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.label,hypothermic hibernation,label,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.description,"This person will enter a hibernation if their temperatures drop below a certain point for too long. They will rapidly lose their body functions and fall into a deep sleep, which prevents any sort of frostbite damages but also makes them unable to do anything.",description,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.stages.0.label,shivering,label,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.stages.1.label,initial,label,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.stages.2.label,drowsy,label,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.stages.3.label,sleep,label,HediffDef/HediffDef.xml,def
-VRE_HypothermicHibernationHediff.stages.4.label,deep sleep,label,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.label,heatstress,label,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.description,A generalized disruption to body functioning caused by excessive exposure to heat and sun. Celular damage and denaturation of proteins will cause burn damage and will very quickly cause loss of consciousness.,description,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.stages.0.label,initial,label,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.stages.1.label,initial,label,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.stages.2.label,minor,label,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.stages.3.label,serious,label,HediffDef/HediffDef.xml,def
-VRE_HeatstressHediff.stages.4.label,extreme,label,HediffDef/HediffDef.xml,def
-VRE_ChestburstImplantationJob.reportString,injecting chestburst fetus.,reportString,JobDef/JobDef.xml,def
-VRE_ConsumeInsectJelly.reportString,consuming TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_Pollution.label,pollution,label,NeedDef/NeedDef.xml,def
-VRE_Pollution.description,"Carriers of this gene need to be affected by pollution on a regular basis to survive. After 5 days without pollution, carriers will suffer from pollution deficiency. After 30 days, they will fall into a coma. After 60 days, they will die.",description,NeedDef/NeedDef.xml,def
-VRE_TribalInsector.label,Tribal insector,label,PawnKindDef/PawnKindDef.xml,def
-VRE_ChestburstWandererJoinQuest.questNameRules.rulesStrings.0,questName->Wanderer joins,li,QuestScriptDef/QuestScriptDef.xml,def
+在匆忙中，我们不小心发射了逃生舱，将人类船员留在了他们的加密睡眠室中，毫无意识到并注定要失败。当船迅速降落到水面时，它分裂成无数块。在一片混乱中，我们只能希望也许还能从残骸中找回一些东西。",text,ScenarioDef/Scenario.xml,def
+VRE_ChestburstWandererJoinQuest.label,流浪者加入,label,IncidentDef/Incidents_Map_Misc.xml,def
+VRE_InfestedShipPart_Spawned.label,感染的飞船残骸,label,ThingDef/Buildings_ShipChunks.xml,def
+VRE_InfestedShipPart_Spawned.description,一艘飞船的残骸，上面长满了有机物质和虫胶。\n\n它刚掉下来没多久，可以拆出有用的钢铁和零部件。,description,ThingDef/Buildings_ShipChunks.xml,def
+VRE_Metapod.label,化形茧,label,ThingDef/Buildings_Natural.xml,def
+VRE_Metapod.description,异虫种为进行变态发育而构造的大型茧。如果将其摧毁，处于内部的异虫种也会随之死亡。当变态发育完成后，异虫种会破茧而出，并形成全新的基因种系。,description,ThingDef/Buildings_Natural.xml,def
+VRE_MetapodHediff.label,化形茧,label,HediffDef/Buildings_Natural.xml,def
+VRE_MetapodHediff.description,异虫种为进行变态发育而构造的大型茧。如果将其摧毁，处于内部的异虫种也会随之死亡。当变态发育完成后，异虫种会破茧而出，并形成全新的基因种系。,description,HediffDef/Buildings_Natural.xml,def
+VRE_MetapodSickness.label,化形茧后遗症,label,HediffDef/Buildings_Natural.xml,def
+VRE_MetapodSickness.description,通过变态发育形成全新基因种系所产生的后遗症，身体需要一定的时间来恢复生理机能和平衡新陈代谢过程。在化形茧内部待的越久，后遗症的持续时间也就越长。不会造成长期伤害。,description,HediffDef/Buildings_Natural.xml,def
+VRE_InfestedShipPart.label,感染的飞船残骸,label,ThingDef/Etheral_Skyfallers.xml,def
+VRE_ActiveDropPod.label,感染的飞船残骸,label,ThingDef/Etheral_Skyfallers.xml,def
+VRE_Filth_BugBlood.label,虫血,label,ThingDef/Filth_Various.xml,def
+VRE_Filth_BugBlood_BloodSmear.label,虫血污,label,ThingDef/Filth_Various.xml,def
+VRE_Filth_BugFilth.label,虫污,label,ThingDef/Filth_Various.xml,def
+VRE_Filth_ToxBlood.label,酸毒血,label,ThingDef/Filth_Various.xml,def
+VRE_Implanted.stages.0.label,被{0}强制植入了破胸胚胎,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_Implanted.stages.0.description,我就这样被侵犯了。真的好痛啊。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_Implanted_Social.stages.0.label,被强制植入了破胸胚胎,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_ProteinDenaturation.stages.0.label,蛋白质变性,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_ProteinDenaturation.stages.0.description,阳光炙烤着我的眼睛和皮肤表面的甲壳质，就好像被烧焦了一样。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_Serotonin.stages.0.label,血清素极乐,label,ThoughtDef/Thoughts_Misc.xml,def
+VRE_Serotonin.stages.0.description,我感觉好快乐！沮丧？难过？不存在的！,description,ThoughtDef/Thoughts_Misc.xml,def
+VRE_LowOctopamine.stages.0.label,章胺稀少,label,ThoughtDef/Thoughts_Misc.xml,def
+VRE_LowOctopamine.stages.0.description,我感觉有点沮丧，或许是因为体内的章胺分泌得太少了吧...虽然我也不太懂就是了。,description,ThoughtDef/Thoughts_Misc.xml,def
+VRE_Heatstress.stages.0.label,畏惧火焰,label,ThoughtDef/Thoughts_Misc.xml,def
+VRE_Heatstress.stages.0.description,那熊熊燃烧的火焰搞得我有点紧张。如此灼热的温度——我感觉它随时都会向我扑来！,description,ThoughtDef/Thoughts_Misc.xml,def
+VREInsector_WingPoweredJump.description,使用背后的翅膀跳跃到远处。,VREInsector_WingPoweredJump.description,AbilityDef/AbilityDef.xml,def
+VREInsector_WingPoweredJump.label,振翅长跃,VREInsector_WingPoweredJump.label,AbilityDef/AbilityDef.xml,def
+VREInsector_WingPoweredJump.verbProperties.label,使用昆虫跳跃,VREInsector_WingPoweredJump.verbProperties.label,AbilityDef/AbilityDef.xml,def
+VRE_InsectorPlayerTribe.description,一个异虫种部落。,VRE_InsectorPlayerTribe.description,FactionDef/FactionDef.xml,def
+VRE_InsectorPlayerTribe.label,新巢穴,VRE_InsectorPlayerTribe.label,FactionDef/FactionDef.xml,def
+VRE_InsectorPlayerTribe.pawnSingular,巢穴成员,VRE_InsectorPlayerTribe.pawnSingular,FactionDef/FactionDef.xml,def
+VRE_InsectorPlayerTribe.pawnsPlural,巢穴成员,VRE_InsectorPlayerTribe.pawnsPlural,FactionDef/FactionDef.xml,def
+VRE_EvolutionGene.label,异虫种进化,VRE_EvolutionGene.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VRE_InsectorCosmeticGene.label,基因化妆品,VRE_InsectorCosmeticGene.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VRE_MutationGene.label,异虫种退化,VRE_MutationGene.label,GeneCategoryDef/GeneCategoryDef.xml,def
+VRE_BugBlood.description,这种基因的携带者有着颜色泛绿的血液，看起来就像虫族一样。,VRE_BugBlood.description,GeneDef/GeneDef.xml,def
+VRE_BugBlood.label,虫族血液,VRE_BugBlood.label,GeneDef/GeneDef.xml,def
+VRE_ChestburstPregnancy.description,这种基因的携带者不会在自己的体内孕育后代。他们会将胎儿植入其他生物体内，无论对方是否愿意。当胎儿发育完全后，便会从胸口处破体而出，被植入者将在痛苦中死去。,VRE_ChestburstPregnancy.description,GeneDef/GeneDef.xml,def
+VRE_ChestburstPregnancy.label,破胸妊娠,VRE_ChestburstPregnancy.label,GeneDef/GeneDef.xml,def
+VRE_GenelineEvolution.description,这种基因的携带者可以按照自己的想法定制并形成具有独特进化/退化基因的不同种系。,VRE_GenelineEvolution.description,GeneDef/GeneDef.xml,def
+VRE_GenelineEvolution.label,基因种系进化,VRE_GenelineEvolution.label,GeneDef/GeneDef.xml,def
+VRE_InsectAntennae.description,这种基因的携带者额头上方会长出两根类似虫族的小触角，没有任何功能。,VRE_InsectAntennae.description,GeneDef/GeneDef.xml,def
+VRE_InsectAntennae.label,虫族触角,VRE_InsectAntennae.label,GeneDef/GeneDef.xml,def
+VRE_InsectFlesh.description,这种基因的携带者被屠宰后将产出虫肉而不是人肉，食用虫肉对他们而言与吃人肉无异。,VRE_InsectFlesh.description,GeneDef/GeneDef.xml,def
+VRE_InsectFlesh.label,虫族肉体,VRE_InsectFlesh.label,GeneDef/GeneDef.xml,def
+VRE_InsectJellyDependency.description,这种基因的携带者需定期摄取虫胶才能够生存。如果5天没有摄入虫胶，他们就会因缺乏虫胶而感到痛苦。在30天后基因携带者会陷入昏迷。在60天后基因携带者会死亡。,VRE_InsectJellyDependency.description,GeneDef/GeneDef.xml,def
+VRE_InsectJellyDependency.label,虫胶依赖,VRE_InsectJellyDependency.label,GeneDef/GeneDef.xml,def
+VRE_InsectPheromones.description,这种基因的携带者可以向体外分泌特殊的信息素，使得他们能与野生的虫族和平共处。只要他们不主动激怒虫族，虫族也不会攻击他们。,VRE_InsectPheromones.description,GeneDef/GeneDef.xml,def
+VRE_InsectPheromones.label,虫族信息素,VRE_InsectPheromones.label,GeneDef/GeneDef.xml,def
+VRE_InsectSkin.description,这种基因的携带者皮肤表层覆有较厚的外壳，虽然可以弹开利器攻击，但因质地脆弱而难以抵御钝器伤害。,VRE_InsectSkin.description,GeneDef/GeneDef.xml,def
+VRE_InsectSkin.label,虫族甲肤,VRE_InsectSkin.label,GeneDef/GeneDef.xml,def
+VRE_MegascarabInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与巨型甲虫极为相似的颜色。,VRE_MegascarabInsectoidSkin.description,GeneDef/GeneDef.xml,def
+VRE_MegascarabInsectoidSkin.label,巨型甲虫皮肤,VRE_MegascarabInsectoidSkin.label,GeneDef/GeneDef.xml,def
+VRE_MegaspiderInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与巨型蜘蛛极为相似的颜色。,VRE_MegaspiderInsectoidSkin.description,GeneDef/GeneDef.xml,def
+VRE_MegaspiderInsectoidSkin.label,巨型蜘蛛皮肤,VRE_MegaspiderInsectoidSkin.label,GeneDef/GeneDef.xml,def
+VRE_SpelopedeInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与洞穴阔步虫极为相似的颜色。,VRE_SpelopedeInsectoidSkin.description,GeneDef/GeneDef.xml,def
+VRE_SpelopedeInsectoidSkin.label,洞穴阔步虫皮肤,VRE_SpelopedeInsectoidSkin.label,GeneDef/GeneDef.xml,def
+VRE_VatGrownInsectoidSkin.description,这种基因的携带者会分泌一种色素，使得他们的皮肤呈现与人工孵化虫族极为相似的颜色。,VRE_VatGrownInsectoidSkin.description,GeneDef/GeneDef.xml,def
+VRE_VatGrownInsectoidSkin.label,人工孵化虫族皮肤,VRE_VatGrownInsectoidSkin.label,GeneDef/GeneDef.xml,def
+VREInsector_Hover.description,背后的翅膀使此人能以更快的速度移动，且不会受到地形带来的移动速度惩罚。,VREInsector_Hover.description,HediffDef/HediffDef.xml,def
+VREInsector_Hover.label,滑翔,VREInsector_Hover.label,HediffDef/HediffDef.xml,def
+VREInsector_TempSterile.description,在准备好进行破胸胎儿植入后，此人会暂时陷入无法生育的疲劳期，需要一定的时间来恢复。不会造成长期伤害。,VREInsector_TempSterile.description,HediffDef/HediffDef.xml,def
+VREInsector_TempSterile.label,不育疲劳期,VREInsector_TempSterile.label,HediffDef/HediffDef.xml,def
+VRE_AcidBlood.description,这种基因的携带者血液中蕴含剧毒。当他们流血时会释放大量毒气，且死亡后会像质溶器一样溶解与身体接触的装备。,VRE_AcidBlood.description,HediffDef/HediffDef.xml,def
+VRE_AcidBlood.label,酸毒血液,VRE_AcidBlood.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancyHediff.description,此人在拥有“破胸妊娠”基因的情况下怀孕，需要将胎儿植入其他生物体内。当胎儿发育完全后，便会从胸口处破体而出，被植入者将在痛苦中死去。如果胎儿长时间未被植入（6天），则此状态会自动终止。,VRE_ChestburstPregnancyHediff.description,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancyHediff.label,破胸胎儿（待植入）,VRE_ChestburstPregnancyHediff.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim.description,此单位体内已被植入了破胸胎儿。如果胎儿的妊娠进度达到100%，或此单位在妊娠进度达到90%以上时死亡，胎儿便会从胸口处破体而出。胎儿发育完全需要15天。,VRE_ChestburstPregnancy_Victim.description,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim.label,破胸胎儿,VRE_ChestburstPregnancy_Victim.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim.stages.0.label,卵,VRE_ChestburstPregnancy_Victim.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim.stages.1.label,成体,VRE_ChestburstPregnancy_Victim.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim.stages.2.label,幼体,VRE_ChestburstPregnancy_Victim.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim.stages.3.label,结蛹,VRE_ChestburstPregnancy_Victim.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.description,此单位体内已被植入了破胸胎儿。如果胎儿的妊娠进度达到100%，或此单位在妊娠进度达到90%以上时死亡，胎儿便会从胸口处破体而出。胎儿发育完全需要15天。\n\n由于已发育到中晚期阶段，破胸胎儿现在无法通过手术移除了。,VRE_ChestburstPregnancy_Victim_Hidden.description,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.label,破胸胎儿,VRE_ChestburstPregnancy_Victim_Hidden.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.0.label,卵,VRE_ChestburstPregnancy_Victim_Hidden.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.1.label,成体,VRE_ChestburstPregnancy_Victim_Hidden.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.2.label,幼体,VRE_ChestburstPregnancy_Victim_Hidden.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstPregnancy_Victim_Hidden.stages.3.label,结蛹,VRE_ChestburstPregnancy_Victim_Hidden.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_Dormant.description,这种基因的携带者大部分时间都处于“蛰眠”状态。他们变得不再活跃和好斗，陷入精神崩溃时也必定为非暴力类型。他们的新陈代谢比正常人更慢，所需进食量也相应降低了。,VRE_Dormant.description,HediffDef/HediffDef.xml,def
+VRE_Dormant.label,蛰眠,VRE_Dormant.label,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.description,长时间暴露于高温和日晒的环境下导致的患者体内温度平衡失调状态。此时的患者会合成一种特殊的热休克蛋白，使其可以在最为酷热的环境中生存和活动，但所需进食量也相应增加了。热休克会在患者进入凉快的地方后随着时间的推移自然恢复。,VRE_HeatshockHediff.description,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.label,热休克,VRE_HeatshockHediff.label,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.stages.0.label,中等,VRE_HeatshockHediff.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.stages.1.label,极重,VRE_HeatshockHediff.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.stages.2.label,轻微,VRE_HeatshockHediff.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.stages.3.label,较轻,VRE_HeatshockHediff.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_HeatshockHediff.stages.4.label,严重,VRE_HeatshockHediff.stages.4.label,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.description,长时间暴露于高温和日晒的环境下导致的患者体内温度平衡失调状态。这不仅会引起蛋白质变性、烧伤、疼痛以及严重恐火，还会降低意识和移动能力。,VRE_HeatstressHediff.description,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.label,热应激,VRE_HeatstressHediff.label,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.stages.0.label,中等,VRE_HeatstressHediff.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.stages.1.label,极重,VRE_HeatstressHediff.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.stages.2.label,轻微,VRE_HeatstressHediff.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.stages.3.label,较轻,VRE_HeatstressHediff.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_HeatstressHediff.stages.4.label,严重,VRE_HeatstressHediff.stages.4.label,HediffDef/HediffDef.xml,def
+VRE_HornAttack.comps.0.tools.0.label,巨蜘蛛角,VRE_HornAttack.comps.0.tools.0.label,HediffDef/HediffDef.xml,def
+VRE_HornAttack.description,这对威武有力的角不仅可以小幅提高采矿速度，在手无寸铁时还能用来战斗。,VRE_HornAttack.description,HediffDef/HediffDef.xml,def
+VRE_HornAttack.label,巨型蜘蛛角,VRE_HornAttack.label,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.description,此人因暴露于低温中而陷入了“低温冬眠”状态，其身体机能会逐渐丧失，直到完全沉睡。虽然能使此人不被冻伤，但也会失去行动能力。,VRE_HypothermicHibernationHediff.description,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.label,低温冬眠,VRE_HypothermicHibernationHediff.label,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.stages.0.label,沉睡,VRE_HypothermicHibernationHediff.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.stages.1.label,倦乏,VRE_HypothermicHibernationHediff.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.stages.2.label,较轻,VRE_HypothermicHibernationHediff.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.stages.3.label,轻微,VRE_HypothermicHibernationHediff.stages.3.label,HediffDef/HediffDef.xml,def
+VRE_HypothermicHibernationHediff.stages.4.label,昏睡,VRE_HypothermicHibernationHediff.stages.4.label,HediffDef/HediffDef.xml,def
+VRE_InefficientMidgut.description,这种基因的携带者长有虚弱且低效的中肠，很难消化食物并吸收营养。他们比正常人饿的更快，但能吃下更多的食物。,VRE_InefficientMidgut.description,HediffDef/HediffDef.xml,def
+VRE_InefficientMidgut.label,虚弱中肠,VRE_InefficientMidgut.label,HediffDef/HediffDef.xml,def
+VRE_InsectJellyDependencyHediff.description,此人对虫胶有着基因性化学依赖。如果不定期服用虫胶，其身体将无法维持健康状态，健康与心情都会持续恶化，直至死亡。,VRE_InsectJellyDependencyHediff.description,HediffDef/HediffDef.xml,def
+VRE_InsectJellyDependencyHediff.label,虫胶依赖,VRE_InsectJellyDependencyHediff.label,HediffDef/HediffDef.xml,def
+VRE_InsectJellyDependencyHediff.stages.2.label,不足,VRE_InsectJellyDependencyHediff.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_InsectJellyDependencyHediff.stages.3.overrideLabel,昏迷,VRE_InsectJellyDependencyHediff.stages.3.overrideLabel,HediffDef/HediffDef.xml,def
+VRE_InsectJellyProduction.description,此人下腹部长有巨大的虫胶囊，可以定期产出宝贵的虫胶。,VRE_InsectJellyProduction.description,HediffDef/HediffDef.xml,def
+VRE_InsectJellyProduction.label,虫胶产出,VRE_InsectJellyProduction.label,HediffDef/HediffDef.xml,def
+VRE_InsectMandibles.comps.0.tools.0.label,昆虫下颌骨,VRE_InsectMandibles.comps.0.tools.0.label,HediffDef/HediffDef.xml,def
+VRE_InsectMandibles.description,这种基因的携带者长有类似虫族的钳颚。这对咬合力相当出色的钳颚不仅可以大幅提高他们的进食速度，在手无寸铁时还能用来战斗。,VRE_InsectMandibles.description,HediffDef/HediffDef.xml,def
+VRE_InsectMandibles.label,虫族钳颚,VRE_InsectMandibles.label,HediffDef/HediffDef.xml,def
+VRE_LowOctopamine.description,这种基因的携带者只能分泌极少量的章胺。这不仅会使他们性欲衰退，还会感到非常抑郁。,VRE_LowOctopamine.description,HediffDef/HediffDef.xml,def
+VRE_LowOctopamine.label,章胺稀少,VRE_LowOctopamine.label,HediffDef/HediffDef.xml,def
+VRE_MetapodHediff.description,异虫种为进行变态发育而构造的大型茧。如果将其摧毁，处于内部的异虫种也会随之死亡。当变态发育完成后，异虫种会破茧而出，并形成全新的基因种系。,VRE_MetapodHediff.description,HediffDef/HediffDef.xml,def
+VRE_MetapodHediff.label,化形茧,VRE_MetapodHediff.label,HediffDef/HediffDef.xml,def
+VRE_MetapodSickness.description,通过变态发育形成全新基因种系所产生的后遗症，身体需要一定的时间来恢复生理机能和平衡新陈代谢过程。在化形茧内部待的越久，后遗症的持续时间也就越长。不会造成长期伤害。,VRE_MetapodSickness.description,HediffDef/HediffDef.xml,def
+VRE_MetapodSickness.label,化形茧后遗症,VRE_MetapodSickness.label,HediffDef/HediffDef.xml,def
+VRE_Parthenogenesis.description,这种基因的携带者能在不与异性结合的情况下自我受孕。他们会将由生殖器官创造的胎儿储存在与产卵器相似的生物结构中，一直到分娩前为止。,VRE_Parthenogenesis.description,HediffDef/HediffDef.xml,def
+VRE_Parthenogenesis.label,孤雌生殖,VRE_Parthenogenesis.label,HediffDef/HediffDef.xml,def
+VRE_PollutionDependencyHediff.description,此人对污染有着基因性化学依赖。如果不定期接触污染，其身体将无法维持健康状态，健康与心情都会持续恶化，直至死亡。,VRE_PollutionDependencyHediff.description,HediffDef/HediffDef.xml,def
+VRE_PollutionDependencyHediff.label,污染依赖,VRE_PollutionDependencyHediff.label,HediffDef/HediffDef.xml,def
+VRE_PollutionDependencyHediff.stages.2.label,不足,VRE_PollutionDependencyHediff.stages.2.label,HediffDef/HediffDef.xml,def
+VRE_PollutionDependencyHediff.stages.3.overrideLabel,昏迷,VRE_PollutionDependencyHediff.stages.3.overrideLabel,HediffDef/HediffDef.xml,def
+VRE_RipperBlades.comps.0.tools.0.label,裂土刀片,VRE_RipperBlades.comps.0.tools.0.label,HediffDef/HediffDef.xml,def
+VRE_RipperBlades.description,这种基因的携带者双手被长长的镰刃所取代。这对如同刀锋般致命的镰刃会降低他们的操作能力，但在战斗中可以轻易地将身着装甲的敌人撕成碎片。,VRE_RipperBlades.description,HediffDef/HediffDef.xml,def
+VRE_RipperBlades.label,撕裂镰刃,VRE_RipperBlades.label,HediffDef/HediffDef.xml,def
+VRE_Serotonin.description,这种基因的携带者会大量分泌血清素。血清素能使他们沉浸于无穷的极乐中，不过代价则是会降低意识并变得更加好斗。,VRE_Serotonin.description,HediffDef/HediffDef.xml,def
+VRE_Serotonin.label,血清素,VRE_Serotonin.label,HediffDef/HediffDef.xml,def
+VRE_ChestburstWandererJoinQuest.label,流浪者加入,VRE_ChestburstWandererJoinQuest.label,IncidentDef/IncidentDef.xml,def
+VRE_ChestburstImplantationJob.reportString,注入破胸胎儿。,VRE_ChestburstImplantationJob.reportString,JobDef/JobDef.xml,def
+VRE_ConsumeInsectJelly.reportString,享用TargetA。,VRE_ConsumeInsectJelly.reportString,JobDef/JobDef.xml,def
+VRE_Pollution.description,“污染依赖”基因的携带者需定期暴露于污染环境中才能够生存。如果5天没有接触污染，基因携带者就会因缺乏污染而感到痛苦。在30天后基因携带者会陷入昏迷。在60天后基因携带者会死亡。,VRE_Pollution.description,NeedDef/NeedDef.xml,def
+VRE_Pollution.label,污染,VRE_Pollution.label,NeedDef/NeedDef.xml,def
+VRE_TribalInsector.label,部落异虫种,VRE_TribalInsector.label,PawnKindDef/PawnKindDef.xml,def
 VRE_ChestburstWandererJoinQuest.questDescriptionRules.rulesStrings.0,questDescription->,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_RemoveChestburstPregnancy_Victim.label,remove chestburst pregnancy,label,RecipeDef/RecipeDef.xml,def
-VRE_RemoveChestburstPregnancy_Victim.description,"Remove chestburst pregnancy from this victim, killing the fetus.",description,RecipeDef/RecipeDef.xml,def
-VRE_RemoveChestburstPregnancy_Victim.jobString,Removing chestburst pregnancy.,jobString,RecipeDef/RecipeDef.xml,def
-VRE_PlayerPawnsArriveCrash.label,arrival method,label,ScenPartDef/ScenPartDef.xml,def
-VRE_InfestedCrash.label,Infested Ship,label,ScenarioDef/ScenarioDef.xml,def
-VRE_InfestedCrash.description,"As the old, derelict ship entered the lower orbit, a sudden systems failure triggered a catastrophic malfunction. Not sure if it was due to the ship’s advanced age, a critical hardware failure, or a long-dormant virus in the AI-core, we quickly realized it didn’t matter. Our colony of insectors, long misunderstood and striving to survive, was in chaos. In our panic, we instinctively swarmed towards the escape pods, desperate to flee the impending disaster.\n\nIn our haste, we accidentally launched the pods, leaving the human crew behind in their cryptosleep chambers, unaware and doomed. The ship split into numerous chunks as it rapidly descended onto the surface. Amid the pandemonium, we could only hope that perhaps some things could still be recovered from the wreckage.\n\nNote: Since you start crash landing and with very little supplies, this is a difficult scenario.",description,ScenarioDef/ScenarioDef.xml,def
-VRE_InfestedCrash.scenario.summary,"A hive of insectors, crashlanding in the wilderness. A classic VRE - Insector experience.",summary,ScenarioDef/ScenarioDef.xml,def
-VRE_InfestedCrash.scenario.parts.0.customSummary,Start with six insectors.,customSummary,ScenarioDef/ScenarioDef.xml,def
-VRE_InfestedCrash.scenario.parts.0.xenotypeCounts.0.description,adult insector,description,ScenarioDef/ScenarioDef.xml,def
-VRE_InfestedCrash.scenario.parts.7.text,"As the old, derelict ship entered the lower orbit, a sudden systems failure triggered a catastrophic malfunction. Not sure if it was due to the ship’s advanced age, a critical hardware failure, or a long-dormant virus in the AI-core, we quickly realized it didn’t matter. Our colony of insectors, long misunderstood and striving to survive, was in chaos. In our panic, we instinctively swarmed towards the escape pods, desperate to flee the impending disaster.\n\nIn our haste, we accidentally launched the pods, leaving the human crew behind in their cryptosleep chambers, unaware and doomed. The ship split into numerous chunks as it rapidly descended onto the surface. Amid the pandemonium, we could only hope that perhaps some things could still be recovered from the wreckage.",text,ScenarioDef/ScenarioDef.xml,def
-VRE_ChestburstWandererJoinQuest.label,wanderer join,label,IncidentDef/IncidentDef.xml,def
-VRE_InfestedShipPart_Spawned.label,infested ship part,label,ThingDef/ThingDef.xml,def
-VRE_InfestedShipPart_Spawned.description,"A chunk of a spacecraft covered in biomass and insect jelly. Before it came crashing down, it was a part of a larger vessel. Can be deconstructed to yield useful steel and components.",description,ThingDef/ThingDef.xml,def
-VRE_Metapod.label,metapod,label,ThingDef/ThingDef.xml,def
-VRE_Metapod.description,"A large cocoon formed by an insector undergoing a metamorphosis. If destroyed, the insector inside will die. After metamorphosis is complete, the insector will emerge from their metapod with a brand new genetic composition.",description,ThingDef/ThingDef.xml,def
-VRE_MetapodHediff.label,metapod,label,HediffDef/HediffDef.xml,def
-VRE_MetapodHediff.description,"A large cocoon formed by an insector undergoing a metamorphosis. If destroyed, the insector inside will die. After metamorphosis is complete, the insector will emerge from their metapod with a brand new genetic composition.",description,HediffDef/HediffDef.xml,def
-VRE_MetapodSickness.label,Metapod sickness,label,HediffDef/HediffDef.xml,def
-VRE_MetapodSickness.description,"After-effects of undergoing an evolution via a metapod. The insectoid metapod replaces and mutates the genome of the individual. Upon exiting the metapod, the body takes time to restart and rebalance its natural metabolic processes. Duration of the metapod sickness depends on the duration spent in the metapod.",description,HediffDef/HediffDef.xml,def
-VRE_InfestedShipPart.label,infested ship part,label,ThingDef/ThingDef.xml,def
-VRE_ActiveDropPod.label,infested ship part,label,ThingDef/ThingDef.xml,def
-VRE_Filth_BugBlood.label,bugblood,label,ThingDef/ThingDef.xml,def
-VRE_Filth_BugBlood_BloodSmear.label,bugblood smear,label,ThingDef/ThingDef.xml,def
-VRE_Filth_BugFilth.label,bugfilth,label,ThingDef/ThingDef.xml,def
-VRE_Filth_ToxBlood.label,rotblood,label,ThingDef/ThingDef.xml,def
-VRE_Implanted.stages.0.label,forcefully implanted by {0},label,ThoughtDef/ThoughtDef.xml,def
-VRE_Implanted.stages.0.description,I was violated and stung.,description,ThoughtDef/ThoughtDef.xml,def
-VRE_Implanted_Social.stages.0.label,forcefully implanted,label,ThoughtDef/ThoughtDef.xml,def
-VRE_ProteinDenaturation.stages.0.label,protein denaturation,label,ThoughtDef/ThoughtDef.xml,def
-VRE_ProteinDenaturation.stages.0.description,The sunlight burns my eyes and my chitin feels like it's being scorched.,description,ThoughtDef/ThoughtDef.xml,def
-VRE_Serotonin.stages.0.label,serotonin-buzz,label,ThoughtDef/ThoughtDef.xml,def
-VRE_Serotonin.stages.0.description,I am incredibly happy and it seems that nothing will be able to bring me down.,description,ThoughtDef/ThoughtDef.xml,def
-VRE_LowOctopamine.stages.0.label,octopamine-down,label,ThoughtDef/ThoughtDef.xml,def
-VRE_LowOctopamine.stages.0.description,"I just feel down, I think my octopamine may be low, but what do I know?",description,ThoughtDef/ThoughtDef.xml,def
-VRE_Heatstress.stages.0.label,afraid of fire,label,ThoughtDef/ThoughtDef.xml,def
-VRE_Heatstress.stages.0.description,The flames make me so nervous. Such searing heat - I feel like it will leap at me at any moment!,description,ThoughtDef/ThoughtDef.xml,def
+VRE_ChestburstWandererJoinQuest.questNameRules.rulesStrings.0,questName->流浪者加入,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_RemoveChestburstPregnancy_Victim.description,移除并杀死被植入体内的破胸胎儿。,VRE_RemoveChestburstPregnancy_Victim.description,RecipeDef/RecipeDef.xml,def
+VRE_RemoveChestburstPregnancy_Victim.jobString,正在移除破胸胎儿。,VRE_RemoveChestburstPregnancy_Victim.jobString,RecipeDef/RecipeDef.xml,def
+VRE_RemoveChestburstPregnancy_Victim.label,移除破胸胎儿,VRE_RemoveChestburstPregnancy_Victim.label,RecipeDef/RecipeDef.xml,def
+VRE_InfestedCrash.description,当破旧的飞船驶入近地轨道航行时，突如其来的系统故障引起了灾难性的事故。飞船年龄太过古老、重要硬件损坏、AI核心被长期潜伏的病毒劫持...这些可能性在脑海中迅速闪过，但你很快便意识到这已经无关紧要了。你和其他几名异虫种船员长期以来遭人误解，为活下去而吃尽了苦头。在惊恐与混乱之中，求生的本能驱使你们冲向了救生舱。\n\n等回过神来，你发现有人提前按下了救生舱内的“弹射”按钮，然而还有许多处于低温休眠室内的船员未被唤醒，只能被留在里面等死。飞船在坠毁过程中变得四分五裂，但好在你们平安着陆了。为了今后的生存，你们打量起了散落在附近的飞船残骸。也许仍能从中搜出些有价值的东西？\n\n注意：由于开局是以迫降的方式抵达的，这些可拆除的飞船残骸和少量物资便是你仅有的资源。这是个高难度的剧本。,VRE_InfestedCrash.description,ScenarioDef/ScenarioDef.xml,def
+VRE_InfestedCrash.label,感染的飞船,VRE_InfestedCrash.label,ScenarioDef/ScenarioDef.xml,def
+VRE_InfestedCrash.scenario.parts.0.customSummary,从六只昆虫开始。,VRE_InfestedCrash.scenario.parts.0.customSummary,ScenarioDef/ScenarioDef.xml,def
+VRE_InfestedCrash.scenario.parts.0.xenotypeCounts.0.description,成人昆虫,VRE_InfestedCrash.scenario.parts.0.xenotypeCounts.0.description,ScenarioDef/ScenarioDef.xml,def
+VRE_InfestedCrash.scenario.parts.7.text,"当这艘废弃的旧飞船进入较低轨道时，突然的系统故障引发了灾难性的故障。不确定这是否是由于飞船年事已高、严重的硬件故障或人工智能核心中长期休眠的病毒所致，但我们很快意识到这并不重要。我们的昆虫群体长期被误解并努力生存，陷入了混乱。在恐慌中，我们本能地涌向逃生舱，不顾一切地想要逃离即将到来的灾难。
+
+在匆忙中，我们不小心发射了逃生舱，将人类船员留在了他们的加密睡眠室中，毫无意识到并注定要失败。当船迅速降落到水面时，它分裂成无数块。在一片混乱中，我们只能希望也许还能从残骸中找回一些东西。",VRE_InfestedCrash.scenario.parts.7.text,ScenarioDef/ScenarioDef.xml,def
+VRE_InfestedCrash.scenario.summary,一群在荒无人烟之地迫降的异虫种 - VE异虫种扩展经典的开局模式。,VRE_InfestedCrash.scenario.summary,ScenarioDef/ScenarioDef.xml,def
+VRE_PlayerPawnsArriveCrash.label,抵达方式,VRE_PlayerPawnsArriveCrash.label,ScenPartDef/ScenPartDef.xml,def
+VRE_ActiveDropPod.label,感染的飞船残骸,VRE_ActiveDropPod.label,ThingDef/ThingDef.xml,def
+VRE_Filth_BugBlood.label,虫血,VRE_Filth_BugBlood.label,ThingDef/ThingDef.xml,def
+VRE_Filth_BugBlood_BloodSmear.label,虫血污,VRE_Filth_BugBlood_BloodSmear.label,ThingDef/ThingDef.xml,def
+VRE_Filth_BugFilth.label,虫污,VRE_Filth_BugFilth.label,ThingDef/ThingDef.xml,def
+VRE_Filth_ToxBlood.label,酸毒血,VRE_Filth_ToxBlood.label,ThingDef/ThingDef.xml,def
+VRE_InfestedShipPart.label,感染的飞船残骸,VRE_InfestedShipPart.label,ThingDef/ThingDef.xml,def
+VRE_InfestedShipPart_Spawned.description,一艘飞船的残骸，上面长满了有机物质和虫胶。\n\n它刚掉下来没多久，可以拆出有用的钢铁和零部件。,VRE_InfestedShipPart_Spawned.description,ThingDef/ThingDef.xml,def
+VRE_InfestedShipPart_Spawned.label,感染的飞船残骸,VRE_InfestedShipPart_Spawned.label,ThingDef/ThingDef.xml,def
+VRE_Metapod.description,异虫种为进行变态发育而构造的大型茧。如果将其摧毁，处于内部的异虫种也会随之死亡。当变态发育完成后，异虫种会破茧而出，并形成全新的基因种系。,VRE_Metapod.description,ThingDef/ThingDef.xml,def
+VRE_Metapod.label,化形茧,VRE_Metapod.label,ThingDef/ThingDef.xml,def
+VRE_Heatstress.stages.0.description,那熊熊燃烧的火焰搞得我有点紧张。如此灼热的温度——我感觉它随时都会向我扑来！,VRE_Heatstress.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_Heatstress.stages.0.label,畏惧火焰,VRE_Heatstress.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_Implanted.stages.0.description,我就这样被侵犯了。真的好痛啊。,VRE_Implanted.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_Implanted.stages.0.label,被{0}强制植入了破胸胚胎,VRE_Implanted.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_Implanted_Social.stages.0.label,被强制植入了破胸胚胎,VRE_Implanted_Social.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_LowOctopamine.stages.0.description,我感觉有点沮丧，或许是因为体内的章胺分泌得太少了吧...虽然我也不太懂就是了。,VRE_LowOctopamine.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_LowOctopamine.stages.0.label,章胺稀少,VRE_LowOctopamine.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_ProteinDenaturation.stages.0.description,阳光炙烤着我的眼睛和皮肤表面的甲壳质，就好像被烧焦了一样。,VRE_ProteinDenaturation.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_ProteinDenaturation.stages.0.label,蛋白质变性,VRE_ProteinDenaturation.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_Serotonin.stages.0.description,我感觉好快乐！沮丧？难过？不存在的！,VRE_Serotonin.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_Serotonin.stages.0.label,血清素极乐,VRE_Serotonin.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_AcidBlood.description,这种基因的携带者血液中蕴含剧毒。当他们流血时会释放大量毒气，且死亡后会像质溶器一样溶解与身体接触的装备。,VRE_AcidBlood.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_AcidBlood.label,酸毒血液,VRE_AcidBlood.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_AntimicrobialPeptides.description,这种基因的携带者伤口愈合速度比正常人快两倍，且能更容易地从感染和疾病中恢复过来。,VRE_AntimicrobialPeptides.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_AntimicrobialPeptides.label,抗菌肽,VRE_AntimicrobialPeptides.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_ChelisInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Chelis 基因系昆虫的色素。,VRE_ChelisInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_ChelisInsectoidSkin_Cosmetic.label,整个唇部的皮肤,VRE_ChelisInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_CompoundEyes.description,这种基因的携带者感光器官由大量独立的小眼组成，他们不仅具有相当广阔的视界，还能察觉到极快的动作以及辨别远方物体的细节。他们的视觉能力和使用远程武器时的射程得到了大幅提高。,VRE_CompoundEyes.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_CompoundEyes.label,复眼,VRE_CompoundEyes.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_CompoundEyes_Cosmetic.description,这种基因的携带者有许多独立的感光单元，使它们能够看到多个方向，注意到非常快速的运动并识别远处的细节。,VRE_CompoundEyes_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_CompoundEyes_Cosmetic.label,复眼、化妆品,VRE_CompoundEyes_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_CuticleShell.description,这种基因的携带者长有较薄的角质外骨骼防护层，能阻止病原体侵入体内，由此免疫流感、疟疾等常见的疾病。对伤口感染无效。,VRE_CuticleShell.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_CuticleShell.label,角质御疾,VRE_CuticleShell.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_DetoxifierTubules.description,这种基因的携带者体内长有持续超频工作的马氏小管，能让他们在剧毒环境中自如行动，且不会受到任何相关负面效果的影响。,VRE_DetoxifierTubules.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_DetoxifierTubules.label,排毒小管,VRE_DetoxifierTubules.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Dormant.description,这种基因的携带者大部分时间都处于“蛰眠”状态。他们变得不再活跃和好斗，陷入精神崩溃时也必定为非暴力类型。他们的新陈代谢比正常人更慢，所需进食量也相应降低了。,VRE_Dormant.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Dormant.label,蛰眠,VRE_Dormant.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Eyes_Gray_Cosmetic.description,该基因的携带者有浅白灰色的眼睛。,VRE_Eyes_Gray_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Eyes_Gray_Cosmetic.label,灰色的眼睛，化妆品,VRE_Eyes_Gray_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Eyes_Red_Cosmetic.description,这种基因的携带者有深红色的眼睛。,VRE_Eyes_Red_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Eyes_Red_Cosmetic.label,红眼睛，化妆品,VRE_Eyes_Red_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HardenedChitin.description,这种基因的携带者长有厚重的甲壳质外骨骼，他们不仅对各种伤害具有更高的抗性，遭受攻击后产生的抑止减速效果也将减半。作为代价，他们的移动速度要比正常人更慢。,VRE_HardenedChitin.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HardenedChitin.label,硬化甲壳,VRE_HardenedChitin.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Headbone_CenterHorn_Cosmetic.description,这种基因的携带者会长出一个从前额中央突出的角。,VRE_Headbone_CenterHorn_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Headbone_CenterHorn_Cosmetic.label,中心喇叭，化妆品,VRE_Headbone_CenterHorn_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Headbone_MiniHorns_Cosmetic.description,该基因的携带者会从额头上长出两个小角。,VRE_Headbone_MiniHorns_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Headbone_MiniHorns_Cosmetic.label,迷你 喇叭，化妆品,VRE_Headbone_MiniHorns_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Heatshock.description,这种基因的携带者暴露于高温时，体内会合成一种特殊的热休克蛋白。这使得他们可以在最为酷热的环境中生存和活动，但所需进食量也相应增加了。,VRE_Heatshock.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Heatshock.label,热休克,VRE_Heatshock.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Heatstress.description,这种基因的携带者暴露于高温时，将陷入“热应激”状态。这不仅会引起蛋白质变性、烧伤、疼痛以及严重恐火，还会降低意识和移动能力。,VRE_Heatstress.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Heatstress.label,热应激,VRE_Heatstress.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HighGreyMatter.description,这种基因的携带者大脑灰质含量激增，能以极快的速度掌握新信息、分析过往经历以及从中吸取经验。他们的学习速度要比正常人快得多。,VRE_HighGreyMatter.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HighGreyMatter.label,灰质激增,VRE_HighGreyMatter.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Hiveglands.description,这种基因的携带者长有能大幅提高自身建造速度的特殊腺体。不过，他们在建造任何东西时都会产生满地的污物。,VRE_Hiveglands.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Hiveglands.label,筑巢腺体,VRE_Hiveglands.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HypothermicHibernation.description,这种基因的携带者暴露于低温时，将陷入“低温冬眠”状态。他们的身体机能会逐渐丧失，直到完全沉睡。虽然能使他们不被冻伤，但也会失去行动能力。,VRE_HypothermicHibernation.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HypothermicHibernation.label,低温冬眠,VRE_HypothermicHibernation.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HypothermicSlowdown.description,这种基因的携带者不会患上低温症，取而代之的是一种叫做“低温迟缓”的特殊生理状态，使他们能在极冷的环境中生存。尽管气温严寒，但他们的体内循环系统会自动适应这个环境，以防止自身的体液结冰。处于此状态的他们身体机能会减弱，直到气温回暖。,VRE_HypothermicSlowdown.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_HypothermicSlowdown.label,低温迟缓,VRE_HypothermicSlowdown.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Immunodeficiency.description,这种基因的携带者伤口愈合速度只有正常人的一半，且因免疫能力较差而更容易死于感染和疾病。,VRE_Immunodeficiency.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Immunodeficiency.label,免疫缺陷,VRE_Immunodeficiency.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InefficientMidgut.description,这种基因的携带者长有虚弱且低效的中肠，很难消化食物并吸收营养。他们比正常人饿的更快，但能吃下更多的食物。,VRE_InefficientMidgut.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InefficientMidgut.label,虚弱中肠,VRE_InefficientMidgut.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InflexibleJoints.description,这种基因的携带者因关节僵化而无法灵活移动，且受地形带来的移动速度惩罚将变为原本的两倍。,VRE_InflexibleJoints.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InflexibleJoints.label,关节僵化,VRE_InflexibleJoints.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectAntennae_Cosmetic.description,这种基因的携带者在头顶长出小触角。这些触角没有任何已知的功能，可以安全地假设它们仅用于装饰。,VRE_InsectAntennae_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectAntennae_Cosmetic.label,昆虫触角、化妆品,VRE_InsectAntennae_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectMandibles.description,这种基因的携带者长有类似虫族的钳颚。这对咬合力相当出色的钳颚不仅可以大幅提高他们的进食速度，在手无寸铁时还能用来战斗。,VRE_InsectMandibles.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectMandibles.label,虫族钳颚,VRE_InsectMandibles.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectMandibles_Cosmetic.description,这种基因的携带者有非常强壮的、类似昆虫的下颌骨。,VRE_InsectMandibles_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectMandibles_Cosmetic.label,昆虫下颌骨，化妆品,VRE_InsectMandibles_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectWings.description,这种基因的携带者背后长出了一对类似虫族的翅膀，这使得他们能以更快的速度移动，且不会受到地形带来的移动速度惩罚。他们还可以借助翅膀滑翔很长的距离。,VRE_InsectWings.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectWings.label,虫族翼翅,VRE_InsectWings.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectWings_Cosmetic.description,这种基因的携带者在躯干后面长出巨大的昆虫般的翅膀。,VRE_InsectWings_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_InsectWings_Cosmetic.label,昆虫翅膀，化妆品,VRE_InsectWings_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_JellySacks.description,这种基因的携带者下腹部长有巨大的虫胶囊，可以定期产出宝贵的虫胶。,VRE_JellySacks.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_JellySacks.label,哺胶囊,VRE_JellySacks.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_JellySacks_Cosmetic.description,该基因携带者的下腹部有巨大的果冻袋。,VRE_JellySacks_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_JellySacks_Cosmetic.label,果冻袋、化妆品,VRE_JellySacks_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_KemiaInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Kemia 基因系昆虫的色素。,VRE_KemiaInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_KemiaInsectoidSkin_Cosmetic.label,凯米亚皮肤,VRE_KemiaInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_LowGreyMatter.description,这种基因的携带者大脑灰质含量稀少，难以接收新信息、评估自己做出的决定以及从中吸取经验。他们的学习速度要比正常人慢得多，且心灵敏感度也大幅降低了。,VRE_LowGreyMatter.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_LowGreyMatter.label,灰质稀少,VRE_LowGreyMatter.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_LowOctopamine.description,这种基因的携带者只能分泌极少量的章胺。这不仅会使他们性欲衰退，还会感到非常抑郁。,VRE_LowOctopamine.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_LowOctopamine.label,章胺稀少,VRE_LowOctopamine.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegascarabInsectoidSkin_Cosmetic.description,该基因的携带者会产生类似于巨型圣甲虫的色素。,VRE_MegascarabInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegascarabInsectoidSkin_Cosmetic.label,巨型圣甲虫类昆虫皮肤,VRE_MegascarabInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegaspiderHorns.description,这种基因的携带者额头上方会长出两根类似巨型蜘蛛的角。这对威武有力的角不仅可以小幅提高他们的采矿速度，在手无寸铁时还能用来战斗。,VRE_MegaspiderHorns.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegaspiderHorns.label,巨型蜘蛛角,VRE_MegaspiderHorns.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegaspiderHorns_Cosmetic.description,这种基因的携带者从额头上长出两个强大的角，类似于在生物工程巨蜘蛛上发现的。,VRE_MegaspiderHorns_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegaspiderHorns_Cosmetic.label,巨型蜘蛛 角，化妆品,VRE_MegaspiderHorns_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegaspiderInsectoidSkin_Cosmetic.description,该基因的携带者会产生类似于大蜘蛛的色素。,VRE_MegaspiderInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_MegaspiderInsectoidSkin_Cosmetic.label,巨蜘蛛类昆虫皮肤,VRE_MegaspiderInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_NuchadusInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Nuchadus 基因系昆虫的色素。,VRE_NuchadusInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_NuchadusInsectoidSkin_Cosmetic.label,努查德基因皮肤,VRE_NuchadusInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_OcelliEyes.description,这种基因的携带者感光器官仅由单一的晶状体组成，他们不具有结构精细的视网膜，几乎与盲人无异。,VRE_OcelliEyes.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_OcelliEyes.label,单眼,VRE_OcelliEyes.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_OcelliEyes_Cosmetic.description,该基因的携带者具有由单个晶状体组成的光学装置，并且没有复杂的视网膜。,VRE_OcelliEyes_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_OcelliEyes_Cosmetic.label,单眼，化妆品,VRE_OcelliEyes_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Parthenogenesis.description,这种基因的携带者能在不与异性结合的情况下自我受孕。他们会将由生殖器官创造的胎儿储存在与产卵器相似的生物结构中，一直到分娩前为止。,VRE_Parthenogenesis.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Parthenogenesis.label,孤雌生殖,VRE_Parthenogenesis.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_PollutionDependency.description,这种基因的携带者需定期暴露于污染环境中才能够生存。如果5天没有接触污染，他们就会因缺乏污染而感到痛苦。在30天后基因携带者会陷入昏迷。在60天后基因携带者会死亡。,VRE_PollutionDependency.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_PollutionDependency.label,污染依赖,VRE_PollutionDependency.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_PorousSkin.description,这种基因的携带者皮肤表面布满了坑坑洼洼的毛孔，看起来丑陋至极。,VRE_PorousSkin.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_PorousSkin.label,坑洼皮肤,VRE_PorousSkin.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_ProteinDenaturation.description,这种基因的携带者体内蛋白质极容易因紫外线照射而变性，从而扰乱细胞的生理过程。他们对日光非常敏感，且皮肤表面干燥轻薄的甲壳质更容易受火焰引燃。,VRE_ProteinDenaturation.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_ProteinDenaturation.label,蛋白质变性,VRE_ProteinDenaturation.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_RapidLifeCycle.description,这种基因的携带者会比正常人更早患上癌症肿瘤、背痛、白内障、阿尔茨海默症等老年疾病，且年龄越大，衰老速度就越快。,VRE_RapidLifeCycle.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_RapidLifeCycle.label,短生命期,VRE_RapidLifeCycle.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_RipperBlades.description,这种基因的携带者双手被长长的镰刃所取代。这对如同刀锋般致命的镰刃会降低他们的操作能力，但在战斗中可以轻易地将身着装甲的敌人撕成碎片。,VRE_RipperBlades.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_RipperBlades.label,撕裂镰刃,VRE_RipperBlades.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_RobustMidgut.description,这种基因的携带者长有多褶中肠，其对生食的消化率远高于正常人。具体而言：他们进食生食所获得的营养等同于进食其烹饪产物。他们不在意生食的味道，也不会食物中毒。,VRE_RobustMidgut.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_RobustMidgut.label,强健中肠,VRE_RobustMidgut.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SensitiveBrainGoop.description,这种基因的携带者大脑周围充盈着某种性质不稳定的黏液，能大幅提高他们的心灵敏感度。,VRE_SensitiveBrainGoop.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SensitiveBrainGoop.label,敏感脑黏液,VRE_SensitiveBrainGoop.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Serotonin.description,这种基因的携带者会大量分泌血清素。血清素能使他们沉浸于无穷的极乐中，不过代价则是会降低意识并变得更加好斗。,VRE_Serotonin.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Serotonin.label,血清素,VRE_Serotonin.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SlowedLifeCycle.description,这种基因的携带者不会患上癌症肿瘤、背痛、白内障、阿尔茨海默症等老年疾病，且成年以后的衰老速度将减半。,VRE_SlowedLifeCycle.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SlowedLifeCycle.label,长生命期,VRE_SlowedLifeCycle.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpawningSack.description,这种基因的携带者下腹部长有巨大的虫王胶囊。这会提高他们的生育能力，且可以像正常人一样怀孕。他们孕育后代的速度也要比正常人快一些。,VRE_SpawningSack.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpawningSack.label,孕育囊,VRE_SpawningSack.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpawningSack_Cosmetic.description,该基因携带者的下腹部有巨大的蜂王浆袋。,VRE_SpawningSack_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpawningSack_Cosmetic.label,产卵袋、化妆品,VRE_SpawningSack_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpelopedeHorn.description,这种基因的携带者额头上方会长出类似洞穴阔步虫的独角。这根粗壮的角可以提高他们的采矿速度，但无法用来战斗。,VRE_SpelopedeHorn.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpelopedeHorn.label,洞穴阔步虫角,VRE_SpelopedeHorn.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpelopedeHorn_Cosmetic.description,这种基因的携带者在头骨中部长出一个独特的、厚实的角，类似于生物工程改造的坡足鱼上发现的角。,VRE_SpelopedeHorn_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpelopedeHorn_Cosmetic.label,斜角喇叭，化妆品,VRE_SpelopedeHorn_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpelopedeInsectoidSkin_Cosmetic.description,该基因的携带者会产生与黑斑足鱼类似的色素。,VRE_SpelopedeInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_SpelopedeInsectoidSkin_Cosmetic.label,斯佩洛德类昆虫皮肤,VRE_SpelopedeInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Stenothermic.description,这种基因的携带者最高/低舒适温度范围狭窄，很容易受到温度变化的影响。,VRE_Stenothermic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Stenothermic.label,狭温生物,VRE_Stenothermic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VatGrownInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于缸中生长的昆虫的色素。,VRE_VatGrownInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VatGrownInsectoidSkin_Cosmetic.label,缸内生长的类昆虫皮肤,VRE_VatGrownInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VestigialTubules.description,这种基因的携带者体内长有因萎缩退化而丧失机能的马氏小管，无法正常滤净毒素。他们身处有毒环境中时更容易死亡。,VRE_VestigialTubules.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VestigialTubules.label,萎缩小管,VRE_VestigialTubules.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VocalChitters.description,这种基因的携带者声带结构收窄成小口，并附在了骨头上。他们丧失了正常的语言能力，只能发出难以理解的尖鸣声。,VRE_VocalChitters.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VocalChitters.label,残音尖鸣,VRE_VocalChitters.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VocalGlands.description,这种基因的携带者长有能完美模拟人类声音的特殊发声器，其韵调对大部分人而言都是相当悦耳动听的。,VRE_VocalGlands.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_VocalGlands.label,悦音腺体,VRE_VocalGlands.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_WeakenedChitin.description,这种基因的携带者长有较薄、坑洼且脆弱的甲壳质外骨骼，他们对各种伤害的抗性大幅降低，但能以更快的速度移动。,VRE_WeakenedChitin.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_WeakenedChitin.label,薄脆甲壳,VRE_WeakenedChitin.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_XanidesInsectoidSkin_Cosmetic.description,该基因的携带者产生一种类似于 Xanides 基因系昆虫的色素。,VRE_XanidesInsectoidSkin_Cosmetic.description,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_XanidesInsectoidSkin_Cosmetic.label,Xaniides 基因皮肤,VRE_XanidesInsectoidSkin_Cosmetic.label,VanillaRacesExpandedInsector.GenelineGeneDef/VanillaRacesExpandedInsector.GenelineGeneDef.xml,def
+VRE_Insector.description,异虫种是某项军方计划的基因改造产物，其目的是为了研究如何让人类也能在环境恶劣且虫族横行的星球上顺利扩张。他们可以按照自己的想法定制并形成能应对各种境况的基因种系，因而具有极强的自给与适应力。他们能与虫族和平共处，并通过将破胸胎儿植入到其他生物体内来繁衍生息。\n\n甲壳质外骨骼、复眼、节肢...异虫种有着许多奇特的生理结构，看起来就像是人类与虫族的杂交体一样。避世孤僻的天性和古怪的外貌让许多人觉得他们是难以沟通的高冷存在。虽然事实并非如此，但异虫种却欣然接受了众多误解与畏惧——毕竟这可以帮助他们在外交与战争中占据有利地位，即使面对最险恶的境况也有机会生存下去。,VRE_Insector.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Insector.descriptionShort,异虫种是某项军方计划的基因改造产物。他们可以按照自己的想法定制并形成能应对各种境况的基因种系，因而具有极强的自给与适应力。他们能与虫族和平共处，并通过将破胸胎儿植入到其他生物体内来繁衍生息。,VRE_Insector.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Insector.label,异虫种,VRE_Insector.label,XenotypeDef/XenotypeDef.xml,def

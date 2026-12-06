@@ -1,0 +1,1042 @@
+key,text,tag,file,type
+VGE_GenerateEmptyOrbit,Generate empty orbit,VGE_GenerateEmptyOrbit,Keys.xml,keyed
+VGE_GenerateEmptyOrbitDesc,Open up an empty orbital map to build prefabs for export on.,VGE_GenerateEmptyOrbitDesc,Keys.xml,keyed
+VGE_FireBombardmentTargeter,Fire {0},VGE_FireBombardmentTargeter,Keys.xml,keyed
+VGE_FireBombardmentTargeterDesc,Fire {0} at target location. The gravship bombardment targeter will enter a brief cooldown period before it can be used to fire again.,VGE_FireBombardmentTargeterDesc,Keys.xml,keyed
+VGE_TargeterOnCooldown,Cooldown: {0},VGE_TargeterOnCooldown,Keys.xml,keyed
+VGE_TargeterNoAmmo,Can't fire: No ammo.,VGE_TargeterNoAmmo,Keys.xml,keyed
+VGE_NeedsLinkedTargetingTerminal,Can't fire: Needs a linked targeting terminal.,VGE_NeedsLinkedTargetingTerminal,Keys.xml,keyed
+VGE_TargeterOutOfRange,Can't fire: Out of range.,VGE_TargeterOutOfRange,Keys.xml,keyed
+VGE_TargetingConsoleOnlyGravshipArtillery,Targeting console can only link with gravship artillery.,VGE_TargetingConsoleOnlyGravshipArtillery,Keys.xml,keyed
+VGE_LinkWithTurretConsoleDesc,Select a turret to link with. This targeting console will be used to operate that turret.,VGE_LinkWithTurretConsoleDesc,Keys.xml,keyed
+VGE_UnlinkWithTurretConsoleDesc,"Break the current link to a turret, allowing you to link with a different turret.",VGE_UnlinkWithTurretConsoleDesc,Keys.xml,keyed
+VGE_SelectLinkedTurretConsoleDesc,Show the linked turret.,VGE_SelectLinkedTurretConsoleDesc,Keys.xml,keyed
+VGE_LinkWithTurretTargeterDesc,Select a turret to link with. This orbital targeter will be used to operate that turret.,VGE_LinkWithTurretTargeterDesc,Keys.xml,keyed
+VGE_UnlinkWithTurretTargeterDesc,"Break the current link to a turret, allowing you to link with a different turret.",VGE_UnlinkWithTurretTargeterDesc,Keys.xml,keyed
+VGE_SelectLinkedTurretTargeterDesc,Show the linked turret.,VGE_SelectLinkedTurretTargeterDesc,Keys.xml,keyed
+VGE_LaunchWarpod,Launch warpod,VGE_LaunchWarpod,Keys.xml,keyed
+VGE_LaunchWarpodDesc,Launch this sub-orbital warpod towards a precise target destination.,VGE_LaunchWarpodDesc,Keys.xml,keyed
+VGE_WarpodLocationNeedRevealed,Can't launch warpods here: location needs to be revealed.,VGE_WarpodLocationNeedRevealed,Keys.xml,keyed
+VGE_MustBePlacedInSpace,Must be placed in space.,VGE_MustBePlacedInSpace,Keys.xml,keyed
+VGE_ShieldOverheated,Gravship shield generator has overheated due to lack of empty heatsinks. Consider building more heatsinks.,VGE_ShieldOverheated,Keys.xml,keyed
+VGE_ShieldOverheatedGizmo,Overheated,VGE_ShieldOverheatedGizmo,Keys.xml,keyed
+VGE_ShieldInternalHeat,Heat units stored internally: {0}/{1},VGE_ShieldInternalHeat,Keys.xml,keyed
+VGE_EscapePod_Enter,Enter escape pod,VGE_EscapePod_Enter,Keys.xml,keyed
+VGE_EscapePod_InsertPawn,Carry to escape pod,VGE_EscapePod_InsertPawn,Keys.xml,keyed
+VGE_EscapePod_InsertCarriedPawn,Place {PAWN} in escape pod,VGE_EscapePod_InsertCarriedPawn,Keys.xml,keyed
+VGE_EscapePod_Occupied,Escape pod is already occupied,VGE_EscapePod_Occupied,Keys.xml,keyed
+VGE_CommandAutoRebuild_EscapePod,"If this is on, {BUILDING_definite} will automatically be replaced after it's used.",VGE_CommandAutoRebuild_EscapePod,Keys.xml,keyed
+VGE_EscapePod_CancelEvacuation,Cancel Evacuation,VGE_EscapePod_CancelEvacuation,Keys.xml,keyed
+VGE_EscapePod_Evacuation,Evacuate Gravship,VGE_EscapePod_Evacuation,Keys.xml,keyed
+VGE_EscapePod_EvacuationDesc,"Initiates a gravship-wide evacuation protocol. All colonists will immediately seek out and board the closest available escape pod. The evacuation process plays a ship-wide siren until all pods have launched. If there is not enough escape pods, some colonists may fail to evacuate.",VGE_EscapePod_EvacuationDesc,Keys.xml,keyed
+VGE_EscapePod_EvacuationConfirmation,"Are you sure you want to issue an evacuation?\n\nEvery colonist who's able to do so will immediately stop doing what they are doing and attempt to find an escape pod to use. If they're unable to immediately find an escape pod, they'll keep trying to find one unless they're drafted or an evacuation is stopped.\n\nIf you decide to cancel the evacuation your colonists will attempt to return to anything they may have been working on at the time (if that's possible).",VGE_EscapePod_EvacuationConfirmation,Keys.xml,keyed
+VGE_VacuumEmergencyLight_UnsafeVacuumLevel,Select dangerous vacuum level,VGE_VacuumEmergencyLight_UnsafeVacuumLevel,Keys.xml,keyed
+VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc,Select a vacuum level that will be considered unsafe. Once the vacuum reaches this level the light will turn on and any undrafted colonists (without vacuum protective gear) will attempt to seek safety.,VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc,Keys.xml,keyed
+VGE_VacuumEmergencyLight_UnsafeVacuumSlider,Unsafe vacuum level: {0_percentage},VGE_VacuumEmergencyLight_UnsafeVacuumSlider,Keys.xml,keyed
+VGE_VacuumEmergencyLight_EvacuatePawns,Evacuate area when unsafe vacuum level reached,VGE_VacuumEmergencyLight_EvacuatePawns,Keys.xml,keyed
+VGE_FuelTab_ElectricThrusters,electric thrusters,VGE_FuelTab_ElectricThrusters,Keys.xml,keyed
+VGE_FuelTab_ChargedThrusters,charged thrusters,VGE_FuelTab_ChargedThrusters,Keys.xml,keyed
+VGE_UsedCharge,charge,VGE_UsedCharge,Keys.xml,keyed
+VGE_EmergencyGenerator_RemainingPowerOutput,remaining power output: {0} Wd ({1}),VGE_EmergencyGenerator_RemainingPowerOutput,Keys.xml,keyed
+VGE_EmergencyGenerator_Inactive,inactive,VGE_EmergencyGenerator_Inactive,Keys.xml,keyed
+VGE_EmergencyGenerator_AnotherActive,another generator is active,VGE_EmergencyGenerator_AnotherActive,Keys.xml,keyed
+VGE_EmergencyGenerator_MustBeFullyMaintained,must be fully maintained,VGE_EmergencyGenerator_MustBeFullyMaintained,Keys.xml,keyed
+VGE_EmergencyGenerator_MustBeConnectedToGravEngine,must be connected to a grav engine,VGE_EmergencyGenerator_MustBeConnectedToGravEngine,Keys.xml,keyed
+VGE_HackWarcomputer,Hack enemy warcomputer to retrieve gravdata,VGE_HackWarcomputer,Keys.xml,keyed
+VGE_GravdataWillBeLostWarning,Gravdata obtained will be lost unless you select a gravtech research project.,VGE_GravdataWillBeLostWarning,Keys.xml,keyed
+VGE_WarcomputerHackedBlackBox,Hostile warcomputer hacked. {0} gravdata stored in the gravship black box.,VGE_WarcomputerHackedBlackBox,Keys.xml,keyed
+VGE_WarcomputerHackedResearch,Hostile warcomputer hacked. {0} gravdata added to {1} research.,VGE_WarcomputerHackedResearch,Keys.xml,keyed
+VGE_DestinationJammed,Cannot land here: destination is being jammed by an enemy signal jammer.,VGE_DestinationJammed,Keys.xml,keyed
+VGE_DestinationJammedDropPod,Unable to launch drop pods as the destination is protected by a signal jammer.,VGE_DestinationJammedDropPod,Keys.xml,keyed
+VGE_DestinationJammedWarpod,Unable to launch war pods as the destination is protected by a signal jammer.,VGE_DestinationJammedWarpod,Keys.xml,keyed
+VGE_Visibility400k,"Others are becoming aware of your gravship. Consider laying low for a while, or construct a signal jammer.",VGE_Visibility400k,Keys.xml,keyed
+VGE_Visibility600k,Gravship visibility,VGE_Visibility600k,Keys.xml,keyed
+VGE_Visibility600kDesc,"Your gravship, {0}, has caught attention of others. If you continue to generate visibility, you will encounter a gravship-level threat.\n\nVisibility is generated as your gravship travels, but also when you use gravship weaponry or perform orbital scans from your gravship. It lowers passively over time.\n\nGravship-level threats can include orbital bombardment platforms, pirate installations or even enemy gravships. They will actively engage you with powerful artillery over huge distances. If your gravship is unprepared, it will be obliterated.\n\nAt this moment, your gravship is armed with:\n\n{1}",VGE_Visibility600kDesc,Keys.xml,keyed
+VGE_NoArmamentsPresent,"No gravship armaments present. Consider building point defense turrets and shield generators, as well as gravship artillery.",VGE_NoArmamentsPresent,Keys.xml,keyed
+VGE_Warpods,warpods,VGE_Warpods,Keys.xml,keyed
+VGE_SignalJammerCooldown,Signal jammer is on cooldown for: {0},VGE_SignalJammerCooldown,Keys.xml,keyed
+VGE_SignalJammerStunnedArtillery,Signal jammer activated: Enemy gravship artillery stunned for 12 hours.,VGE_SignalJammerStunnedArtillery,Keys.xml,keyed
+VGE_LocationDestabilizing,Location destabilizing,VGE_LocationDestabilizing,Keys.xml,keyed
+VGE_LocationDestabilizingDesc,"An orbital location you're currently on is destabilizing. Soon it will collapse completely, and anything on it, including your colonists, will be gone.\n\nTime remaining: {0}\n\nEnsure you evacuate before the location burns up in atmosphere.",VGE_LocationDestabilizingDesc,Keys.xml,keyed
+VGE_DestabilizesIn,Destabilizes in: {0},VGE_DestabilizesIn,Keys.xml,keyed
+VGE_JammerScrambledSignal,"Your signal jammer scrambled the signal lock, giving you an additional {0} hours before the warplatform finds you.",VGE_JammerScrambledSignal,Keys.xml,keyed
+VGE_AncientSignalJammerLaunchBlocked,Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to initiate launching sequence.,VGE_AncientSignalJammerLaunchBlocked,Keys.xml,keyed
+VGE_AncientSignalJammerShuttleBlocked,Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the shuttle.,VGE_AncientSignalJammerShuttleBlocked,Keys.xml,keyed
+VGE_AncientSignalJammerWarpodBlocked,Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the warpod.,VGE_AncientSignalJammerWarpodBlocked,Keys.xml,keyed
+VGE_AncientSignalJammerCommsBlocked,Active signal jammer prevents communication.,VGE_AncientSignalJammerCommsBlocked,Keys.xml,keyed
+VGE_AncientSignalJammerBlockedGeneric,Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the {0}.,VGE_AncientSignalJammerBlockedGeneric,Keys.xml,keyed
+VGE_ThreatDescription_Exoinsectoids,infested with a dangerous colony of exoinsectoids,VGE_ThreatDescription_Exoinsectoids,Keys.xml,keyed
+VGE_ThreatDescription_Mechanoids,occupied by a number of hostile mechanoids,VGE_ThreatDescription_Mechanoids,Keys.xml,keyed
+VGE_ThreatDescription_Drones,"controlled by automated, ancient defensive drones, which are still active and aggressive",VGE_ThreatDescription_Drones,Keys.xml,keyed
+VGE_ThreatDescription_Pirates,being salvaged by a group of hostile pirates,VGE_ThreatDescription_Pirates,Keys.xml,keyed
+VGE_GravshipGraveyardLetterLabel,Gravcore detected: Gravship graveyard,VGE_GravshipGraveyardLetterLabel,Keys.xml,keyed
+VGE_GravshipGraveyardLetterText,"You have detected the distinct energy signature of a gravcore emanating from a massive field of debris: a gravship graveyard. You know that when you arrive, your navigation systems will be locked. An ancient signal jammer is active within the debris field, preventing your gravship from initiating the launch. You must navigate through the field of unstable ancient gravmines, locate the source of the jamming, and neutralize it to escape.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.",VGE_GravshipGraveyardLetterText,Keys.xml,keyed
+VGE_InfestedInstallationLetterLabel,Gravcore detected: Infested installation,VGE_InfestedInstallationLetterLabel,Keys.xml,keyed
+VGE_InfestedInstallationLetterText,"You have detected the energy signature of a gravcore. The signal is coming from an abandoned orbital station infested with exoinsectoids. Scans reveal numerous hives on board. You must navigate the infested ruins, defeat the exoinsectoid defenders, and destroy the infested gravlock tether which will continue spawning new exoinsectoids throughout the platform. Once destroyed, you will be able to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.",VGE_InfestedInstallationLetterText,Keys.xml,keyed
+VGE_PayTribute,Pay tribute to {0}: {1} silver,VGE_PayTribute,Keys.xml,keyed
+VGE_PaySilver,Pay {0} silver,VGE_PaySilver,Keys.xml,keyed
+VGE_PostponeTribute,Postpone payment by {0} days,VGE_PostponeTribute,Keys.xml,keyed
+VGE_RefuseTribute,Refuse to pay the fee,VGE_RefuseTribute,Keys.xml,keyed
+VGE_TributePaidReply,{0} thanks you for your generous contribution to their cause. You will not be attacked.,VGE_TributePaidReply,Keys.xml,keyed
+VGE_PostponeReply,{0} accepts your request for more time and will contact you again in {1} days.,VGE_PostponeReply,Keys.xml,keyed
+VGE_RefuseReply,{0} is more than happy about the current state of affairs. {1} has locked in on your gravship and begins the attack.,VGE_RefuseReply,Keys.xml,keyed
+VGE_CallSalvagerStation,Call {0} (tribute demand),VGE_CallSalvagerStation,Keys.xml,keyed
+VGE_CallSalvagerStationDialog,"{0}, the captain of {1} is ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.",VGE_CallSalvagerStationDialog,Keys.xml,keyed
+VGE_SalvagerDropshipRaid,Salvager dropship,VGE_SalvagerDropshipRaid,Keys.xml,keyed
+VGE_SalvagerDropshipRaidDesc,A salvager dropship has arrived! The salvagers have sent a boarding party to collect the tribute by force.,VGE_SalvagerDropshipRaidDesc,Keys.xml,keyed
+VGE_TributeDemandPopup,"{0}, the captain of {1} is ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.\n\nThey may also accept your plea to postpone the payment by {3} days, but they will lock your grav engine remotely, making it unable to leave. Only paying the tribute or defeating the salvager's station will unlock the grav engine.",VGE_TributeDemandPopup,Keys.xml,keyed
+VGE_PostponedTributeDemandPopup,"{0}, the captain of {1} is once again ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.\n\nRefusing to pay the tribute will initiate the attack.",VGE_PostponedTributeDemandPopup,Keys.xml,keyed
+VGE_TributeDemand,Tribute demand,VGE_TributeDemand,Keys.xml,keyed
+VGE_TributeDemandHover,"A salvager station is demanding tribute of {0} silver or it will open fire.\n\nTime until tribute needs to be paid: {1}\n\nYou can ask them to postpone the payment, but the grav engine will be locked remotely until the tribute is paid or the station is defeated. You can also pay the fee immediately, if you have the funds. Running away will likely have the salvagers send a search party after you.",VGE_TributeDemandHover,Keys.xml,keyed
+VGE_JammerScrambledSalvager,"Your signal jammer scrambled salvager’s station targeting systems, giving you additional 6 hours to decide whether to pay the tribute or fight.",VGE_JammerScrambledSalvager,Keys.xml,keyed
+VGE_EngineLockedRemotelyInspect,Doesn't work: locked remotely,VGE_EngineLockedRemotelyInspect,Keys.xml,keyed
+VGE_EngineLockedRemotely,Can't launch: locked remotely by a salvager station.,VGE_EngineLockedRemotely,Keys.xml,keyed
+VGE_JammerScrambledGravjumper,"Your signal jammer scrambled their scanning process, giving you an additional 24 hours before {0} engages.",VGE_JammerScrambledGravjumper,Keys.xml,keyed
+VGE_GravjumperAttacks,Gravjumper attacks,VGE_GravjumperAttacks,Keys.xml,keyed
+VGE_GravjumperAttacksDesc,"Despite your attempts to shake off the pursuit, the enemy gravjumper {0} has successfully tracked your new landing coordinates. It has arrived in orbit and is immediately engaging your gravship. Prepare for immediate combat.\n\nYour vessel will be under continuous fire from the gravjumper’s weapons. To survive, you must destroy the enemy gravjumper engine, as well as eliminate all of the gravjumper’s artillery turrets.\n\nYou can fight back using your gravship's artillery, shield generators, and point defenses to withstand the bombardment. Alternatively, send a shuttle or drop pods to the enemy location to board the gravjumper and destroy it from the inside. If you cannot defend yourself, you must attempt to escape its range immediately.",VGE_GravjumperAttacksDesc,Keys.xml,keyed
+VGE_GravjumperLaunched,{0} has launched and will land in your local area imminently.,VGE_GravjumperLaunched,Keys.xml,keyed
+VGE_GravjumperDefeated,Gravjumper defeated,VGE_GravjumperDefeated,Keys.xml,keyed
+VGE_GravjumperDefeatedDesc,"Enemy gravjumper threat has been defeated, but the area still offers valuable loot. You can salvage the wreck of the gravjumper to gain some valuable resources.",VGE_GravjumperDefeatedDesc,Keys.xml,keyed
+VGE_JammerScrambledCluster,"Your signal jammer scrambled the signal lock, giving you an additional {0} days before the warplatform finds you.",VGE_JammerScrambledCluster,Keys.xml,keyed
+VGE_OrbitalClusterRelayed,Mechanoid orbital cluster has relayed your coordinates to another cluster in radius. It’s moving in to engage.,VGE_OrbitalClusterRelayed,Keys.xml,keyed
+VGE_JammerScrambledGravship,"Your signal jammer scrambled their scanning process, giving you an additional 24 hours before {0} engages.",VGE_JammerScrambledGravship,Keys.xml,keyed
+VGE_GravshipAttacks,Gravship attacks,VGE_GravshipAttacks,Keys.xml,keyed
+VGE_GravshipAttacksDesc,"Despite your attempts to shake off the pursuit, the enemy gravship {0} has successfully tracked your new landing coordinates. It has arrived in orbit and is immediately engaging your gravship. Prepare for immediate combat.\n\nYour vessel will be under continuous fire from the gravship’s weapons. To survive, you must destroy the enemy gravship engine, as well as eliminate all of the gravship’s artillery turrets.\n\nYou can fight back using your gravship's artillery, shield generators, and point defenses to withstand the bombardment. Alternatively, send a shuttle or drop pods to the enemy location to board the gravjumper and destroy it from the inside. If you cannot defend yourself, you must attempt to escape its range immediately.",VGE_GravshipAttacksDesc,Keys.xml,keyed
+VGE_GravshipGeneric,your gravship,VGE_GravshipGeneric,Keys.xml,keyed
+VGE_RaidEnemyGravship,Raid: Enemy gravship,VGE_RaidEnemyGravship,Keys.xml,keyed
+VGE_RaidEnemyGravshipDesc,"An enemy gravship called {0} has finally caught up. It has dropped into your local orbit and initiated a boarding sequence. You need to destroy their gravship engine, as well as all of their gravship artillery and crew to defeat them.\n\nSince they are well equipped and prepared, it may be best to defend until your gravship engine is able to launch again, and escape.\n\nIf you manage to defeat them, their wreck will offer valuable loot, including a gravcore.",VGE_RaidEnemyGravshipDesc,Keys.xml,keyed
+VGE_GravshipEngineReady,Gravship engine ready!,VGE_GravshipEngineReady,Keys.xml,keyed
+VGE_GravshipEngineReadyDesc,Your gravship engine is off-cooldown. You can now perform a gravship launch.,VGE_GravshipEngineReadyDesc,Keys.xml,keyed
+VGE_SalvagerStrongholdLetter,Gravcore detected: Salvager stronghold,VGE_SalvagerStrongholdLetter,Keys.xml,keyed
+VGE_SalvagerStrongholdLetterDesc,"You have detected the distinct energy signature of a gravcore emanating from a large asteroid. Scans reveal that a well-armed faction of salvagers has claimed the rock, building a heavily defended stronghold upon it. An active enemy signal jammer within the facility prevents your gravship from landing in close proximity, forcing you to touch down on the dangerous outskirts of the asteroid.\n\nYou must assault the base, navigate their defenses, and destroy the gravlock tether located in the center of the compound to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.",VGE_SalvagerStrongholdLetterDesc,Keys.xml,keyed
+VGE_NullipedeThumperNeedsSpace,Nullipede thumper cannot be activated on the surface.,VGE_NullipedeThumperNeedsSpace,Keys.xml,keyed
+VGE_NeedsHiveOrSubcreeper,Can’t place subcreep outside of the radius of exo hives or subcreepers.,VGE_NeedsHiveOrSubcreeper,Keys.xml,keyed
+VGE_IncomingEnemyGravship,Incoming gravship,VGE_IncomingEnemyGravship,Keys.xml,keyed
+VGE_IncomingEnemyGravshipDesc,An enemy gravship is approaching fast.\n\nTime until arrival: {0}\n\nYou will not be able to escape before it arrives. Prepare for them to fire a volley at you and escape as soon as you can.,VGE_IncomingEnemyGravshipDesc,Keys.xml,keyed
+VGE_WormWithArmor.label,worm with armor,label,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmor.corePart.parts.1.parts.0.customLabel,left lung,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmor.corePart.parts.1.parts.1.customLabel,right lung,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmor.corePart.parts.3.parts.0.customLabel,left kidney,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmor.corePart.parts.3.parts.1.customLabel,right kidney,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmor.corePart.parts.4.parts.1.customLabel,echolocation organ,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorAndHeadClaw.label,worm with armor and head claw,label,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorAndHeadClaw.corePart.parts.1.parts.0.customLabel,left lung,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorAndHeadClaw.corePart.parts.1.parts.1.customLabel,right lung,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorAndHeadClaw.corePart.parts.3.parts.0.customLabel,left kidney,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorAndHeadClaw.corePart.parts.3.parts.1.customLabel,right kidney,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorAndHeadClaw.corePart.parts.4.parts.1.customLabel,echolocation organ,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.label,worm knot,label,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.0.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.1.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.2.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.3.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.4.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.5.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.6.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.7.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.8.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormKnot.corePart.parts.9.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.label,worm hive,label,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.0.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.1.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.2.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.3.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.4.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.5.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.6.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.7.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.8.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormHive.corePart.parts.9.customLabel,worm,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorHeadClawAndTail.label,"worm with armor, head claw and tail",label,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorHeadClawAndTail.corePart.parts.1.parts.0.customLabel,left lung,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorHeadClawAndTail.corePart.parts.1.parts.1.customLabel,right lung,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorHeadClawAndTail.corePart.parts.3.parts.0.customLabel,left kidney,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorHeadClawAndTail.corePart.parts.3.parts.1.customLabel,right kidney,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_WormWithArmorHeadClawAndTail.corePart.parts.5.parts.1.customLabel,echolocation organ,customLabel,BodyDef/Bodies_Worms.xml,def
+VGE_TailAttackTool.label,tail,label,BodyPartGroupDef/BodyPartGroups.xml,def
+VGE_FirstWormSegment.label,first body segment,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_SecondWormSegment.label,second body segment,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_ThirdWormSegment.label,third body segment,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_FourthWormSegment.label,fourth body segment,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_WormTail.label,worm tail,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_EcholocationOrgan.label,echolocation organ,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_Worm.label,worm,label,BodyPartDef/BodyParts_Animal.xml,def
+VGE_ExowormInfestation.label,exoworm infestation,label,DamageDef/DamageDefs.xml,def
+VGE_Designer.label,designer,label,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Designer.description,Structures for designing gravships.,description,DesignationCategoryDef/DesignationCategories.xml,def
+VGE_Warplatform.label,Warplatform,label,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_Warplatform.description,"An orbital bombardment platform has detected your gravship signature and will engage shortly.\n\nTime until arrival: {0}\n\nMove away before it locks in to avoid it, or prepare to fight it.",description,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_Warplatform.letterLabel,Incoming warplatform,letterLabel,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_SalvagerStation.label,Salvager station,label,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_SalvagerStation.description,"A salvager orbital station is demanding tribute of {0} silver or it will open fire.\n\nTime until tribute needs to be paid: {1}\n\nYou can ask them to postpone the payment, but the grav engine will be locked remotely until the tribute is paid or the station is defeated. You can also pay the fee immediately, if you have the funds. Running away will likely have the salvagers send a search party after you.",description,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_SalvagerStation.letterLabel,Tribute demand,letterLabel,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_EnemyGravjumper.label,Enemy gravjumper,label,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_EnemyGravjumper.description,"An enemy gravjumper is locking in and will engage shortly.\n\nTime until arrival: {0}\n\nMove away before it arrives to avoid it, or prepare to fight it.",description,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_EnemyGravjumper.letterLabel,Enemy gravjumper,letterLabel,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_OrbitalCluster.label,Orbital cluster,label,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_OrbitalCluster.description,"A mechanoid orbital combat cluster has locked in on your position and will attack soon.\n\nTime until arrival: {0}\n\nMoving away will likely delay the attack, but sooner or later an orbital cluster will need to be defeated to stop the threat.",description,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_OrbitalCluster.letterLabel,Incoming orbital cluster,letterLabel,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_EnemyGravship.label,Enemy gravship,label,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_EnemyGravship.description,"An enemy gravship is preparing the bombardment and will engage shortly.\n\nTime until arrival: {0}\n\nMove away before it arrives to avoid it, or prepare to fight it.",description,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_EnemyGravship.letterLabel,Enemy gravship,letterLabel,VanillaGravshipExpanded2.GravshipThreatDef/GravshipThreats.xml,def
+VGE_NoPain.description,"This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain.",description,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_NoPain.label,no pain sensitivity,label,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.label,exoworm infestation,label,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.description,"Parasitic exoworm larvae burrowing and growing within the flesh. As it matures, it will consume local tissue and cause extreme pain. Without aggressive treatment and a strong immune response, the worm will eventually erupt from the body part.",description,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.comps.3.discoverLetterLabel,Exoworm gestation: {0},discoverLetterLabel,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.comps.3.discoverLetterText,"{0} has been infected with exoworm larva. They need immediate and constant medical care, or the worm will eventually crawl out of them.",discoverLetterText,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.stages.0.label,minor,label,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.stages.1.label,minor,label,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.stages.2.label,wriggling,label,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.stages.3.label,bulging,label,HediffDef/Hediffs_Global_Misc.xml,def
+VGE_ExowormInfestation.stages.4.label,erupting,label,HediffDef/Hediffs_Global_Misc.xml,def
+VFEI2_ExtremeRegeneration.description,This creature is capable of instantly regenerating all wounds. Exposure to fire will temporarily stop the regeneration ability.,description,HediffDef/Hediffs_Nullipede.xml,def
+VFEI2_ExtremeRegeneration.label,extreme regeneration,label,HediffDef/Hediffs_Nullipede.xml,def
+VFEI2_ExtremeRegeneration_Inactive.description,This creature is capable of instantly regenerating all wounds. Exposure to fire will temporarily stop the regeneration ability.,description,HediffDef/Hediffs_Nullipede.xml,def
+VFEI2_ExtremeRegeneration_Inactive.label,extreme regeneration (inactive),label,HediffDef/Hediffs_Nullipede.xml,def
+VGE_GravshipVisibility.label,Gravship visibility,label,HistoryAutoRecorderGroupDef/HistoryAutoRecorderGroups.xml,def
+VGE_GravshipVisibilityRecorder.label,Visibility,label,HistoryAutoRecorderDef/HistoryAutoRecorderGroups.xml,def
+VGE_SpaceInfestation.label,space infestation,label,IncidentDef/Incidents.xml,def
+VGE_SpaceInfestation.letterLabel,Space infestation,letterLabel,IncidentDef/Incidents.xml,def
+VGE_SpaceInfestation.letterText,"A swarm of parasitic exo-matter, carried within dense rock, is hurling towards you. They will impact the area in a few seconds and plant exohives.\n\nIf you don’t want the insects to infest the whole area, prioritize destroying the hives. But beware - the exoinsectoids are aggressive and will defend their hives.",letterText,IncidentDef/Incidents.xml,def
+VGE_FormKnot.reportString,forming a knot.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_OperateEnemyTerminal.reportString,operating targeting terminal.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_EscapePod_Enter.reportString,entering escape pod.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_EscapePod_InsertPawn.reportString,carrying TargetB to escape pod.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_EscapePod_InsertPawnDrafted.reportString,carrying TargetB to escape pod.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_SpacePrisonEscape_UseEscapePod.reportString,entering escape pod.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_CallSalvagerStation.reportString,calling salvager station.,reportString,JobDef/Jobs_Misc.xml,def
+VGE_CompletelyHidden.label,completely hidden,label,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CompletelyHidden.letterLabel,completely hidden,letterLabel,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_CompletelyHidden.letterText,"Through sheer luck, thick cloud cover, and the fact that anyone nearby just happened to be looking the other way, {GRAVSHIP} descended completely unobserved. The ship touched down without a single soul noticing it was ever in the sky.",letterText,VanillaGravshipExpanded.LaunchBoonDef/Boons.xml,def
+VGE_BlazingReentry.letterLabel,blazing re-entry,letterLabel,LandingOutcomeDef/Mishaps.xml,def
+VGE_BlazingReentry.letterText,"A calibration error in the thruster dampeners caused to vent excess energy during {GRAVSHIP}’s descent. It has streaked across the sky like a brilliant, roaring meteor, making its approach and exact landing coordinates impossible for anyone on the ground to miss.",letterText,LandingOutcomeDef/Mishaps.xml,def
+VGE_InfestedAsteroid.label,infested asteroid,label,MapGeneratorDef/SpaceMapGenerator.xml,def
+VGE_StartingGravship_Default.label,Default,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Default.description,The default starting gravship from Vanilla Gravships Expanded - Chapter 2.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Explorer.label,Explorer,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Explorer.description,A well-rounded exploration vessel with crew quarters and defenses.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Freighter.label,Freighter,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Freighter.description,A large freighter with large cargo space and a shield generator.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Battlecruiser.label,Battlecruiser,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravship_Battlecruiser.description,A heavily armored battle cruiser with lacking living space.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_StealthShip.label,Stealth ship,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_StealthShip.description,"A small, camouflaged gravjumper with electric thrusters.",description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_TravelCraft.label,Travel craft,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_TravelCraft.description,"A compact, luxurious travel craft with arrays of solar panels.",description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_DamagedGunship.label,Damaged gunship,label,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_StartingGravjumper_DamagedGunship.description,A battered gunship with compact gravship turrets and armored gravjumper engine.,description,VanillaGravshipExpanded.StartingGravshipDef/StartingGravshipDefs.xml,def
+VGE_AuxiliaryAstrofuelTank.label,auxiliary astrofuel tank,label,ThingDef/AstrofuelNet.xml,def
+VGE_AuxiliaryAstrofuelTank.description,"A compact, low-volume astrofuel storage tank that supplies fuel for thrusters on a gravship.",description,ThingDef/AstrofuelNet.xml,def
+VGE_AuxiliaryOxygenTank.label,auxiliary oxygen tank,label,ThingDef/OxygenNet.xml,def
+VGE_AuxiliaryOxygenTank.description,"A compact, low-volume oxygen tank that supplies oxygen to pumps throughout the gravship.",description,ThingDef/OxygenNet.xml,def
+VGE_OpportunitySite_InfestedAsteroid.questNameRules.rulesStrings.0,questName->Infested Asteroid,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_InfestedAsteroid.questDescriptionRules.rulesStrings.0,"questDescription-> [discoveryMethod] the location of an asteroid infested with insectoids. The creatures have carved tunnels into the rock, filling them with debris and salvage from passing wrecks.\n\nThe asteroid could hold great value, but the infestation will not be easy to dislodge. You detect clear signs of insectoid activity.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_DormantWarplatform.questNameRules.rulesStrings.0,questName->Warplatform,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_DormantWarplatform.questDescriptionRules.rulesStrings.0,"questDescription->[discoveryMethod] the location of a dormant, automated warplatform. This hostile satellite is filled with anti-air defenses and gauss bombards that will open fire the moment you land.\n\nThe platform is heavily defended by security turrets, roaming sentry drones, and hidden mechanical traps. At the center of the installation sits a warcomputer coordinating the network. If your colonists can survive the landing and push through to hack or destroy the warcomputer, the gauss bombards will be permanently disabled, leaving the platform's high-tech salvage for the taking.\n\nYou can reach the warplatform with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_VacstoneMeteor.questNameRules.rulesStrings.0,questName->Vacstone Meteor,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_VacstoneMeteor.questDescriptionRules.rulesStrings.0,"questDescription->A large meteorite has struck ground nearby. It has left behind a lump of vacstone. Vacstone is required for construction of the more advanced gravship technology. You can send a mining party to retrieve it, but chances are if you wait long enough, someone else will lay claim to it.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_VacstoneMeteor.root.nodes.7.node.nodes.0.label,Quest expired: [resolvedQuestName],label,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_VacstoneMeteor.root.nodes.7.node.nodes.0.text,Others have mined the Vacstone meteor. The quest [resolvedQuestName] has expired.,text,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_DerelictGravship.questNameRules.rulesStrings.0,questName->Derelict gravship,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_DerelictGravship.questDescriptionRules.rulesStrings.0,"questDescription->[discoveryMethod] the location of a derelict gravship. This ancient hulk, ruined by countless years in orbit, is a trove of salvage, including rare gravlite and advanced components.\n\nThe wreck is currently [threatDescription], making any attempt at recovery a dangerous venture. You can reach the location with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_GravshipGraveyard.questNameRules.rulesStrings.0,questName->gravship graveyard,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_GravshipGraveyard.questDescriptionRules.rulesStrings.0,"questDescription->You have detected the distinct energy signature of a gravcore emanating from a massive field of debris: a gravship graveyard. You know that when you arrive, your navigation systems will be locked. An ancient signal jammer is active within the debris field, preventing your gravship from initiating the launch. You must navigate through the field of unstable ancient gravmines, locate the source of the jamming, and neutralize it to escape.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_InfestedInstallation.questNameRules.rulesStrings.0,questName->Infested installation,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_InfestedInstallation.questDescriptionRules.rulesStrings.0,"questDescription->You have detected the energy signature of a gravcore. The signal is coming from an abandoned orbital station infested with exoinsectoids. Scans reveal numerous hives on board. You must navigate the infested ruins, defeat the exoinsectoid defenders, and destroy the infested gravlock tether which will continue spawning new exoinsectoids throughout the platform. Once destroyed, you will be able to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_SalvagerStronghold.questNameRules.rulesStrings.0,questName->Salvager stronghold,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_SalvagerStronghold.questDescriptionRules.rulesStrings.0,"questDescription->You have detected the distinct energy signature of a gravcore emanating from a large asteroid. Scans reveal that a well-armed faction of salvagers has claimed the rock, building a heavily defended stronghold upon it. An active enemy signal jammer within the facility prevents your gravship from landing in close proximity, forcing you to touch down on the dangerous outskirts of the asteroid.\n\nYou must assault the base, navigate their defenses, and destroy the gravlock tether located in the center of the compound to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_GravshipHusk.questNameRules.rulesStrings.0,questName->Gravship husk,li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_OpportunitySite_GravshipHusk.questDescriptionRules.rulesStrings.0,"questDescription->[discoveryMethod] the location of a gravship husk. This ancient wreck, ravaged by countless years adrift in space, is a skeletal frame still holding fragments of twisted metals and components that can be salvaged.\n\nThe husk will eventually drift out of scanning range and be lost, so plan your salvage run soon. You can reach the location with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.",li,QuestScriptDef/Script_SpaceSites.xml,def
+VGE_AdvancedGravshipWeaponry.label,advanced gravship weaponry,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_AdvancedGravshipWeaponry.description,"Construct advanced gravship weaponry, warpods and targeting consoles, as well as gravship bombardment targeters.",description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipDefenses.label,gravship defenses,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_GravshipDefenses.description,"Reinforce the gravship by constructing gravship armor and subarmor, new compact turrets and gravmines, as well as gravship shield generators, making it much more resistant to enemy fire.",description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_AdvancedOrbitalTech.label,advanced orbital tech,label,ResearchProjectDef/ResearchProjects.xml,def
+VGE_AdvancedOrbitalTech.description,Construct various buildings and apparel that improve the comfort and security of living in harsh vacuum of space.,description,ResearchProjectDef/ResearchProjects.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.0,r_name(p=0.01)->The Crimson Eclipse,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.1,r_name(p=0.01)->Voidreaver,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.2,r_name(p=0.01)->The Obsidian Scourge,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.3,r_name(p=0.01)->Tartarus Bound,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.4,r_name(p=0.01)->Blood-Star Corsair,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.5,r_name(p=0.01)->Oskar's Pleasure Ship,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.6,r_name(p=0.01)-> Leviathan,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.7,r_name(p=0.01)->Voidcaller,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.8,r_name(p=0.01)->The Mach Wolf,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.9,r_name(p=0.01)->Xenorphica,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.10,r_name(p=0.01)->Hibiki,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.11,r_name(p=0.01)->Vesper Starlight,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.12,r_name(p=0.01)->The Buru Maw,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.13,r_name(p=0.01)->Fourth Bridge,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.14,r_name(p=0.01)->Shield of Justice,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.15,r_name(p=0.01)->The Wolven Storm,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.16,r_name(p=2)->The [narrative_name],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.17,r_name(p=1)->[narrative_name] [ship_word],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.18,r_name(p=0.5)->[ship_prefix] [Color] [ship_word],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.19,r_name(p=0.5)->[ship_prefix] [AdjectiveBadass] [ship_word],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.20,r_name(p=0.5)->[ship_prefix] [AdjectiveBadass] [bird],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.21,r_name(p=0.5)->[ship_prefix] [flying_adjective] [AnimalBadass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.22,r_name(p=0.5)->[storyname],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.23,r_name(p=0.2)->[Color] [greekmyth_noun],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.24,r_name(p=0.2)->[ship_prefix] [greekmyth_noun],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.25,r_name(p=1.5)->The [pirate_adjective] [ship_word],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.26,r_name(p=1)->[subject]'s [pirate_concept],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.27,r_name(p=1)->[pirate_concept] [ship_word],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.28,r_name(p=0.5)->[pirate_adjective] [bird],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.29,ship_prefix(p=2)->the,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.30,ship_prefix(p=2)->,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.31,narrative_name->[AdjectiveNatural] [thing_badass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.32,narrative_name->[AdjectiveLarge] [thing_badass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.33,narrative_name->[Direction] [thing_badass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.34,narrative_name->[thing_badass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.35,narrative_name(p=2)->[pirate_adjective] [thing_badass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.36,thing_badass->[AnimalBadass],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.37,thing_badass->[AnimalBadass]-hunter,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.38,thing_badass->triumph,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.39,thing_badass->victory,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.40,thing_badass->revenge,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.41,thing_badass->agony,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.42,thing_badass->torment,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.43,thing_badass->vengeance,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.44,thing_badass->anguish,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.45,thing_badass->misery,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.46,thing_badass->tyranny,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.47,thing_badass->terror,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.48,thing_badass->chaos,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.49,thing_badass->anarchy,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.50,thing_badass->plunder,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.51,thing_badass->mutiny,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.52,thing_badass->ruin,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.53,thing_badass->malice,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.54,thing_badass->scum,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.55,thing_badass->skull,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.56,storyname(p=50)->[subject]'s [story_result],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.57,storyname(p=2)->[subject]'s [BodyPart],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.58,storyname->[subject]'s [Gore],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.59,subject(p=5)->[NamePerson],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.60,subject->[Animal],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.61,subject->[WordTribal],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.62,subject->[PlaceOutlander],li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.63,story_result->joy,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.64,story_result->delight,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.65,story_result->wonder,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.66,story_result->pride,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.67,story_result->jewel,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.68,story_result->prize,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.69,story_result->bounty,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.70,story_result->honor,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.71,story_result->jackpot,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.72,story_result->trophy,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.73,story_result->destruction,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.74,story_result->cataclysm,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.75,story_result->ruin,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.76,story_result->deception,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.77,story_result->facade,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.78,story_result->fraud,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.79,story_result->curse,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.80,story_result->doom,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.81,story_result->demise,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.82,story_result->greed,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.83,story_result->folly,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.84,story_result->hoard,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.85,greekmyth_noun->odyssey,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.86,greekmyth_noun->odysseus,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.87,greekmyth_noun->penelope,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.88,greekmyth_noun->telemachus,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.89,greekmyth_noun->athena,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.90,greekmyth_noun->poseidon,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.91,greekmyth_noun->scylla,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.92,greekmyth_noun->hermes,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.93,greekmyth_noun->argonaut,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.94,greekmyth_noun->helios,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.95,greekmyth_noun->achilles,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.96,greekmyth_noun->siren,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.97,greekmyth_noun->cyclops,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.98,greekmyth_noun->medusa,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.99,greekmyth_noun->gorgon,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.100,greekmyth_noun->hades,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.101,greekmyth_noun->tartarus,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.102,greekmyth_noun->cerberus,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.103,greekmyth_noun->charon,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.104,bird->falcon,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.105,bird->eagle,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.106,bird->hawk,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.107,bird->kestrel,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.108,bird->vulture,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.109,bird->raven,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.110,bird->crow,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.111,bird->buzzard,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.112,flying_adjective(p=2)->flying,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.113,flying_adjective->airborne,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.114,flying_adjective->hovering,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.115,flying_adjective->winged,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.116,flying_adjective->falling,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.117,flying_adjective->soaring,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.118,ship_word(p=5)->ship,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.119,ship_word(p=5)->gravship,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.120,ship_word(p=2)->[AdjectiveNatural]ship,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.121,ship_word->warship,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.122,ship_word->frigate,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.123,ship_word->vessel,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.124,ship_word->shuttle,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.125,ship_word->cruiser,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.126,ship_word->transport,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.127,ship_word->galley,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.128,ship_word->galleon,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.129,ship_word->longship,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.130,ship_word->freighter,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.131,ship_word->junker,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.132,ship_word->trireme,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.133,ship_word->zephyr,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.134,ship_word(p=3)->raider,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.135,ship_word(p=3)->reaver,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.136,ship_word(p=2)->corsair,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.137,ship_word(p=2)->marauder,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.138,ship_word->dreadnought,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.139,ship_word->interceptor,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.140,ship_word->destroyer,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.141,pirate_adjective->bloody,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.142,pirate_adjective->black,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.143,pirate_adjective->cursed,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.144,pirate_adjective->rusted,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.145,pirate_adjective->crimson,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.146,pirate_adjective->rogue,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.147,pirate_adjective->iron,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.148,pirate_adjective->shattered,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.149,pirate_adjective->wicked,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.150,pirate_concept->mutiny,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.151,pirate_concept->plunder,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.152,pirate_concept->ransom,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.153,pirate_concept->treason,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerEnemyGravship.rulePack.rulesStrings.154,pirate_concept->scourge,li,RulePackDef/RulePacks_Namers_EnemyGravship.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.0,r_name(p=2)->The [station_adjective] [station_noun],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.1,r_name(p=2)->[subject]'s [pirate_treasure],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.2,r_name(p=1)->The [concept_badass] [station_noun],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.3,r_name(p=1)->[station_noun] of [concept_badass],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.4,r_name(p=0.5)->[Color_Pirate] [station_noun],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.5,r_name(p=0.5)->[space_noun] [station_noun],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.6,r_name(p=0.5)->[concept_badass] [space_noun],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.7,r_name(p=0.2)->[station_adjective] [concept_badass],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.8,subject(p=5)->[NamePerson],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.9,subject(p=1)->[AdjectiveBadass] [NamePerson],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.10,subject->[Color_Pirate] [NamePerson],li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.11,station_noun(p=3)->station,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.12,station_noun(p=2)->base,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.13,station_noun(p=2)->outpost,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.14,station_noun(p=2)->hideout,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.15,station_noun->den,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.16,station_noun->cove,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.17,station_noun->port,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.18,station_noun->haven,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.19,station_noun->roost,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.20,station_noun->nexus,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.21,station_noun->dock,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.22,station_noun->stronghold,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.23,station_noun->fortress,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.24,station_noun->rock,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.25,station_noun->tortuga,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.26,station_adjective(p=2)->bloody,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.27,station_adjective(p=2)->shattered,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.28,station_adjective->black,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.29,station_adjective->hidden,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.30,station_adjective->cursed,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.31,station_adjective->rusted,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.32,station_adjective->iron,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.33,station_adjective->scrap,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.34,station_adjective->rogue,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.35,station_adjective->dead,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.36,station_adjective->forsaken,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.37,station_adjective->crimson,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.38,concept_badass->plunder,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.39,concept_badass->mutiny,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.40,concept_badass->ruin,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.41,concept_badass->malice,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.42,concept_badass->greed,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.43,concept_badass->treason,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.44,concept_badass->terror,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.45,concept_badass->vengeance,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.46,concept_badass->shadow,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.47,concept_badass->chaos,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.48,concept_badass->blood,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.49,concept_badass->agony,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.50,concept_badass->scum,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.51,concept_badass->skull,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.52,pirate_treasure(p=2)->hoard,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.53,pirate_treasure(p=2)->stash,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.54,pirate_treasure(p=2)->fortune,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.55,pirate_treasure->folly,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.56,pirate_treasure->bounty,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.57,pirate_treasure->claim,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.58,pirate_treasure->demise,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.59,pirate_treasure->gambit,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.60,pirate_treasure->rest,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.61,pirate_treasure->end,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.62,pirate_treasure->prize,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.63,pirate_treasure->haven,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.64,space_noun->star,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.65,space_noun->void,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.66,space_noun->comet,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.67,space_noun->orbit,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.68,space_noun->nebula,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.69,space_noun->asteroid,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.70,space_noun->meteor,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.71,space_noun->moon,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.72,space_noun->abyss,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.73,Color_Pirate->black,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.74,Color_Pirate->crimson,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.75,Color_Pirate->red,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.76,Color_Pirate->obsidian,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.77,Color_Pirate->rust,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.78,Color_Pirate->blood,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.79,Color_Pirate->iron,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_NamerPirateOrbitalStation.rulePack.rulesStrings.80,Color_Pirate->silver,li,RulePackDef/RulePacks_Namers_SalvagerStation.xml,def
+VGE_TheGravship.label,The Gravship,label,ScenarioDef/Scenarios.xml,def
+VGE_TheGravship.description,"Your gravship's engine is burning out. You managed to drift into an empty patch of orbit to bleed off the heat, but the cooldown cycle is excruciatingly slow. You know your pursuers are right behind you. It's only a matter of hours before their gravship drops into your local space and the boarding action begins. You must fortify your ship, patch up your crew, and prepare to repel boarders. If you survive, the space is yours.\n\nNote: This is a difficult scenario and is not recommended for new players.",description,ScenarioDef/Scenarios.xml,def
+VGE_TheGravship.scenario.summary,"A crew stranded in orbit, bracing for an imminent enemy boarding action.",summary,ScenarioDef/Scenarios.xml,def
+VGE_TheGravship.scenario.parts.1.text,"Your gravship engine is completely overheated from the chase. You managed to drop into this empty pocket of orbit to bleed off the heat, but the emergency cooldown cycle will take hours.\n\nYou are not safe here. Your pursuers are tracking your signature, and their gravship will drop into your local space soon. They will not hesitate to breach your hull.\n\nUse this time to patch up your crew, fortify your ship, and prepare to repel boarders. Once the engine cooldown finishes, select the pilot console to initiate a launch and escape.\n\nAlternatively, if you are feeling bold, you can stand your ground, wipe out the boarding party, and strip their gravship for valuable parts before leaving.",text,ScenarioDef/Scenarios.xml,def
+VGE_ForcedInjuries.label,forced starting injuries,label,ScenPartDef/ScenPartDefs.xml,def
+VGE_TheGravship.label,the gravship,label,ScenPartDef/ScenPartDefs.xml,def
+VGE_OxygenJumpRange.label,Jump range,label,StatDef/Stats_Apparel.xml,def
+VGE_OxygenJumpRange.description,The maximum jump distance.,description,StatDef/Stats_Apparel.xml,def
+VGE_GravshipVisibilityFactor.label,gravship visibility factor,label,StatDef/Stats_Building.xml,def
+VGE_GravshipVisibilityFactor.description,A multiplier on the visibility generated by the gravship.,description,StatDef/Stats_Building.xml,def
+VGE_GravshipLaunchVisibilityOffset.label,gravship launch visibility offset,label,StatDef/Stats_Building.xml,def
+VGE_GravshipLaunchVisibilityOffset.description,An offset to the visibility generated by the launch of a gravship.,description,StatDef/Stats_Building.xml,def
+VGE_SubstructureAndOrbitalPlatform.label,gravship and platform building,label,TerrainAffordanceDef/TerrainAffordances.xml,def
+VGE_GravshipSubarmor.label,gravship subarmor,label,TerrainDef/Terrains.xml,def
+VGE_GravshipSubarmor.description,"A reinforced structural layer with flooring on top that forms the deck of a gravship. Built from dense grav-hardened alloys, this subarmor is completely indestructible, shielding the vessel from artillery impact and crash landing damage. Only things on top of this substructure can be lifted by the grav engine's levitation field. This floor must be constructed within range of a grav engine.",description,TerrainDef/Terrains.xml,def
+VGE_AncientSubstructure.label,ancient substructure,label,TerrainDef/Terrains.xml,def
+VGE_AncientSubstructure.description,"A foundation of an orbital vessel, now twisted and warped. Doesn't seem to offer anything of value.",description,TerrainDef/Terrains.xml,def
+VGE_Subcreep.label,subcreep,label,TerrainDef/Terrains.xml,def
+VGE_Subcreep.description,An insectoid-made lightweight sponge-goop structure with creep on top that forms the surface of an exohive. Only things on top of this substructure can be lifted by the grav engine's levitation field. This floor must be constructed within range of a grav engine. Supports insectoid structures and significantly hinders non-insectoid movement.,description,TerrainDef/Terrains.xml,def
+VGE_EnemySubstructure.label,enemy substructure,label,TerrainDef/Terrains.xml,def
+VGE_EnemySubstructure.description,A lightweight truss structure with flooring on top that forms the deck of an enemy gravship. Cannot be claimed or used by anyone but the enemy crew. Can be deconstructed to yield some resources.,description,TerrainDef/Terrains.xml,def
+VGE_EnemyDamagedSubstructure.label,damaged enemy substructure,label,TerrainDef/Terrains.xml,def
+VGE_EnemyDamagedSubstructure.description,A damaged lightweight truss structure with flooring on top that forms the deck of an enemy gravship. Cannot be claimed or used by anyone but the enemy crew. Can be deconstructed to yield some resources.,description,TerrainDef/Terrains.xml,def
+VGE_EnemySubarmor.label,enemy gravship subarmor,label,TerrainDef/Terrains.xml,def
+VGE_EnemySubarmor.description,"A reinforced structural layer with flooring on top that forms the deck of an enemy gravship. Built from dense grav-hardened alloys, this subarmor is completely indestructible, shielding the vessel from artillery impact. Cannot be claimed or used by anyone but the enemy crew. Can be deconstructed to yield some resources.",description,TerrainDef/Terrains.xml,def
+VGE_AirlockDoor.label,airlock door (1x1),label,ThingDef/Buildings_Airlock.xml,def
+VGE_Airlock2x1Door.label,airlock door (2x1),label,ThingDef/Buildings_Airlock.xml,def
+VGE_Airlock3x1Door.label,airlock door (3x1),label,ThingDef/Buildings_Airlock.xml,def
+VGE_Airlock5x1Door.label,airlock door (5x1),label,ThingDef/Buildings_Airlock.xml,def
+VGE_TargetingConsole.label,targeting console,label,ThingDef/Buildings_Combat.xml,def
+VGE_TargetingConsole.description,A large targeting console capable of managing up to three gravship artillery pieces. Requires a crew member to manually aim and fire the weapons. It draws power directly from the grav engine.,description,ThingDef/Buildings_Combat.xml,def
+VGE_GravshipMinigunTurret.label,gravship minigun turret,label,ThingDef/Buildings_Combat.xml,def
+VGE_GravshipMinigunTurret.description,"A compact gravship-mounted heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged.",description,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_GravshipMinigun.label,gravship minigun,label,ThingDef/Buildings_Combat.xml,def
+VGE_GravshipAutocannonTurret.label,gravship autocannon turret,label,ThingDef/Buildings_Combat.xml,def
+VGE_GravshipAutocannonTurret.description,"A compact gravship-mounted automatic turret. Its large-caliber shells do heavy damage over significant ranges, but despite its efficiency, the barrel must be refurbished after heavy use. It cannot fire at close-up targets, and may explode when damaged. Needs to be constructed on substructure.",description,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_GravshipAutocannon.label,gravship autocannon,label,ThingDef/Buildings_Combat.xml,def
+VGE_Bullet_GravshipAutocannon.label,autocannon shell,label,ThingDef/Buildings_Combat.xml,def
+VGE_GravshipUraniumSlugTurret.label,gravship uranium slug turret,label,ThingDef/Buildings_Combat.xml,def
+VGE_GravshipUraniumSlugTurret.description,"A compact gravship-mounted armor-piercing turret. Its ultra-dense uranium shells can punch through heavy armor, but it requires new uranium slugs to be loaded after use. More efficient than its ground version, it consumes fewer slugs per shot. It's more accurate at longer ranges, and can't fire at all close up. May explode when damaged. Needs to be constructed on substructure.",description,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_GravshipUraniumSlug.label,gravship uranium slug gun,label,ThingDef/Buildings_Combat.xml,def
+VGE_Bullet_GravshipUraniumSlug.label,uranium slug,label,ThingDef/Buildings_Combat.xml,def
+VGE_GaussHowitzer.label,gauss howitzer,label,ThingDef/Buildings_Combat.xml,def
+VGE_GaussHowitzer.description,"A triple-barrel electromagnetic artillery piece that fires dense uranium slugs at high velocity. Designed for both local bombardments and long-range engagements, it can also target other gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.",description,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_GaussHowitzer.label,gauss howitzer,label,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_GaussHowitzer.description,A triple-barrel electromagnetic artillery piece.,description,ThingDef/Buildings_Combat.xml,def
+VGE_Bullet_GaussHowitzer.label,Gauss howitzer shot,label,ThingDef/Buildings_Combat.xml,def
+VGE_JavelinLauncher.label,javelin launcher,label,ThingDef/Buildings_Combat.xml,def
+VGE_JavelinLauncher.description,A heavy multi-tube missile platform that fires a spread of 12 long-range guided astrofuel-propelled javelins. Designed for saturation strikes against surface targets and rival gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.,description,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_JavelinLauncher.label,javelin launcher,label,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_JavelinLauncher.description,"A multi-tube javelin launcher for gravship use. Requires a linked, manned targeting terminal to operate.",description,ThingDef/Buildings_Combat.xml,def
+VGE_Rocket_JavelinLauncherRocket.label,Javelin rocket,label,ThingDef/Buildings_Combat.xml,def
+VGE_AnticraftEmitter.label,anticraft emitter,label,ThingDef/Buildings_Combat.xml,def
+VGE_AnticraftEmitter.description,"A large, gravship-mounted energy weapon that projects a concentrated cutting beam capable of slicing through armor and hull plating. Designed to counter enemy gravships in orbit, it unleashes devastating continuous fire. Requires a linked targeting terminal with an operator to function. Uses a lot of power to fire.",description,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_AnticraftEmitter.label,anticraft emitter,label,ThingDef/Buildings_Combat.xml,def
+VGE_Gun_AnticraftEmitter.description,A large energy weapon that projects a cutting beam.,description,ThingDef/Buildings_Combat.xml,def
+VGE_Bullet_AnticraftEmitter.label,anticraft emitter beam,label,ThingDef/Buildings_Combat.xml,def
+VGE_Gravmine.label,gravmine,label,ThingDef/Buildings_Combat.xml,def
+VGE_Gravmine.description,"A high-explosive device designed for space-based combat. It features a large detection radius that triggers a powerful blast detonation upon the approach of any target, including enemy gravships. It can only be constructed in space.",description,ThingDef/Buildings_Combat.xml,def
+VGE_LargeGravshipShieldGenerator.label,large gravship shield generator,label,ThingDef/Buildings_Combat.xml,def
+VGE_LargeGravshipShieldGenerator.description,"A large-scale shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use. Active shields generate structural heat which if not absorbed by heatsinks, will be vented into the gravship. One gravship can support two large gravship shield generators.",description,ThingDef/Buildings_Combat.xml,def
+VGE_LargeGravshipShieldGenerator.comps.3.jobString,activate,jobString,ThingDef/Buildings_Combat.xml,def
+VGE_DestroyedLargeOxygenTank.label,destroyed large oxygen tank,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeOxygenTank.description,"This massive tank once held the gravship's life support, but it is now ruptured and useless. Its immense structure can still yield a good amount of scrap metal.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLifeSupportSystem.label,destroyed algae oxygenator,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLifeSupportSystem.description,"A destroyed device that once processed harvested oxyalgae into breathable oxygen. The conversion components are ruptured, and it no longer supplies gas to the oxygen network.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeChemfuelTank.label,destroyed large astrofuel tank,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeChemfuelTank.description,"The shattered remains of a massive astrofuel storage tank, once used to supply fuel for the thrusters on a gravship. Its frame still holds recoverable materials.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantAstrofuelTank.label,destroyed giant astrofuel tank,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantAstrofuelTank.description,"The shattered remains of a monumental astrofuel storage tank, once used to supply fuel for the thrusters on a gravship. Its frame still holds recoverable materials.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAstrofuelSynthesizer.label,destroyed astrofuel synthesizer,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAstrofuelSynthesizer.description,The ruined remains of a specialized structure that once refined chemfuel into high-grade astrofuel. It is no longer connected to the astrofuel pipe network or any astrofuel tanks and cannot operate.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAstrofuelGenerator.label,destroyed astrofuel generator,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAstrofuelGenerator.description,"Destroyed astrofuel generator, which was once capable of converting astrofuel into power.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedIndustrialAstrofuelGenerator.label,destroyed industrial astrofuel generator,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedIndustrialAstrofuelGenerator.description,"An industrial-sized, destroyed astrofuel generator, which was once capable of converting astrofuel into power.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAstropurifier.label,destroyed astropurifier,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAstropurifier.description,A gravtech unit that enhanced the precision and stability of astrofuel refinement. Broken down beyond repair now.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedFuelOptimizer.label,destroyed astrofuel optimizer,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedFuelOptimizer.description,A destroyed gravtech unit that once allowed grav engine lift to coordinate more efficiently with traditional thrusters. Nothing but scrap now.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedOxygenReclaimer.label,destroyed oxygen reclaimer,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedOxygenReclaimer.description,"A broken down unit that extracted traces of oxygen from surrounding gases. Wrecked beyond repair now, can be salvaged for scrap.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeHeatsink.label,destroyed large heatsink,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeHeatsink.description,"This large heatsink once cooled the gravship’s systems, but it has burned out. Some steel can still be recovered from the wreck.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravheatAbsorber.label,destroyed gravheat absorber,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravheatAbsorber.description,"A warped, scorched, and inoperable specialized thermal sink, originally used to instantly cool a grav engine, is now useless for its primary function due to melted internal systems and cracked shielding. However, its dense, exotic metal casing and components can still be salvaged.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantThruster.label,destroyed giant thruster,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantThruster.description,"This colossal thruster once propelled massive gravships across the orbit, but is now a wreck of twisted metal. Its sheer size means a substantial haul of salvageable materials remains.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedPilotCockpit.label,destroyed pilot cockpit,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedPilotCockpit.description,"The remains of a gravjumper's control interface, shattered and useless for piloting, but still containing salvageable scrap metal.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedPilotConsole.label,destroyed pilot console,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedPilotConsole.description,"The remains of a gravship's control interface, shattered and useless for piloting, but still containing salvageable scrap metal.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedPilotBridge.label,destroyed pilot bridge,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedPilotBridge.description,"The remains of a gravhulk's control interface, shattered and useless for piloting, but still containing salvageable scrap metal.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedCopilotConsole.label,destroyed co-pilot console,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedCopilotConsole.description,"A broken control panel that once supported the pilot console, now reduced to scrap.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedTargetingTerminal.label,destroyed targeting terminal,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedTargetingTerminal.description,"The shattered remains of a targeting terminal. Its screens are cracked and dark, and its sensitive aiming mechanisms are twisted and inoperable. It is nothing more than salvage now.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGunnerSubpersonaCore.label,destroyed gunner subpersona core,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGunnerSubpersonaCore.description,"A shattered and inert gravship gunnery core. The advanced processing unit that once housed a specialized combat subpersona is cracked, and the core's connection ports are twisted and useless. It can be salvaged for some complex components.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravtechConsole.label,destroyed gravtech console,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravtechConsole.description,"An interface used to analyze gravdata, now shattered and useless. The screens are dark and cracked, and the delicate gravdata analysis components are twisted and inoperable. It is nothing more than salvage now.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedFlightComputer.label,destroyed flight computer,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedFlightComputer.description,A completely destroyed computational unit that used to optimize gravdata collection. Can be disassembled to yield whatever components it has left.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravFieldAmplifier.label,destroyed grav field amplifier,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravFieldAmplifier.description,"The shattered remains of an advanced ultratech device that once dramatically increased a gravship's size and build area. The core systems are utterly destroyed, but a specialized gravcore may still be salvaged from the wreckage.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedMaintenanceHub.label,destroyed maintenance hub,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedMaintenanceHub.description,A completely destroyed system that used to optimize and automate routines across the gravship. Can be salvaged for some resources.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedCapacitorHarmonizer.label,destroyed capacitor harmonizer,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedCapacitorHarmonizer.description,A blown up device that balanced and synchronized energy flow between capacitors. Can be deconstructed to yield some resources back.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravlift.label,destroyed gravlift,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravlift.description,"A mangled wreck of a complex stabilization device. The core thrusters are fused and the gravitic dampeners shattered, rendering it useless for flight or stability, however, its mass of exotic metals and components can be deconstructed for a valuable resource yield.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedEngineeringConsole.label,destroyed engineering console,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedEngineeringConsole.description,A shattered interface that was used to monitor the maintenance status of all gravship components. Can be salvaged for some scrap.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravcorePowerCell.label,destroyed gravcore power cell,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravcorePowerCell.description,"A destroyed power generator, once capable of passively harvesting gravitational wave energy and amplifying adjacent power cells. Some resources may still be salvaged from it.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravcorePowerCoil.label,destroyed gravcore power coil,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravcorePowerCoil.description,"A massive gravtech reactor, now utterly destroyed, with its reinforced coils twisted and inert, can be salvaged for its valuable components.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravjumperEngine.label,destroyed gravjumper engine,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravjumperEngine.description,"The mangled remains of a gravjumper engine, now useless for short-range jumps. It seems the gravity field collapse did not result in any detonation, so it can still be salvaged for a valuable gravcore.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravEngine.label,destroyed gravship engine,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravEngine.description,"The collapsed remains of a gravship engine, no longer capable of lifting the vessel. It seems the gravity field collapse did not result in any detonation, so it can still be salvaged for a valuable gravcore.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravhulkEngine.label,destroyed gravhulk engine,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravhulkEngine.description,"The huge, destroyed wreck of a gravhulk engine, no longer operational. It seems the gravity field collapse did not result in any detonation, so it can still be salvaged for a valuable gravcore.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedSmallWeaponPlatform.label,destroyed small weapon platform,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedSmallWeaponPlatform.description,"The remains of a small gravship artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedMediumWeaponPlatform.label,destroyed medium weapon platform,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedMediumWeaponPlatform.description,"The remains of a medium gravship artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeWeaponPlatform.label,destroyed large weapon platform,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeWeaponPlatform.description,"The remains of a large gravship artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantWeaponPlatform.label,destroyed giant weapon platform,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantWeaponPlatform.description,"The remains of a giant orbital station artillery platform, twisted and wrecked after the destruction of the weapon it once held. Now only serves as salvage.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedTargetingConsole.label,destroyed targeting console,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedTargetingConsole.description,"The shattered remains of a large targeting console. Its screens are cracked and dark, and its sensitive aiming mechanisms are twisted and inoperable. It is nothing more than salvage now.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedWarComputer.label,destroyed warcomputer,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedWarComputer.description,"The shattered remains of a warcomputer. Its advanced tactical processing systems are offline and completely unresponsive. While the unit is beyond repair, the core housing contains a valuable, intact gravcore that can still be salvaged.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravlockTether.label,destroyed gravlock tether,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravlockTether.description,"The ruined remains of a gravlock tether that once anchored an orbital station in place. The core stabilization systems are completely shattered, but its bulky frame can still be deconstructed to yield valuable salvage, including a gravcore.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravlunchCloaker.label,destroyed gravlaunch cloaker,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGravlunchCloaker.description,"The shattered remains of a gravlaunch cloaker that once masked a gravship's energy signature. While it can no longer hide launch signatures, its frame and components can still be salvaged for valuable components.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedSmallElectricThruster.label,destroyed small electric thruster,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedSmallElectricThruster.description,"This thruster once powered the gravship, but it is now wrecked beyond use. Scraps of metal and components can still be taken.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeElectricThruster.label,destroyed large electric thruster,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedLargeElectricThruster.description,"This powerful thruster once pushed gravships across space, but now it lies broken. Even ruined, it holds some useful salvage.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantElectricThruster.label,destroyed giant electric thruster,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedGiantElectricThruster.description,"This colossal thruster once propelled massive gravships across the orbit, but is now a wreck of twisted metal. Its sheer size means a substantial haul of salvageable materials remains.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAuxiliaryOxygenTank.label,destroyed auxiliary oxygen tank,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAuxiliaryOxygenTank.description,"This compact tank once supplied oxygen to the gravship, but it’s now broken and useless. Some steel can still be salvaged from it.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAuxiliaryAstrofuelTank.label,destroyed auxiliary astrofuel tank,label,ThingDef/Buildings_Damaged.xml,def
+VGE_DestroyedAuxiliaryAstrofuelTank.description,"This compact tank once stored astrofuel for thrusters, but it has been destroyed. Its frame still holds recoverable materials.",description,ThingDef/Buildings_Damaged.xml,def
+VGE_GravJunk.label,grav junk,label,ThingDef/Buildings_Damaged.xml,def
+VGE_GravJunk.description,A twisted chunk of a grav engine. Doesn't contain anything of value.,description,ThingDef/Buildings_Damaged.xml,def
+VGE_HostileWarcomputer.label,hostile warcomputer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_HostileWarcomputer.description,"The tactical core of an orbital warplatform. This advanced supercomputer maintains active target locks and manages the platform's long-range artillery systems. It can be accessed and hacked to download a payload of gravdata, scaling based on progress on the currently selected gravtech research project. Destroying or hacking the warcomputer will disable the platform entirely.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_HostileWarcomputer.comps.3.label,Warcomputer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_HostileWarcomputer.comps.3.text,You've discovered a hostile warcomputer running an orbital warplatform. Destroy it to disable all platform weaponry and obtain a gravcore.,text,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravjumperEngine.label,enemy gravjumper engine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravjumperEngine.description,"A compact gravtech engine designed for short-range jumps within a planet's atmosphere. The gravjumper engine creates a brief, localized distortion in gravitational flow, allowing rapid vertical lift, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravjumperEngine.comps.3.label,Gravjumper engine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravjumperEngine.comps.3.text,You've discovered an enemy gravjumper engine. Destroy it to obtain a gravcore and permanently disable the vessel's ability to move.,text,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravEngine.label,enemy gravship engine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravEngine.description,"The ultratech heart of a gravship. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravEngine.comps.3.label,Gravship engine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravEngine.comps.3.text,You've discovered an enemy gravship engine. Destroy it to obtain a gravcore and permanently disable the ship's ability to move.,text,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravhulkEngine.label,enemy gravhulk engine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravhulkEngine.description,"The gravhulk is a colossal class of gravship, engineered to transport entire megacolonies, orbital platforms, or mobile city-cores across the skies of a planet. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravhulkEngine.comps.3.label,Gravhulk engine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravhulkEngine.comps.3.text,You've discovered an enemy gravhulk engine. Destroy it to obtain a gravcore and permanently cripple this massive vessel's mobility.,text,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravlockTether.label,enemy gravlock tether,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravlockTether.description,"The gravlock tether is the core stabilization unit of an orbital station, anchoring it in a fixed position. A specialized conversion of the gravhulk engine, this device generates a stabilized gravitational field to maintain the station's orbital trajectory.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravlockTether.comps.3.label,Gravlock tether,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravlockTether.comps.3.text,"You've discovered an enemy gravlock tether, anchoring an orbital base in place. Destroy it to obtain a gravcore.",text,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPilotCockpit.label,enemy pilot cockpit,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPilotCockpit.description,An interface that allows launching and piloting a gravjumper. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPilotConsole.label,enemy pilot console,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPilotConsole.description,An interface that allows launching and piloting a gravship. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPilotBridge.label,enemy pilot bridge,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPilotBridge.description,An interface that allows launching and piloting a gravhulk. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyTargetingTerminal.label,enemy targeting terminal,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyTargetingTerminal.description,An enemy control terminal responsible for calibrating the nearby gravship artillery turrets.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyTargetingConsole.label,enemy targeting console,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyTargetingConsole.description,"A large, enemy targeting console responsible for calibrating the reload sequence of nearby gravship artillery pieces.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAlgaeOxygenator.label,enemy algae oxygenator,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAlgaeOxygenator.description,A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAstrofuelSynthesizer.label,enemy astrofuel synthesizer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAstrofuelSynthesizer.description,A specialized structure that refines chemfuel into high-grade astrofuel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussBombard.label,enemy gauss bombard,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussBombard.description,"A heavy, slow-firing electromagnetic launcher that discharges bursts of two kinetic impactors. Designed to bombard locations designated by an orbital bombardment targeter.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGaussBombard.label,enemy gauss bombard,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGaussBombard.description,"A heavy, slow-firing electromagnetic launcher.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Bullet_GaussBombard.label,gauss bombard shot,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussGun.label,enemy gauss gun,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussGun.description,"A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGaussGun.label,enemy gauss gun,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyJavelinPod.label,enemy javelin pod,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyJavelinPod.description,"A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyJavelinPod.label,enemy javelin pod,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftCaster.label,enemy anticraft caster,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftCaster.description,"A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyAnticraftCaster.label,enemy anticraft caster,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftBeam.label,enemy anticraft beam,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftBeam.description,"A massive anti-ship beam weapon intended to destroy flying craft, but also capable of firing onto the surface from space. Ships using ultratech signal jammers can delay the targeting of these weapons.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be destroyed to yield some valuable resources, including a gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftBeam.comps.3.label,Beam emitter,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftBeam.comps.3.text,You've discovered an anticraft beam. This powerful orbital weapon can annihilate any gravship that challenges it. Destroy it to secure the airspace and obtain a gravcore.,text,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyAnticraftBeam.label,enemy anticraft beam,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Bullet_AnticraftBeam.label,anticraft beam,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyAnticraftBeamStrike.label,anticraft beam strike,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPointDefenseTurret.label,enemy point defense turret,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyPointDefenseTurret.description,"A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyPointDefense.label,point defense gun,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyPointDefense.description,A rapid-fire gun for point-defense applications.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyShieldGenerator.label,enemy shield generator,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyShieldGenerator.description,A shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyLargeShieldGenerator.label,large enemy shield generator,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyLargeShieldGenerator.description,A large-scale shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemySignalJammer.label,enemy signal jammer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemySignalJammer.description,"An advanced jamming array that disrupts local guidance signals, preventing the deployment of gravships and drop pods in its immediate vicinity. This particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_AncientGravmine.label,ancient gravmine,label,ThingDef/Buildings_Enemy.xml,def
+VGE_AncientGravmine.description,An ancient and incredibly unstable high-explosive device designed for space-based combat. It features a large detection radius that triggers a powerful blast detonation upon the approach.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemySmallThruster.label,enemy small thruster,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemySmallThruster.description,An astrofuel thruster that increases the range and maximum size of the gravship.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyLargeThruster.label,enemy large thruster,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyLargeThruster.description,An advanced astrofuel thruster with a heat-resistant vacstone liner. It greatly increases the range and maximum size of the gravship.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGiantThruster.label,enemy giant thruster,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGiantThruster.description,"A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravFieldExtender.label,enemy grav field extender,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravFieldExtender.description,"An ultratech device used to increase the size of a gravship. It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravFieldAmplifier.label,enemy grav field amplifier,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravFieldAmplifier.description,"An advanced ultratech device that dramatically increases the size of a gravship.  It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_AncientSignalJammer.label,ancient signal jammer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_AncientSignalJammer.description,"An archaic broadcasting array emitting a high-frequency interference field that cripples long-range communications and disrupts gravship navigational locks. As long as it’s active, gravship or shuttle launches from this area will not be possible, and comms consoles will not be able to be used. It contains a valuable gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_AncientSignalJammer.comps.1.label,Signal jammer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_AncientSignalJammer.comps.1.text,You've discovered an ancient signal jammer actively preventing vessels from leaving the area. Destroy it to lift the lockdown and obtain a gravcore.,text,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussCannon.label,enemy gauss cannon,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussCannon.description,"A massive, single-barrel anti-ship cannon that uses powerful electromagnets to launch large metallic darts at extreme velocities. While formidable, ships equipped with ultratech signal jammers can temporarily paralyze its targeting systems, rendering it unable to fire during the disruption.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be destroyed to yield some valuable resources, including a gravcore.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussCannon.comps.2.label,Gauss cannon,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussCannon.comps.2.text,"You've discovered a gauss cannon, a devastating piece of orbital artillery. Destroy it to eliminate the threat and obtain a gravcore.",text,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGaussCannon.label,enemy gauss cannon,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGaussCannon.description,An incredibly powerful anti-ship gauss artillery mounted on an orbital station.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_Bullet_GaussCannon.label,gauss cannon shot,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Turret_DefenderTurret.label,defender turret,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Turret_DefenderTurret.description,An armored security turret containing containing a built-in power source.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_Bullet_DefenderTurret.label,defender turret bullet,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_DefenderTurret.label,defender turret gun,label,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_DefenderTurret.description,A simple automatic gun made to be mounted on a turret.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipMinigunTurret.label,enemy gravship minigun turret,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipMinigunTurret.description,"A compact gravship-mounted heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGravshipMinigun.label,gravship minigun,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipAutocannonTurret.label,enemy gravship autocannon turret,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipAutocannonTurret.description,"A compact gravship-mounted automatic turret. Its large-caliber shells do heavy damage over significant ranges, but despite its efficiency, the barrel must be refurbished after heavy use. It cannot fire at close-up targets, and may explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGravshipAutocannon.label,gravship autocannon,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipUraniumSlugTurret.label,enemy gravship uranium slug turret,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipUraniumSlugTurret.description,"A compact gravship-mounted armor-piercing turret. Its ultra-dense uranium shells can punch through heavy armor, but it requires new uranium slugs to be loaded after use. More efficient than its ground version, it consumes fewer slugs per shot. It's more accurate at longer ranges, and can't fire at all close up. May explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGravshipUraniumSlug.label,gravship uranium slug gun,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyOxygenPump.label,enemy oxygen pump,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyOxygenPump.description,A unit connected to the gravship’s life support network. It keeps rooms heated and pressurized.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGravshipLight_red.label,enemy gravship light,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussHowitzer.label,enemy gauss howitzer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyGaussHowitzer.description,"A triple-barrel electromagnetic artillery piece that fires dense uranium slugs at high velocity. Designed for both local bombardments and long-range engagements, it can also target other gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.",description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyGaussHowitzer.label,enemy gauss howitzer,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyJavelinLauncher.label,enemy javelin launcher,label,ThingDef/Buildings_Enemy.xml,def
+VGE_EnemyJavelinLauncher.description,A heavy multi-tube missile platform that fires a spread of 12 long-range guided astrofuel-propelled javelins. Designed for saturation strikes against surface targets and rival gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources.,description,ThingDef/Buildings_Enemy.xml,def
+VGE_Gun_EnemyJavelinLauncher.label,enemy javelin launcher,label,ThingDef/Buildings_Enemy.xml,def
+VGE_GiantWormspitter_Releaser.label,exoworm,label,ThingDef/Buildings_Ethereal.xml,def
+VGE_GiantWormspitter_Releaser.description,An incoming exoworm.,description,ThingDef/Buildings_Ethereal.xml,def
+VGE_SpaceInfestationSpawner.label,space infestation spawner,label,ThingDef/Buildings_Ethereal.xml,def
+VGE_SpaceInfestationSpawner.description,An invisible spawner for space infestation.,description,ThingDef/Buildings_Ethereal.xml,def
+VGE_MechanoidChargeBattery.label,charge battery,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidChargeBattery.description,"A massive, pulse-charged artillery battery for indiscriminate, wide-area saturation. It’s capable of firing long, inaccurate bursts of fast-moving explosive projectiles. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_MechanoidChargeBattery.label,charge battery,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_MechanoidChargeBattery.description,"A massive, pulse-charged artillery battery.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Bullet_ChargeBattery.label,charge battery shot,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidInfernoArtillery.label,inferno artillery,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidInfernoArtillery.description,"A massive, long-range bombardment cannon built by mechanoids. It launches superheated astrofuel rods that detonate upon impact, unleashing a conflagration of astrofire capable of burning in the vacuum of space. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_MechanoidInfernoArtillery.label,inferno artillery,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_Gun_MechanoidInfernoArtillery.description,"A massive, long-range bombardment cannon built by mechanoids.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_Bullet_InfernoArtillery.label,inferno artillery shot,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravTether.label,mechanoid grav tether,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravTether.description,"A vast, artificial core of colossal mechanoid orbital platforms. Unlike human-built grav engines, these are constructed by the mechanoid core itself, optimized for ruthless efficiency and unending operation. They generate monumental lift and stabilization fields that allow entire, sprawling space stations to remain suspended in orbit, forming the backbone of mechanoid dominance in space. While largely incompatible with human systems, they can be destroyed to yield a gravcore, a rare and valuable prize for any who dare to challenge them.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidHullPlatform.label,mechanoid hull platform,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidHullPlatform.description,"A dense, structural building block used to form mechanoid orbital platforms. Due to the special gravlite alloys used to create them, they are impervious to damage. They are a constant fixture on mechanoid orbital platforms.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidStabilizer.label,mechanoid stabilizer,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidStabilizer.description,"A compact astrofuel thruster built by the mechanoid core to propel their orbital platforms. Its construction mirrors human design but is reinforced with mechanical precision, lined with thick vacstone plating that shrugs off extreme heat and stress. These smaller thrusters assist platforms with fine-tuned maneuvering and position-holding in orbit. While unusable for human gravships, destroying one will yield a tiny supply of precious vacstone blocks.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidHeatsink.label,mechanoid heatsink,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidHeatsink.description,"A long, skeletal thermal regulator strut, built into the structure of mechanoid platforms to ensure total thermal stability. It absorbs waste heat from active mechanoid systems and converts a fraction of it into operational power, thus preventing core overheating and maintaining maximum efficiency.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidSolarPanel.label,mechanoid solar panel,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidSolarPanel.description,"A dense array of hexagonal gravlite solar panels, arranged in a tight grid across mechanoid platforms. They efficiently convert solar radiation into power, maintaining the endless operational cycle of mechanoid systems.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidTargetingRelay.label,mechanoid targeting relay,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidTargetingRelay.description,"A specialized relay that transmits precise targeting parameters to all nearby mechanoid artillery pieces. The constant stream of data dramatically improves their accuracy, ensuring devastatingly precise bombardment.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidArtilleryLoader.label,mechanoid artillery loader,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidArtilleryLoader.description,"A specialized, heavily-reinforced conveyor system designed to rapidly feed slugs into mechanoid mass drivers. It dramatically decreases the reload time of linked gravship artillery.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravcapacitor.label,mechanoid gravcapacitor,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravcapacitor.description,"A dense, complex energy reservoir used to store power for essential mechanoid systems. Its volatile charge is contained by powerful magnetic fields. If severely damaged, the released energy will detonate as a powerful EMP blast.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidOvershieldGenerator.label,mechanoid overshield,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidOvershieldGenerator.description,"A colossal defensive structure that projects a powerful, static energy shield with a huge radius. This barrier intercepts all incoming projectiles but permits fire from within. Once its substantial energy is depleted, the shield collapses, and the generator must endure a lengthy 15-day recharge cycle before the overshield can be redeployed.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidSignalJammer.label,mechanoid signal jammer,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidSignalJammer.description,"A sophisticated array of sensors and emitters that broadcast localized interference across the immediate vicinity. By saturating the area with conflicting gravimetric signals, it prevents the approach of any gravship or drop pod, creating an impenetrable exclusion zone around the installation.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidAuxiliaryProcessor.label,mechanoid processor,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidAuxiliaryProcessor.description,An auxiliary mechanoid computer.,description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravfieldAmplifier.label,mechanoid gravfield amplifier,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravfieldAmplifier.description,A complex array of gravimetric resonators designed to stabilize and enhance the output of mechanoid grav engines. This amplifier allows orbital platforms to expand to colossal dimensions while maintaining structural integrity in space.,description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravfieldExtender.label,mechanoid gravfield extender,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidGravfieldExtender.description,"A support structure that stabilizes the localized gravity field of a mechanoid platform. By connecting to the primary grav engines, it extends the reach of the field, enabling more complex platform configurations and better structural integrity.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidInformationSpire.label,mechanoid information spire,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidInformationSpire.description,"A support structure that stabilizes the localized gravity field of a mechanoid platform. By connecting to the primary grav engines, it extends the reach of the field, enabling more complex platform configurations and better structural integrity.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidResourceCrate.label,mechanoid resource crate,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidResourceCrate.description,"A mechanoid resource container. It appears impossible to open, and nobody knows what could be stored inside.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidSensorNode.label,mechanoid sensor node,label,ThingDef/Buildings_MechStructures.xml,def
+VGE_MechanoidSensorNode.description,"A sophisticated sensor array utilizing advanced optics and gravimetric scanners to monitor orbital activity, feeding real-time data and faction movements back to the mechanoid swarm.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE2_MechNavBeacon.label,mech nav beacon,label,ThingDef/Buildings_MechStructures.xml,def
+VGE2_MechNavBeacon.description,A specialized beacon used by mechanoid orbital platforms to broadcast precise docking vectors and formation coordinates.,description,ThingDef/Buildings_MechStructures.xml,def
+VGE2_MechVertex.label,mech vertex,label,ThingDef/Buildings_MechStructures.xml,def
+VGE2_MechVertex.description,"A mysterious, autonomous mechanoid node with unknown purpose. While these nodes are rich in extractable resources, they are exceptionally delicate, and any significant damage will trigger a catastrophic failure in their micro power cells.",description,ThingDef/Buildings_MechStructures.xml,def
+VGE_ExoHive_Building.label,exohive,label,ThingDef/Buildings_Natural.xml,def
+VGE_ExoHive_Building.description,"A hive of giant insects of an exo-geneline. If activated, it will spawn additional insects and hives over time, as well as valuable insect jelly. It may occasionally move and fight when threatened.",description,ThingDef/Buildings_Natural.xml,def
+VGE_GiantWormspitter.label,giant wormspitter,label,ThingDef/Buildings_Natural.xml,def
+VGE_GiantWormspitter.description,"A massive megaworm partially buried within an asteroid, with only its spitting apparatus exposed. This creature is adept at launching specialized pods over considerable distances that rupture on impact, releasing aggressive exoworms. It serves as a long-range defense for the infested asteroids and exohives.",description,ThingDef/Buildings_Natural.xml,def
+VGE_GiantWormspitter_Gun.label,giant wormspitter,label,ThingDef/Buildings_Natural.xml,def
+VGE_GiantWormspitter_Gun.description,"A massive megaworm partially buried within an asteroid, with only its spitting apparatus exposed. This creature is adept at launching specialized pods over considerable distances that rupture on impact, releasing aggressive exoworms. It serves as a long-range defense for the infested asteroids and exohives.",description,ThingDef/Buildings_Natural.xml,def
+VGE_GiantWormspitter_Projectile.label,giant wormspitter projectile,label,ThingDef/Buildings_Natural.xml,def
+VGE_EggSac.label,exoworm egg sac,label,ThingDef/Buildings_Natural.xml,def
+VGE_EggSac.description,A slimy sac containing an exoworm. The larval gestation process generates a faint bioluminescent glow.,description,ThingDef/Buildings_Natural.xml,def
+VGE_ExowormCocoon.label,exoworm cocoon,label,ThingDef/Buildings_Natural.xml,def
+VGE_ExowormCocoon.description,"A stasis cocoon containing an exoworm.\n\nWhen conditions are inhospitable, insects sometimes form stasis cocoons and burrow underground. These cocoons keep insects safe from fire, extreme temperatures, and other threats for years.\n\nPollutants can stimulate cocoons and cause them to resurface, and strong pollutants can attract cocoons from great distances.\n\nCocoons do nothing if they are not disturbed. If a cocoon is disturbed or destroyed, the insect within will awaken and attack, triggering other nearby cocoons in the process.",description,ThingDef/Buildings_Natural.xml,def
+VGE_AstrofuelPodLauncher.label,astrofuel pod launcher,label,ThingDef/Buildings_Orbital.xml,def
+VGE_AstrofuelPodLauncher.description,"A compact fueling port for launching one transport pod. Utilizing highly efficient astrofuel, this launcher is significantly smaller than traditional designs. Pod launchers can launch as a group - but the launchers must be placed adjacent to each other.",description,ThingDef/Buildings_Orbital.xml,def
+VGE_EscapePod.label,escape pod,label,ThingDef/Buildings_Orbital.xml,def
+VGE_EscapePod.description,"A floor-mounted, pre-fueled single use escape pod designed to quickly evacuate a single colonist with whatever gear they happened to carry at the time. The escape pod launches immediately upon the crewmember entering it, and will launch directly down to surface. Needs to be placed on gravship substructure. Only works in orbit.",description,ThingDef/Buildings_Orbital.xml,def
+VGE_VacuumWarningLight.label,vacuum warning light,label,ThingDef/Buildings_Orbital.xml,def
+VGE_VacuumWarningLight.description,An electrical warning lamp that emits flashing orange light if the vacuum in the room reaches dangerous levels. Undrafted crewmembers will make their way out of the room when the warning light turns on. Draws power directly from the grav engine.,description,ThingDef/Buildings_Orbital.xml,def
+VGE2_AstrofuelBarrel.label,astrofuel barrel,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_AstrofuelBarrel.description,A barrel of volatile astrofuel. It will explode if damaged.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_AstrofuelPipeSegment.label,astrofuel pipe segment,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_AstrofuelPipeSegment.description,"A long segment of an overground astrofuel pipe. It will explode if damaged, and will leak astrofuel when damaged.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_ExplosivesCrate.label,explosives crate,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_ExplosivesCrate.description,A container of mining charges. It will explode if damaged.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_FloorOxygenVent.label,floor oxygen vent,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_FloorOxygenVent.description,"An oxygen vent leading to a deeper oxygen installation, continuously pushing oxygen into the room.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_LockedShuttle.label,locked shuttle,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_LockedShuttle.description,"A chemfuel-powered shuttle designed for long-distance travel, typically utilized by the trading guild. Heavy magnetic clamps prevent it from being operated without authorization, but it can still be deconstructed to obtain the shuttle engine.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_NavBeacon.label,nav beacon,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_NavBeacon.description,A ship navigation beacon. Used to help shuttles and larger vessels with docking procedures.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_OrbitalLight.label,orbital light,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_OrbitalLight.description,"An internally powered standing lamp that lights an area. People need light to move and work at full speed. In case of loss of pressure, the light will turn red.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_Oxyfarm.label,oxyfarm,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_Oxyfarm.description,"A small, self-contained tank filled with engineered oxyalgae, capable of producing oxygen in small, steady quantities.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_PowerSocket.label,power socket,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_PowerSocket.description,A medium-sized power socket emerging from a deeper capacitor bank under the floor. Constantly generates a steady supply of power.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_SpacerCrate.label,spacer crate,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_SpacerCrate.description,"A spacer, futuristic crate with nothing of value in it.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationAntenna.label,station antenna,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationAntenna.description,A precise but fragile antenna used to transmit communications between the orbital stations.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationEquipmentBlock.label,station equipment block,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationEquipmentBlock.description,"A modular array of station equipment blocks, kept in perfect working order. These units handle critical station logistics and system maintenance.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationConsole.label,station console,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationConsole.description,A special console used to monitor and control various subsystems of the orbital station.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_SmallStationConsole.label,small station console,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_SmallStationConsole.description,A special console used to monitor and control various subsystems of the orbital station.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationFilingCabinet.label,station filing cabinet,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationFilingCabinet.description,"A filing cabinet containing some documents, critical and not, related to the orbital station.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationLockerBank.label,station locker bank,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationLockerBank.description,A bank of lockers. Used on orbital stations to hold personal belongings of crewmembers.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationSystemRack.label,station system rack,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_StationSystemRack.description,A rack unit packed with unidentifiable devices. Nothing on it seems particularly valuable.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_TradingContainer.label,trading container,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_TradingContainer.description,"A large sealed container belonging to some sort of orbital trader’s stockpile. It may contain valuable supplies, but needs to be destroyed to release them.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerPallet_Medicine.label,spacer medicine pallet,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerPallet_Medicine.description,A pallet containing medical supplies. Can be looted to yield medicine.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerPallet_SurvivalMeals.label,spacer rations pallet,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerPallet_SurvivalMeals.description,A pallet containing stacked rations. Can be looted to yield survival meals.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_ComponentIndustrial.label,spacer component box,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_ComponentIndustrial.description,A spacer logistical box filled with valuable components. They’re intact and very usable.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_ComponentSpacer.label,spacer electronics box,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_ComponentSpacer.description,A spacer logistical box filled with electronics and advanced components. Everything seems to work fine.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_Steel.label,spacer steel box,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_Steel.description,A spacer logistical box filled with steel scrap. It's heavy but might contain some recoverable metal.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_Gravlite.label,spacer gravlite box,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SpacerBox_Gravlite.description,"A spacer logistical box filled with gravlite panel chunks. While most of it seems like gravlite waste, some chunks appear intact.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_StationLight_Blue.label,station light,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_StationLight_Blue.description,A special light panel wired to the station's main power source.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_StationLight.label,station light,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_StationLight.description,A special light panel wired to the station's main power source.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_PosBeacon_Green.label,pos beacon,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_PosBeacon_Green.description,An orbital station positioning beacon. Used to ensure the orbital station does not drift off-orbit.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_PosBeacon_Red.label,pos beacon,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE2_PosBeacon_Red.description,An orbital station positioning beacon. Used to ensure the orbital station does not drift off-orbit.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_AncientEmergencyLight_Orange.label,ancient warning light,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_InfestedGravlockTether.label,infested gravlock tether,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_InfestedGravlockTether.description,"A corrupted gravlock tether that has been hollowed out and repurposed into a gigantic exoinsectoid hive. Integrated directly into the station's ventilation system, this pulsing structure continuously pumps larvae through the vents, spawning new insectoids that spread throughout the station.\n\nDestroy the infested gravlock tether to obtain a gravcore.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_InfestedGravlockTether.comps.3.label,Infested gravlock tether,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_InfestedGravlockTether.comps.3.text,You detect the heavy signs of the exoinsectoid mega-hive nearby. The infested gravlock tether must be destroyed to yield valuable gravcore and stop the ongoing infestation.,text,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_InfestedVent.label,infested vent,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_InfestedVent.description,A broken down vent leading deeper into the orbital station installation. Chittering and movement can be heard down below.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_OrbitalPirateFortifiedWall.label,fortified wall,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_OrbitalPirateFortifiedWall.description,A reinforced wall made of an ultratech polymer and patched up with whatever salvagers found.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SalvagerDropship.label,salvager dropship,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_SalvagerDropship.description,A chemfuel-powered heavily armored dropship equipped with rocketswarm launchers. Designed for carpet bombing and incursions into enemy territory. This particular dropship seems to belong to salvagers.,description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_GlowstickPile_Green.label,glowstick pile,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_GlowstickPile_Green.description,"A jumbled heap of glowsticks still spilling a soft, ethereal luminescence across the floor.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_GlowstickPile_Orange.label,glowstick pile,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_GlowstickPile_Orange.description,"A jumbled heap of glowsticks still spilling a soft, ethereal luminescence across the floor.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_GlowstickPile_Blue.label,glowstick pile,label,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_GlowstickPile_Blue.description,"A jumbled heap of glowsticks still spilling a soft, ethereal luminescence across the floor.",description,ThingDef/Buildings_OrbitalStation.xml,def
+VGE_Ship_SalvagerDropship.label,salvager dropship,label,TransportShipDef/Buildings_OrbitalStation.xml,def
+VGE_EmergencyGenerator.label,emergency gravship generator,label,ThingDef/Buildings_Power.xml,def
+VGE_EmergencyGenerator.description,"An emergency power source capable of fully powering a gravship by adjusting its output to match demand. It is designed to be kept for emergencies, as it will always cause a critical breakdown and an EMP detonation when it produces all the power it’s able to generate. It is capable of producing up to 50,000 W/d before it breaks down.",description,ThingDef/Buildings_Power.xml,def
+VGE_EmergencyGenerator.comps.3.jobString,activate emergency gravship generator,jobString,ThingDef/Buildings_Power.xml,def
+VGE_AstrofireLauncher.label,astrofire launcher,label,ThingDef/Buildings_QuestReward.xml,def
+VGE_AstrofireLauncher.description,"A compact multi-tube missile platform that shoots a volley of four rapid missiles that explode and carry a payload of astrofuel, setting the area hit on astrofire. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.",description,ThingDef/Buildings_QuestReward.xml,def
+VGE_Gun_AstrofireLauncher.label,astrofire launcher,label,ThingDef/Buildings_QuestReward.xml,def
+VGE_Gun_AstrofireLauncher.description,A compact multi-tube missile platform capable of launching astrofire missiles.,description,ThingDef/Buildings_QuestReward.xml,def
+VGE_Rocket_AstrofireMissile.label,Astrofire rocket,label,ThingDef/Buildings_QuestReward.xml,def
+VGE_GravlaunchCloaker.label,gravlaunch cloaker,label,ThingDef/Buildings_QuestReward.xml,def
+VGE_GravlaunchCloaker.description,"A specialized device that masks the energy signature of a gravship launch, reducing the impact the gravship launch has on other inhabitants of the planet, making it less likely that the gravship will be detected.\n\nA gravship can support two gravlaunch cloakers.",description,ThingDef/Buildings_QuestReward.xml,def
+VGE_Warcomputer.label,warcomputer,label,ThingDef/Buildings_QuestReward.xml,def
+VGE_Warcomputer.description,"The tactical supercomputer core of a gravship. It enhances the weapons and defenses of the gravship: it makes gauss artillery more accurate, javelin missiles fire faster, anticraft beam weaponry fire longer bursts, and point defense turrets intercept projectiles at greater distances. It draws power directly from the grav engine.",description,ThingDef/Buildings_QuestReward.xml,def
+VGE_GravFieldDilutor.label,grav field dilutor,label,ThingDef/Buildings_QuestReward.xml,def
+VGE_GravFieldDilutor.description,"An advanced ultratech device that dramatically increases the size of a gravship but makes the gravity field slightly weaker, resulting in a decrease to the amount of substructure that can be built. Must be built near a grav engine.\n\nA gravship can support only one grav field dilutor.",description,ThingDef/Buildings_QuestReward.xml,def
+VGE_TwistedSteel.label,twisted steel,label,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedSteel.description,"The collapsed remains of an ancient orbital vessel, bent and fused by countless years in the harsh vacuum. Rich in steel.",description,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedMachinery.label,twisted machinery,label,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedMachinery.description,"Ancient machinery, compacted and twisted by centuries of impacts and extreme temperatures in orbit. Can be mined for useful components.",description,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedElectronics.label,twisted electronics,label,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedElectronics.description,"The fused remains of high-tech wiring and circuit boards, warped and damaged by orbital debris and temperature extremes. It can be salvaged for advanced components.",description,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedGravlite.label,twisted gravlite,label,ThingDef/Buildings_Structure.xml,def
+VGE_TwistedGravlite.description,"A section of warped and shattered gravlite paneling, barely recognizable after enduring intense orbital conditions. Can be salvaged for gravlite panels.",description,ThingDef/Buildings_Structure.xml,def
+VGE_GravshipArmor.label,gravship armor,label,ThingDef/Buildings_Structure.xml,def
+VGE_GravshipArmor.description,"A heavily reinforced airtight wall designed to withstand extreme impacts and hostile fire in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship.",description,ThingDef/Buildings_Structure.xml,def
+VGE_SmallElectricThruster.label,small electric thruster,label,ThingDef/Buildings_Thrusters.xml,def
+VGE_SmallElectricThruster.description,"An electric thruster that increases the range of the gravship. Needs to be fully charged in order to be used. Unlike astrofuel thrusters, electric thrusters do not increase maximum substructure size, but the low energy footprint lowers the chances of the gravship being detected during travel. Thrusters require an unobstructed area free of large buildings and gravship substructure. A gravship can support up to ten small thrusters.",description,ThingDef/Buildings_Thrusters.xml,def
+VGE_LargeElectricThruster.label,large electric thruster,label,ThingDef/Buildings_Thrusters.xml,def
+VGE_LargeElectricThruster.description,"An advanced electric thruster with a heat-resistant vacstone liner. Needs to be fully charged in order to be used. Unlike astrofuel thrusters, electric thrusters do not increase maximum substructure size, but the low energy footprint lowers the chances of the gravship being detected during travel. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to six large thrusters.",description,ThingDef/Buildings_Thrusters.xml,def
+VGE_GiantElectricThruster.label,giant electric thruster,label,ThingDef/Buildings_Thrusters.xml,def
+VGE_GiantElectricThruster.description,"A massive, reinforced electric thruster built with advanced alloys and ultra-dense vacstone plating. Needs to be fully charged in order to be used. Unlike astrofuel thrusters, electric thrusters do not increase maximum substructure size, but the low energy footprint lowers the chances of the gravship being detected during travel. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to four giant thrusters.",description,ThingDef/Buildings_Thrusters.xml,def
+VGE_Warpod_HighExplosive.label,high-explosive warpod,label,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_HighExplosive.description,"A launchable sub-orbital missile pod designed to deliver a high-explosive payload at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations. Explodes when damaged.",description,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_EMP.label,EMP warpod,label,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_EMP.description,"A launchable sub-orbital missile pod designed to deliver a powerful electromagnetic pulse device at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations, temporarily disabling electronics. Explodes when damaged.",description,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_Incendiary.label,incendiary warpod,label,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_Incendiary.description,"A launchable sub-orbital missile pod designed to deliver a massive astrofuel payload at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations, unleashing a large astrofuel explosion. Explodes when damaged.",description,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_Antigrain.label,antigrain warpod,label,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_Antigrain.description,"A launchable sub-orbital missile pod designed to deliver a devastating antimatter payload at extreme speed. Its velocity ensures it won't be intercepted by point defense systems, allowing it to penetrate and detonate within enemy gravships and orbital stations, completely obliterating the target area. Explodes when damaged.",description,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_Hellpod.label,hellpod,label,ThingDef/Buildings_Warpods.xml,def
+VGE_Warpod_Hellpod.description,"A launchable sub-orbital combat pod designed to carry people, items, or animals. Traveling at extreme speed, it avoids interception by point defense systems, but detonates on impact before immediately ejecting its cargo. It is ideal for surprise attacks, reinforcing battles, or transporting critical supplies and personnel to a specific location.",description,ThingDef/Buildings_Warpods.xml,def
+VGE_WarpodLeaving.label,warpod (leaving),label,ThingDef/Buildings_Warpods.xml,def
+VGE_WarpodIncoming.label,warpod (incoming),label,ThingDef/Buildings_Warpods.xml,def
+VGE_GravshipBombardmentTargeter.label,gravship bombardment targeter,label,ThingDef/Apparel.xml,def
+VGE_GravshipBombardmentTargeter.description,"A compact targeting apparatus tuned to interface with gravship artillery systems. When activated, it designates a ground position and transmits firing coordinates to a linked gravship turret within range. The turret will automatically fire on the marked location. After a short cooldown, the targeter can be used again.",description,ThingDef/Apparel.xml,def
+VGE_Apparel_CombatVacsuit.label,combat vacsuit,label,ThingDef/Apparel_CombatVacsuit.xml,def
+VGE_Apparel_CombatVacsuit.description,"A heavy-duty suit of powered armor designed for combat in the vacuum of space. The multi-layered, reinforced plating offers superior protection against ballistic attacks compared to standard vacsuits. While neuro-memetic assistors partially mitigate the bulk, the suit still imposes a penalty on movement speed and manipulation, though less severe than the standard model.",description,ThingDef/Apparel_CombatVacsuit.xml,def
+VGE_Apparel_CombatVacsuitHelmet.label,combat vacsuit helmet,label,ThingDef/Apparel_CombatVacsuit.xml,def
+VGE_Apparel_CombatVacsuitHelmet.description,"A heavy-duty, reinforced helmet for the combat vacsuit. It features layered plasteel-weave armor, a built-in status computer, and superior protection. Efficiently recycling oxygen, it permits extended vacuum operation, though periodic repressurization is required.",description,ThingDef/Apparel_CombatVacsuit.xml,def
+VGE_Apparel_Astrorig.label,astrorig,label,ThingDef/Apparel_Packs.xml,def
+VGE_Apparel_Astrorig.description,"A specialized personal movement pack designed for rapid traversal in zero-gravity environments. Utilizing a contained oxygen supply for controlled thrust, it allows for long-distance, high-speed jumps in space. The pack's design eliminates movement penalties on space terrain, though the amount of long range jumps is limited by the oxygen supply.",description,ThingDef/Apparel_Packs.xml,def
+VGE_Apparel_Astrorig.verbs.0.label,jump,label,ThingDef/Apparel_Packs.xml,def
+VGE_Apparel_DisposableOxygenPack.label,disposable oxygen pack,label,ThingDef/Apparel_Packs.xml,def
+VGE_Apparel_DisposableOxygenPack.description,"A single-use utility pack containing a supply of compressed oxygen. When worn with vacuum-sealed apparel, it provides full immunity to vacuum by supplying breathable air until depleted. Once spent or unequipped, the seal is compromised and the pack is destroyed.",description,ThingDef/Apparel_Packs.xml,def
+VGE_SalvagerDropshipIncoming.label,salvager dropship (incoming),label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_SalvagerDropshipLeaving.label,salvager dropship (leaving),label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_LandingStructure_StructureSet.label,landing structure,label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_LandingStructure_EnemyGravjumper.label,landing structure,label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_LandingStructure_EnemyGravjumperCaptured.label,landing structure,label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_LandingStructure_EnemyGravship.label,landing structure,label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_LandingStructure_EnemyGravshipRaid.label,landing structure,label,ThingDef/Ethereal_Skyfallers.xml,def
+VGE_Projectile_InfestedChunkMedium.label,medium infested chunk,label,ThingDef/Projectiles.xml,def
+VGE_Projectile_InfestedChunkLarge.label,large infested chunk,label,ThingDef/Projectiles.xml,def
+VGE_Projectile_GravJunk.label,grav junk,label,ThingDef/Projectiles.xml,def
+VGE_Exohive.label,moving exohive,label,ThingDef/Races_Exohive.xml,def
+VGE_Exohive.description,"A massive, mobile hive of giant exo-geneline insects, propelled by the coordinated effort of numerous emerging exoworms. When sufficiently threatened, the entire structure animates to actively defend itself, attacking nearby foes.",description,ThingDef/Races_Exohive.xml,def
+VGE_Exohive.tools.0.label,mouths,label,ThingDef/Races_Exohive.xml,def
+VGE_Exohive.tools.1.label,shell,label,ThingDef/Races_Exohive.xml,def
+VGE_Exohive.label,moving exohive,label,PawnKindDef/Races_Exohive.xml,def
+VGE_Exoleech.label,exoleech,label,ThingDef/Races_Exoleech.xml,def
+VGE_Exoleech.description,"Not actually a leech, an exoleech is a bioengineered insectoid roughly the size of a bear, adapted to survive the frigid vacuum of space. It possesses an incredibly sharp mouth capable of dealing substantial damage in combat. While heavily protected by thick chitinous armor and deadly at close quarters, It is quite slow in open terrain.",description,ThingDef/Races_Exoleech.xml,def
+VGE_Exoleech.tools.0.label,bitejaw,label,ThingDef/Races_Exoleech.xml,def
+VGE_Exoleech.tools.1.label,head,label,ThingDef/Races_Exoleech.xml,def
+VGE_Exoleech.label,exoleech,label,PawnKindDef/Races_Exoleech.xml,def
+VGE_Exopede.label,exopede,label,ThingDef/Races_Exopede.xml,def
+VGE_Exopede.description,"A large bioengineered insectoid roughly the size of a deer. The exopede is heavily armored and adapted to survive the frigid vacuum of space, and functions as a middle-caste hive worker, performing most tasks and defending the hive with its powerful appendages. While heavily protected and dangerous in combat, its movement is relatively slow on open ground.",description,ThingDef/Races_Exopede.xml,def
+VGE_Exopede.tools.0.label,head claw,label,ThingDef/Races_Exopede.xml,def
+VGE_Exopede.tools.1.label,head,label,ThingDef/Races_Exopede.xml,def
+VGE_Exopede.label,exopede,label,PawnKindDef/Races_Exopede.xml,def
+VGE_Exoworm.label,exoworm,label,ThingDef/Races_Exoworm.xml,def
+VGE_Exoworm.description,"A large, genetically-engineered worm-like insectoid, adapted to survive in the vacuum of space. Once the worker caste of an artificial ecosystem designed to fight mechanoid invasions, it is now often encountered without its deadlier insectoid cousins. Still, its size and rapidly regenerating body makes it a durable and dangerous foe in combat. A eusocial creature, it cannot reproduce individually.",description,ThingDef/Races_Exoworm.xml,def
+VGE_Exoworm.tools.0.label,mandibles,label,ThingDef/Races_Exoworm.xml,def
+VGE_Exoworm.tools.1.label,head,label,ThingDef/Races_Exoworm.xml,def
+VGE_Exoworm.label,exoworm,label,PawnKindDef/Races_Exoworm.xml,def
+VGE_ExowormKnot.label,exoworm knot,label,ThingDef/Races_ExowormKnot.xml,def
+VGE_ExowormKnot.description,"A massive, writhing knot of bioengineered exoworms, tangled together in a singular, terrifying entity. Its formidable size and complex, interwoven bodies grant it extreme durability, but damage causes individual exoworms to violently rupture from the mass and continue the fight. Its bite carries a risk of implanting parasitic exoworm larvae, which gestate slowly within the host.",description,ThingDef/Races_ExowormKnot.xml,def
+VGE_ExowormKnot.tools.0.label,mouths,label,ThingDef/Races_ExowormKnot.xml,def
+VGE_ExowormKnot.tools.1.label,head,label,ThingDef/Races_ExowormKnot.xml,def
+VGE_ExowormKnot.label,exoworm knot,label,PawnKindDef/Races_ExowormKnot.xml,def
+VFEI2_Nullipede.label,nullipede,label,ThingDef/Races_Nullipede.xml,def
+VFEI2_Nullipede.description,"An incredibly rare and monstrously large insectoid of the Exo geneline, the nullipede is an insect leviathan perfectly adapted to the frigid vacuum of space. It possesses extreme cellular regeneration, allowing it to knit together grievous wounds and heal damage almost instantly. Direct exposure to fire completely shuts down its biological repair systems. Its sheer resilience makes it a dreaded, virtually indestructible horror among the stars, and the main reason many adventurers prefer to stay planet-side.",description,ThingDef/Races_Nullipede.xml,def
+VFEI2_Nullipede.tools.0.label,mandible,label,ThingDef/Races_Nullipede.xml,def
+VFEI2_Nullipede.tools.1.label,tail,label,ThingDef/Races_Nullipede.xml,def
+VFEI2_Nullipede.tools.2.label,pincers,label,ThingDef/Races_Nullipede.xml,def
+VFEI2_Nullipede.label,nullipede,label,PawnKindDef/Races_Nullipede.xml,def
+VGE_ExowormInfestation.label,exoworm infestation,label,ToolCapacityDef/ToolCapacity.xml,def
+VGE_InfestedAsteroid.description,"A vacstone asteroid that has been infested by insectoids. Inside, the creatures have collected debris and salvage from orbital wrecks. The infestation is strong, and any attempt to clear the asteroid will mean heavy resistance.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_InfestedAsteroid.label,infested asteroid,label,WorldObjectDef/WorldObjects.xml,def
+VGE_EmptySpace.label,empty space,label,WorldObjectDef/WorldObjects.xml,def
+VGE_EmptySpace.description,An empty space.,description,WorldObjectDef/WorldObjects.xml,def
+VGE_EmptySpace.label,empty space,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_TravellingWarpod.label,warpod,label,WorldObjectDef/WorldObjects.xml,def
+VGE_TravellingWarpod.description,A warpod in flight.,description,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveWarplatform.label,active warplatform,label,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveWarplatform.description,"An ancient, autonomous orbital platform currently bombarding your gravship. The platform is controlled by a hostile warcomputer that must be neutralized to stop the bombardment.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveWarplatform.label,active warplatform,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_GravshipHusk.label,gravship husk,label,WorldObjectDef/WorldObjects.xml,def
+VGE_GravshipHusk.description,"A derelict gravship husk, severely ravaged by countless years adrift in space. Its skeletal frame is all that remains, but its tough structure still holds fragments of twisted metals and components that can be salvaged.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_GravshipHusk.label,gravship husk,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.0,r_name->[prefix_adj] [prefix_noun],li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.1,prefix_adj->ancient,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.2,prefix_adj->derelict,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.3,prefix_adj->abandoned,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.4,prefix_adj->lost,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.5,prefix_adj->ruined,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.6,prefix_adj->broken,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.7,prefix_adj->shattered,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.8,prefix_noun->gravship,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.9,prefix_noun->husk,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.10,prefix_noun->wreckage,li,RulePackDef/WorldObjects.xml,def
+VGE_NamerWorldObject_GravshipHusk.rulePack.rulesStrings.11,prefix_noun->remnant,li,RulePackDef/WorldObjects.xml,def
+VGE_VacstoneMeteor.label,vacstone meteor,label,SitePartDef/WorldObjects.xml,def
+VGE_VacstoneMeteor.description,An impact site of a vacstone meteor.,description,SitePartDef/WorldObjects.xml,def
+VGE_DormantWarplatform.label,dormant warplatform,label,WorldObjectDef/WorldObjects.xml,def
+VGE_DormantWarplatform.description,"A dormant, heavily armed satellite platform floating in orbit. Long-range scans detect an array of gauss bombards controlled by a central warcomputer. The defenses will activate and immediately engage any incoming ships upon arrival.\n\nBreaching the installation will require fighting through automated turrets and sentry drones, but destroying or hacking the warcomputer will disable the anti-ship bombards.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_DormantWarplatform.label,dormant warplatform,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_DerelictGravship.label,derelict gravship,label,WorldObjectDef/WorldObjects.xml,def
+VGE_DerelictGravship.description,"An immense, derelict gravship drifting silently in the void. Its machinery is broken, and its hull is vented to vacuum, but the sheer size of the wreck means valuable salvage is everywhere.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_DerelictGravship.label,derelict gravship,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_GravshipGraveyard.label,gravship graveyard,label,SitePartDef/WorldObjects.xml,def
+VGE_GravshipGraveyard.description,A massive field of debris containing a gravcore.,description,SitePartDef/WorldObjects.xml,def
+VGE_InfestedInstallation.label,infested installation,label,SitePartDef/WorldObjects.xml,def
+VGE_InfestedInstallation.description,"An abandoned orbital station infested with exoinsectoids, containing a gravcore.",description,SitePartDef/WorldObjects.xml,def
+VGE_ActiveSalvagerStation.label,active salvager station,label,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveSalvagerStation.description,"A heavily armed, salvager-owned orbital station currently bombarding your gravship. The station is equipped with numerous pieces of gravship artillery that need to be destroyed to stop the bombardment.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveSalvagerStation.label,active salvager station,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_ActiveEnemyGravjumper.label,Enemy gravjumper,label,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveEnemyGravjumper.description,"An enemy gravjumper, which is a compact, short-range gravship that relies on the gravjumper engine and a pilot cockpit to operate. Offers minimal substructure support and footprint, making it ideal for scouting and exploration.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveEnemyGravjumper.label,active enemy gravjumper,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_ActiveOrbitalCluster.label,active orbital cluster,label,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveOrbitalCluster.description,"A heavily armed mechanoid orbital combat cluster currently bombarding your gravship. The station is equipped with a mechanoid grav engine and numerous artillery pieces that must be destroyed to stop the bombardment.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveOrbitalCluster.label,active orbital cluster,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_ActiveEnemyGravship.label,Enemy gravship,label,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveEnemyGravship.description,"An enemy gravship, which is a versatile mid-sized vessel powered by a standard gravship engine and launched via a pilot console. Balanced in size and support, it can serve as a mobile base with sufficient upgrades. Suitable for long-term travel and projecting power.\n\nThis location can be reached using transport pods, shuttles, or a gravship.",description,WorldObjectDef/WorldObjects.xml,def
+VGE_ActiveEnemyGravship.label,active enemy gravship,label,MapGeneratorDef/WorldObjects.xml,def
+VGE_SalvagerStronghold.label,salvager stronghold,label,SitePartDef/WorldObjects.xml,def
+VGE_SalvagerStronghold.description,"A heavily defended salvager base built on an asteroid, containing a gravcore.",description,SitePartDef/WorldObjects.xml,def

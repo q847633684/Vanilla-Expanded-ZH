@@ -1,85 +1,129 @@
 key,text,tag,file,type
-VRE_ProgressiveAttunementOffset,Progressive attunement gene,VRE_ProgressiveAttunementOffset,Misc_Gameplay.xml,keyed
-VRE_SaplingBirthReady,Sapling child,VRE_SaplingBirthReady,Misc_Gameplay.xml,keyed
-VRE_SaplingBirthReadyDesc,"When a colonist with saplingbirth gene becomes pregnant, they need to designate a place to plant their offspring. If they don’t do it before the second trimester begins (6 days), the pregnancy will be terminated.",VRE_SaplingBirthReadyDesc,Misc_Gameplay.xml,keyed
-VRE_PlantSaplingchild,Plant saplingchild,VRE_PlantSaplingchild,Misc_Gameplay.xml,keyed
-VRE_PlantSaplingchildDesc,Plant a saplingchild. If this isn't done before the second semester begins (6 days since pregnancy) it will count as a miscarriage. The saplingchild will need to be protected.,VRE_PlantSaplingchildDesc,Misc_Gameplay.xml,keyed
-VRE_SaplingNeedsSoil,Saplingchild needs to be planted on soil,VRE_SaplingNeedsSoil,Misc_Gameplay.xml,keyed
-VRE_SaplingchildNeedsToBePlanted,Saplingchild needs to be planted,VRE_SaplingchildNeedsToBePlanted,Misc_Gameplay.xml,keyed
-VRE_SaplingchildNeedsToBePlantedDesc,"When a colonist with saplingbirth gene becomes pregnant, they need to designate a place to plant their offspring. If they don’t do it before the second trimester begins (6 days), the pregnancy will be terminated. These colonists need to plant their saplingchild:\n\n{0}",VRE_SaplingchildNeedsToBePlantedDesc,Misc_Gameplay.xml,keyed
-VRE_MotherXenotype,Mother xenotype: {0},VRE_MotherXenotype,Misc_Gameplay.xml,keyed
-VRE_DestroyedByTemp,has been destroyed by temperature,VRE_DestroyedByTemp,Misc_Gameplay.xml,keyed
-VRE_SaplingHatched,{0} has hatched from a sapling!,VRE_SaplingHatched,Misc_Gameplay.xml,keyed
-VRE_SaplingHatchedLabel,{0} hatched!,VRE_SaplingHatchedLabel,Misc_Gameplay.xml,keyed
-VRE_TimeToHatch,Time until birth: {0},VRE_TimeToHatch,Misc_Gameplay.xml,keyed
-VRE_UnlockedByGeneAnima,Unlocked via Anima Affinity gene,VRE_UnlockedByGeneAnima,Misc_Gameplay.xml,keyed
-VRE_UnlockedByGeneGau,Unlocked via Gauranlen Affinity gene,VRE_UnlockedByGeneGau,Misc_Gameplay.xml,keyed
-VRE_CanOnlyBeUsedOnAnimaTree,This ability needs to be used on an anima tree,VRE_CanOnlyBeUsedOnAnimaTree,Misc_Gameplay.xml,keyed
-VRE_CanOnlyBePlantedOnFertile,This ability needs to be used on terrain with fertility of at least 0.05,VRE_CanOnlyBePlantedOnFertile,Misc_Gameplay.xml,keyed
-VRE_TwoPreviousDryadsMustBeDead,A maximum of two dryads per colonist with Gauranlen affinity can be alive at the same time,VRE_TwoPreviousDryadsMustBeDead,Misc_Gameplay.xml,keyed
-VRE_RitualPredictedOutcomeDescAffinityGeneCount,Anima Affinity gene,VRE_RitualPredictedOutcomeDescAffinityGeneCount,Misc_Gameplay.xml,keyed
-VRE_RitualPredictedOutcomeDescAffinityGeneCountGau,Gauranlen Affinity gene,VRE_RitualPredictedOutcomeDescAffinityGeneCountGau,Misc_Gameplay.xml,keyed
-VRE_PlantPoluxTree.label,plant polux bush,label,AbilityDef/AbilityDef.xml,def
-VRE_PlantPoluxTree.description,Plants a polux bush in the designated spot.,description,AbilityDef/AbilityDef.xml,def
-VRE_Photosynthesis.label,photosynthesis,label,GeneDef/GeneDef.xml,def
-VRE_Photosynthesis.description,Carriers of this gene are capable of converting light energy into chemical energy due to the special genetic composition of their skin. They do not become hungry if exposed to sunlight.,description,GeneDef/GeneDef.xml,def
-VRE_SaplingBirth.label,saplingbirth,label,GeneDef/GeneDef.xml,def
-VRE_SaplingBirth.description,"Carriers of this gene grow their baby outside of their womb, in the form of a saplingchild plant. When the plant is fully grown, a child can be extracted from it.",description,GeneDef/GeneDef.xml,def
-VRE_PoluxAffinity.label,polux affinity,label,GeneDef/GeneDef.xml,def
-VRE_PoluxAffinity.description,"Carriers of this gene have a special connection to the polux tree, allowing them to act as an amplifier to the special properties of the tree. Once a year they can plant a polux bush that will progressively grow, and their very presence will strengthen the effect of the bush's pollution pumping effects. They can also consume wastepacks and will become unhappy if there is no waste to be consumed. Consuming wastepacks does not satisfy their hunger.",description,GeneDef/GeneDef.xml,def
-VRE_SapBlood.label,sap blood,label,GeneDef/GeneDef.xml,def
-VRE_SapBlood.description,"Carriers of this gene have thick, sticky, orange blood that greatly slows down their bleed out time, however it also impacts their ability to do work.",description,GeneDef/GeneDef.xml,def
-VRE_BarkSkin.label,barkskin,label,GeneDef/GeneDef.xml,def
-VRE_BarkSkin.description,Carriers of this gene have their skin resembling tree bark. This allows them to withstand blunt trauma that would normally knock people unconscious.,description,GeneDef/GeneDef.xml,def
-VRE_FoliageHair.label,foliage hair,label,GeneDef/GeneDef.xml,def
-VRE_FoliageHair.description,"Carriers of this gene have natural-looking, leafy hair.",description,GeneDef/GeneDef.xml,def
-VRE_HairColor_Anima.label,anima hair,label,GeneDef/GeneDef.xml,def
-VRE_HairColor_Gauranlen.label,gauranlen hair,label,GeneDef/GeneDef.xml,def
-VRE_HairColor_Pollux.label,pollux hair,label,GeneDef/GeneDef.xml,def
-VRE_Female.label,female-only,label,GeneDef/GeneDef.xml,def
-VRE_Female.description,Carriers of this gene are guaranteed to be female when born.,description,GeneDef/GeneDef.xml,def
-VRE_GreenThumb.label,green thumb,label,GeneDef/GeneDef.xml,def
-VRE_GreenThumb.description,Carriers of this gene become very happy when taking part in plant sowing.,description,GeneDef/GeneDef.xml,def
-VRE_ProgressiveAttunement.label,progressive attunement,label,GeneDef/GeneDef.xml,def
-VRE_ProgressiveAttunement.description,"Carriers of this gene become more psychically attuned as they age, greatly increasing their psychic sensitivity.",description,GeneDef/GeneDef.xml,def
-VRE_Poluxkin.label,poluxkin,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Poluxkin.description,"Based on genetic data retrofitted from Gauranlen Inc.’s investment into dendrology following the Fall of Sorne, phytokins are plant-based humanoids with an emphasis on symmetry and symbiosis. Their ability to subsist only on sunlight and affinity with any and all plantlife make them especially suited to aiding newly established colonies or underperforming industrial farms.\n\nBased on research from the forest planet of Phytok that committed to extensive analysis on human-compatibility with psychic energy, phytokin xenogerms are typically exclusive to high-ranking, supporting roles in megacorporations and planetary governments. Their unique way of reproduction has resulted in many identical offspring, with each generation becoming successively more competent than their progenitor, further contributing to their extremely low numbers. Their affinity with plantlife, along with the side effect of extremely high and ever-increasing psychic sensitivity, mean that any phytokin xenohumans found on the Rim are always adapted to high-concept, dominant trees that are present on their residing planet.\n\nThis particular xenogerm has adapted itself to Polux trees, allowing it to germinate new Polux bushes and improve local Polux bushes’ ability to consume toxic waste. While they are also immune to toxicity, they have developed a psychological requirement to consume and metabolize toxic wastepacks regularly.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Poluxkin.descriptionShort,"Powerful advisors to rulers and despots, poluxkins are beautiful and cunning and possess an ability to connect with a polux tree, greatly enhancing its abilities. They are immune to toxicity and in fact can help the environment by consuming and metabolizing waste. They are excellent at taking care of plants and reproduce via planting a saplingchild.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_FoliageHairEve.label,eve,label,HairDef/HairDef.xml,def
-VRE_FoliageHairHope.label,hope,label,HairDef/HairDef.xml,def
-VRE_FoliageHairKathy.label,kathy,label,HairDef/HairDef.xml,def
-VRE_FoliageHairLeafein.label,leafein,label,HairDef/HairDef.xml,def
-VRE_FoliageHairOphie.label,ophie,label,HairDef/HairDef.xml,def
-VRE_FoliageHairPixie.label,pixie,label,HairDef/HairDef.xml,def
-VRE_Phytokin.label,phytokin,label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
-VRE_Photosynthetic.label,photosynthesis,label,HediffDef/HediffDef.xml,def
-VRE_Photosynthetic.description,This person is capable of converting light energy into chemical energy due to the special genetic composition of their skin. They do not become hungry if exposed to sunlight.,description,HediffDef/HediffDef.xml,def
-VRE_Photosynthetic.stages.0.label,in sunlight,label,HediffDef/HediffDef.xml,def
-VRE_Photosynthetic.stages.1.label,out of sunlight,label,HediffDef/HediffDef.xml,def
-VRE_SapBlood.label,sap blood,label,HediffDef/HediffDef.xml,def
-VRE_SapBlood.description,"This person has a thick, sticky, orange blood that greatly slows down their bleed out time, however it also impacts their ability to do work.",description,HediffDef/HediffDef.xml,def
-VRE_Saplingchild.label,saplingchild needs planting,label,HediffDef/HediffDef.xml,def
-VRE_Saplingchild.description,"When a colonist with saplingbirth gene becomes pregnant, they need to designate a place to plant their offspring. If they don’t do it before the second trimester begins (6 days), the pregnancy will be terminated.",description,HediffDef/HediffDef.xml,def
-VRE_TempSterile.label,sapling fatigue,label,HediffDef/HediffDef.xml,def
-VRE_TempSterile.description,"After being ready to create a sapligchild, the person with the saplingbirth gene goes through a short period of sterility till they are capable of producing another. This is only a temporary condition and causes no long term effects.",description,HediffDef/HediffDef.xml,def
-VRE_GiveQuest_Intro_Phytokin.label,wandering phytokin,label,IncidentDef/IncidentDef.xml,def
-VRE_PlantSaplingchild.reportString,planting saplingchild.,reportString,JobDef/JobDef.xml,def
-VRE_ConsumeWastepack.reportString,consuming TargetA.,reportString,JobDef/JobDef.xml,def
-VRE_Intro_Phytokin.questNameRules.rulesStrings.0,questName->the [adjAny] Phytokin,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_Intro_Phytokin.questNameRules.rulesStrings.1,adjAny->hunted,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_Intro_Phytokin.questNameRules.rulesStrings.2,adjAny->fleeing,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_Intro_Phytokin.questNameRules.rulesStrings.3,adjAny->solitary,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_Intro_Phytokin.questNameRules.rulesStrings.4,adjAny->ambushed,li,QuestScriptDef/QuestScriptDef.xml,def
-VRE_Intro_Phytokin.questDescriptionRules.rulesStrings.0,"questDescription->[asker_nameFull], a powerful phytokin, is calling from nearby. She was cast out by [enemyFaction_name] for giving them wrong advice, and is now being hunted by a search party. The search party of [enemyFaction_pawnsPlural] is composed of: \n\n[raid/raidPawnKinds]\n\n[asker_nameFull] wants you to keep her safe at [map_definite]. If you accept, she will arrive immediately, but she will be followed by the search party that you will need to defeat.\n\nPhytokins are plant-based humanoids with an emphasis on symmetry and symbiosis. Their ability to subsist only on sunlight and affinity with any and all plantlife make them especially suited to aiding newly established colonies or underperforming industrial farms.",li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_PlantPoluxTree.label,种植粹灌木,label,AbilityDef/Abilities.xml,def
+VRE_PlantPoluxTree.description,在指定目标处种植一颗粹灌木。,description,AbilityDef/Abilities.xml,def
+VRE_Photosynthesis.label,光合作用,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_Photosynthesis.description,这种基因的携带者的皮肤由特殊基因组成，能够将太阳能转化为化学能。如果他们沐浴于阳光下，将不会感到饥饿。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_SaplingBirth.label,育苗,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_SaplingBirth.description,这种基因的携带者并非通过怀孕而是以种植名叫婴苗的植物来繁衍后代。当婴苗完全成熟时，就可以从中获得一个孩子。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_PoluxAffinity.label,粹树亲和,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_PoluxAffinity.description,这种基因的携带者与粹树有着特殊的联系，这种联系使其能够放大粹树的特殊能力。他们每年可种植一颗会逐渐生长的粹灌木，他们的存在也会加强粹灌木的清污效果。他们也可以食用有毒垃圾，如果没有有毒垃圾可以食用，那他们将会不开心。食用有毒垃圾并不会缓解他们的饥饿。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_SapBlood.label,粘稠血液,label,GeneDef/GeneDefs_Blood.xml,def
+VRE_SapBlood.description,这种基因的携带者有着又浓又粘的橙色血液，这大大减缓了他们的出血时间，但同时也影响了他们的工作能力。,description,GeneDef/GeneDefs_Blood.xml,def
+VRE_BarkSkin.label,树状皮肤,label,GeneDef/GeneDefs_Bodies.xml,def
+VRE_BarkSkin.description,这种基因的携带者皮肤酷似树皮，这使他们能够承受通常会使人失去知觉的钝器伤害。,description,GeneDef/GeneDefs_Bodies.xml,def
+VRE_FoliageHair.label,叶状发,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_FoliageHair.description,这种基因的携带者的头发看起来非常有自然气息，像叶子一样。,description,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_HairColor_Anima.label,仙树发,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_HairColor_Gauranlen.label,母树发,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_HairColor_Pollux.label,粹树发,label,GeneDef/GeneDefs_Cosmetic.xml,def
+VRE_Female.label,仅限女性,label,GeneDef/GeneDefs_Gender.xml,def
+VRE_Female.description,这种基因的携带者出生时一定是女性。,description,GeneDef/GeneDefs_Gender.xml,def
+VRE_GreenThumb.label,园艺热情,label,GeneDef/GeneDefs_Mood.xml,def
+VRE_GreenThumb.description,这种基因的携带者在播种植物时会变得非常高兴。,description,GeneDef/GeneDefs_Mood.xml,def
+VRE_ProgressiveAttunement.label,心灵趋协,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_ProgressiveAttunement.description,这种基因的携带者会随着年龄的增长而在心灵上变得更加协调，大大提高了心灵敏感度。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_Poluxkin.label,粹树种,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Poluxkin.description,在索恩星（Sorne）陷落之后，我们成功复原了部分世界树公司在树木植物学方面的研究数据。其中揭示了树人种，这种拥有者共生能力的半植物人形异种。他们对阳光的利用能力以及对所有植物的亲和力使得他们成为了星际殖民和农业行业的最佳人选。\n\n树人种的胚芽最初来自在丛林星球菲托克（Phytok）上对于人类灵能亲和力的研究，这些胚芽现在常常只在星际巨企中的管理层职员上出现。树人种独特的繁育方式让他们的后代都极为相似，同时每一代都会比上一代更加优秀，这能有效补偿树人种稀少的种群人口。树人种对植物有着独特的亲和力，这也为他们的心灵敏感度带来了超乎常人的天赋以及成长性，这一特性让他们在边缘星球上常常与本地的高等树木产生共鸣。\n\n这一种胚芽专为粹树设计，可以强化本地粹树净化污染的效率并拥有种植粹灌木的能力。他们不仅对毒素免疫，还有着必须定期分解有毒废料的需求。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Poluxkin.descriptionShort,粹树种是统治者的有利帮手，他们有着美丽的外表并有着能与粹树联系的能力。粹树种对毒素免疫，还可以帮助殖民地分解有毒废料。他们很擅长照顾植物，可以通过种植婴苗繁殖后代。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_FoliageHairEve.label,eve,label,HairDef/HairsGeneral.xml,def
+VRE_FoliageHairHope.label,hope,label,HairDef/HairsGeneral.xml,def
+VRE_FoliageHairKathy.label,kathy,label,HairDef/HairsGeneral.xml,def
+VRE_FoliageHairLeafein.label,leafein,label,HairDef/HairsGeneral.xml,def
+VRE_FoliageHairOphie.label,ophie,label,HairDef/HairsGeneral.xml,def
+VRE_FoliageHairPixie.label,pixie,label,HairDef/HairsGeneral.xml,def
+VRE_Phytokin.label,树人种,label,StyleItemCategoryDef/StyleItemCategoryDefs.xml,def
+VRE_Photosynthetic.label,光合作用,label,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_Photosynthetic.description,这个人的皮肤由特殊基因组成，能够将太阳能转化为化学能。如果他沐浴于阳光下，将不会感到饥饿。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_Photosynthetic.stages.0.label,在阳光下,label,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_Photosynthetic.stages.1.label,不在阳光下,label,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_SapBlood.label,粘稠血液,label,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_SapBlood.description,这种基因的携带者有着又浓又粘的橙色血液，这大大减缓了他们的出血时间，但同时也影响了他们的工作能力。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_Saplingchild.label,婴苗需要种植,label,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_Saplingchild.description,当一个携带育苗基因的殖民者怀孕后，她需要指定一个地方来种植自己的后代。如果在妊娠中期开始前（6天）不这样做，妊娠将会被终止。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_TempSterile.label,不育疲劳期,label,HediffDef/Hediff_Sterile.xml,def
+VRE_TempSterile.description,育苗基因的携带者在种下一颗婴苗后，会暂时陷入无法生育的疲劳期，需要一定的时间来恢复。不会造成长期伤害。,description,HediffDef/Hediff_Sterile.xml,def
+VRE_GiveQuest_Intro_Phytokin.label,流浪的树人种,label,IncidentDef/Incidents_World_Quests.xml,def
+VRE_PlantSaplingchild.reportString,种植婴苗。,reportString,JobDef/Jobs_Work.xml,def
+VRE_ConsumeWastepack.reportString,食用TargetA。,reportString,JobDef/Jobs_Work.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.0,questName->[adjAny]树人种,li,QuestScriptDef/Script_Intro_Phytokin.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.1,adjAny->惊恐的,li,QuestScriptDef/Script_Intro_Phytokin.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.2,adjAny->逃跑的,li,QuestScriptDef/Script_Intro_Phytokin.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.3,adjAny->孤零零的,li,QuestScriptDef/Script_Intro_Phytokin.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.4,adjAny->中埋伏的,li,QuestScriptDef/Script_Intro_Phytokin.xml,def
+VRE_Intro_Phytokin.questDescriptionRules.rulesStrings.0,questDescription->[asker_nameFull]是一个强大的树人种，她正在附近向你发起请求。她因提供了错误的情报而被[enemyFaction_name]驱逐并正被一支搜查队追捕中。[enemyFaction_pawnsPlural]的搜查队由以下人员组成：\n\n[raid/raidPawnKinds]\n\n[asker_nameFull]希望你能在[map_definite]保护她的安全。如果你同意请求，她将会马上到达，但你需要打败紧随她而来的的搜查队。\n\n树人种是以植物为基础的异种人，她们强调和谐与互助。她们仅依靠阳光生存的能力和对所有植物都有异常亲和力，特别适合帮助那些新建立不久的殖民地或者表现不佳的工业化农场。,li,QuestScriptDef/Script_Intro_Phytokin.xml,def
+VRE_NamePhytokin.rulePack.rulesStrings.0,r_name->[firstName] [lastName],li,RulePackDef/RulePacks_Namers_Xenohumans.xml,def
+VRE_NamePhytokin.rulePack.rulesStrings.1,firstName->[namePhytokin],li,RulePackDef/RulePacks_Namers_Xenohumans.xml,def
+VRE_NamePhytokin.rulePack.rulesStrings.2,lastName->[namePhytokin],li,RulePackDef/RulePacks_Namers_Xenohumans.xml,def
+VRE_SaplingchildTree.label,婴苗,label,ThingDef/Buildings_Natural.xml,def
+VRE_SaplingchildTree.description,一颗小小的、类似卷心菜的植物，由树人母亲在怀孕前的三个月创造。30天后将成熟，一个树人婴儿将从中出现。\n\n温度必须保持在-15摄氏度到60摄氏度之间。如果植物被毁坏，将被种植它的母亲视为死胎。,description,ThingDef/Buildings_Natural.xml,def
+VRE_SapBlood.label,粘稠血液,label,ThingDef/Filth_Various.xml,def
+VRE_PoluxBush.label,粹灌木,label,ThingDef/Plants_Special.xml,def
+VRE_PoluxBush.description,一种经过进化后可以净化污染的灌木。它们通过庞大的根系脉络从地面吸取污染物，从而慢慢地清理附近被污染的地形。不过如果有建筑建在它们的根上就无法清污。,description,ThingDef/Plants_Special.xml,def
+VRE_GreenThumbHappy.stages.0.label,种植一颗植物,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_GreenThumbHappy.stages.0.description,世界需要更多的植物！,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_WastepacksNeed.stages.0.label,需要有毒垃圾,label,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_WastepacksNeed.stages.0.description,我需要食用和代谢有毒垃圾，那是我存在的意义。,description,ThoughtDef/Thoughts_Memory_Misc.xml,def
+VRE_PlantPoluxTree.description,在指定目标处种植一颗粹灌木。,VRE_PlantPoluxTree.description,AbilityDef/AbilityDef.xml,def
+VRE_PlantPoluxTree.label,种植粹灌木,VRE_PlantPoluxTree.label,AbilityDef/AbilityDef.xml,def
+VRE_BarkSkin.description,这种基因的携带者皮肤酷似树皮，这使他们能够承受通常会使人失去知觉的钝器伤害。,VRE_BarkSkin.description,GeneDef/GeneDef.xml,def
+VRE_BarkSkin.label,树状皮肤,VRE_BarkSkin.label,GeneDef/GeneDef.xml,def
+VRE_Female.description,这种基因的携带者出生时一定是女性。,VRE_Female.description,GeneDef/GeneDef.xml,def
+VRE_Female.label,仅限女性,VRE_Female.label,GeneDef/GeneDef.xml,def
+VRE_FoliageHair.description,这种基因的携带者的头发看起来非常有自然气息，像叶子一样。,VRE_FoliageHair.description,GeneDef/GeneDef.xml,def
+VRE_FoliageHair.label,叶状发,VRE_FoliageHair.label,GeneDef/GeneDef.xml,def
+VRE_GreenThumb.description,这种基因的携带者在播种植物时会变得非常高兴。,VRE_GreenThumb.description,GeneDef/GeneDef.xml,def
+VRE_GreenThumb.label,园艺热情,VRE_GreenThumb.label,GeneDef/GeneDef.xml,def
+VRE_HairColor_Anima.label,仙树发,VRE_HairColor_Anima.label,GeneDef/GeneDef.xml,def
+VRE_HairColor_Gauranlen.label,母树发,VRE_HairColor_Gauranlen.label,GeneDef/GeneDef.xml,def
+VRE_HairColor_Pollux.label,粹树发,VRE_HairColor_Pollux.label,GeneDef/GeneDef.xml,def
+VRE_Photosynthesis.description,这种基因的携带者的皮肤由特殊基因组成，能够将太阳能转化为化学能。如果他们沐浴于阳光下，将不会感到饥饿。,VRE_Photosynthesis.description,GeneDef/GeneDef.xml,def
+VRE_Photosynthesis.label,光合作用,VRE_Photosynthesis.label,GeneDef/GeneDef.xml,def
+VRE_PoluxAffinity.description,这种基因的携带者与粹树有着特殊的联系，这种联系使其能够放大粹树的特殊能力。他们每年可种植一颗会逐渐生长的粹灌木，他们的存在也会加强粹灌木的清污效果。他们也可以食用有毒垃圾，如果没有有毒垃圾可以食用，那他们将会不开心。食用有毒垃圾并不会缓解他们的饥饿。,VRE_PoluxAffinity.description,GeneDef/GeneDef.xml,def
+VRE_PoluxAffinity.label,粹树亲和,VRE_PoluxAffinity.label,GeneDef/GeneDef.xml,def
+VRE_ProgressiveAttunement.description,这种基因的携带者会随着年龄的增长而在心灵上变得更加协调，大大提高了心灵敏感度。,VRE_ProgressiveAttunement.description,GeneDef/GeneDef.xml,def
+VRE_ProgressiveAttunement.label,心灵趋协,VRE_ProgressiveAttunement.label,GeneDef/GeneDef.xml,def
+VRE_SapBlood.description,这种基因的携带者有着又浓又粘的橙色血液，这大大减缓了他们的出血时间，但同时也影响了他们的工作能力。,VRE_SapBlood.description,GeneDef/GeneDef.xml,def
+VRE_SapBlood.label,粘稠血液,VRE_SapBlood.label,GeneDef/GeneDef.xml,def
+VRE_SaplingBirth.description,这种基因的携带者并非通过怀孕而是以种植名叫婴苗的植物来繁衍后代。当婴苗完全成熟时，就可以从中获得一个孩子。,VRE_SaplingBirth.description,GeneDef/GeneDef.xml,def
+VRE_SaplingBirth.label,育苗,VRE_SaplingBirth.label,GeneDef/GeneDef.xml,def
+VRE_FoliageHairEve.label,eve,VRE_FoliageHairEve.label,HairDef/HairDef.xml,def
+VRE_FoliageHairHope.label,hope,VRE_FoliageHairHope.label,HairDef/HairDef.xml,def
+VRE_FoliageHairKathy.label,kathy,VRE_FoliageHairKathy.label,HairDef/HairDef.xml,def
+VRE_FoliageHairLeafein.label,leafein,VRE_FoliageHairLeafein.label,HairDef/HairDef.xml,def
+VRE_FoliageHairOphie.label,ophie,VRE_FoliageHairOphie.label,HairDef/HairDef.xml,def
+VRE_FoliageHairPixie.label,pixie,VRE_FoliageHairPixie.label,HairDef/HairDef.xml,def
+VRE_Photosynthetic.description,这个人的皮肤由特殊基因组成，能够将太阳能转化为化学能。如果他沐浴于阳光下，将不会感到饥饿。,VRE_Photosynthetic.description,HediffDef/HediffDef.xml,def
+VRE_Photosynthetic.label,光合作用,VRE_Photosynthetic.label,HediffDef/HediffDef.xml,def
+VRE_Photosynthetic.stages.0.label,在阳光下,VRE_Photosynthetic.stages.0.label,HediffDef/HediffDef.xml,def
+VRE_Photosynthetic.stages.1.label,不在阳光下,VRE_Photosynthetic.stages.1.label,HediffDef/HediffDef.xml,def
+VRE_SapBlood.description,这种基因的携带者有着又浓又粘的橙色血液，这大大减缓了他们的出血时间，但同时也影响了他们的工作能力。,VRE_SapBlood.description,HediffDef/HediffDef.xml,def
+VRE_SapBlood.label,粘稠血液,VRE_SapBlood.label,HediffDef/HediffDef.xml,def
+VRE_Saplingchild.description,当一个携带育苗基因的殖民者怀孕后，她需要指定一个地方来种植自己的后代。如果在妊娠中期开始前（6天）不这样做，妊娠将会被终止。,VRE_Saplingchild.description,HediffDef/HediffDef.xml,def
+VRE_Saplingchild.label,婴苗需要种植,VRE_Saplingchild.label,HediffDef/HediffDef.xml,def
+VRE_TempSterile.description,育苗基因的携带者在种下一颗婴苗后，会暂时陷入无法生育的疲劳期，需要一定的时间来恢复。不会造成长期伤害。,VRE_TempSterile.description,HediffDef/HediffDef.xml,def
+VRE_TempSterile.label,不育疲劳期,VRE_TempSterile.label,HediffDef/HediffDef.xml,def
+VRE_GiveQuest_Intro_Phytokin.label,流浪的树人种,VRE_GiveQuest_Intro_Phytokin.label,IncidentDef/IncidentDef.xml,def
+VRE_ConsumeWastepack.reportString,食用TargetA。,VRE_ConsumeWastepack.reportString,JobDef/JobDef.xml,def
+VRE_PlantSaplingchild.reportString,种植婴苗。,VRE_PlantSaplingchild.reportString,JobDef/JobDef.xml,def
+VRE_Intro_Phytokin.questDescriptionRules.rulesStrings.0,questDescription->[asker_nameFull]是一个强大的树人种，她正在附近向你发起请求。她因提供了错误的情报而被[enemyFaction_name]驱逐并正被一支搜查队追捕中。[enemyFaction_pawnsPlural]的搜查队由以下人员组成：\n\n[raid/raidPawnKinds]\n\n[asker_nameFull]希望你能在[map_definite]保护她的安全。如果你同意请求，她将会马上到达，但你需要打败紧随她而来的的搜查队。\n\n树人种是以植物为基础的异种人，她们强调和谐与互助。她们仅依靠阳光生存的能力和对所有植物都有异常亲和力，特别适合帮助那些新建立不久的殖民地或者表现不佳的工业化农场。,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.0,questName->[adjAny]树人种,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.1,adjAny->惊恐的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.2,adjAny->逃跑的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.3,adjAny->孤零零的,li,QuestScriptDef/QuestScriptDef.xml,def
+VRE_Intro_Phytokin.questNameRules.rulesStrings.4,adjAny->中埋伏的,li,QuestScriptDef/QuestScriptDef.xml,def
 VRE_NamePhytokin.rulePack.rulesStrings.0,r_name->[firstName] [lastName],li,RulePackDef/RulePackDef.xml,def
 VRE_NamePhytokin.rulePack.rulesStrings.1,firstName->[namePhytokin],li,RulePackDef/RulePackDef.xml,def
 VRE_NamePhytokin.rulePack.rulesStrings.2,lastName->[namePhytokin],li,RulePackDef/RulePackDef.xml,def
-VRE_SaplingchildTree.label,saplingchild,label,ThingDef/ThingDef.xml,def
-VRE_SaplingchildTree.description,"A small, cabbage-like plant created in the first trimester of the pregnancy by a sapling-mother. After 30 days, saplingchild will hatch and a child will emerge from it.\n\nMust be kept between -15 and 60ºC. If the plant is destroyed it will be treated as a stillbirth for the mother who planted it.",description,ThingDef/ThingDef.xml,def
-VRE_SapBlood.label,sap blood,label,ThingDef/ThingDef.xml,def
-VRE_PoluxBush.label,polux bush,label,ThingDef/ThingDef.xml,def
-VRE_PoluxBush.description,"A bush that has evolved to metabolize pollutants. By drawing pollutants from the ground through wide root networks, they slowly clean polluted terrain in their vicinity. However, they cannot do this if buildings are constructed over their roots.\n\nUnlike most methods of cleaning polluted terrain, polux bushes do not create toxic wastepacks.",description,ThingDef/ThingDef.xml,def
-VRE_GreenThumbHappy.stages.0.label,sowed a plant,label,ThoughtDef/ThoughtDef.xml,def
-VRE_GreenThumbHappy.stages.0.description,What the world needs is more plants!,description,ThoughtDef/ThoughtDef.xml,def
-VRE_WastepacksNeed.stages.0.label,need wastepacks,label,ThoughtDef/ThoughtDef.xml,def
-VRE_WastepacksNeed.stages.0.description,I have a need to consume and metabolize waste. It’s my purpose.,description,ThoughtDef/ThoughtDef.xml,def
+VRE_Phytokin.label,树人种,VRE_Phytokin.label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
+VRE_PoluxBush.description,一种经过进化后可以净化污染的灌木。它们通过庞大的根系脉络从地面吸取污染物，从而慢慢地清理附近被污染的地形。不过如果有建筑建在它们的根上就无法清污。,VRE_PoluxBush.description,ThingDef/ThingDef.xml,def
+VRE_PoluxBush.label,粹灌木,VRE_PoluxBush.label,ThingDef/ThingDef.xml,def
+VRE_SapBlood.label,粘稠血液,VRE_SapBlood.label,ThingDef/ThingDef.xml,def
+VRE_SaplingchildTree.description,一颗小小的、类似卷心菜的植物，由树人母亲在怀孕前的三个月创造。30天后将成熟，一个树人婴儿将从中出现。\n\n温度必须保持在-15摄氏度到60摄氏度之间。如果植物被毁坏，将被种植它的母亲视为死胎。,VRE_SaplingchildTree.description,ThingDef/ThingDef.xml,def
+VRE_SaplingchildTree.label,婴苗,VRE_SaplingchildTree.label,ThingDef/ThingDef.xml,def
+VRE_GreenThumbHappy.stages.0.description,世界需要更多的植物！,VRE_GreenThumbHappy.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_GreenThumbHappy.stages.0.label,种植一颗植物,VRE_GreenThumbHappy.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_WastepacksNeed.stages.0.description,我需要食用和代谢有毒垃圾，那是我存在的意义。,VRE_WastepacksNeed.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VRE_WastepacksNeed.stages.0.label,需要有毒垃圾,VRE_WastepacksNeed.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VRE_Poluxkin.description,在索恩星（Sorne）陷落之后，我们成功复原了部分世界树公司在树木植物学方面的研究数据。其中揭示了树人种，这种拥有者共生能力的半植物人形异种。他们对阳光的利用能力以及对所有植物的亲和力使得他们成为了星际殖民和农业行业的最佳人选。\n\n树人种的胚芽最初来自在丛林星球菲托克（Phytok）上对于人类灵能亲和力的研究，这些胚芽现在常常只在星际巨企中的管理层职员上出现。树人种独特的繁育方式让他们的后代都极为相似，同时每一代都会比上一代更加优秀，这能有效补偿树人种稀少的种群人口。树人种对植物有着独特的亲和力，这也为他们的心灵敏感度带来了超乎常人的天赋以及成长性，这一特性让他们在边缘星球上常常与本地的高等树木产生共鸣。\n\n这一种胚芽专为粹树设计，可以强化本地粹树净化污染的效率并拥有种植粹灌木的能力。他们不仅对毒素免疫，还有着必须定期分解有毒废料的需求。,VRE_Poluxkin.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Poluxkin.descriptionShort,粹树种是统治者的有利帮手，他们有着美丽的外表并有着能与粹树联系的能力。粹树种对毒素免疫，还可以帮助殖民地分解有毒废料。他们很擅长照顾植物，可以通过种植婴苗繁殖后代。,VRE_Poluxkin.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Poluxkin.label,粹树种,VRE_Poluxkin.label,XenotypeDef/XenotypeDef.xml,def

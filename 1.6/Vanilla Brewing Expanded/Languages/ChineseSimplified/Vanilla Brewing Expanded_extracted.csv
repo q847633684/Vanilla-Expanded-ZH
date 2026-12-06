@@ -1,382 +1,657 @@
 key,text,tag,file,type
-VBE_InsertSyrupDesc,Syrup to Insert,VBE_InsertSyrupDesc,Misc_Gameplay.xml,keyed
-VBE_StartInsertion,Bring Syrup,VBE_StartInsertion,Misc_Gameplay.xml,keyed
-VBE_StartInsertionDesc,Bring a syrup to the soda fountain to start processing,VBE_StartInsertionDesc,Misc_Gameplay.xml,keyed
-VBE_CancelBringingSyrup,Cancel Bringing Syrup,VBE_CancelBringingSyrup,Misc_Gameplay.xml,keyed
-VBE_CancelBringingSyrupDesc,Cancel bringing syrup to the soda fountain.,VBE_CancelBringingSyrupDesc,Misc_Gameplay.xml,keyed
-VBE_SyrupFailurePower,The soda has spoiled due to a power failure in the soda fountain,VBE_SyrupFailurePower,Misc_Gameplay.xml,keyed
-VCE_SodaFountainNotWorking,This soda fountain is not working at the moment,VCE_SodaFountainNotWorking,Misc_Gameplay.xml,keyed
-VCE_SyrupFailurePowerWarning,The syrup mix is spoiling fast due to a lack of fuel in the soda fountain,VCE_SyrupFailurePowerWarning,Misc_Gameplay.xml,keyed
-VBE_InsertAmbMustDesc,Must to Insert,VBE_InsertAmbMustDesc,Misc_Gameplay.xml,keyed
-VBE_StartInsertionAmbMust,Bring Must,VBE_StartInsertionAmbMust,Misc_Gameplay.xml,keyed
-VBE_StartInsertionAmbMustDesc,Bring ambrandy must to the ambrandy distillery to start fermentation,VBE_StartInsertionAmbMustDesc,Misc_Gameplay.xml,keyed
-VBE_CancelBringingAmbMust,Cancel Bringing Must,VBE_CancelBringingAmbMust,Misc_Gameplay.xml,keyed
-VBE_CancelBringingAmbMustDesc,Cancel bringing ambrandy must to the ambrandy distillery.,VBE_CancelBringingAmbMustDesc,Misc_Gameplay.xml,keyed
-VBE_AmbrandyFailurePower,The ambrandy has spoiled due to a power failure in the ambrandy distillery,VBE_AmbrandyFailurePower,Misc_Gameplay.xml,keyed
-VBE_RemoveAmbrandy,Remove Ambrandy ({0}),VBE_RemoveAmbrandy,Misc_Gameplay.xml,keyed
-VBE_RemoveAmbrandyDesc,Remove ambrandy from the ambrandy distillery. The ambrandy will be acquired at the present quality level ({0}),VBE_RemoveAmbrandyDesc,Misc_Gameplay.xml,keyed
-VCE_AmbrandyNotWorking,This ambrandy distillery is not working at the moment,VCE_AmbrandyNotWorking,Misc_Gameplay.xml,keyed
-VBE_InsertMustOrWhiskeyDesc,Mash or Whiskey to Insert,VBE_InsertMustOrWhiskeyDesc,Misc_Gameplay.xml,keyed
-VBE_StartInsertionMustOrWhiskey,Bring Mash or Whiskey,VBE_StartInsertionMustOrWhiskey,Misc_Gameplay.xml,keyed
-VBE_StartInsertionMustOrWhiskeyDesc,Bring mash to the whiskey cask to start fermentation or whiskey to start double-aging process,VBE_StartInsertionMustOrWhiskeyDesc,Misc_Gameplay.xml,keyed
-VBE_CancelBringingMustOrWhiskey,Cancel bringing mash or whiskey must to the whiskey cask.,VBE_CancelBringingMustOrWhiskey,Misc_Gameplay.xml,keyed
-VCE_WhiskeyCaskNotWorking,This whiskey cask is not working at the moment,VCE_WhiskeyCaskNotWorking,Misc_Gameplay.xml,keyed
-VBE_InsertTequilaMustDesc,Must to Insert,VBE_InsertTequilaMustDesc,Misc_Gameplay.xml,keyed
-VBE_StartInsertionTequilaMust,Bring Must,VBE_StartInsertionTequilaMust,Misc_Gameplay.xml,keyed
-VBE_StartInsertionTequilaMustDesc,Bring tequila must to the tequila barrel to start fermentation process,VBE_StartInsertionTequilaMustDesc,Misc_Gameplay.xml,keyed
-VBE_CancelBringingTequilaMust,Cancel Bringing Must,VBE_CancelBringingTequilaMust,Misc_Gameplay.xml,keyed
-VBE_CancelBringingTequilaMustDesc,Cancel bringing tequila must to the tequila barrel.,VBE_CancelBringingTequilaMustDesc,Misc_Gameplay.xml,keyed
-VCE_TequilaBarrelNotWorking,This tequila barrel is not working at the moment,VCE_TequilaBarrelNotWorking,Misc_Gameplay.xml,keyed
-VBE_InsertVodkaMustDesc,Mash to Insert,VBE_InsertVodkaMustDesc,Misc_Gameplay.xml,keyed
-VBE_StartInsertionVodkaMust,Bring Mash,VBE_StartInsertionVodkaMust,Misc_Gameplay.xml,keyed
-VBE_StartInsertionVodkaMustDesc,Bring vodka mash to the vodka drum to start fermentation process,VBE_StartInsertionVodkaMustDesc,Misc_Gameplay.xml,keyed
-VBE_CancelBringingVodkaMust,Cancel Bringing Mash,VBE_CancelBringingVodkaMust,Misc_Gameplay.xml,keyed
-VBE_CancelBringingVodkaMustDesc,Cancel bringing vodka mash to the vodka drum.,VBE_CancelBringingVodkaMustDesc,Misc_Gameplay.xml,keyed
-VCE_VodkaDrumNotWorking,This vodka drum is not working at the moment,VCE_VodkaDrumNotWorking,Misc_Gameplay.xml,keyed
-VBE_InsertGinMushDesc,Mush to Insert,VBE_InsertGinMushDesc,Misc_Gameplay.xml,keyed
-VBE_StartInsertionGinMush,Bring Mush,VBE_StartInsertionGinMush,Misc_Gameplay.xml,keyed
-VBE_StartInsertionGinMushDesc,Bring gin mush to the gin still to start fermentation process,VBE_StartInsertionGinMushDesc,Misc_Gameplay.xml,keyed
-VBE_CancelBringingGinMush,Cancel Bringing Mush,VBE_CancelBringingGinMush,Misc_Gameplay.xml,keyed
-VBE_CancelBringingGinMushDesc,Cancel bringing gin mush to the gin still.,VBE_CancelBringingGinMushDesc,Misc_Gameplay.xml,keyed
-VCE_GinStillNotWorking,This gin still is not working at the moment,VCE_GinStillNotWorking,Misc_Gameplay.xml,keyed
-VBE_MushRipening,Mush ripening,VBE_MushRipening,Misc_Gameplay.xml,keyed
-VBE_MushCurrentlyFrozen,This mush is frozen and will not ripen into ambrandy must,VBE_MushCurrentlyFrozen,Misc_Gameplay.xml,keyed
-VBE_MushCurrentlyRefrigerated,This mush is refrigerated and will not ripen into ambrandy must as fast as it could (ripens in {0}),VBE_MushCurrentlyRefrigerated,Misc_Gameplay.xml,keyed
-VBE_MushDryingCorrectly,This mush is ripening into ambrandy must correctly (ripens in {0}),VBE_MushDryingCorrectly,Misc_Gameplay.xml,keyed
-VBE_CiderMaturing,Cider maturing,VBE_CiderMaturing,Misc_Gameplay.xml,keyed
-VBE_CiderCurrentlyFrozen,This unfermented cider is frozen and will not mature into cider,VBE_CiderCurrentlyFrozen,Misc_Gameplay.xml,keyed
-VBE_CiderCurrentlyRefrigerated,This unfermented cider is refrigerated and will not mature into cider as fast as it could (matures in {0}),VBE_CiderCurrentlyRefrigerated,Misc_Gameplay.xml,keyed
-VBE_CiderMaturingCorrectly,This unfermented cider is maturing into cider correctly (matures in {0}),VBE_CiderMaturingCorrectly,Misc_Gameplay.xml,keyed
-VBE_UnforbidDroppedFruit,Unforbid dropped fruit,VBE_UnforbidDroppedFruit,Misc_Gameplay.xml,keyed
-VBE_Never,Never,VBE_Never,Misc_Gameplay.xml,keyed
-VBE_NeverDesc,Never unforbid automatically dropped fruit,VBE_NeverDesc,Misc_Gameplay.xml,keyed
-VBE_HomeArea,Home area,VBE_HomeArea,Misc_Gameplay.xml,keyed
-VBE_HomeAreaDesc,Only unforbid automatically dropped fruit if the tree is in the home area,VBE_HomeAreaDesc,Misc_Gameplay.xml,keyed
-VBE_Always,Always,VBE_Always,Misc_Gameplay.xml,keyed
-VBE_AlwaysDesc,Always unforbid automatically dropped fruit,VBE_AlwaysDesc,Misc_Gameplay.xml,keyed
-VBE_DrankSoda.label,drank soda,label,HediffDef/HediffDef.xml,def
-VBE_DrankSoda.description,"A burst of sugar enters the bloodstream, providing some short-lived energy. Provides a 5% manipulation buff for 5 hours.",description,HediffDef/HediffDef.xml,def
-VBE_DrankTea.label,drank tea,label,HediffDef/HediffDef.xml,def
-VBE_DrankTea.description,"Tannins naturally found in tea once metabolised increase the stimuli in ones nervous system, suppressing ones urge to sleep, as well as boosting ones immune system. Increases immunity gain speed by 15% and provides 10% reduction in rest fall rate for 5 hours.",description,HediffDef/HediffDef.xml,def
-VBE_TequilaAsIngredient.label,drank tequila based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_TequilaAsIngredient.description,This colonist drank a cocktail that had tequila as one of its ingredients. Provides an animal tame chance bonus of 15%.,description,HediffDef/HediffDef.xml,def
-VBE_WhiskeyAsIngredient.label,drank whiskey based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_WhiskeyAsIngredient.description,This colonist drank a cocktail that had whiskey as one of its ingredients. Provides a shooting accuracy bonus.,description,HediffDef/HediffDef.xml,def
-VBE_VodkaAsIngredient.label,drank vodka based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_VodkaAsIngredient.description,This colonist drank a cocktail that had vodka as one of its ingredients. Increases dodge chance by 20%.,description,HediffDef/HediffDef.xml,def
-VBE_GinAsIngredient.label,drank gin based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_GinAsIngredient.description,This colonist drank a cocktail that had gin as one of its ingredients.,description,HediffDef/HediffDef.xml,def
-VBE_AmbrandyAsIngredient.label,drank ambrandy based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_AmbrandyAsIngredient.description,This colonist drank a cocktail that had ambrandy as one of its ingredients.,description,HediffDef/HediffDef.xml,def
-VBE_RBMeadAsIngredient.label,drank mead based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_RBMeadAsIngredient.description,This colonist drank a cocktail that had mead as one of its ingredients.,description,HediffDef/HediffDef.xml,def
-VBE_WineAsIngredient.label,drank wine based cocktail,label,HediffDef/HediffDef.xml,def
-VBE_WineAsIngredient.description,This colonist drank a cocktail that had wine as one of its ingredients. You monster.,description,HediffDef/HediffDef.xml,def
-VBE_ConsumedLuciferiumPowder.label,consumed luciferium powder (from meal),label,HediffDef/HediffDef.xml,def
-VBE_ConsumedLuciferiumPowder.description,"Luciferium powder is a very finely blended powder made from luciferium. So diluted, the drug won't certainly heal any wounds, but it will reinvigorate its consumer considerably.",description,HediffDef/HediffDef.xml,def
-VBE_ConsumedGoStock.label,consumed go-juice stock (from meal),label,HediffDef/HediffDef.xml,def
-VBE_ConsumedGoStock.description,"Go-juice stock is a gelatinized cube of Go-Juice, able to be digested rather than injected. So diluted, the drug won't block so much pain, and combat advantages will be much more subtle.",description,HediffDef/HediffDef.xml,def
-VBE_ConsumedWakeupPowder.label,consumed wake-up powder (from meal),label,HediffDef/HediffDef.xml,def
-VBE_ConsumedWakeupPowder.description,"Wake-up powder is a crushed and powdered form of wake-up, surprisingly sweet and sometimes used as a replacement for sugar in desserts or dissolved into a morning espresso. So diluted, the drug won't be as stimulating. Note that, while not addictive, wake-up powder still carries risk (albeit very small) of a heart attack.",description,HediffDef/HediffDef.xml,def
-VBE_SyrupToSoda.label,Turn syrup into soda,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_SyrupToSoda.description,Turn 25 syrup into 25 soda.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_AmbrandyMustToAmbrandy.label,Ferment Ambrandy Must into Ambrandy,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_AmbrandyMustToAmbrandy.description,Turns 1 Ambrandy Must into 3 Ambrandy.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_WhiskeyMashToWhiskey.label,Ferment whiskey mash into whiskey,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_WhiskeyMashToWhiskey.description,Turn 50 whiskey mash into 50 whiskey.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_WhiskeyToDoubleWhiskey.label,Ferment whiskey into double whiskey,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_WhiskeyToDoubleWhiskey.description,Turn 50 whiskey into 50 double whiskey.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_TequilaMustToTequila.label,Ferment tequila must into tequila,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_TequilaMustToTequila.description,Turn 25 tequila must into 25 tequila.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_VodkaMashToVodka.label,Ferment vodka mash into vodka,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_VodkaMashToVodka.description,Turn 25 vodka mash into 25 vodka.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_GinMushToGin.label,Ferment gin mush into gin,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_GinMushToGin.description,Turn 25 gin mush into 25 gin.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VBE_MakeCocktailSimple.label,make simple cocktail,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailSimple.description,Make a simple cocktail quickly mixed from a duo of ingredients.,description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailSimple.jobString,Making simple cocktail.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailSimple.ingredients.0.filter.customSummary,simple spirits,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailSimple.ingredients.1.filter.customSummary,non-alcoholic drinks,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailFine.label,make fine cocktail,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailFine.description,"Make a fine cocktail, mixed precisely from multiple ingredients.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailFine.jobString,Making fine cocktail.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailFine.ingredients.0.filter.customSummary,simple or luxury spirits,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailFine.ingredients.1.filter.customSummary,non-alcoholic drinks,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailLavish.label,make lavish cocktail,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailLavish.description,"Make a lavish cocktail, mixed from a wide variety of ingredients and chilled to perfection before meticulously shaken and served.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailLavish.jobString,Making lavish cocktail.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailLavish.ingredients.0.filter.customSummary,simple spirits,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailLavish.ingredients.1.filter.customSummary,luxury spirits,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCocktailLavish.ingredients.2.filter.customSummary,non-alcoholic drinks,customSummary,RecipeDef/RecipeDef.xml,def
-VBE_MakeCoffee.label,make coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCoffee.description,"Make a warm, bitter beverage usually complemented with milk and sugar. A favorite among students and office workers across the galaxy due to high caffeine content and pleasing aroma.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCoffee.jobString,Making coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeEnergyDrink.label,make energy drink,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeEnergyDrink.description,"Make a sour and fizzy drink finished off with a hint of bitterness. The combination of sugar and caffeine means a burst of energy upfront, but with a crash later. Notable aftertaste of radiation.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeEnergyDrink.jobString,Making energy drink.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MixJuice.label,mix fruit juice,label,RecipeDef/RecipeDef.xml,def
-VBE_MixJuice.description,Mix a simple fruit juice made from a few fruits.,description,RecipeDef/RecipeDef.xml,def
-VBE_MixJuice.jobString,Mixing fruit juice.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeSodaSyrup.label,make soda syrup,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeSodaSyrup.description,Make soda syrup by mixing natural fruit juice with high fructose corn syrup.,description,RecipeDef/RecipeDef.xml,def
-VBE_MakeSodaSyrup.jobString,Making soda syrup.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_AmbrosiaMush.label,make ambrosia mush,label,RecipeDef/RecipeDef.xml,def
-VBE_AmbrosiaMush.description,"Make sliced and pressed ambrosia, can be left alone to ripen into must to be further distilled into an extremely fine liquor.",description,RecipeDef/RecipeDef.xml,def
-VBE_AmbrosiaMush.jobString,Making ambrosia mush.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeTequilaMust.label,make tequila must from agave,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeTequilaMust.description,"Make a thin mixture of juiced agave sap and insect meat starter, ready to be cut and fermented in a barrel.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeTequilaMust.jobString,Making tequila must.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeWhiskeyMash.label,make whiskey mash,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeWhiskeyMash.description,Make a starchy and mostly liquid mixture with pulpy chunks strewn throughout. Ready To be aged.,description,RecipeDef/RecipeDef.xml,def
-VBE_MakeWhiskeyMash.jobString,Making whiskey mash.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeVodkaMash.label,make vodka mash,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeVodkaMash.description,"Make a thick, starchy mash of raw potatoes and a starter, ready to be fermented.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeVodkaMash.jobString,Making vodka mash.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeGinMush.label,make gin mush,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeGinMush.description,"Make a clear but cloudy mixture of juiced berries and miscellaneous grain, ready to be fermented.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeGinMush.jobString,Making gin mush.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeCigarettes.label,make cigarettes,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCigarettes.description,"Make a small, rolled paper tube stuffed loosely with tobacco leaves.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCigarettes.jobString,Making cigarettes.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeCigars.label,make cigars,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCigars.description,"Make a fat, dried tobacco leaf stuffed to the brim with more tobacco leaves and a gold foil wrap around it.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCigars.jobString,Making cigars.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeTea.label,make tea,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeTea.description,"Make a pleasing, aromatic beverage prepared by steeping a bag of tea leaves in boiling water.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeTea.jobString,Making tea.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MixologyResearch.label,mixology,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_MixologyResearch.description,"Allows construction of advanced machines that utilize electricity for perfect fermenting, industrial bottling, and the mixing of cocktails at the bar workbench.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_MixologyResearch.generalRules.rulesStrings.0,subject->the alchemy of spirits,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_MixologyResearch.generalRules.rulesStrings.1,"subject_story->harnessed the ancient secrets of distillation, refining the craft to produce spirits that warm the soul and embolden the heart",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_MixologyResearch.generalRules.rulesStrings.2,"subject_story->elevated brewing from simple fermentation to an art form, creating liquors with unparalleled depth and character",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_MixologyResearch.generalRules.rulesStrings.3,"subject_story->cultivated a legacy of craftsmanship, where each drop tells the story of its making",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_MixologyResearch.generalRules.rulesStrings.4,subject_gerund->distilling the essence of tradition into spirits of distinction,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.label,liquor brewing,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.description,Utilize advanced brewing techniques that allow distillation and fermenting of harder spirits with unique effects.,description,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.generalRules.rulesStrings.0,subject->the symphony of flavors,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.generalRules.rulesStrings.1,"subject_story->mastered the electric alchemy of mixology, blending science and art to stir the soul with every sip",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.generalRules.rulesStrings.2,"subject_story->introduced an era of sophistication in drink, where the bar becomes a stage for the dance of flavors",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.generalRules.rulesStrings.3,"subject_story->engineered machines for perfect fermenting and bottling, ensuring each concoction is a masterpiece",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.generalRules.rulesStrings.4,"subject_story->pioneered the creation of cocktails that are not merely drinks, but experiences, evoking moments and memories",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_LiquorBrewing.generalRules.rulesStrings.5,"subject_gerund->crafting elixirs that captivate the senses, blending tradition with innovation at the bar workbench",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VCE_Brewing.label,Brewing Expanded,label,ResearchTabDef/ResearchTabDef.xml,def
-VBE_Drinks.label,drinks,label,ThingCategoryDef/ThingCategoryDef.xml,def
-VBE_DrinksSimpleSpirits.label,simple spirits,label,ThingCategoryDef/ThingCategoryDef.xml,def
-VBE_DrinksLuxurySpirits.label,luxury spirits,label,ThingCategoryDef/ThingCategoryDef.xml,def
-VBE_DrinksNonAlcoholic.label,non-alcoholic drinks,label,ThingCategoryDef/ThingCategoryDef.xml,def
-VBE_Musts.label,musts and syrups,label,ThingCategoryDef/ThingCategoryDef.xml,def
-VBE_Bar.label,bar,label,ThingDef/ThingDef.xml,def
-VBE_Bar.description,"A somewhat ornate countertop stocked to the brim with different vessels and devices for making a variety of drinks. An ice box, a series of taps, hoses, and carbonators means anybody tending it can brew much quicker than at a rudimentary brewery.",description,ThingDef/ThingDef.xml,def
-VBE_SodaFountain.label,soda fountain,label,ThingDef/ThingDef.xml,def
-VBE_SodaFountain.description,"An all-in-one soda manufacturing unit. Syrup is mixed with water thoroughly, carbonated and then deeply chilled before being dispensed into sterilized bottles.",description,ThingDef/ThingDef.xml,def
-VBE_AmbrandyDistillery.label,ambrandy distillery,label,ThingDef/ThingDef.xml,def
-VBE_AmbrandyDistillery.description,A gilded distillery of very delicate craftsmanship meant for aging ambrosia must into a drinkable form.,description,ThingDef/ThingDef.xml,def
-VBE_WhiskeyCask.label,whiskey cask,label,ThingDef/ThingDef.xml,def
-VBE_WhiskeyCask.description,"A huge barrel meant for aging a high volume of whiskey at once. Natural woody flavors are imparted into the mixture as the barrel itself absorbs a portion of the liquid during the fermenting process. Any sunlight (or light above 50% brightness) hitting the barrel may slow down the fermenting process, or even ruin the whole batch.",description,ThingDef/ThingDef.xml,def
-VBE_TequilaBarrel.label,tequila barrel,label,ThingDef/ThingDef.xml,def
-VBE_TequilaBarrel.description,"A small still and fermenter combo unit, perfect for storing behind the counter of a warm saloon, but doesn’t fare very well in rain.",description,ThingDef/ThingDef.xml,def
-VBE_VodkaDrum.label,vodka drum,label,ThingDef/ThingDef.xml,def
-VBE_VodkaDrum.description,A cheap container meant for storing water retrofitted to be air tight for short-term fermenting.,description,ThingDef/ThingDef.xml,def
-VBE_GinStill.label,gin still,label,ThingDef/ThingDef.xml,def
-VBE_GinStill.description,"A fully metal industrial distilling device, meant to purify and ferment gin into a drinkable form. The metallic design means aging is possible in a wide range of temperatures and conditions.",description,ThingDef/ThingDef.xml,def
-VBE_Ambrandy.label,ambrandy,label,ThingDef/ThingDef.xml,def
-VBE_Ambrandy.description,"Also known as “liquid sunshine” ambrandy is a twice-fermented, distilled liquor of the highest calibre. Glitterworld aristocrats are known to send entire private militias to assist in shipping singular bottles.\n\nBeyond being flavorful enough to bring one to tears, studies have found this liquor when deeply aged causes increased stimulation in the section of the human brain known for artistic creativity and expression while also dampening the section of the brain in control of emotions.\n\nEven the bottle itself is a beauty to behold, when hit with even the tiniest amount of light golden flecks are seen dancing in the liquid within, like embers rising from a campfire. While Ambrandy can be mixed into cocktails, those few who have had the privilege to drink it say it is best on its own.",description,ThingDef/ThingDef.xml,def
-VBE_Ambrandy.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Ambrandy.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_AmbrandyInspiration.label,ambrandy inspiration,label,HediffDef/HediffDef.xml,def
-VBE_AmbrandyInspiration.labelNoun,an ambrandy inspiration,labelNoun,HediffDef/HediffDef.xml,def
-VBE_AmbrandyInspiration.description,Consumed ambrandy. Masterwork and Legendary quality ambrandy will provide an artistic inspiration if the colonist is capable of getting it.,description,HediffDef/HediffDef.xml,def
-VBE_Gin.label,gin,label,ThingDef/ThingDef.xml,def
-VBE_Gin.description,"A particularly mild and colorless spirit, aromatically speaking this bottle has a pine-tree like scent as well as subtle fruity notes. This liquor has a reputation for being light-hearted and fun to drink and for causing what is known as  “gin drunkenness”, during which one feels increased empathy and understanding.",description,ThingDef/ThingDef.xml,def
-VBE_Gin.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Gin.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_GinHigh.label,gin high,label,HediffDef/HediffDef.xml,def
-VBE_GinHigh.labelNoun,a gin high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_GinHigh.description,Drank some gin. Increases social impact.,description,HediffDef/HediffDef.xml,def
-VBE_GinHigh.stages.0.label,warm,label,HediffDef/HediffDef.xml,def
-VBE_GinHigh.stages.1.label,tipsy,label,HediffDef/HediffDef.xml,def
-VBE_GinHigh.stages.2.label,drunk,label,HediffDef/HediffDef.xml,def
-VBE_GinHigh.stages.3.label,hammered,label,HediffDef/HediffDef.xml,def
-VBE_GinHigh.stages.4.label,blackout,label,HediffDef/HediffDef.xml,def
-VBE_Tequila.label,tequila,label,ThingDef/ThingDef.xml,def
-VBE_Tequila.description,"A fermented liquor made from agave sap, a favorite of wild, rowdy banditos and muffalo wranglers alike. Includes a high-protein snack at the bottom of the bottle believed to bring good luck. Imbibers are known to excel at extended combat.",description,ThingDef/ThingDef.xml,def
-VBE_Tequila.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Tequila.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_TequilaHigh.label,tequila high,label,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.labelNoun,a tequila high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.description,Drank some tequila. Imbibers of tequila are known to excel at extended combat.,description,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.stages.0.label,warm,label,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.stages.1.label,tipsy,label,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.stages.2.label,drunk,label,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.stages.3.label,hammered,label,HediffDef/HediffDef.xml,def
-VBE_TequilaHigh.stages.4.label,blackout,label,HediffDef/HediffDef.xml,def
-VBE_Vodka.label,vodka,label,ThingDef/ThingDef.xml,def
-VBE_Vodka.description,A clear and mostly flavorless alcohol made from fermented potatoes. While vodka is drinkable alone it is mostly known for being a perfect mixing agent and for causing foolishly high levels of boldness in those who choose to drink it.,description,ThingDef/ThingDef.xml,def
-VBE_Vodka.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Vodka.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_VodkaHigh.label,vodka high,label,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.labelNoun,a vodka high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.description,Drank some vodka. Provides a melee accuracy buff that scales with drunkeness.,description,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.stages.0.label,warm,label,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.stages.1.label,tipsy,label,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.stages.2.label,drunk,label,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.stages.3.label,hammered,label,HediffDef/HediffDef.xml,def
-VBE_VodkaHigh.stages.4.label,blackout,label,HediffDef/HediffDef.xml,def
-VBE_Whiskey.label,whiskey,label,ThingDef/ThingDef.xml,def
-VBE_Whiskey.description,"A potent liquor distilled from fermented grain. The flavors of the aging barrel tend to permeate this spirit more than others. A woody, almost smokey flavor is pronounced throughout. Simple whiskeys are stereotypically associated with rough manual laborers and hard workers, a common sight in steamworlds across the galaxy.",description,ThingDef/ThingDef.xml,def
-VBE_Whiskey.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Whiskey.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_WhiskeyHigh.label,whiskey high,label,HediffDef/HediffDef.xml,def
-VBE_WhiskeyHigh.labelNoun,a whiskey high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_WhiskeyHigh.description,Drank some whiskey. Increases global work speed by 15%.,description,HediffDef/HediffDef.xml,def
-VBE_DoubleWhiskey.label,double-aged whiskey,label,ThingDef/ThingDef.xml,def
-VBE_DoubleWhiskey.description,The result of whiskey being aged once more in an unused or lightly used secondary barrel. Flavor profiles are stronger and the afterburn in one's throat notably reduced. The increased aging time for fine whiskey generally portrays a sense of mercantilism and class among its consumers.,description,ThingDef/ThingDef.xml,def
-VBE_DoubleWhiskey.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_DoubleWhiskey.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_DoubleWhiskeyHigh.label,double whiskey high,label,HediffDef/HediffDef.xml,def
-VBE_DoubleWhiskeyHigh.labelNoun,a double whiskey high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_DoubleWhiskeyHigh.description,Drank some double whiskey. Increases global work speed by 20% and trade pricing by 20%.,description,HediffDef/HediffDef.xml,def
-VBE_HotCoffee.label,coffee,label,ThingDef/ThingDef.xml,def
-VBE_HotCoffee.description,"A warm, bitter beverage usually complemented with milk and sugar. A favorite among students and office workers across the galaxy due to high caffeine content and pleasing aroma.",description,ThingDef/ThingDef.xml,def
-VBE_HotCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_HotCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_IceCoffee.label,iced coffee,label,ThingDef/ThingDef.xml,def
-VBE_IceCoffee.description,"An icy, chilled coffee. Chilling coffee is preferred by many in warmer climates, anecdotally it also smooths out bitter flavors and brings out subtle nuttiness. Just like its warm counterpart, it is ubiquitous among students and professionals alike across the galaxy.",description,ThingDef/ThingDef.xml,def
-VBE_IceCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_IceCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_HotCoffeeHigh.label,caffeine high (hot),label,HediffDef/HediffDef.xml,def
-VBE_HotCoffeeHigh.labelNoun,a caffeine high (hot),labelNoun,HediffDef/HediffDef.xml,def
-VBE_HotCoffeeHigh.description,"Caffeine naturally found in coffee once metabolised increases the stimuli in ones nervous system, suppressing the need to sleep, as well as clearing ones mind. Increases learning speed by a 15% amount and 15% reduction in rest fall rate. Hot coffee reduces hypothermia, cold reduces heatstroke.",description,HediffDef/HediffDef.xml,def
-VBE_IcedCoffeeHigh.label,caffeine high (iced),label,HediffDef/HediffDef.xml,def
-VBE_IcedCoffeeHigh.labelNoun,caffeine high (iced),labelNoun,HediffDef/HediffDef.xml,def
-VBE_IcedCoffeeHigh.description,"Caffeine naturally found in coffee once metabolised increases the stimuli in ones nervous system, suppressing the need to sleep, as well as clearing ones mind. Increases learning speed by a 15% amount and 15% reduction in rest fall rate. Hot coffee reduces hypothermia, cold reduces heatstroke.",description,HediffDef/HediffDef.xml,def
-VBE_HotCoffeeHigh.stages.0.label,Drank hot coffee,label,ThoughtDef/ThoughtDef.xml,def
-VBE_HotCoffeeHigh.stages.0.description,That coffee hit the spot.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_IcedCoffeeHigh.stages.0.label,Drank iced coffee,label,ThoughtDef/ThoughtDef.xml,def
-VBE_IcedCoffeeHigh.stages.0.description,That coffee hit the spot.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_Caffeine.label,caffeine,label,ChemicalDef/ChemicalDef.xml,def
-VBE_Chemical_Caffeine.label,caffeine,label,NeedDef/NeedDef.xml,def
-VBE_Chemical_Caffeine.description,"Because of a caffeine addiction, this person needs to regularly consume caffeine to avoid withdrawal symptoms.",description,NeedDef/NeedDef.xml,def
-VBE_CaffeineTolerance.label,caffeine tolerance,label,HediffDef/HediffDef.xml,def
-VBE_CaffeineTolerance.description,"A built-up tolerance to caffeine. The more severe this tolerance is, the more caffeine it takes to get the same effect.",description,HediffDef/HediffDef.xml,def
-VBE_CaffeineAddiction.label,caffeine addiction,label,HediffDef/HediffDef.xml,def
-VBE_CaffeineAddiction.description,"A chemical addiction to caffeine. Long-term presence of caffeine has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.
-\nWithout regular doses of caffeine, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction.",description,HediffDef/HediffDef.xml,def
-VBE_CaffeineAddiction.stages.1.label,withdrawal,label,HediffDef/HediffDef.xml,def
-VBE_CaffeineWithdrawal.stages.1.label,caffeine withdrawal,label,ThoughtDef/ThoughtDef.xml,def
-VBE_CaffeineWithdrawal.stages.1.description,"I'm so tired. Everything's annoying, my hands are shaking and my head is pounding.",description,ThoughtDef/ThoughtDef.xml,def
-VBE_EnergyDrink.label,energy drink,label,ThingDef/ThingDef.xml,def
-VBE_EnergyDrink.description,"A sour and fizzy drink finished off with a hint of bitterness. The combination of sugar and caffeine means a burst of energy upfront, but with a crash later. Notable aftertaste of radiation.",description,ThingDef/ThingDef.xml,def
-VBE_EnergyDrink.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_EnergyDrink.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_EnergyDrinkHigh.label,energy drink high,label,HediffDef/HediffDef.xml,def
-VBE_EnergyDrinkHigh.labelNoun,an energy drink high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_EnergyDrinkHigh.description,"Energy drinks restore rest immediately, and increase moving speed, but at the cost of a later crash.",description,HediffDef/HediffDef.xml,def
-VBE_EnergyDrinkCrash.label,energy drink crash,label,HediffDef/HediffDef.xml,def
-VBE_EnergyDrinkCrash.labelNoun,an energy drink crash,labelNoun,HediffDef/HediffDef.xml,def
-VBE_EnergyDrinkCrash.description,An unpleasant delayed after-effect of energy drink consumption.,description,HediffDef/HediffDef.xml,def
-VBE_EnergyDrinkHigh.stages.0.label,Drank energy drink,label,ThoughtDef/ThoughtDef.xml,def
-VBE_EnergyDrinkHigh.stages.0.description,I feel like I’ve been given wings!,description,ThoughtDef/ThoughtDef.xml,def
-VBE_Juice.label,juice,label,ThingDef/ThingDef.xml,def
-VBE_Juice.description,"Juiced fruit, tart and tangy, can be made from a singular fruit or a mixed variety - Also known as a juice medley. Many drinks can be brewed or mixed using juices as base. While no more nutritious than non juiced fruit it is much easier to store and transport.",description,ThingDef/ThingDef.xml,def
-VBE_Soda.label,soda,label,ThingDef/ThingDef.xml,def
-VBE_Soda.description,A very sweet and semi-citrusy beverage best enjoyed chilled. Whilst not exactly nutritious the sugar rush is welcomed and the effervescence is quite refreshing.,description,ThingDef/ThingDef.xml,def
-VBE_Soda.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Soda.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_Tea.label,tea,label,ThingDef/ThingDef.xml,def
-VBE_Tea.description,"A pleasing, aromatic beverage prepared by steeping a bag of tea leaves in boiling water. Tea can range anywhere from citrusy to bitter to spicy flavor profiles. Tea has been one of humanity's favorite beverages since ancient times and is believed to possess many natural healing properties.",description,ThingDef/ThingDef.xml,def
-VBE_Tea.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Tea.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_SimpleCocktail.label,simple cocktail,label,ThingDef/ThingDef.xml,def
-VBE_SimpleCocktail.description,A simple cocktail quickly mixed from a duo of ingredients.,description,ThingDef/ThingDef.xml,def
-VBE_FineCocktail.label,fine cocktail,label,ThingDef/ThingDef.xml,def
-VBE_FineCocktail.description,"A fine complex cocktail, mixed precisely from multiple ingredients.",description,ThingDef/ThingDef.xml,def
-VBE_LavishCocktail.label,lavish cocktail,label,ThingDef/ThingDef.xml,def
-VBE_LavishCocktail.description,"A masterpiece of bartending incarnate, this cocktail was mixed from a wide variety of ingredients and chilled to perfection before meticulously shaken and served.",description,ThingDef/ThingDef.xml,def
-VBE_GourmetCocktail.label,gourmet cocktail,label,ThingDef/ThingDef.xml,def
-VBE_GourmetCocktail.description,"A veritable miracle of mixology. This cocktails every factor from temperature of glass, choice of stirring instrument and type of garnish has been precisely calculated for the maximum flavor and body possible.",description,ThingDef/ThingDef.xml,def
-VBE_ConsumedCocktail.label,consumed cocktail,label,HediffDef/HediffDef.xml,def
-VBE_ConsumedCocktail.labelNoun,a cocktail drink,labelNoun,HediffDef/HediffDef.xml,def
-VBE_ConsumedCocktail.description,Consumed a nice cocktail. Has a chance to provide a random inspiration.,description,HediffDef/HediffDef.xml,def
-VBE_SodaSyrup.label,soda syrup,label,ThingDef/ThingDef.xml,def
-VBE_SodaSyrup.description,A thick and disgustingly sweet mixture made by boiling citric acid and natural sugars together - Usually derived straight from cane sugar or as corn syrup. Must be cut with water and left to carbonate briefly in a sealed environment before consumption.,description,ThingDef/ThingDef.xml,def
-VBE_AmbrandyMush.label,ambrosia mush,label,ThingDef/ThingDef.xml,def
-VBE_AmbrandyMush.description,"Sliced and pressed ambrosia, can be left alone to ripen into must to be further distilled into an extremely fine liquor.",description,ThingDef/ThingDef.xml,def
-VBE_AmbrandyMust.label,ambrandy must,label,ThingDef/ThingDef.xml,def
-VBE_AmbrandyMust.description,Fully ripened ambrosia liquified into essentially a thick juice and left alone to grow bacteria for fermenting. Ready to be distilled into a drinkable form.,description,ThingDef/ThingDef.xml,def
-VBE_WhiskeyMash.label,whiskey mash,label,ThingDef/ThingDef.xml,def
-VBE_WhiskeyMash.description,A starchy and mostly liquid mixture with pulpy chunks strewn throughout. Ready To be aged.,description,ThingDef/ThingDef.xml,def
-VBE_TequilaMust.label,tequila must,label,ThingDef/ThingDef.xml,def
-VBE_TequilaMust.description,"A thin mixture of juiced agave sap or prickly cactus pear and insect meat starter, ready to be cut and fermented in a barrel.",description,ThingDef/ThingDef.xml,def
-VBE_VodkaMash.label,vodka mash,label,ThingDef/ThingDef.xml,def
-VBE_VodkaMash.description,"A thick, starchy mash of raw potatoes and a starter, ready to be fermented.",description,ThingDef/ThingDef.xml,def
-VBE_GinMush.label,gin mush,label,ThingDef/ThingDef.xml,def
-VBE_GinMush.description,"A clear but cloudy mixture of juiced berries and miscellaneous grain, ready to be fermented.",description,ThingDef/ThingDef.xml,def
-VBE_RawCoffee.label,coffee beans,label,ThingDef/ThingDef.xml,def
-VBE_RawCoffee.description,"The pits of coffee plant berries, known succinctly as “coffee beans”. They can be roasted to bring out a robust and bitter flavor, as well as natural caffeine.",description,ThingDef/ThingDef.xml,def
-VBE_RawTea.label,tea leaves,label,ThingDef/ThingDef.xml,def
-VBE_RawTea.description,The leaves of the tea plant. They can be boiled into a variety of earthy and soothing beverages.,description,ThingDef/ThingDef.xml,def
-VBE_RawTobacco.label,tobacco leaves,label,ThingDef/ThingDef.xml,def
-VBE_RawTobacco.description,"The leaves of the tobacco plant. Tobacco leaves can be dried quite easily to then be rolled and smoked, providing a mild stimulating effect.",description,ThingDef/ThingDef.xml,def
-VBE_Cigarettes.label,cigarettes,label,ThingDef/ThingDef.xml,def
-VBE_Cigarettes.description,"A small, rolled paper tube stuffed loosely with tobacco leaves. Offers a brief euphoria as well as mental stimulation, and is very addictive. The pungent odor is generally disliked at first, but becomes much more pleasurable as the smoker becomes more addicted. Can be crafted without equipment, at a crafting spot.",description,ThingDef/ThingDef.xml,def
-VBE_Cigarettes.ingestible.ingestCommandString,Smoke {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Cigarettes.ingestible.ingestReportString,Smoking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_Cigars.label,cigars,label,ThingDef/ThingDef.xml,def
-VBE_Cigars.description,"A fat, dried tobacco leaf stuffed to the brim with more tobacco leaves and a gold foil wrap around it. Cigars have a historically posh presentation and are usually only affordable by those who mingle with glitterworld elite regularly. Cigars are often flavored with citrus or vanilla to make their flavor and odor less acrid.",description,ThingDef/ThingDef.xml,def
-VBE_Cigars.ingestible.ingestCommandString,Smoke {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Cigars.ingestible.ingestReportString,Smoking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_TobaccoHigh.label,tobacco high,label,HediffDef/HediffDef.xml,def
-VBE_TobaccoHigh.labelNoun,a tobacco high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_TobaccoHigh.description,Nicotine in the bloodstream. Generates a soft feeling of fuzzy well-being.,description,HediffDef/HediffDef.xml,def
-VBE_TobaccoHigh.stages.0.label,Smoked cigarette,label,ThoughtDef/ThoughtDef.xml,def
-VBE_TobaccoHigh.stages.0.description,That cigarette was just what I needed.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_DeluxeTobaccoHigh.label,high-quality tobacco high,label,HediffDef/HediffDef.xml,def
-VBE_DeluxeTobaccoHigh.labelNoun,a high-quality tobacco high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_DeluxeTobaccoHigh.description,Nicotine in the bloodstream. Generates a soft feeling of fuzzy well-being.,description,HediffDef/HediffDef.xml,def
-VBE_DeluxeTobaccoHigh.stages.0.label,Smoked cigar,label,ThoughtDef/ThoughtDef.xml,def
-VBE_DeluxeTobaccoHigh.stages.0.description,Smoking a cigar makes me feel like I’ve made it big in life.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_Tobacco.label,tobacco,label,ChemicalDef/ChemicalDef.xml,def
-VBE_Chemical_Tobacco.label,tobacco,label,NeedDef/NeedDef.xml,def
-VBE_Chemical_Tobacco.description,"Because of a tobacco dependence, this person needs to regularly consume the drug to avoid withdrawal symptoms.",description,NeedDef/NeedDef.xml,def
-VBE_TobaccoTolerance.label,tobacco tolerance,label,HediffDef/HediffDef.xml,def
-VBE_TobaccoTolerance.description,"A built-up tolerance to tobacco. The more severe this tolerance is, the more tobacco it takes to get the same effect.",description,HediffDef/HediffDef.xml,def
-VBE_TobaccoAddiction.label,tobacco dependence,label,HediffDef/HediffDef.xml,def
-VBE_TobaccoAddiction.description,"A chemical addiction to tobacco. Long-term use of tobacco has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.
-\nWithout regular doses of tobacco, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction.",description,HediffDef/HediffDef.xml,def
-VBE_TobaccoAddiction.stages.1.label,withdrawal,label,HediffDef/HediffDef.xml,def
-VBE_TobaccoWithdrawal.stages.1.label,tobacco withdrawal,label,ThoughtDef/ThoughtDef.xml,def
-VBE_TobaccoWithdrawal.stages.1.description,I really wish I could smoke. I'd really like a cigarette.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_Plant_Coffee.label,coffee plant,label,ThingDef/ThingDef.xml,def
-VBE_Plant_Coffee.description,"A low-lying bush of tropical origin, dotted by small reddish berries when fully grown. The pits of these berries are known succinctly as “coffee beans” and can be roasted to bring out a robust and bitter flavor, as well as natural caffeine. This particular genus has been selectively bred for quick maturing compared to its ancient counterpart.",description,ThingDef/ThingDef.xml,def
-VBE_Plant_Tea.label,tea grass,label,ThingDef/ThingDef.xml,def
-VBE_Plant_Tea.description,A very leafy shrub that is particularly easy to cultivate. Since early mankind it was discovered the leaves of these plants can be boiled into a variety of earthy and soothing tea. This particular genus has been selectively bred for quick maturing compared to its ancient counterpart.,description,ThingDef/ThingDef.xml,def
-VBE_Plant_Tobacco.label,tobacco plant,label,ThingDef/ThingDef.xml,def
-VBE_Plant_Tobacco.description,"A short, broad-leafed plant that thrives in warm climates. Tobacco leaves can be dried quite easily to then be rolled and smoked, providing a mild stimulating effect.",description,ThingDef/ThingDef.xml,def
-VBE_DrankSoda.stages.0.label,Drank soda,label,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankSoda.stages.0.description,"I drank a sweet and fizzy soda, a small luxury.",description,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankTea.stages.0.label,Drank tea,label,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankTea.stages.0.description,A simple cup of tea really brightens the day.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_TequilaAsIngredient.stages.0.label,Drank tequila-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_TequilaAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_WhiskeyAsIngredient.stages.0.label,Drank whiskey-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_WhiskeyAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_VodkaAsIngredient.stages.0.label,Drank vodka-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_VodkaAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_GinAsIngredient.stages.0.label,Drank gin-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_GinAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_AmbrandyAsIngredient.stages.0.label,Drank ambrandy-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_AmbrandyAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_RBMeadAsIngredient.stages.0.label,Drank mead-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_RBMeadAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_WineAsIngredient.stages.0.label,Drank wine-based cocktail,label,ThoughtDef/ThoughtDef.xml,def
-VBE_WineAsIngredient.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_ConsumedLuciferiumPowder.stages.0.label,Consumed luciferium powder,label,ThoughtDef/ThoughtDef.xml,def
-VBE_ConsumedLuciferiumPowder.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_ConsumedGoStock.stages.0.label,Consumed go-juice stock,label,ThoughtDef/ThoughtDef.xml,def
-VBE_ConsumedGoStock.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_ConsumedWakeupPowder.stages.0.label,Consumed wake-up powder,label,ThoughtDef/ThoughtDef.xml,def
-VBE_ConsumedWakeupPowder.stages.0.description,Yummy.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_DoBillsBar.label,mix drinks at bar,label,WorkGiverDef/WorkGiverDef.xml,def
-VBE_DoBillsBar.verb,mix drinks,verb,WorkGiverDef/WorkGiverDef.xml,def
-VBE_DoBillsBar.gerund,mixing drinks at,gerund,WorkGiverDef/WorkGiverDef.xml,def
+VBE_DrankSoda.label,喝了汽水,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_DrankSoda.description,大量糖分涌入血管，令人动力十足。在5小时内增加10%的操作能力。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_DrankTea.label,喝了茶,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_DrankTea.description,喝了一杯茶，其中天然的鞣质能够强化新陈代谢，驱除困意。5小时内增加15%的免疫增加速率并减少10%的疲劳速率。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_TequilaAsIngredient.label,喝了带龙舌兰酒的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_TequilaAsIngredient.description,喝了一杯原料含有龙舌兰酒的鸡尾酒。增加15%的驯服几率。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_WhiskeyAsIngredient.label,喝了带威士忌的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_WhiskeyAsIngredient.description,喝了一杯原料含有威士忌的鸡尾酒。增加射击精度。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_VodkaAsIngredient.label,喝了带伏特加的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_VodkaAsIngredient.description,喝了一杯原料含有伏特加的鸡尾酒。增加20%的闪避几率。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_GinAsIngredient.label,喝了带琴酒的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_GinAsIngredient.description,喝了一杯原料含有琴酒的鸡尾酒。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_AmbrandyAsIngredient.label,喝了带仙馐酒的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_AmbrandyAsIngredient.description,喝了一杯原料含有仙馐酒的鸡尾酒。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_RBMeadAsIngredient.label,喝了带蜂蜜酒的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_RBMeadAsIngredient.description,喝了一杯原料含有蜂蜜酒的鸡尾酒。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_WineAsIngredient.label,喝了带葡萄酒的鸡尾酒,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_WineAsIngredient.description,喝了一杯原料含有葡萄酒的鸡尾酒。感觉不适。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_ConsumedLuciferiumPowder.label,食用了魔鬼素粉,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_ConsumedLuciferiumPowder.description,魔鬼素磨成的粉。浓度极低，因此不会治愈任何伤口，但可以恢复精力。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_ConsumedGoStock.label,食用了活力冻,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_ConsumedGoStock.description,活力水做成的胶状块，能被快速消化。浓度极低，因此止痛效果不高，战斗加成也会更温和。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_ConsumedWakeupPowder.label,食用了清醒粉,label,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_ConsumedWakeupPowder.description,用清醒丸磨成的粉，非常甜，可以作为砂糖使用。浓度极低，因此刺激性不强。虽然没有成瘾性，但依旧有可能引发心脏病。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VBE_SyrupToSoda.label,将糖浆变成苏打水,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_SyrupToSoda.description,将 25 糖浆变成 25 苏打水。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_AmbrandyMustToAmbrandy.label,将龙涎香发酵成龙涎香,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_AmbrandyMustToAmbrandy.description,将 1 瓶安布兰迪葡萄汁变成 3 瓶安布兰迪葡萄酒。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_WhiskeyMashToWhiskey.label,将威士忌醪发酵成威士忌,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_WhiskeyMashToWhiskey.description,将 50 份威士忌糊变成 50 份威士忌。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_WhiskeyToDoubleWhiskey.label,将威士忌发酵成双重威士忌,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_WhiskeyToDoubleWhiskey.description,将 50 瓶威士忌变成 50 瓶双份威士忌。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_TequilaMustToTequila.label,将龙舌兰酒发酵成龙舌兰酒,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_TequilaMustToTequila.description,将 25 瓶龙舌兰酒变成 25 瓶龙舌兰酒。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_VodkaMashToVodka.label,将伏特加酒发酵成伏特加酒,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_VodkaMashToVodka.description,将 25 伏特加泥变成 25 伏特加。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_GinMushToGin.label,将杜松子酒糊发酵成杜松子酒,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_GinMushToGin.description,将 25 杜松子酒糊变成 25 杜松子酒。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VBE_MakeCocktailSimple.label,调制简单鸡尾酒,label,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailSimple.description,用少许材料调制一杯简单的鸡尾酒。,description,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailSimple.jobString,正在调制简单鸡尾酒,jobString,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailSimple.ingredients.0.filter.customSummary,简单的精神,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailSimple.ingredients.1.filter.customSummary,非酒精饮料,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailFine.label,调制精致鸡尾酒,label,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailFine.description,将多种材料精心混合，制作一杯相对精致的鸡尾酒。,description,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailFine.jobString,正在调制精致鸡尾酒,jobString,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailFine.ingredients.0.filter.customSummary,简单或奢华的烈酒,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailFine.ingredients.1.filter.customSummary,非酒精饮料,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailLavish.label,调制奢侈鸡尾酒,label,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailLavish.description,将很多种材料精心调配，冷藏并认真摇匀制作一杯奢侈的鸡尾酒。,description,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailLavish.jobString,正在调制奢侈鸡尾酒,jobString,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailLavish.ingredients.0.filter.customSummary,简单的精神,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailLavish.ingredients.1.filter.customSummary,奢侈烈酒,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCocktailLavish.ingredients.2.filter.customSummary,非酒精饮料,customSummary,RecipeDef/Recipes_Cocktails.xml,def
+VBE_MakeCoffee.label,制作咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_MakeCoffee.description,制作一份浓厚味苦的咖啡饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_MakeCoffee.jobString,正在制作咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_MakeEnergyDrink.label,制作能量饮料,label,RecipeDef/Recipes_EnergyDrinks.xml,def
+VBE_MakeEnergyDrink.description,制作一份酸苦的发泡饮料。大量的糖和咖啡因会短时间内增加身体机能，但在那之后会倍加虚弱。有核辐射一般的回味。,description,RecipeDef/Recipes_EnergyDrinks.xml,def
+VBE_MakeEnergyDrink.jobString,正在制作能量饮料,jobString,RecipeDef/Recipes_EnergyDrinks.xml,def
+VBE_MixJuice.label,榨果汁,label,RecipeDef/Recipes_Juice.xml,def
+VBE_MixJuice.description,将水果榨汁，制作一份简单的果汁。,description,RecipeDef/Recipes_Juice.xml,def
+VBE_MixJuice.jobString,正在榨果汁,jobString,RecipeDef/Recipes_Juice.xml,def
+VBE_MakeSodaSyrup.label,制作汽水糖浆（果糖）,label,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeSodaSyrup.description,用天然果汁和玉米里的果糖来制作糖浆。,description,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeSodaSyrup.jobString,正在制作汽水糖浆,jobString,RecipeDef/Recipes_Musts.xml,def
+VBE_AmbrosiaMush.label,制作仙馐果糊,label,RecipeDef/Recipes_Musts.xml,def
+VBE_AmbrosiaMush.description,将仙馐果捣碎成果糊，需要放置一段时间自然成熟后才能开始蒸馏。,description,RecipeDef/Recipes_Musts.xml,def
+VBE_AmbrosiaMush.jobString,正在制作仙馐果糊,jobString,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeTequilaMust.label,制作龙舌兰酒原浆,label,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeTequilaMust.description,用龙舌兰汁和虫肉制作一份稀薄的原浆，以备酿造。,description,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeTequilaMust.jobString,正在制作龙舌兰酒原浆,jobString,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeWhiskeyMash.label,制作威士忌原浆（玉米）,label,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeWhiskeyMash.description,将玉米碎成糊状，制成散落着玉米淀粉的固液混合剂，以备酿造。,description,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeWhiskeyMash.jobString,正在制作威士忌原浆,jobString,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeVodkaMash.label,制作伏特加原浆,label,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeVodkaMash.description,制作一份浓稠的，混合着土豆淀粉的原浆，以备酿造。,description,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeVodkaMash.jobString,正在制作伏特加原浆,jobString,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeGinMush.label,制作琴酒原浆,label,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeGinMush.description,将莓果榨汁，制作一份半透明的原浆，以备酿造。,description,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeGinMush.jobString,正在制作琴酒原浆,jobString,RecipeDef/Recipes_Musts.xml,def
+VBE_MakeCigarettes.label,制作香烟,label,RecipeDef/Recipes_Smokes.xml,def
+VBE_MakeCigarettes.description,把烟草卷在纸里面做成香烟。,description,RecipeDef/Recipes_Smokes.xml,def
+VBE_MakeCigarettes.jobString,正在制作香烟,jobString,RecipeDef/Recipes_Smokes.xml,def
+VBE_MakeCigars.label,制作雪茄烟,label,RecipeDef/Recipes_Smokes.xml,def
+VBE_MakeCigars.description,将干烟草塞在一个厚实的金箔外壳里面，做成雪茄烟。,description,RecipeDef/Recipes_Smokes.xml,def
+VBE_MakeCigars.jobString,正在制作雪茄烟,jobString,RecipeDef/Recipes_Smokes.xml,def
+VBE_MakeTea.label,制作茶,label,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeTea.description,将茶叶浸入开水，制作一份茶。,description,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeTea.jobString,正在制作茶,jobString,RecipeDef/Recipes_Tea.xml,def
+VBE_MixologyResearch.label,调酒,label,ResearchProjectDef/Research.xml,def
+VBE_MixologyResearch.description,更先进的知识酿酒，可以使用工业机器蒸馏和装瓶饮料。允许调酒台来调配鸡尾酒。,description,ResearchProjectDef/Research.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.0,subject->酒香的共鸣,li,ResearchProjectDef/Research.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.1,subject_story->研发出了调酒的技术，将科学与艺术的结晶浓缩成杯中的一小口,li,ResearchProjectDef/Research.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.2,subject_story->让饮料不再单调，让吧台变成舞台,li,ResearchProjectDef/Research.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.3,subject_story->造出了一台机器，专门用来调酒装瓶，让每一杯都成为独一无二的杰作,li,ResearchProjectDef/Research.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.4,subject_story->成为了鸡尾酒的先驱，做出的不仅是酒，更是生活的酸甜苦辣,li,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.label,烈酒酿造,label,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.description,允许用蒸馏法酿造度数更高的烈酒。,description,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.0,subject->炼酒术,li,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.1,subject_story->复苏了古代的蒸馏之法，将酒精炼成能一口暖和全身的神奇饮料,li,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.2,subject_story->让酿酒从简单的发酵变成了一门复杂的手艺，创造出口味无比深邃的酒饮,li,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.3,subject_story->开发出了工匠精神的最后遗产，每一滴酒都诉说了它的故事,li,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.4,subject_gerund->将酒的精华呈现在你的面前,li,ResearchProjectDef/Research.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.5,subject_gerund->在酒吧工作台上打造令人着迷的灵丹妙药，将传统与创新融为一体,li,ResearchProjectDef/Research.xml,def
+VCE_Brewing.label,酿造扩展,label,ResearchTabDef/ResearchTabs.xml,def
+VBE_Drinks.label,饮料,label,ThingCategoryDef/ThingCategories.xml,def
+VBE_DrinksSimpleSpirits.label,简易酒,label,ThingCategoryDef/ThingCategories.xml,def
+VBE_DrinksLuxurySpirits.label,奢侈酒,label,ThingCategoryDef/ThingCategories.xml,def
+VBE_DrinksNonAlcoholic.label,非酒精饮料,label,ThingCategoryDef/ThingCategories.xml,def
+VBE_Musts.label,原浆,label,ThingCategoryDef/ThingCategories.xml,def
+VBE_Bar.label,调酒台,label,ThingDef/Buildings_Production.xml,def
+VBE_Bar.description,一个华丽的柜台，配有各式用来调配饮料的容器的工具。冰柜，龙头，水管和碳酸化器，让使用者的工作效率比用传统酿造台更高。,description,ThingDef/Buildings_Production.xml,def
+VBE_SodaFountain.label,汽水机,label,ThingDef/Item_Processors.xml,def
+VBE_SodaFountain.description,一个整合多项功能的汽水机。糖浆被水稀释，打入二氧化碳再被冰镇，装瓶。,description,ThingDef/Item_Processors.xml,def
+VBE_AmbrandyDistillery.label,仙馐酒蒸馏机,label,ThingDef/Item_Processors.xml,def
+VBE_AmbrandyDistillery.description,一个外壳镀金的高精度蒸馏机，专门用于蒸馏仙馐酒。,description,ThingDef/Item_Processors.xml,def
+VBE_WhiskeyCask.label,威士忌发酵桶,label,ThingDef/Item_Processors.xml,def
+VBE_WhiskeyCask.description,一个用来批量酿造威士忌的大桶。发酵过程中木头的味道会进入到酒中，一些酒也会被木头吸收。阳光会减缓甚至破坏发酵过程。,description,ThingDef/Item_Processors.xml,def
+VBE_TequilaBarrel.label,龙舌兰酒发酵桶,label,ThingDef/Item_Processors.xml,def
+VBE_TequilaBarrel.description,一个带着小型蒸馏装置的发酵桶，适合储藏在开了暖气的沙龙柜台后，但不能淋雨。,description,ThingDef/Item_Processors.xml,def
+VBE_VodkaDrum.label,伏特加发酵桶,label,ThingDef/Item_Processors.xml,def
+VBE_VodkaDrum.description,一个便宜的密封水桶，用于短期发酵。,description,ThingDef/Item_Processors.xml,def
+VBE_GinStill.label,琴酒蒸馏器,label,ThingDef/Item_Processors.xml,def
+VBE_GinStill.description,一个金属的工业蒸馏装置，用于净化并发酵琴酒。这个金属装置对温度环境的适应性很强。,description,ThingDef/Item_Processors.xml,def
+VBE_Ambrandy.label,龙涎香,label,ThingDef/Alcohol_Ambrandy.xml,def
+VBE_Ambrandy.description,"龙涎香也被称为“液体阳光”，是一种经过两次发酵的最高品质蒸馏酒。众所周知，闪闪发光的世界贵族会派遣整个私人民兵协助运送奇异的瓶子。
+
+除了味道鲜美到让人落泪之外，研究发现，这种酒在陈年后会对人类大脑以艺术创造力和表达能力而闻名的部分产生更大的刺激，同时也会削弱大脑控制的部分
+
+就连瓶子本身也很美丽，当受到哪怕是最微小的浅金色斑点的撞击时，都会看到在里面的液体中跳舞，就像篝火中升起的余烬一样。虽然龙涎香可以混合到鸡尾酒中，但少数有幸喝过它的人表示，单独饮用龙涎香效果最好。",description,ThingDef/Alcohol_Ambrandy.xml,def
+VBE_Ambrandy.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Alcohol_Ambrandy.xml,def
+VBE_Ambrandy.ingestible.ingestReportString,饮酒 {0}。,ingestReportString,ThingDef/Alcohol_Ambrandy.xml,def
+VBE_AmbrandyInspiration.label,仙馐酒启迪,label,HediffDef/Alcohol_Ambrandy.xml,def
+VBE_AmbrandyInspiration.labelNoun,仙馐酒启迪,labelNoun,HediffDef/Alcohol_Ambrandy.xml,def
+VBE_AmbrandyInspiration.description,喝了一些仙馐酒。这种顶级美酒会提供艺术灵感。,description,HediffDef/Alcohol_Ambrandy.xml,def
+VBE_Gin.label,琴酒,label,ThingDef/Alcohol_Gin.xml,def
+VBE_Gin.description,无色温和的酒，有橡木一般的芳香和淡淡的果味。这种烈酒会给人以高度的愉悦感。,description,ThingDef/Alcohol_Gin.xml,def
+VBE_Gin.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Alcohol_Gin.xml,def
+VBE_Gin.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Alcohol_Gin.xml,def
+VBE_GinHigh.label,琴酒醉酒,label,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.labelNoun,琴酒醉酒,labelNoun,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.description,喝了一些琴酒。增加社交效果。,description,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.stages.0.label,暖和,label,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.stages.1.label,微醺,label,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.stages.2.label,飄飄然,label,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.stages.3.label,酩酊大醉,label,HediffDef/Alcohol_Gin.xml,def
+VBE_GinHigh.stages.4.label,昏醉不醒,label,HediffDef/Alcohol_Gin.xml,def
+VBE_Tequila.label,龙舌兰酒,label,ThingDef/Alcohol_Tequila.xml,def
+VBE_Tequila.description,用龙舌兰汁酿的酒，深受荒野强盗和商人的喜爱。瓶底会有一块蛋白沉积物，它被视为好运的象征。能够随着醉酒程度强化射击能力。,description,ThingDef/Alcohol_Tequila.xml,def
+VBE_Tequila.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Alcohol_Tequila.xml,def
+VBE_Tequila.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.label,龙舌兰酒醉酒,label,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.labelNoun,龙舌兰酒醉酒,labelNoun,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.description,喝了一些龙舌兰酒。能够随着醉酒程度强化射击能力。,description,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.stages.0.label,暖和,label,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.stages.1.label,微醺,label,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.stages.2.label,飘飘然,label,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.stages.3.label,酩酊大醉,label,HediffDef/Alcohol_Tequila.xml,def
+VBE_TequilaHigh.stages.4.label,昏醉不醒,label,HediffDef/Alcohol_Tequila.xml,def
+VBE_Vodka.label,伏特加,label,ThingDef/Alcohol_Vodka.xml,def
+VBE_Vodka.description,透明无味的酒，用土豆酿造。非常适合混在鸡尾酒中，也可以壮人胆。,description,ThingDef/Alcohol_Vodka.xml,def
+VBE_Vodka.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Alcohol_Vodka.xml,def
+VBE_Vodka.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.label,伏特加醉酒,label,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.labelNoun,伏特加醉酒,labelNoun,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.description,喝了一些伏特加。随着醉酒程度强化近战能力。,description,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.stages.0.label,暖和,label,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.stages.1.label,微醺,label,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.stages.2.label,飘飘然,label,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.stages.3.label,酩酊大醉,label,HediffDef/Alcohol_Vodka.xml,def
+VBE_VodkaHigh.stages.4.label,昏醉不醒,label,HediffDef/Alcohol_Vodka.xml,def
+VBE_Whiskey.label,威士忌,label,ThingDef/Alcohol_Whiskey.xml,def
+VBE_Whiskey.description,用谷物酿成的烈酒。酒桶的味道被极大地融入进了酒里，因此带有强烈的木头味。普通的威士忌经常由蒸汽世界的底层劳工饮用。,description,ThingDef/Alcohol_Whiskey.xml,def
+VBE_Whiskey.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Alcohol_Whiskey.xml,def
+VBE_Whiskey.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Alcohol_Whiskey.xml,def
+VBE_WhiskeyHigh.label,威士忌醉酒,label,HediffDef/Alcohol_Whiskey.xml,def
+VBE_WhiskeyHigh.labelNoun,威士忌醉酒,labelNoun,HediffDef/Alcohol_Whiskey.xml,def
+VBE_WhiskeyHigh.description,喝了一些威士忌。增加15%的工作速率。,description,HediffDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskey.label,双重威士忌,label,ThingDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskey.description,将威士忌双重酿造后的产物。口感更加浓郁，更不刺激。延长的酿造时间抬高了威士忌的档次。,description,ThingDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskey.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskey.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskeyHigh.label,双重威士忌醉酒,label,HediffDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskeyHigh.labelNoun,双重威士忌醉酒,labelNoun,HediffDef/Alcohol_Whiskey.xml,def
+VBE_DoubleWhiskeyHigh.description,喝了一些双重威士忌。增加20%的工作速率和议价能力。,description,HediffDef/Alcohol_Whiskey.xml,def
+VBE_HotCoffee.label,热咖啡,label,ThingDef/Drinks_Coffees.xml,def
+VBE_HotCoffee.description,浓厚味苦的饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。,description,ThingDef/Drinks_Coffees.xml,def
+VBE_HotCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_Coffees.xml,def
+VBE_HotCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_Coffees.xml,def
+VBE_IceCoffee.label,冰咖啡,label,ThingDef/Drinks_Coffees.xml,def
+VBE_IceCoffee.description,冰镇过的咖啡，浓厚味苦的饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。,description,ThingDef/Drinks_Coffees.xml,def
+VBE_IceCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_Coffees.xml,def
+VBE_IceCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_Coffees.xml,def
+VBE_HotCoffeeHigh.label,热咖啡亢奋,label,HediffDef/Drinks_Coffees.xml,def
+VBE_HotCoffeeHigh.labelNoun,热咖啡亢奋,labelNoun,HediffDef/Drinks_Coffees.xml,def
+VBE_HotCoffeeHigh.description,喝了一杯咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加15%的学习效率并减少15%的疲劳速率。热咖啡能缓和失温症。,description,HediffDef/Drinks_Coffees.xml,def
+VBE_IcedCoffeeHigh.label,冰咖啡亢奋,label,HediffDef/Drinks_Coffees.xml,def
+VBE_IcedCoffeeHigh.labelNoun,冰咖啡亢奋,labelNoun,HediffDef/Drinks_Coffees.xml,def
+VBE_IcedCoffeeHigh.description,喝了一杯咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加15%的学习效率并减少15%的疲劳速率。冰咖啡能缓和中暑。,description,HediffDef/Drinks_Coffees.xml,def
+VBE_HotCoffeeHigh.stages.0.label,提神醒脑,label,ThoughtDef/Drinks_Coffees.xml,def
+VBE_HotCoffeeHigh.stages.0.description,恰到好处的一杯热咖啡，现在该开始工作了。,description,ThoughtDef/Drinks_Coffees.xml,def
+VBE_IcedCoffeeHigh.stages.0.label,提神醒脑,label,ThoughtDef/Drinks_Coffees.xml,def
+VBE_IcedCoffeeHigh.stages.0.description,恰到好处的一杯冰咖啡，现在该开始工作了。,description,ThoughtDef/Drinks_Coffees.xml,def
+VBE_Caffeine.label,咖啡因,label,ChemicalDef/Drinks_Coffees.xml,def
+VBE_Chemical_Caffeine.label,咖啡因,label,NeedDef/Drinks_Coffees.xml,def
+VBE_Chemical_Caffeine.description,由于烟草成瘾，这个人需要定期服用咖啡因饮料来避免戒断反应。,description,NeedDef/Drinks_Coffees.xml,def
+VBE_CaffeineTolerance.label,咖啡因耐受,label,HediffDef/Drinks_Coffees.xml,def
+VBE_CaffeineTolerance.description,对咖啡因的长期耐受性。耐受性越严重，想达到和之前同样的效果所需要的咖啡因也就越多。,description,HediffDef/Drinks_Coffees.xml,def
+VBE_CaffeineAddiction.label,咖啡因成瘾,label,HediffDef/Drinks_Coffees.xml,def
+VBE_CaffeineAddiction.description,长期过量的摄取咖啡因已经造成了神经系统的适应。\n\n如果没有定期摄取合适剂量的咖啡因，戒断反应就会开始。长时间的戒断会迫使大脑适应并恢复到正常状态，从而戒除烟草咖啡因。,description,HediffDef/Drinks_Coffees.xml,def
+VBE_CaffeineAddiction.stages.1.label,戒断反应,label,HediffDef/Drinks_Coffees.xml,def
+VBE_CaffeineWithdrawal.stages.1.label,咖啡因戒断,label,ThoughtDef/Drinks_Coffees.xml,def
+VBE_CaffeineWithdrawal.stages.1.description,好累，好烦，没有力气，要倒下了。。,description,ThoughtDef/Drinks_Coffees.xml,def
+VBE_EnergyDrink.label,能量饮料,label,ThingDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrink.description,酸苦的发泡饮料。大量的糖和咖啡因会短时间内增加身体机能，但在那之后会倍加虚弱。有核辐射一般的回味。,description,ThingDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrink.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrink.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkHigh.label,能量饮料亢奋,label,HediffDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkHigh.labelNoun,能量饮料亢奋,labelNoun,HediffDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkHigh.description,能量饮料能迅速回复精力并增加移动速度，但在时间过后会更加虚弱。,description,HediffDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkCrash.label,能量饮料虚弱,label,HediffDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkCrash.labelNoun,能量饮料虚弱,labelNoun,HediffDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkCrash.description,能量饮料效果结束后很难受的反噬。,description,HediffDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkHigh.stages.0.label,精力充沛,label,ThoughtDef/Drinks_EnergyDrink.xml,def
+VBE_EnergyDrinkHigh.stages.0.description,能量饮料激发了我的活力！,description,ThoughtDef/Drinks_EnergyDrink.xml,def
+VBE_Juice.label,果汁,label,ThingDef/Drinks_Juice.xml,def
+VBE_Juice.description,由单种或多种水果榨的汁。果汁可以作为很多饮料的原料。虽然营养不如生水果，但是果汁更加容易储藏和运输。,description,ThingDef/Drinks_Juice.xml,def
+VBE_Soda.label,汽水,label,ThingDef/Drinks_Soda.xml,def
+VBE_Soda.description,酸甜的发泡饮料。营养未必丰富，但是气泡的刺激以及大量糖分会让人容光焕发。,description,ThingDef/Drinks_Soda.xml,def
+VBE_Soda.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_Soda.xml,def
+VBE_Soda.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_Soda.xml,def
+VBE_Tea.label,茶,label,ThingDef/Drinks_Teas.xml,def
+VBE_Tea.description,将茶叶浸入开水做成的茶水。茶的味道从酸到苦不一。,description,ThingDef/Drinks_Teas.xml,def
+VBE_Tea.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_Teas.xml,def
+VBE_Tea.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_Teas.xml,def
+VBE_SimpleCocktail.label,简单鸡尾酒,label,ThingDef/Items_Cocktails.xml,def
+VBE_SimpleCocktail.description,用少许材料调制的简单的鸡尾酒。,description,ThingDef/Items_Cocktails.xml,def
+VBE_FineCocktail.label,精致鸡尾酒,label,ThingDef/Items_Cocktails.xml,def
+VBE_FineCocktail.description,将多种材料精心混合，制作的相对精致的鸡尾酒。,description,ThingDef/Items_Cocktails.xml,def
+VBE_LavishCocktail.label,奢侈鸡尾酒,label,ThingDef/Items_Cocktails.xml,def
+VBE_LavishCocktail.description,将很多种材料精心调配，冷藏并认真摇匀制作的奢侈的鸡尾酒。,description,ThingDef/Items_Cocktails.xml,def
+VBE_GourmetCocktail.label,豪华鸡尾酒,label,ThingDef/Items_Cocktails.xml,def
+VBE_GourmetCocktail.description,连玻璃的温度，搅拌的工具，调色与装点的材料都考虑在内。多方元素细致入微地精炼至完美，最终制成的豪华的鸡尾酒。,description,ThingDef/Items_Cocktails.xml,def
+VBE_ConsumedCocktail.label,喝了鸡尾酒,label,HediffDef/Items_Cocktails.xml,def
+VBE_ConsumedCocktail.labelNoun,喝了鸡尾酒,labelNoun,HediffDef/Items_Cocktails.xml,def
+VBE_ConsumedCocktail.description,喝了一杯鸡尾酒，有可能提供灵感。,description,HediffDef/Items_Cocktails.xml,def
+VBE_SodaSyrup.label,汽水糖浆,label,ThingDef/Items_Musts.xml,def
+VBE_SodaSyrup.description,将柠檬酸和天然糖分一起煮成的粘稠液体。要用水稀释并打入二氧化碳后才能作为汽水饮用。,description,ThingDef/Items_Musts.xml,def
+VBE_AmbrandyMush.label,仙馐果糊,label,ThingDef/Items_Musts.xml,def
+VBE_AmbrandyMush.description,仙馐果捣碎成的果糊，需要放置一段时间自然成熟后才能开始蒸馏。,description,ThingDef/Items_Musts.xml,def
+VBE_AmbrandyMust.label,仙馐酒原浆,label,ThingDef/Items_Musts.xml,def
+VBE_AmbrandyMust.description,熟透的仙馐果糊。可以被蒸馏成成品酒。,description,ThingDef/Items_Musts.xml,def
+VBE_WhiskeyMash.label,威士忌原浆,label,ThingDef/Items_Musts.xml,def
+VBE_WhiskeyMash.description,散落着玉米淀粉的固液混合剂。可以被酿造成成品酒。,description,ThingDef/Items_Musts.xml,def
+VBE_TequilaMust.label,龙舌兰原浆,label,ThingDef/Items_Musts.xml,def
+VBE_TequilaMust.description,用龙舌兰汁和虫肉制作的稀薄的原浆。可以被酿造成成品酒。,description,ThingDef/Items_Musts.xml,def
+VBE_VodkaMash.label,伏特加原浆,label,ThingDef/Items_Musts.xml,def
+VBE_VodkaMash.description,浓稠的，混合着土豆淀粉的原浆。可以被酿造成成品酒。,description,ThingDef/Items_Musts.xml,def
+VBE_GinMush.label,琴酒原浆,label,ThingDef/Items_Musts.xml,def
+VBE_GinMush.description,由莓果汁制成的半透明原浆。可以被酿造成成品酒,description,ThingDef/Items_Musts.xml,def
+VBE_RawCoffee.label,咖啡豆,label,ThingDef/Items_Resource_RawPlant.xml,def
+VBE_RawCoffee.description,咖啡树果实的核，含有天然咖啡因，烘烤后会有一种浓香和微苦的味道。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VBE_RawTea.label,茶叶,label,ThingDef/Items_Resource_RawPlant.xml,def
+VBE_RawTea.description,茶树的叶子，能煮成散发着抚慰清香的茶水。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VBE_RawTobacco.label,烟草,label,ThingDef/Items_Resource_RawPlant.xml,def
+VBE_RawTobacco.description,烟草可以被轻松晒干并被卷成香烟，能给人以刺激。,description,ThingDef/Items_Resource_RawPlant.xml,def
+VBE_Cigarettes.label,香烟,label,ThingDef/Items_Smokes.xml,def
+VBE_Cigarettes.description,用烟草卷成的小筒。给人以刺激和欣快感，成瘾性很高。烟味在一开始会很受厌恶，但是当烟瘾加深后会越来越舒服。可以在手工点制作。,description,ThingDef/Items_Smokes.xml,def
+VBE_Cigarettes.ingestible.ingestCommandString,吸{0},ingestCommandString,ThingDef/Items_Smokes.xml,def
+VBE_Cigarettes.ingestible.ingestReportString,正在吸{0},ingestReportString,ThingDef/Items_Smokes.xml,def
+VBE_Cigars.label,雪茄烟,label,ThingDef/Items_Smokes.xml,def
+VBE_Cigars.description,干烟草塞在一个厚实的金箔外壳里面。雪茄烟长久以来就是一种奢侈品，常常仅供闪耀世界的精英们享用。雪茄烟一般还会用柑橘和香草调味。,description,ThingDef/Items_Smokes.xml,def
+VBE_Cigars.ingestible.ingestCommandString,吸{0},ingestCommandString,ThingDef/Items_Smokes.xml,def
+VBE_Cigars.ingestible.ingestReportString,正在吸{0},ingestReportString,ThingDef/Items_Smokes.xml,def
+VBE_TobaccoHigh.label,烟草沉醉,label,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoHigh.labelNoun,烟草沉醉,labelNoun,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoHigh.description,尼古丁进入血液，产生一种软绵绵的舒适感。,description,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoHigh.stages.0.label,吞云吐雾,label,ThoughtDef/Items_Smokes.xml,def
+VBE_TobaccoHigh.stages.0.description,不错的烟，让我很放松。,description,ThoughtDef/Items_Smokes.xml,def
+VBE_DeluxeTobaccoHigh.label,高级烟草沉醉,label,HediffDef/Items_Smokes.xml,def
+VBE_DeluxeTobaccoHigh.labelNoun,高级烟草沉醉,labelNoun,HediffDef/Items_Smokes.xml,def
+VBE_DeluxeTobaccoHigh.description,尼古丁进入血液，产生一种软绵绵的舒适感。,description,HediffDef/Items_Smokes.xml,def
+VBE_DeluxeTobaccoHigh.stages.0.label,奢侈体验,label,ThoughtDef/Items_Smokes.xml,def
+VBE_DeluxeTobaccoHigh.stages.0.description,抽雪茄有一种成功人士的味道了。,description,ThoughtDef/Items_Smokes.xml,def
+VBE_Tobacco.label,烟草,label,ChemicalDef/Items_Smokes.xml,def
+VBE_Chemical_Tobacco.label,烟草,label,NeedDef/Items_Smokes.xml,def
+VBE_Chemical_Tobacco.description,由于烟草成瘾，这个人需要定期服用烟草制品来避免戒断反应。,description,NeedDef/Items_Smokes.xml,def
+VBE_TobaccoTolerance.label,烟草耐受,label,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoTolerance.description,对烟草的长期耐受性。耐受性越严重，想达到和之前同样的效果所需要的烟草也就越多。,description,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoAddiction.label,烟草成瘾,label,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoAddiction.description,长期过量的摄取烟草已经造成了神经系统的适应。\n\n如果没有定期摄取合适剂量的烟草，戒断反应就会开始。长时间的戒断会迫使大脑适应并恢复到正常状态，从而戒除烟草成瘾。,description,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoAddiction.stages.1.label,戒断反应,label,HediffDef/Items_Smokes.xml,def
+VBE_TobaccoWithdrawal.stages.1.label,烟草戒断,label,ThoughtDef/Items_Smokes.xml,def
+VBE_TobaccoWithdrawal.stages.1.description,烟瘾犯了，就不能来几口吗？,description,ThoughtDef/Items_Smokes.xml,def
+VBE_Plant_Coffee.label,咖啡树,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VBE_Plant_Coffee.description,能结出红色莓果的热带低矮灌木。这些莓果的核就是咖啡豆，含有天然咖啡因，烘烤后会有一种浓香和微苦的味道。这是一个转基因的亚种，生长比原本的种类更快。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VBE_Plant_Tea.label,茶树,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VBE_Plant_Tea.description,多叶的低矮灌木，种植较为容易。古人发现它们可以被煮成散发着抚慰清香的茶水。这是一个转基因的亚种，生长比原本的种类更快。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VBE_Plant_Tobacco.label,烟草,label,ThingDef/Plants_Cultivated_Farm.xml,def
+VBE_Plant_Tobacco.description,小型的温带阔叶植物。烟草可以被轻松晒干并被卷成香烟，能给人以刺激。,description,ThingDef/Plants_Cultivated_Farm.xml,def
+VBE_DrankSoda.stages.0.label,糖分亢奋,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_DrankSoda.stages.0.description,我喝了一瓶甜到爆炸的汽水，不算高挡但也很舒心。,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_DrankTea.stages.0.label,品茶,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_DrankTea.stages.0.description,一小杯茶让我神清气爽。,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_TequilaAsIngredient.stages.0.label,喝了带有龙舌兰酒的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_TequilaAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_WhiskeyAsIngredient.stages.0.label,喝了带有威士忌的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_WhiskeyAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_VodkaAsIngredient.stages.0.label,喝了带有伏特加的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_VodkaAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_GinAsIngredient.stages.0.label,喝了带有琴酒的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_GinAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_AmbrandyAsIngredient.stages.0.label,喝了带有仙馐酒的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_AmbrandyAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_RBMeadAsIngredient.stages.0.label,喝了带有蜜酒的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_RBMeadAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_WineAsIngredient.stages.0.label,喝了带有红酒的鸡尾酒,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_WineAsIngredient.stages.0.description,好酒！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_ConsumedLuciferiumPowder.stages.0.label,食用了魔鬼素粉,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_ConsumedLuciferiumPowder.stages.0.description,好味！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_ConsumedGoStock.stages.0.label,食用了活力冻,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_ConsumedGoStock.stages.0.description,好味！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_ConsumedWakeupPowder.stages.0.label,食用了清醒粉,label,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_ConsumedWakeupPowder.stages.0.description,好味！,description,ThoughtDef/Thoughts_Memory_Drinking.xml,def
+VBE_DoBillsBar.label,在吧台调酒,label,WorkGiverDef/WorkGivers.xml,def
+VBE_DoBillsBar.verb,调酒,verb,WorkGiverDef/WorkGivers.xml,def
+VBE_DoBillsBar.gerund,调酒于,gerund,WorkGiverDef/WorkGivers.xml,def
+VBE_Caffeine.label,咖啡因,VBE_Caffeine.label,ChemicalDef/ChemicalDef.xml,def
+VBE_Tobacco.label,烟草,VBE_Tobacco.label,ChemicalDef/ChemicalDef.xml,def
+VBE_AmbrandyAsIngredient.description,喝了一杯原料含有仙馐酒的鸡尾酒。,VBE_AmbrandyAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_AmbrandyAsIngredient.label,喝了带仙馐酒的鸡尾酒,VBE_AmbrandyAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_AmbrandyInspiration.description,喝了一些仙馐酒。这种顶级美酒会提供艺术灵感。,VBE_AmbrandyInspiration.description,HediffDef/HediffDef.xml,def
+VBE_AmbrandyInspiration.label,仙馐酒启迪,VBE_AmbrandyInspiration.label,HediffDef/HediffDef.xml,def
+VBE_AmbrandyInspiration.labelNoun,仙馐酒启迪,VBE_AmbrandyInspiration.labelNoun,HediffDef/HediffDef.xml,def
+VBE_CaffeineAddiction.description,长期过量的摄取咖啡因已经造成了神经系统的适应。\n\n如果没有定期摄取合适剂量的咖啡因，戒断反应就会开始。长时间的戒断会迫使大脑适应并恢复到正常状态，从而戒除烟草咖啡因。,VBE_CaffeineAddiction.description,HediffDef/HediffDef.xml,def
+VBE_CaffeineAddiction.label,咖啡因成瘾,VBE_CaffeineAddiction.label,HediffDef/HediffDef.xml,def
+VBE_CaffeineAddiction.stages.1.label,戒断反应,VBE_CaffeineAddiction.stages.1.label,HediffDef/HediffDef.xml,def
+VBE_CaffeineTolerance.description,对咖啡因的长期耐受性。耐受性越严重，想达到和之前同样的效果所需要的咖啡因也就越多。,VBE_CaffeineTolerance.description,HediffDef/HediffDef.xml,def
+VBE_CaffeineTolerance.label,咖啡因耐受,VBE_CaffeineTolerance.label,HediffDef/HediffDef.xml,def
+VBE_ConsumedCocktail.description,喝了一杯鸡尾酒，有可能提供灵感。,VBE_ConsumedCocktail.description,HediffDef/HediffDef.xml,def
+VBE_ConsumedCocktail.label,喝了鸡尾酒,VBE_ConsumedCocktail.label,HediffDef/HediffDef.xml,def
+VBE_ConsumedCocktail.labelNoun,喝了鸡尾酒,VBE_ConsumedCocktail.labelNoun,HediffDef/HediffDef.xml,def
+VBE_ConsumedGoStock.description,活力水做成的胶状块，能被快速消化。浓度极低，因此止痛效果不高，战斗加成也会更温和。,VBE_ConsumedGoStock.description,HediffDef/HediffDef.xml,def
+VBE_ConsumedGoStock.label,食用了活力冻,VBE_ConsumedGoStock.label,HediffDef/HediffDef.xml,def
+VBE_ConsumedLuciferiumPowder.description,魔鬼素磨成的粉。浓度极低，因此不会治愈任何伤口，但可以恢复精力。,VBE_ConsumedLuciferiumPowder.description,HediffDef/HediffDef.xml,def
+VBE_ConsumedLuciferiumPowder.label,食用了魔鬼素粉,VBE_ConsumedLuciferiumPowder.label,HediffDef/HediffDef.xml,def
+VBE_ConsumedWakeupPowder.description,用清醒丸磨成的粉，非常甜，可以作为砂糖使用。浓度极低，因此刺激性不强。虽然没有成瘾性，但依旧有可能引发心脏病。,VBE_ConsumedWakeupPowder.description,HediffDef/HediffDef.xml,def
+VBE_ConsumedWakeupPowder.label,食用了清醒粉,VBE_ConsumedWakeupPowder.label,HediffDef/HediffDef.xml,def
+VBE_DeluxeTobaccoHigh.description,尼古丁进入血液，产生一种软绵绵的舒适感。,VBE_DeluxeTobaccoHigh.description,HediffDef/HediffDef.xml,def
+VBE_DeluxeTobaccoHigh.label,高级烟草沉醉,VBE_DeluxeTobaccoHigh.label,HediffDef/HediffDef.xml,def
+VBE_DeluxeTobaccoHigh.labelNoun,高级烟草沉醉,VBE_DeluxeTobaccoHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_DoubleWhiskeyHigh.description,喝了一些双重威士忌。增加20%的工作速率和议价能力。,VBE_DoubleWhiskeyHigh.description,HediffDef/HediffDef.xml,def
+VBE_DoubleWhiskeyHigh.label,双重威士忌醉酒,VBE_DoubleWhiskeyHigh.label,HediffDef/HediffDef.xml,def
+VBE_DoubleWhiskeyHigh.labelNoun,双重威士忌醉酒,VBE_DoubleWhiskeyHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_DrankSoda.description,大量糖分涌入血管，令人动力十足。在5小时内增加10%的操作能力。,VBE_DrankSoda.description,HediffDef/HediffDef.xml,def
+VBE_DrankSoda.label,喝了汽水,VBE_DrankSoda.label,HediffDef/HediffDef.xml,def
+VBE_DrankTea.description,喝了一杯茶，其中天然的鞣质能够强化新陈代谢，驱除困意。5小时内增加15%的免疫增加速率并减少10%的疲劳速率。,VBE_DrankTea.description,HediffDef/HediffDef.xml,def
+VBE_DrankTea.label,喝了茶,VBE_DrankTea.label,HediffDef/HediffDef.xml,def
+VBE_EnergyDrinkCrash.description,能量饮料效果结束后很难受的反噬。,VBE_EnergyDrinkCrash.description,HediffDef/HediffDef.xml,def
+VBE_EnergyDrinkCrash.label,能量饮料虚弱,VBE_EnergyDrinkCrash.label,HediffDef/HediffDef.xml,def
+VBE_EnergyDrinkCrash.labelNoun,能量饮料虚弱,VBE_EnergyDrinkCrash.labelNoun,HediffDef/HediffDef.xml,def
+VBE_EnergyDrinkHigh.description,能量饮料能迅速回复精力并增加移动速度，但在时间过后会更加虚弱。,VBE_EnergyDrinkHigh.description,HediffDef/HediffDef.xml,def
+VBE_EnergyDrinkHigh.label,能量饮料亢奋,VBE_EnergyDrinkHigh.label,HediffDef/HediffDef.xml,def
+VBE_EnergyDrinkHigh.labelNoun,能量饮料亢奋,VBE_EnergyDrinkHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_GinAsIngredient.description,喝了一杯原料含有琴酒的鸡尾酒。,VBE_GinAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_GinAsIngredient.label,喝了带琴酒的鸡尾酒,VBE_GinAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_GinHigh.description,喝了一些琴酒。增加社交效果。,VBE_GinHigh.description,HediffDef/HediffDef.xml,def
+VBE_GinHigh.label,琴酒醉酒,VBE_GinHigh.label,HediffDef/HediffDef.xml,def
+VBE_GinHigh.labelNoun,琴酒醉酒,VBE_GinHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_GinHigh.stages.0.label,暖和,VBE_GinHigh.stages.0.label,HediffDef/HediffDef.xml,def
+VBE_GinHigh.stages.1.label,微醺,VBE_GinHigh.stages.1.label,HediffDef/HediffDef.xml,def
+VBE_GinHigh.stages.2.label,飄飄然,VBE_GinHigh.stages.2.label,HediffDef/HediffDef.xml,def
+VBE_GinHigh.stages.3.label,酩酊大醉,VBE_GinHigh.stages.3.label,HediffDef/HediffDef.xml,def
+VBE_GinHigh.stages.4.label,昏醉不醒,VBE_GinHigh.stages.4.label,HediffDef/HediffDef.xml,def
+VBE_HotCoffeeHigh.description,喝了一杯咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加15%的学习效率并减少15%的疲劳速率。热咖啡能缓和失温症。,VBE_HotCoffeeHigh.description,HediffDef/HediffDef.xml,def
+VBE_HotCoffeeHigh.label,热咖啡亢奋,VBE_HotCoffeeHigh.label,HediffDef/HediffDef.xml,def
+VBE_HotCoffeeHigh.labelNoun,热咖啡亢奋,VBE_HotCoffeeHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_IcedCoffeeHigh.description,喝了一杯咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加15%的学习效率并减少15%的疲劳速率。冰咖啡能缓和中暑。,VBE_IcedCoffeeHigh.description,HediffDef/HediffDef.xml,def
+VBE_IcedCoffeeHigh.label,冰咖啡亢奋,VBE_IcedCoffeeHigh.label,HediffDef/HediffDef.xml,def
+VBE_IcedCoffeeHigh.labelNoun,冰咖啡亢奋,VBE_IcedCoffeeHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_RBMeadAsIngredient.description,喝了一杯原料含有蜂蜜酒的鸡尾酒。,VBE_RBMeadAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_RBMeadAsIngredient.label,喝了带蜂蜜酒的鸡尾酒,VBE_RBMeadAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_TequilaAsIngredient.description,喝了一杯原料含有龙舌兰酒的鸡尾酒。增加15%的驯服几率。,VBE_TequilaAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_TequilaAsIngredient.label,喝了带龙舌兰酒的鸡尾酒,VBE_TequilaAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.description,喝了一些龙舌兰酒。能够随着醉酒程度强化射击能力。,VBE_TequilaHigh.description,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.label,龙舌兰酒醉酒,VBE_TequilaHigh.label,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.labelNoun,龙舌兰酒醉酒,VBE_TequilaHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.stages.0.label,暖和,VBE_TequilaHigh.stages.0.label,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.stages.1.label,微醺,VBE_TequilaHigh.stages.1.label,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.stages.2.label,飘飘然,VBE_TequilaHigh.stages.2.label,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.stages.3.label,酩酊大醉,VBE_TequilaHigh.stages.3.label,HediffDef/HediffDef.xml,def
+VBE_TequilaHigh.stages.4.label,昏醉不醒,VBE_TequilaHigh.stages.4.label,HediffDef/HediffDef.xml,def
+VBE_TobaccoAddiction.description,长期过量的摄取烟草已经造成了神经系统的适应。\n\n如果没有定期摄取合适剂量的烟草，戒断反应就会开始。长时间的戒断会迫使大脑适应并恢复到正常状态，从而戒除烟草成瘾。,VBE_TobaccoAddiction.description,HediffDef/HediffDef.xml,def
+VBE_TobaccoAddiction.label,烟草成瘾,VBE_TobaccoAddiction.label,HediffDef/HediffDef.xml,def
+VBE_TobaccoAddiction.stages.1.label,戒断反应,VBE_TobaccoAddiction.stages.1.label,HediffDef/HediffDef.xml,def
+VBE_TobaccoHigh.description,尼古丁进入血液，产生一种软绵绵的舒适感。,VBE_TobaccoHigh.description,HediffDef/HediffDef.xml,def
+VBE_TobaccoHigh.label,烟草沉醉,VBE_TobaccoHigh.label,HediffDef/HediffDef.xml,def
+VBE_TobaccoHigh.labelNoun,烟草沉醉,VBE_TobaccoHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_TobaccoTolerance.description,对烟草的长期耐受性。耐受性越严重，想达到和之前同样的效果所需要的烟草也就越多。,VBE_TobaccoTolerance.description,HediffDef/HediffDef.xml,def
+VBE_TobaccoTolerance.label,烟草耐受,VBE_TobaccoTolerance.label,HediffDef/HediffDef.xml,def
+VBE_VodkaAsIngredient.description,喝了一杯原料含有伏特加的鸡尾酒。增加20%的闪避几率。,VBE_VodkaAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_VodkaAsIngredient.label,喝了带伏特加的鸡尾酒,VBE_VodkaAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.description,喝了一些伏特加。随着醉酒程度强化近战能力。,VBE_VodkaHigh.description,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.label,伏特加醉酒,VBE_VodkaHigh.label,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.labelNoun,伏特加醉酒,VBE_VodkaHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.stages.0.label,暖和,VBE_VodkaHigh.stages.0.label,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.stages.1.label,微醺,VBE_VodkaHigh.stages.1.label,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.stages.2.label,飘飘然,VBE_VodkaHigh.stages.2.label,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.stages.3.label,酩酊大醉,VBE_VodkaHigh.stages.3.label,HediffDef/HediffDef.xml,def
+VBE_VodkaHigh.stages.4.label,昏醉不醒,VBE_VodkaHigh.stages.4.label,HediffDef/HediffDef.xml,def
+VBE_WhiskeyAsIngredient.description,喝了一杯原料含有威士忌的鸡尾酒。增加射击精度。,VBE_WhiskeyAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_WhiskeyAsIngredient.label,喝了带威士忌的鸡尾酒,VBE_WhiskeyAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_WhiskeyHigh.description,喝了一些威士忌。增加15%的工作速率。,VBE_WhiskeyHigh.description,HediffDef/HediffDef.xml,def
+VBE_WhiskeyHigh.label,威士忌醉酒,VBE_WhiskeyHigh.label,HediffDef/HediffDef.xml,def
+VBE_WhiskeyHigh.labelNoun,威士忌醉酒,VBE_WhiskeyHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_WineAsIngredient.description,喝了一杯原料含有葡萄酒的鸡尾酒。感觉不适。,VBE_WineAsIngredient.description,HediffDef/HediffDef.xml,def
+VBE_WineAsIngredient.label,喝了带葡萄酒的鸡尾酒,VBE_WineAsIngredient.label,HediffDef/HediffDef.xml,def
+VBE_Chemical_Caffeine.description,由于烟草成瘾，这个人需要定期服用咖啡因饮料来避免戒断反应。,VBE_Chemical_Caffeine.description,NeedDef/NeedDef.xml,def
+VBE_Chemical_Caffeine.label,咖啡因,VBE_Chemical_Caffeine.label,NeedDef/NeedDef.xml,def
+VBE_Chemical_Tobacco.description,由于烟草成瘾，这个人需要定期服用烟草制品来避免戒断反应。,VBE_Chemical_Tobacco.description,NeedDef/NeedDef.xml,def
+VBE_Chemical_Tobacco.label,烟草,VBE_Chemical_Tobacco.label,NeedDef/NeedDef.xml,def
+VBE_AmbrandyMustToAmbrandy.description,将 1 瓶安布兰迪葡萄汁变成 3 瓶安布兰迪葡萄酒。,VBE_AmbrandyMustToAmbrandy.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_AmbrandyMustToAmbrandy.label,将龙涎香发酵成龙涎香,VBE_AmbrandyMustToAmbrandy.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_GinMushToGin.description,将 25 杜松子酒糊变成 25 杜松子酒。,VBE_GinMushToGin.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_GinMushToGin.label,将杜松子酒糊发酵成杜松子酒,VBE_GinMushToGin.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_SyrupToSoda.description,将 25 糖浆变成 25 苏打水。,VBE_SyrupToSoda.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_SyrupToSoda.label,将糖浆变成苏打水,VBE_SyrupToSoda.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_TequilaMustToTequila.description,将 25 瓶龙舌兰酒变成 25 瓶龙舌兰酒。,VBE_TequilaMustToTequila.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_TequilaMustToTequila.label,将龙舌兰酒发酵成龙舌兰酒,VBE_TequilaMustToTequila.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_VodkaMashToVodka.description,将 25 伏特加泥变成 25 伏特加。,VBE_VodkaMashToVodka.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_VodkaMashToVodka.label,将伏特加酒发酵成伏特加酒,VBE_VodkaMashToVodka.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_WhiskeyMashToWhiskey.description,将 50 份威士忌糊变成 50 份威士忌。,VBE_WhiskeyMashToWhiskey.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_WhiskeyMashToWhiskey.label,将威士忌醪发酵成威士忌,VBE_WhiskeyMashToWhiskey.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_WhiskeyToDoubleWhiskey.description,将 50 瓶威士忌变成 50 瓶双份威士忌。,VBE_WhiskeyToDoubleWhiskey.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_WhiskeyToDoubleWhiskey.label,将威士忌发酵成双重威士忌,VBE_WhiskeyToDoubleWhiskey.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VBE_AmbrosiaMush.description,将仙馐果捣碎成果糊，需要放置一段时间自然成熟后才能开始蒸馏。,VBE_AmbrosiaMush.description,RecipeDef/RecipeDef.xml,def
+VBE_AmbrosiaMush.jobString,正在制作仙馐果糊,VBE_AmbrosiaMush.jobString,RecipeDef/RecipeDef.xml,def
+VBE_AmbrosiaMush.label,制作仙馐果糊,VBE_AmbrosiaMush.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCigarettes.description,把烟草卷在纸里面做成香烟。,VBE_MakeCigarettes.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCigarettes.jobString,正在制作香烟,VBE_MakeCigarettes.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCigarettes.label,制作香烟,VBE_MakeCigarettes.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCigars.description,将干烟草塞在一个厚实的金箔外壳里面，做成雪茄烟。,VBE_MakeCigars.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCigars.jobString,正在制作雪茄烟,VBE_MakeCigars.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCigars.label,制作雪茄烟,VBE_MakeCigars.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailFine.description,将多种材料精心混合，制作一杯相对精致的鸡尾酒。,VBE_MakeCocktailFine.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailFine.ingredients.0.filter.customSummary,简单或奢华的烈酒,VBE_MakeCocktailFine.ingredients.0.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailFine.ingredients.1.filter.customSummary,非酒精饮料,VBE_MakeCocktailFine.ingredients.1.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailFine.jobString,正在调制精致鸡尾酒,VBE_MakeCocktailFine.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailFine.label,调制精致鸡尾酒,VBE_MakeCocktailFine.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailLavish.description,将很多种材料精心调配，冷藏并认真摇匀制作一杯奢侈的鸡尾酒。,VBE_MakeCocktailLavish.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailLavish.ingredients.0.filter.customSummary,简单的精神,VBE_MakeCocktailLavish.ingredients.0.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailLavish.ingredients.1.filter.customSummary,奢侈烈酒,VBE_MakeCocktailLavish.ingredients.1.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailLavish.ingredients.2.filter.customSummary,非酒精饮料,VBE_MakeCocktailLavish.ingredients.2.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailLavish.jobString,正在调制奢侈鸡尾酒,VBE_MakeCocktailLavish.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailLavish.label,调制奢侈鸡尾酒,VBE_MakeCocktailLavish.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailSimple.description,用少许材料调制一杯简单的鸡尾酒。,VBE_MakeCocktailSimple.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailSimple.ingredients.0.filter.customSummary,简单的精神,VBE_MakeCocktailSimple.ingredients.0.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailSimple.ingredients.1.filter.customSummary,非酒精饮料,VBE_MakeCocktailSimple.ingredients.1.filter.customSummary,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailSimple.jobString,正在调制简单鸡尾酒,VBE_MakeCocktailSimple.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCocktailSimple.label,调制简单鸡尾酒,VBE_MakeCocktailSimple.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCoffee.description,制作一份浓厚味苦的咖啡饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。,VBE_MakeCoffee.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCoffee.jobString,正在制作咖啡,VBE_MakeCoffee.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCoffee.label,制作咖啡,VBE_MakeCoffee.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeEnergyDrink.description,制作一份酸苦的发泡饮料。大量的糖和咖啡因会短时间内增加身体机能，但在那之后会倍加虚弱。有核辐射一般的回味。,VBE_MakeEnergyDrink.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeEnergyDrink.jobString,正在制作能量饮料,VBE_MakeEnergyDrink.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeEnergyDrink.label,制作能量饮料,VBE_MakeEnergyDrink.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeGinMush.description,将莓果榨汁，制作一份半透明的原浆，以备酿造。,VBE_MakeGinMush.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeGinMush.jobString,正在制作琴酒原浆,VBE_MakeGinMush.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeGinMush.label,制作琴酒原浆,VBE_MakeGinMush.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeSodaSyrup.description,用天然果汁和玉米里的果糖来制作糖浆。,VBE_MakeSodaSyrup.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeSodaSyrup.jobString,正在制作汽水糖浆,VBE_MakeSodaSyrup.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeSodaSyrup.label,制作汽水糖浆（果糖）,VBE_MakeSodaSyrup.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeTea.description,将茶叶浸入开水，制作一份茶。,VBE_MakeTea.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeTea.jobString,正在制作茶,VBE_MakeTea.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeTea.label,制作茶,VBE_MakeTea.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeTequilaMust.description,用龙舌兰汁和虫肉制作一份稀薄的原浆，以备酿造。,VBE_MakeTequilaMust.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeTequilaMust.jobString,正在制作龙舌兰酒原浆,VBE_MakeTequilaMust.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeTequilaMust.label,制作龙舌兰酒原浆,VBE_MakeTequilaMust.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeVodkaMash.description,制作一份浓稠的，混合着土豆淀粉的原浆，以备酿造。,VBE_MakeVodkaMash.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeVodkaMash.jobString,正在制作伏特加原浆,VBE_MakeVodkaMash.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeVodkaMash.label,制作伏特加原浆,VBE_MakeVodkaMash.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeWhiskeyMash.description,将玉米碎成糊状，制成散落着玉米淀粉的固液混合剂，以备酿造。,VBE_MakeWhiskeyMash.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeWhiskeyMash.jobString,正在制作威士忌原浆,VBE_MakeWhiskeyMash.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeWhiskeyMash.label,制作威士忌原浆（玉米）,VBE_MakeWhiskeyMash.label,RecipeDef/RecipeDef.xml,def
+VBE_MixJuice.description,将水果榨汁，制作一份简单的果汁。,VBE_MixJuice.description,RecipeDef/RecipeDef.xml,def
+VBE_MixJuice.jobString,正在榨果汁,VBE_MixJuice.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MixJuice.label,榨果汁,VBE_MixJuice.label,RecipeDef/RecipeDef.xml,def
+VBE_LiquorBrewing.description,允许用蒸馏法酿造度数更高的烈酒。,VBE_LiquorBrewing.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.0,subject->炼酒术,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.1,subject_story->复苏了古代的蒸馏之法，将酒精炼成能一口暖和全身的神奇饮料,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.2,subject_story->让酿酒从简单的发酵变成了一门复杂的手艺，创造出口味无比深邃的酒饮,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.3,subject_story->开发出了工匠精神的最后遗产，每一滴酒都诉说了它的故事,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.4,subject_gerund->将酒的精华呈现在你的面前,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.generalRules.rulesStrings.5,subject_gerund->在酒吧工作台上打造令人着迷的灵丹妙药，将传统与创新融为一体,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_LiquorBrewing.label,烈酒酿造,VBE_LiquorBrewing.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.description,更先进的知识酿酒，可以使用工业机器蒸馏和装瓶饮料。允许调酒台来调配鸡尾酒。,VBE_MixologyResearch.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.0,subject->酒香的共鸣,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.1,subject_story->研发出了调酒的技术，将科学与艺术的结晶浓缩成杯中的一小口,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.2,subject_story->让饮料不再单调，让吧台变成舞台,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.3,subject_story->造出了一台机器，专门用来调酒装瓶，让每一杯都成为独一无二的杰作,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.generalRules.rulesStrings.4,subject_story->成为了鸡尾酒的先驱，做出的不仅是酒，更是生活的酸甜苦辣,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_MixologyResearch.label,调酒,VBE_MixologyResearch.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VCE_Brewing.label,酿造扩展,VCE_Brewing.label,ResearchTabDef/ResearchTabDef.xml,def
+VBE_Drinks.label,饮料,VBE_Drinks.label,ThingCategoryDef/ThingCategoryDef.xml,def
+VBE_DrinksLuxurySpirits.label,奢侈酒,VBE_DrinksLuxurySpirits.label,ThingCategoryDef/ThingCategoryDef.xml,def
+VBE_DrinksNonAlcoholic.label,非酒精饮料,VBE_DrinksNonAlcoholic.label,ThingCategoryDef/ThingCategoryDef.xml,def
+VBE_DrinksSimpleSpirits.label,简易酒,VBE_DrinksSimpleSpirits.label,ThingCategoryDef/ThingCategoryDef.xml,def
+VBE_Musts.label,原浆,VBE_Musts.label,ThingCategoryDef/ThingCategoryDef.xml,def
+VBE_Ambrandy.description,"龙涎香也被称为“液体阳光”，是一种经过两次发酵的最高品质蒸馏酒。众所周知，闪闪发光的世界贵族会派遣整个私人民兵协助运送奇异的瓶子。
+
+除了味道鲜美到让人落泪之外，研究发现，这种酒在陈年后会对人类大脑以艺术创造力和表达能力而闻名的部分产生更大的刺激，同时也会削弱大脑控制的部分
+
+就连瓶子本身也很美丽，当受到哪怕是最微小的浅金色斑点的撞击时，都会看到在里面的液体中跳舞，就像篝火中升起的余烬一样。虽然龙涎香可以混合到鸡尾酒中，但少数有幸喝过它的人表示，单独饮用龙涎香效果最好。",VBE_Ambrandy.description,ThingDef/ThingDef.xml,def
+VBE_Ambrandy.ingestible.ingestCommandString,喝{0},VBE_Ambrandy.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Ambrandy.ingestible.ingestReportString,饮酒 {0}。,VBE_Ambrandy.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Ambrandy.label,龙涎香,VBE_Ambrandy.label,ThingDef/ThingDef.xml,def
+VBE_AmbrandyDistillery.description,一个外壳镀金的高精度蒸馏机，专门用于蒸馏仙馐酒。,VBE_AmbrandyDistillery.description,ThingDef/ThingDef.xml,def
+VBE_AmbrandyDistillery.label,仙馐酒蒸馏机,VBE_AmbrandyDistillery.label,ThingDef/ThingDef.xml,def
+VBE_AmbrandyMush.description,仙馐果捣碎成的果糊，需要放置一段时间自然成熟后才能开始蒸馏。,VBE_AmbrandyMush.description,ThingDef/ThingDef.xml,def
+VBE_AmbrandyMush.label,仙馐果糊,VBE_AmbrandyMush.label,ThingDef/ThingDef.xml,def
+VBE_AmbrandyMust.description,熟透的仙馐果糊。可以被蒸馏成成品酒。,VBE_AmbrandyMust.description,ThingDef/ThingDef.xml,def
+VBE_AmbrandyMust.label,仙馐酒原浆,VBE_AmbrandyMust.label,ThingDef/ThingDef.xml,def
+VBE_Bar.description,一个华丽的柜台，配有各式用来调配饮料的容器的工具。冰柜，龙头，水管和碳酸化器，让使用者的工作效率比用传统酿造台更高。,VBE_Bar.description,ThingDef/ThingDef.xml,def
+VBE_Bar.label,调酒台,VBE_Bar.label,ThingDef/ThingDef.xml,def
+VBE_Cigarettes.description,用烟草卷成的小筒。给人以刺激和欣快感，成瘾性很高。烟味在一开始会很受厌恶，但是当烟瘾加深后会越来越舒服。可以在手工点制作。,VBE_Cigarettes.description,ThingDef/ThingDef.xml,def
+VBE_Cigarettes.ingestible.ingestCommandString,吸{0},VBE_Cigarettes.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Cigarettes.ingestible.ingestReportString,正在吸{0},VBE_Cigarettes.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Cigarettes.label,香烟,VBE_Cigarettes.label,ThingDef/ThingDef.xml,def
+VBE_Cigars.description,干烟草塞在一个厚实的金箔外壳里面。雪茄烟长久以来就是一种奢侈品，常常仅供闪耀世界的精英们享用。雪茄烟一般还会用柑橘和香草调味。,VBE_Cigars.description,ThingDef/ThingDef.xml,def
+VBE_Cigars.ingestible.ingestCommandString,吸{0},VBE_Cigars.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Cigars.ingestible.ingestReportString,正在吸{0},VBE_Cigars.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Cigars.label,雪茄烟,VBE_Cigars.label,ThingDef/ThingDef.xml,def
+VBE_DoubleWhiskey.description,将威士忌双重酿造后的产物。口感更加浓郁，更不刺激。延长的酿造时间抬高了威士忌的档次。,VBE_DoubleWhiskey.description,ThingDef/ThingDef.xml,def
+VBE_DoubleWhiskey.ingestible.ingestCommandString,喝{0},VBE_DoubleWhiskey.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_DoubleWhiskey.ingestible.ingestReportString,正在喝{0},VBE_DoubleWhiskey.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_DoubleWhiskey.label,双重威士忌,VBE_DoubleWhiskey.label,ThingDef/ThingDef.xml,def
+VBE_EnergyDrink.description,酸苦的发泡饮料。大量的糖和咖啡因会短时间内增加身体机能，但在那之后会倍加虚弱。有核辐射一般的回味。,VBE_EnergyDrink.description,ThingDef/ThingDef.xml,def
+VBE_EnergyDrink.ingestible.ingestCommandString,喝{0},VBE_EnergyDrink.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_EnergyDrink.ingestible.ingestReportString,正在喝{0},VBE_EnergyDrink.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_EnergyDrink.label,能量饮料,VBE_EnergyDrink.label,ThingDef/ThingDef.xml,def
+VBE_FineCocktail.description,将多种材料精心混合，制作的相对精致的鸡尾酒。,VBE_FineCocktail.description,ThingDef/ThingDef.xml,def
+VBE_FineCocktail.label,精致鸡尾酒,VBE_FineCocktail.label,ThingDef/ThingDef.xml,def
+VBE_Gin.description,无色温和的酒，有橡木一般的芳香和淡淡的果味。这种烈酒会给人以高度的愉悦感。,VBE_Gin.description,ThingDef/ThingDef.xml,def
+VBE_Gin.ingestible.ingestCommandString,喝{0},VBE_Gin.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Gin.ingestible.ingestReportString,正在喝{0},VBE_Gin.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Gin.label,琴酒,VBE_Gin.label,ThingDef/ThingDef.xml,def
+VBE_GinMush.description,由莓果汁制成的半透明原浆。可以被酿造成成品酒,VBE_GinMush.description,ThingDef/ThingDef.xml,def
+VBE_GinMush.label,琴酒原浆,VBE_GinMush.label,ThingDef/ThingDef.xml,def
+VBE_GinStill.description,一个金属的工业蒸馏装置，用于净化并发酵琴酒。这个金属装置对温度环境的适应性很强。,VBE_GinStill.description,ThingDef/ThingDef.xml,def
+VBE_GinStill.label,琴酒蒸馏器,VBE_GinStill.label,ThingDef/ThingDef.xml,def
+VBE_GourmetCocktail.description,连玻璃的温度，搅拌的工具，调色与装点的材料都考虑在内。多方元素细致入微地精炼至完美，最终制成的豪华的鸡尾酒。,VBE_GourmetCocktail.description,ThingDef/ThingDef.xml,def
+VBE_GourmetCocktail.label,豪华鸡尾酒,VBE_GourmetCocktail.label,ThingDef/ThingDef.xml,def
+VBE_HotCoffee.description,浓厚味苦的饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。,VBE_HotCoffee.description,ThingDef/ThingDef.xml,def
+VBE_HotCoffee.ingestible.ingestCommandString,喝{0},VBE_HotCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_HotCoffee.ingestible.ingestReportString,正在喝{0},VBE_HotCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_HotCoffee.label,热咖啡,VBE_HotCoffee.label,ThingDef/ThingDef.xml,def
+VBE_IceCoffee.description,冰镇过的咖啡，浓厚味苦的饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。,VBE_IceCoffee.description,ThingDef/ThingDef.xml,def
+VBE_IceCoffee.ingestible.ingestCommandString,喝{0},VBE_IceCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_IceCoffee.ingestible.ingestReportString,正在喝{0},VBE_IceCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_IceCoffee.label,冰咖啡,VBE_IceCoffee.label,ThingDef/ThingDef.xml,def
+VBE_Juice.description,由单种或多种水果榨的汁。果汁可以作为很多饮料的原料。虽然营养不如生水果，但是果汁更加容易储藏和运输。,VBE_Juice.description,ThingDef/ThingDef.xml,def
+VBE_Juice.label,果汁,VBE_Juice.label,ThingDef/ThingDef.xml,def
+VBE_LavishCocktail.description,将很多种材料精心调配，冷藏并认真摇匀制作的奢侈的鸡尾酒。,VBE_LavishCocktail.description,ThingDef/ThingDef.xml,def
+VBE_LavishCocktail.label,奢侈鸡尾酒,VBE_LavishCocktail.label,ThingDef/ThingDef.xml,def
+VBE_Plant_Coffee.description,能结出红色莓果的热带低矮灌木。这些莓果的核就是咖啡豆，含有天然咖啡因，烘烤后会有一种浓香和微苦的味道。这是一个转基因的亚种，生长比原本的种类更快。,VBE_Plant_Coffee.description,ThingDef/ThingDef.xml,def
+VBE_Plant_Coffee.label,咖啡树,VBE_Plant_Coffee.label,ThingDef/ThingDef.xml,def
+VBE_Plant_Tea.description,多叶的低矮灌木，种植较为容易。古人发现它们可以被煮成散发着抚慰清香的茶水。这是一个转基因的亚种，生长比原本的种类更快。,VBE_Plant_Tea.description,ThingDef/ThingDef.xml,def
+VBE_Plant_Tea.label,茶树,VBE_Plant_Tea.label,ThingDef/ThingDef.xml,def
+VBE_Plant_Tobacco.description,小型的温带阔叶植物。烟草可以被轻松晒干并被卷成香烟，能给人以刺激。,VBE_Plant_Tobacco.description,ThingDef/ThingDef.xml,def
+VBE_Plant_Tobacco.label,烟草,VBE_Plant_Tobacco.label,ThingDef/ThingDef.xml,def
+VBE_RawCoffee.description,咖啡树果实的核，含有天然咖啡因，烘烤后会有一种浓香和微苦的味道。,VBE_RawCoffee.description,ThingDef/ThingDef.xml,def
+VBE_RawCoffee.label,咖啡豆,VBE_RawCoffee.label,ThingDef/ThingDef.xml,def
+VBE_RawTea.description,茶树的叶子，能煮成散发着抚慰清香的茶水。,VBE_RawTea.description,ThingDef/ThingDef.xml,def
+VBE_RawTea.label,茶叶,VBE_RawTea.label,ThingDef/ThingDef.xml,def
+VBE_RawTobacco.description,烟草可以被轻松晒干并被卷成香烟，能给人以刺激。,VBE_RawTobacco.description,ThingDef/ThingDef.xml,def
+VBE_RawTobacco.label,烟草,VBE_RawTobacco.label,ThingDef/ThingDef.xml,def
+VBE_SimpleCocktail.description,用少许材料调制的简单的鸡尾酒。,VBE_SimpleCocktail.description,ThingDef/ThingDef.xml,def
+VBE_SimpleCocktail.label,简单鸡尾酒,VBE_SimpleCocktail.label,ThingDef/ThingDef.xml,def
+VBE_Soda.description,酸甜的发泡饮料。营养未必丰富，但是气泡的刺激以及大量糖分会让人容光焕发。,VBE_Soda.description,ThingDef/ThingDef.xml,def
+VBE_Soda.ingestible.ingestCommandString,喝{0},VBE_Soda.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Soda.ingestible.ingestReportString,正在喝{0},VBE_Soda.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Soda.label,汽水,VBE_Soda.label,ThingDef/ThingDef.xml,def
+VBE_SodaFountain.description,一个整合多项功能的汽水机。糖浆被水稀释，打入二氧化碳再被冰镇，装瓶。,VBE_SodaFountain.description,ThingDef/ThingDef.xml,def
+VBE_SodaFountain.label,汽水机,VBE_SodaFountain.label,ThingDef/ThingDef.xml,def
+VBE_SodaSyrup.description,将柠檬酸和天然糖分一起煮成的粘稠液体。要用水稀释并打入二氧化碳后才能作为汽水饮用。,VBE_SodaSyrup.description,ThingDef/ThingDef.xml,def
+VBE_SodaSyrup.label,汽水糖浆,VBE_SodaSyrup.label,ThingDef/ThingDef.xml,def
+VBE_Tea.description,将茶叶浸入开水做成的茶水。茶的味道从酸到苦不一。,VBE_Tea.description,ThingDef/ThingDef.xml,def
+VBE_Tea.ingestible.ingestCommandString,喝{0},VBE_Tea.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Tea.ingestible.ingestReportString,正在喝{0},VBE_Tea.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Tea.label,茶,VBE_Tea.label,ThingDef/ThingDef.xml,def
+VBE_Tequila.description,用龙舌兰汁酿的酒，深受荒野强盗和商人的喜爱。瓶底会有一块蛋白沉积物，它被视为好运的象征。能够随着醉酒程度强化射击能力。,VBE_Tequila.description,ThingDef/ThingDef.xml,def
+VBE_Tequila.ingestible.ingestCommandString,喝{0},VBE_Tequila.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Tequila.ingestible.ingestReportString,正在喝{0},VBE_Tequila.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Tequila.label,龙舌兰酒,VBE_Tequila.label,ThingDef/ThingDef.xml,def
+VBE_TequilaBarrel.description,一个带着小型蒸馏装置的发酵桶，适合储藏在开了暖气的沙龙柜台后，但不能淋雨。,VBE_TequilaBarrel.description,ThingDef/ThingDef.xml,def
+VBE_TequilaBarrel.label,龙舌兰酒发酵桶,VBE_TequilaBarrel.label,ThingDef/ThingDef.xml,def
+VBE_TequilaMust.description,用龙舌兰汁和虫肉制作的稀薄的原浆。可以被酿造成成品酒。,VBE_TequilaMust.description,ThingDef/ThingDef.xml,def
+VBE_TequilaMust.label,龙舌兰原浆,VBE_TequilaMust.label,ThingDef/ThingDef.xml,def
+VBE_Vodka.description,透明无味的酒，用土豆酿造。非常适合混在鸡尾酒中，也可以壮人胆。,VBE_Vodka.description,ThingDef/ThingDef.xml,def
+VBE_Vodka.ingestible.ingestCommandString,喝{0},VBE_Vodka.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Vodka.ingestible.ingestReportString,正在喝{0},VBE_Vodka.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Vodka.label,伏特加,VBE_Vodka.label,ThingDef/ThingDef.xml,def
+VBE_VodkaDrum.description,一个便宜的密封水桶，用于短期发酵。,VBE_VodkaDrum.description,ThingDef/ThingDef.xml,def
+VBE_VodkaDrum.label,伏特加发酵桶,VBE_VodkaDrum.label,ThingDef/ThingDef.xml,def
+VBE_VodkaMash.description,浓稠的，混合着土豆淀粉的原浆。可以被酿造成成品酒。,VBE_VodkaMash.description,ThingDef/ThingDef.xml,def
+VBE_VodkaMash.label,伏特加原浆,VBE_VodkaMash.label,ThingDef/ThingDef.xml,def
+VBE_Whiskey.description,用谷物酿成的烈酒。酒桶的味道被极大地融入进了酒里，因此带有强烈的木头味。普通的威士忌经常由蒸汽世界的底层劳工饮用。,VBE_Whiskey.description,ThingDef/ThingDef.xml,def
+VBE_Whiskey.ingestible.ingestCommandString,喝{0},VBE_Whiskey.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Whiskey.ingestible.ingestReportString,正在喝{0},VBE_Whiskey.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Whiskey.label,威士忌,VBE_Whiskey.label,ThingDef/ThingDef.xml,def
+VBE_WhiskeyCask.description,一个用来批量酿造威士忌的大桶。发酵过程中木头的味道会进入到酒中，一些酒也会被木头吸收。阳光会减缓甚至破坏发酵过程。,VBE_WhiskeyCask.description,ThingDef/ThingDef.xml,def
+VBE_WhiskeyCask.label,威士忌发酵桶,VBE_WhiskeyCask.label,ThingDef/ThingDef.xml,def
+VBE_WhiskeyMash.description,散落着玉米淀粉的固液混合剂。可以被酿造成成品酒。,VBE_WhiskeyMash.description,ThingDef/ThingDef.xml,def
+VBE_WhiskeyMash.label,威士忌原浆,VBE_WhiskeyMash.label,ThingDef/ThingDef.xml,def
+VBE_AmbrandyAsIngredient.stages.0.description,好酒！,VBE_AmbrandyAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_AmbrandyAsIngredient.stages.0.label,喝了带有仙馐酒的鸡尾酒,VBE_AmbrandyAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_CaffeineWithdrawal.stages.1.description,好累，好烦，没有力气，要倒下了。。,VBE_CaffeineWithdrawal.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VBE_CaffeineWithdrawal.stages.1.label,咖啡因戒断,VBE_CaffeineWithdrawal.stages.1.label,ThoughtDef/ThoughtDef.xml,def
+VBE_ConsumedGoStock.stages.0.description,好味！,VBE_ConsumedGoStock.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_ConsumedGoStock.stages.0.label,食用了活力冻,VBE_ConsumedGoStock.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_ConsumedLuciferiumPowder.stages.0.description,好味！,VBE_ConsumedLuciferiumPowder.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_ConsumedLuciferiumPowder.stages.0.label,食用了魔鬼素粉,VBE_ConsumedLuciferiumPowder.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_ConsumedWakeupPowder.stages.0.description,好味！,VBE_ConsumedWakeupPowder.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_ConsumedWakeupPowder.stages.0.label,食用了清醒粉,VBE_ConsumedWakeupPowder.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_DeluxeTobaccoHigh.stages.0.description,抽雪茄有一种成功人士的味道了。,VBE_DeluxeTobaccoHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_DeluxeTobaccoHigh.stages.0.label,奢侈体验,VBE_DeluxeTobaccoHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankSoda.stages.0.description,我喝了一瓶甜到爆炸的汽水，不算高挡但也很舒心。,VBE_DrankSoda.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankSoda.stages.0.label,糖分亢奋,VBE_DrankSoda.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankTea.stages.0.description,一小杯茶让我神清气爽。,VBE_DrankTea.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankTea.stages.0.label,品茶,VBE_DrankTea.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_EnergyDrinkHigh.stages.0.description,能量饮料激发了我的活力！,VBE_EnergyDrinkHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_EnergyDrinkHigh.stages.0.label,精力充沛,VBE_EnergyDrinkHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_GinAsIngredient.stages.0.description,好酒！,VBE_GinAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_GinAsIngredient.stages.0.label,喝了带有琴酒的鸡尾酒,VBE_GinAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_HotCoffeeHigh.stages.0.description,恰到好处的一杯热咖啡，现在该开始工作了。,VBE_HotCoffeeHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_HotCoffeeHigh.stages.0.label,提神醒脑,VBE_HotCoffeeHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_IcedCoffeeHigh.stages.0.description,恰到好处的一杯冰咖啡，现在该开始工作了。,VBE_IcedCoffeeHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_IcedCoffeeHigh.stages.0.label,提神醒脑,VBE_IcedCoffeeHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_RBMeadAsIngredient.stages.0.description,好酒！,VBE_RBMeadAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_RBMeadAsIngredient.stages.0.label,喝了带有蜜酒的鸡尾酒,VBE_RBMeadAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_TequilaAsIngredient.stages.0.description,好酒！,VBE_TequilaAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_TequilaAsIngredient.stages.0.label,喝了带有龙舌兰酒的鸡尾酒,VBE_TequilaAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_TobaccoHigh.stages.0.description,不错的烟，让我很放松。,VBE_TobaccoHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_TobaccoHigh.stages.0.label,吞云吐雾,VBE_TobaccoHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_TobaccoWithdrawal.stages.1.description,烟瘾犯了，就不能来几口吗？,VBE_TobaccoWithdrawal.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VBE_TobaccoWithdrawal.stages.1.label,烟草戒断,VBE_TobaccoWithdrawal.stages.1.label,ThoughtDef/ThoughtDef.xml,def
+VBE_VodkaAsIngredient.stages.0.description,好酒！,VBE_VodkaAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_VodkaAsIngredient.stages.0.label,喝了带有伏特加的鸡尾酒,VBE_VodkaAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_WhiskeyAsIngredient.stages.0.description,好酒！,VBE_WhiskeyAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_WhiskeyAsIngredient.stages.0.label,喝了带有威士忌的鸡尾酒,VBE_WhiskeyAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_WineAsIngredient.stages.0.description,好酒！,VBE_WineAsIngredient.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_WineAsIngredient.stages.0.label,喝了带有红酒的鸡尾酒,VBE_WineAsIngredient.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_DoBillsBar.gerund,调酒于,VBE_DoBillsBar.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VBE_DoBillsBar.label,在吧台调酒,VBE_DoBillsBar.label,WorkGiverDef/WorkGiverDef.xml,def
+VBE_DoBillsBar.verb,调酒,VBE_DoBillsBar.verb,WorkGiverDef/WorkGiverDef.xml,def

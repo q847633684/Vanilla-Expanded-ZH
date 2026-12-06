@@ -58,10 +58,6 @@
     <!--EN: questName->Deserter dead drop-->
     <li>questName-&gt;逃兵死亡地点</li>
   </VFED_DeadDrop.questNameRules.rulesStrings>
-  <!--EN: Quest expired: [resolvedQuestName]-->
-  <VFED_DeadDrop.root.nodes.3.node.nodes.4.node.nodes.0.label>任务已过期：[resolvedQuestName]</VFED_DeadDrop.root.nodes.3.node.nodes.4.node.nodes.0.label>
-  <!--EN: Intercepted communications indicate the dead drop has been located by [empire_name]. The quest [resolvedQuestName] has expired.-->
-  <VFED_DeadDrop.root.nodes.3.node.nodes.4.node.nodes.0.text>截获的通信表明 [empire_name] 已找到死点。任务 [resolvedQuestName] 已过期。</VFED_DeadDrop.root.nodes.3.node.nodes.4.node.nodes.0.text>
   <VFED_DeserterEndgame.questContentRules.rulesStrings>
     <!--EN: shuttleLetterText->All deserter cells on the planet have been informed about what is going to occur now. Everyone knows that now is the only time to strike.
 \n\nA deserter shuttle has landed in your area. It is tasked with delivering a deserter strike force, including whoever you choose to send on this mission, into a Zeus cannon installation. Your soldiers will be assisted by deserter reinforcements.
@@ -83,22 +79,6 @@
     <!--EN: questName->Egocentric emperor-->
     <li>questName-&gt;以自我为中心的皇帝</li>
   </VFED_DeserterEndgame.questNameRules.rulesStrings>
-  <!--EN: Shuttle arrived-->
-  <VFED_DeserterEndgame.root.nodes.21.label>班车到达</VFED_DeserterEndgame.root.nodes.21.label>
-  <!--EN: [shuttleLetterText]-->
-  <VFED_DeserterEndgame.root.nodes.21.text>[shuttleLetterText]</VFED_DeserterEndgame.root.nodes.21.text>
-  <!--EN: Shuttle destroyed-->
-  <VFED_DeserterEndgame.root.nodes.22.node.nodes.0.label>航天飞机被毁</VFED_DeserterEndgame.root.nodes.22.node.nodes.0.label>
-  <!--EN: The shuttle sent to collect colonists has been destroyed.-->
-  <VFED_DeserterEndgame.root.nodes.22.node.nodes.0.text>派去收集殖民者的航天飞机已被摧毁。</VFED_DeserterEndgame.root.nodes.22.node.nodes.0.text>
-  <!--EN: Control station destroyed-->
-  <VFED_DeserterEndgame.root.nodes.36.node.nodes.0.label>控制站被毁</VFED_DeserterEndgame.root.nodes.36.node.nodes.0.label>
-  <!--EN: The zeus cannon control station has been destroyed.-->
-  <VFED_DeserterEndgame.root.nodes.36.node.nodes.0.text>宙斯大炮控制站已被摧毁。</VFED_DeserterEndgame.root.nodes.36.node.nodes.0.text>
-  <!--EN: Quest expired: [resolvedQuestName]-->
-  <VFED_DeserterQuestBase.root.nodes.20.node.nodes.0.label>任务已过期：[resolvedQuestName]</VFED_DeserterQuestBase.root.nodes.20.node.nodes.0.label>
-  <!--EN: The [site_label] has packed up and moved on. The quest [resolvedQuestName] has expired.-->
-  <VFED_DeserterQuestBase.root.nodes.20.node.nodes.0.text>[site_label] 已收拾行装并继续前进。任务 [resolvedQuestName] 已过期。</VFED_DeserterQuestBase.root.nodes.20.node.nodes.0.text>
   <VFED_EmpireBargain.questDescriptionRules.rulesStrings>[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我们透露了一条消息。看起来，旅途中的[siteFaction_pawnsPlural]与他们的驮运动物正在我们附近的某处停歇。\n[asker_nameDef]告诉了我们这支商队的落脚处，或许可以打他们一个措手不及。<!--EN: questDescription->News of the recent assassination of [lastTarget_nameFull] has spread like wildfire across the nobility of [empire_name], fueling the flames of dissent and rebellion. Defectors, once seen as insignificant, have begun seizing victories on various fronts, rattling the gilded cage of the aristocracy. In the shadowy halls of the noble court, whispers stir the air, whispers of desperate bargains offered to the surging rebel forces.
 \nIntriguingly, one such proposition has found its way to you. Envoys from the imperial court have dispatched an encrypted missive to [map_label]. In carefully coded language, they detail the bounty they're prepared to lavish upon you, should you choose to abandon your deserters' colors:
 [reward_description]
@@ -163,10 +143,6 @@ You will also have to face off against a deserter retaliation force, consisting 
     <!--EN: questName->Ruins of the Empire-->
     <li>questName-&gt;帝国废墟</li>
   </VFED_EmpireRuins.questNameRules.rulesStrings>
-  <!--EN: Quest expired: [resolvedQuestName]-->
-  <VFED_EmpireRuins.root.nodes.6.node.nodes.0.label>任务已过期：[resolvedQuestName]</VFED_EmpireRuins.root.nodes.6.node.nodes.0.label>
-  <!--EN: The [site_label] has been stripped by scavengers. The quest [resolvedQuestName] has expired.-->
-  <VFED_EmpireRuins.root.nodes.6.node.nodes.0.text>[site_label]已被拾荒者剥夺。任务 [resolvedQuestName] 已过期。</VFED_EmpireRuins.root.nodes.6.node.nodes.0.text>
   <VFED_ImperialConvoy.questDescriptionRules.rulesStrings>[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我们透露了一条消息。看起来，旅途中的[siteFaction_pawnsPlural]与他们的驮运动物正在我们附近的某处停歇。\n[asker_nameDef]告诉了我们这支商队的落脚处，或许可以打他们一个措手不及。<!--EN: questDescription->We have been informed of a maxpack convoy belonging to [empire_name] in our vicinity. The convoy had to make an emergency stop, which is a perfect opportunity for us to raid it. Whilst maxpacks will be impervious to any break-in attempts, there is bound to be a lot of other valuables scattered around the trucks.
 \nWe need to eliminate everyone in the convoy before they move on.
 \nThe convoy is protected by:
@@ -249,9 +225,8 @@ You will also have to face off against a deserter retaliation force, consisting 
     <li>questName-&gt;[plotName]</li>
   </VFED_PlotMission.questNameRules.rulesStrings>
   <!--EN: $nobleTitle-->
+  <!--过时key，需删除-->
   <VFED_PlotMission.root.nodes.8.title>$nobleTitle</VFED_PlotMission.root.nodes.8.title>
-  <!--EN: $nobleTitle-->
-  <VFED_PlotMission.root.nodes.9.title>$nobleTitle</VFED_PlotMission.root.nodes.9.title>
   <VFED_ShuttleStagingPost.questDescriptionRules.rulesStrings>[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]向我们透露了一条消息。看起来，旅途中的[siteFaction_pawnsPlural]与他们的驮运动物正在我们附近的某处停歇。\n[asker_nameDef]告诉了我们这支商队的落脚处，或许可以打他们一个措手不及。<!--EN: questDescription->Our intel allowed us to pinpoint the location of a shuttle staging post belonging to [empire_name]. These staging posts allow shuttles to refuel between destinations. Destroying it will greatly hinder the Empire’s ability to freely travel the planet and resupply their forward bases.
 \nWe may be able to trigger a chain detonation of the fuel containers to create havoc and make our job easier.
 \nWe might find some useful supplies scattered around the staging post. If we have the time, we should take what we can.

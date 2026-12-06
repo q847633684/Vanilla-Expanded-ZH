@@ -1,46 +1,87 @@
 key,text,tag,file,type
-VRE_Astrogenes,Astrogenes,VRE_Astrogenes,Keys.xml,keyed
-VRE_AstrogenesDesc,"Astrogenes are special genetic mutations that only become active in orbit. They don't count towards complexity and metabolism of the gene carrier, but they have no effect on the surface of a planet.",VRE_AstrogenesDesc,Keys.xml,keyed
-VRE_AbilityOnlyInSpace,This ability can only be used while in orbit,VRE_AbilityOnlyInSpace,Keys.xml,keyed
-VRE_StarjackGenes,Number of Starjack Genes:,VRE_StarjackGenes,Keys.xml,keyed
-VRE_StarjackGenesDesc,"By default, Starjacks will spawn with 2 Astrogenes. With this you can make the spawn with anything from 0 to 5 Astrogenes. This will obviously not affect already existing Starjacks!",VRE_StarjackGenesDesc,Keys.xml,keyed
-VREStarjack_Reset,Reset,VREStarjack_Reset,Keys.xml,keyed
-VREStarjack_SpacejumpLegs.label,spacejump,label,AbilityDef/AbilityDef.xml,def
-VREStarjack_SpacejumpLegs.description,Propel yourself to a very distant location in the vacuum of space.,description,AbilityDef/AbilityDef.xml,def
-VREStarjack_SpacejumpLegs.verbProperties.label,jump,label,AbilityDef/AbilityDef.xml,def
-VREStarjack_VacuumResistance_Total.label,vacuum impervious,label,GeneDef/GeneDef.xml,def
-VREStarjack_VacuumResistance_Total.description,"Carriers of this gene have hardier circulatory and respiratory systems, reducing the rate at which hypoxia builds up in the vacuum of space.",description,GeneDef/GeneDef.xml,def
-VREStarjack_Cryostasis.label,cryostasis,label,GeneDef/GeneDef.xml,def
-VREStarjack_Cryostasis.description,"Carriers of this gene do not suffer fatal hypothermia. Instead, their bodies gradually slow down and enter a dormant state when exposed to extreme cold, and they can awaken safely once warmed.",description,GeneDef/GeneDef.xml,def
-VREStarjack_OxygenSensitivity_Mild.label,mild oxygen sensitivity,label,GeneDef/GeneDef.xml,def
-VREStarjack_OxygenSensitivity_Mild.description,"Carriers of this gene are slightly averse to oxygen-rich environments. In breathable atmosphere, they experience minor respiratory and neurological strain, accompanied by a subtle discomfort with each breath.",description,GeneDef/GeneDef.xml,def
-VREStarjack_OxygenSensitivity_Intense.label,intense oxygen sensitivity,label,GeneDef/GeneDef.xml,def
-VREStarjack_OxygenSensitivity_Intense.description,"Carriers of this gene suffer severe discomfort and reduced bodily function in oxygenated environments. Exposure to breathable air causes pain, weakness, and labored breathing, making planetary survival difficult.",description,GeneDef/GeneDef.xml,def
-VREStarjack_OxygenSensitivity_Extreme.label,extreme oxygen sensitivity,label,GeneDef/GeneDef.xml,def
-VREStarjack_OxygenSensitivity_Extreme.description,Carriers of this gene cannot survive in oxygen-rich environments. Exposure to breathable atmospheres causes rapid lung failure and eventual death. Only the vacuum of space or low-oxygen gravship environments can sustain them.,description,GeneDef/GeneDef.xml,def
-VREStarjack_VacuumEfficiency.label,vacuum efficiency,label,GeneDef/GeneDef.xml,def
-VREStarjack_VacuumEfficiency.description,"Carriers of this gene thrive in space. Their bodies are highly adapted to zero-atmosphere conditions, allowing for faster and more efficient work outside planetary environments. However, they function poorly on terrestrial surfaces.",description,GeneDef/GeneDef.xml,def
-VREStarjack_GravshipAffinity.label,gravship affinity,label,GeneDef/GeneDef.xml,def
-VREStarjack_GravshipAffinity.description,"Carriers of this gene are naturally suited for life aboard gravships. Their genetic makeup enhances their coordination, perception, and technical aptitude in zero-gravity environments, making them exceptional pilots and crew.",description,GeneDef/GeneDef.xml,def
-VREStarjack_Gene_Randomizer.label,randomizer,label,GeneDef/GeneDef.xml,def
-VREStarjack_Gene_Randomizer.description,"Once a pawn receives this gene, it will transform itself into 2 random astrogenes.",description,GeneDef/GeneDef.xml,def
-VREStarjack_CryostasisHediff.label,cryostasis,label,HediffDef/HediffDef.xml,def
-VREStarjack_CryostasisHediff.description,"This person does not suffer fatal hypothermia. Instead, their bodies gradually slow down and enter a dormant state when exposed to extreme cold, and they can awaken safely once warmed.",description,HediffDef/HediffDef.xml,def
-VREStarjack_CryostasisHediff.stages.0.label,shivering,label,HediffDef/HediffDef.xml,def
-VREStarjack_CryostasisHediff.stages.1.label,initial,label,HediffDef/HediffDef.xml,def
-VREStarjack_CryostasisHediff.stages.2.label,drowsy,label,HediffDef/HediffDef.xml,def
-VREStarjack_CryostasisHediff.stages.3.label,sleep,label,HediffDef/HediffDef.xml,def
-VREStarjack_CryostasisHediff.stages.4.label,deep sleep,label,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.label,hyperoxia,label,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.description,This creature is suffering from oxygen toxicity caused by exposure to a breathable atmosphere. Their lungs cannot tolerate this much oxygen. They will die soon unless removed to a low-oxygen or vacuum environment.,description,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.stages.0.label,initial,label,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.stages.1.label,initial,label,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.stages.2.label,mild,label,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.stages.3.label,moderate,label,HediffDef/HediffDef.xml,def
-VREStarjack_Hyperoxia.stages.4.label,extreme,label,HediffDef/HediffDef.xml,def
-VREStarjack_OxygenSensitivity_Mild.stages.0.label,oxygen sensitivity,label,ThoughtDef/ThoughtDef.xml,def
-VREStarjack_OxygenSensitivity_Mild.stages.0.description,The air feels sharp in my lungs. Every breath burns a little more than the last.,description,ThoughtDef/ThoughtDef.xml,def
-VREStarjack_OxygenSensitivity_Intense.stages.0.label,oxygen sensitivity,label,ThoughtDef/ThoughtDef.xml,def
-VREStarjack_OxygenSensitivity_Intense.stages.0.description,The oxygen sears my lungs. Every breath feels like inhaling fire.,description,ThoughtDef/ThoughtDef.xml,def
-VREStarjack_OxygenSensitivity_Extreme.stages.0.label,oxygen sensitivity,label,ThoughtDef/ThoughtDef.xml,def
-VREStarjack_OxygenSensitivity_Extreme.stages.0.description,I can’t breathe. The air is tearing me apart from the inside.,description,ThoughtDef/ThoughtDef.xml,def
+VREStarjack_SpacejumpLegs.label,太空跳跃,label,AbilityDef/Abilities.xml,def
+VREStarjack_SpacejumpLegs.description,将自己推进到真空太空中一个非常遥远的位置。,description,AbilityDef/Abilities.xml,def
+VREStarjack_SpacejumpLegs.verbProperties.label,跳,label,AbilityDef/Abilities.xml,def
+VREStarjack_SpacejumpLegs.label,spacejump tail,label,GeneDef/GeneDefs_Abilities.xml,def
+VREStarjack_SpacejumpLegs.description,"Carriers of this gene possess a specialized muscular tail that functions as a propulsion organ, allowing them to launch themselves across vast distances in the vacuum of space. This ability cannot be used in atmospheres.",description,GeneDef/GeneDefs_Abilities.xml,def
+VREStarjack_VacuumResistance_Total.label,真空不渗透,label,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_VacuumResistance_Total.description,这种基因的携带者拥有更坚强的循环和呼吸系统，降低了太空真空中缺氧的速度。,description,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_Cryostasis.label,低温停滞,label,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_Cryostasis.description,该基因的携带者不会遭受致命的低温症。相反，当暴露极度寒冷时，他们的身体会逐渐减慢并进入休眠状态，一旦变暖，他们就可以安全地醒来。,description,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_OxygenSensitivity_Mild.label,轻度氧敏感性,label,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_OxygenSensitivity_Mild.description,该基因的携带者稍微厌恶富氧环境。在可呼吸的空气中，他们会经历轻微的呼吸和神经紧张，并伴随着每次呼吸的微妙不适。,description,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_OxygenSensitivity_Intense.label,强烈的氧敏感性,label,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_OxygenSensitivity_Intense.description,这种基因的携带者在含氧环境中会遭受严重的不适和身体机能下降。暴露在可呼吸的空气中会导致疼痛、虚弱和呼吸困难，使行星生存变得困难。,description,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_OxygenSensitivity_Extreme.label,极端的氧敏感性,label,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_OxygenSensitivity_Extreme.description,该基因的携带者无法在富氧环境中生存。暴露于可呼吸的大气中会导致迅速的肺衰竭并最终死亡。只有太空真空或低氧重力环境才能维持它们。,description,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_VacuumEfficiency.label,真空效率,label,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_VacuumEfficiency.description,这种基因的携带者在太空中茁壮成长。它们的身体高度适应零大气条件，可以在行星环境之外更快、更高效地工作。然而，它们在陆地表面上的功能很差。,description,GeneDef/GeneDefs_Health.xml,def
+VREStarjack_GravshipAffinity.label,重力亲和力,label,GeneDef/GeneDefs_Misc.xml,def
+VREStarjack_GravshipAffinity.description,这种基因的携带者自然适合在重力船上生活。他们的基因构成增强了他们在零重力环境中的协调性、感知力和技术能力，使他们成为出色的飞行员和机组人员。,description,GeneDef/GeneDefs_Misc.xml,def
+VREStarjack_Gene_Randomizer.label,随机发生器,label,GeneDef/GeneDefs_Randomizer.xml,def
+VREStarjack_Gene_Randomizer.description,一旦pawn接收到这个基因，它就会将自己转变为2个随机的星体基因。,description,GeneDef/GeneDefs_Randomizer.xml,def
+VREStarjack_CryostasisHediff.label,低温停滞,label,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_CryostasisHediff.description,此人没有遭受致命的低温症。相反，当暴露极度寒冷时，他们的身体会逐渐减慢并进入休眠状态，一旦变暖，他们就可以安全地醒来。,description,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_CryostasisHediff.stages.0.label,发抖,label,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_CryostasisHediff.stages.1.label,最初的,label,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_CryostasisHediff.stages.2.label,昏昏欲睡,label,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_CryostasisHediff.stages.3.label,睡觉,label,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_CryostasisHediff.stages.4.label,深度睡眠,label,HediffDef/Hediffs_Temperature.xml,def
+VREStarjack_OxygenSensitivity_Mild.label,mild oxygen sensitivity,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_OxygenSensitivity_Mild.description,"This person is slightly averse to oxygen-rich environments. In breathable atmosphere, they experience minor respiratory and neurological strain, accompanied by a subtle discomfort with each breath.",description,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_OxygenSensitivity_Intense.label,intense oxygen sensitivity,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_OxygenSensitivity_Intense.description,"This person suffers severe discomfort and reduced bodily function in oxygenated environments. Exposure to breathable air causes pain, weakness, and labored breathing, making planetary survival difficult.",description,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_OxygenSensitivity_Extreme.label,extreme oxygen sensitivity,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_OxygenSensitivity_Extreme.description,This person cannot survive in oxygen-rich environments. Exposure to breathable atmospheres causes rapid lung failure and eventual death. Only the vacuum of space or low-oxygen gravship environments can sustain them.,description,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.label,高氧,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.description,这种生物因暴露在可呼吸的大气中而遭受氧中毒。他们的肺部无法承受这么多的氧气。除非转移到低氧或真空环境中，否则它们很快就会死亡。,description,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.stages.0.label,最初的,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.stages.1.label,最初的,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.stages.2.label,温和的,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.stages.3.label,缓和,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_Hyperoxia.stages.4.label,极端,label,HediffDef/Hediffs_Vacuum.xml,def
+VREStarjack_OxygenSensitivity_Mild.stages.0.label,氧敏感性,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREStarjack_OxygenSensitivity_Mild.stages.0.description,我的肺部感觉空气很刺鼻。每一次呼吸都比上一次燃烧得更强烈一些。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREStarjack_OxygenSensitivity_Intense.stages.0.label,氧敏感性,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREStarjack_OxygenSensitivity_Intense.stages.0.description,氧气灼烧着我的肺部。每一次呼吸都感觉像是吸入火焰。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREStarjack_OxygenSensitivity_Extreme.stages.0.label,氧敏感性,label,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREStarjack_OxygenSensitivity_Extreme.stages.0.description,我无法呼吸。空气从内部将我撕裂。,description,ThoughtDef/Thoughts_Situation_Special.xml,def
+VREStarjack_SpacejumpLegs.description,将自己推进到真空太空中一个非常遥远的位置。,VREStarjack_SpacejumpLegs.description,AbilityDef/AbilityDef.xml,def
+VREStarjack_SpacejumpLegs.label,太空跳跃,VREStarjack_SpacejumpLegs.label,AbilityDef/AbilityDef.xml,def
+VREStarjack_SpacejumpLegs.verbProperties.label,跳,VREStarjack_SpacejumpLegs.verbProperties.label,AbilityDef/AbilityDef.xml,def
+VREStarjack_Cryostasis.description,该基因的携带者不会遭受致命的低温症。相反，当暴露极度寒冷时，他们的身体会逐渐减慢并进入休眠状态，一旦变暖，他们就可以安全地醒来。,VREStarjack_Cryostasis.description,GeneDef/GeneDef.xml,def
+VREStarjack_Cryostasis.label,低温停滞,VREStarjack_Cryostasis.label,GeneDef/GeneDef.xml,def
+VREStarjack_Gene_Randomizer.description,一旦pawn接收到这个基因，它就会将自己转变为2个随机的星体基因。,VREStarjack_Gene_Randomizer.description,GeneDef/GeneDef.xml,def
+VREStarjack_Gene_Randomizer.label,随机发生器,VREStarjack_Gene_Randomizer.label,GeneDef/GeneDef.xml,def
+VREStarjack_GravshipAffinity.description,这种基因的携带者自然适合在重力船上生活。他们的基因构成增强了他们在零重力环境中的协调性、感知力和技术能力，使他们成为出色的飞行员和机组人员。,VREStarjack_GravshipAffinity.description,GeneDef/GeneDef.xml,def
+VREStarjack_GravshipAffinity.label,重力亲和力,VREStarjack_GravshipAffinity.label,GeneDef/GeneDef.xml,def
+VREStarjack_OxygenSensitivity_Extreme.description,该基因的携带者无法在富氧环境中生存。暴露于可呼吸的大气中会导致迅速的肺衰竭并最终死亡。只有太空真空或低氧重力环境才能维持它们。,VREStarjack_OxygenSensitivity_Extreme.description,GeneDef/GeneDef.xml,def
+VREStarjack_OxygenSensitivity_Extreme.label,极端的氧敏感性,VREStarjack_OxygenSensitivity_Extreme.label,GeneDef/GeneDef.xml,def
+VREStarjack_OxygenSensitivity_Intense.description,这种基因的携带者在含氧环境中会遭受严重的不适和身体机能下降。暴露在可呼吸的空气中会导致疼痛、虚弱和呼吸困难，使行星生存变得困难。,VREStarjack_OxygenSensitivity_Intense.description,GeneDef/GeneDef.xml,def
+VREStarjack_OxygenSensitivity_Intense.label,强烈的氧敏感性,VREStarjack_OxygenSensitivity_Intense.label,GeneDef/GeneDef.xml,def
+VREStarjack_OxygenSensitivity_Mild.description,该基因的携带者稍微厌恶富氧环境。在可呼吸的空气中，他们会经历轻微的呼吸和神经紧张，并伴随着每次呼吸的微妙不适。,VREStarjack_OxygenSensitivity_Mild.description,GeneDef/GeneDef.xml,def
+VREStarjack_OxygenSensitivity_Mild.label,轻度氧敏感性,VREStarjack_OxygenSensitivity_Mild.label,GeneDef/GeneDef.xml,def
+VREStarjack_VacuumEfficiency.description,这种基因的携带者在太空中茁壮成长。它们的身体高度适应零大气条件，可以在行星环境之外更快、更高效地工作。然而，它们在陆地表面上的功能很差。,VREStarjack_VacuumEfficiency.description,GeneDef/GeneDef.xml,def
+VREStarjack_VacuumEfficiency.label,真空效率,VREStarjack_VacuumEfficiency.label,GeneDef/GeneDef.xml,def
+VREStarjack_VacuumResistance_Total.description,这种基因的携带者拥有更坚强的循环和呼吸系统，降低了太空真空中缺氧的速度。,VREStarjack_VacuumResistance_Total.description,GeneDef/GeneDef.xml,def
+VREStarjack_VacuumResistance_Total.label,真空不渗透,VREStarjack_VacuumResistance_Total.label,GeneDef/GeneDef.xml,def
+VREStarjack_CryostasisHediff.description,此人没有遭受致命的低温症。相反，当暴露极度寒冷时，他们的身体会逐渐减慢并进入休眠状态，一旦变暖，他们就可以安全地醒来。,VREStarjack_CryostasisHediff.description,HediffDef/HediffDef.xml,def
+VREStarjack_CryostasisHediff.label,低温停滞,VREStarjack_CryostasisHediff.label,HediffDef/HediffDef.xml,def
+VREStarjack_CryostasisHediff.stages.0.label,发抖,VREStarjack_CryostasisHediff.stages.0.label,HediffDef/HediffDef.xml,def
+VREStarjack_CryostasisHediff.stages.1.label,最初的,VREStarjack_CryostasisHediff.stages.1.label,HediffDef/HediffDef.xml,def
+VREStarjack_CryostasisHediff.stages.2.label,昏昏欲睡,VREStarjack_CryostasisHediff.stages.2.label,HediffDef/HediffDef.xml,def
+VREStarjack_CryostasisHediff.stages.3.label,睡觉,VREStarjack_CryostasisHediff.stages.3.label,HediffDef/HediffDef.xml,def
+VREStarjack_CryostasisHediff.stages.4.label,深度睡眠,VREStarjack_CryostasisHediff.stages.4.label,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.description,这种生物因暴露在可呼吸的大气中而遭受氧中毒。他们的肺部无法承受这么多的氧气。除非转移到低氧或真空环境中，否则它们很快就会死亡。,VREStarjack_Hyperoxia.description,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.label,高氧,VREStarjack_Hyperoxia.label,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.stages.0.label,最初的,VREStarjack_Hyperoxia.stages.0.label,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.stages.1.label,最初的,VREStarjack_Hyperoxia.stages.1.label,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.stages.2.label,温和的,VREStarjack_Hyperoxia.stages.2.label,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.stages.3.label,缓和,VREStarjack_Hyperoxia.stages.3.label,HediffDef/HediffDef.xml,def
+VREStarjack_Hyperoxia.stages.4.label,极端,VREStarjack_Hyperoxia.stages.4.label,HediffDef/HediffDef.xml,def
+VREStarjack_OxygenSensitivity_Extreme.stages.0.description,我无法呼吸。空气从内部将我撕裂。,VREStarjack_OxygenSensitivity_Extreme.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VREStarjack_OxygenSensitivity_Extreme.stages.0.label,氧敏感性,VREStarjack_OxygenSensitivity_Extreme.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VREStarjack_OxygenSensitivity_Intense.stages.0.description,氧气灼烧着我的肺部。每一次呼吸都感觉像是吸入火焰。,VREStarjack_OxygenSensitivity_Intense.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VREStarjack_OxygenSensitivity_Intense.stages.0.label,氧敏感性,VREStarjack_OxygenSensitivity_Intense.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VREStarjack_OxygenSensitivity_Mild.stages.0.description,我的肺部感觉空气很刺鼻。每一次呼吸都比上一次燃烧得更强烈一些。,VREStarjack_OxygenSensitivity_Mild.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VREStarjack_OxygenSensitivity_Mild.stages.0.label,氧敏感性,VREStarjack_OxygenSensitivity_Mild.stages.0.label,ThoughtDef/ThoughtDef.xml,def

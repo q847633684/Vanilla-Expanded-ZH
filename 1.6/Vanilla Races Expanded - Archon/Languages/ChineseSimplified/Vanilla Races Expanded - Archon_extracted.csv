@@ -1,171 +1,627 @@
 key,text,tag,file,type
-VREA.GivesAbility,Gives ability,VREA.GivesAbility,Keys.xml,keyed
-VREA_ReturnsLabel,{0} returns,VREA_ReturnsLabel,Keys.xml,keyed
-VREA_Returns,{0} returns,VREA_Returns,Keys.xml,keyed
-VREA.PsychicStormWeatherBonusStatExplanation,Psychic storm bonus,VREA.PsychicStormWeatherBonusStatExplanation,Keys.xml,keyed
-VRE_NeedsTranscendentToWield,Only transcendent individuals can wield this,VRE_NeedsTranscendentToWield,Keys.xml,keyed
-VRE_LeapjumpLegs.label,leapjump,label,AbilityDef/AbilityDef.xml,def
-VRE_LeapjumpLegs.description,Jump to a distant location using super-strong archite-powered legs. Will cause damage to anyone in the landing zone.,description,AbilityDef/AbilityDef.xml,def
-VRE_LeapjumpLegs.verbProperties.label,leapjump,label,AbilityDef/AbilityDef.xml,def
-Transcendent.label,transcendent,label,CultureDef/CultureDef.xml,def
-Transcendent.description,A narrow collection of cultures from another dimension.,description,CultureDef/CultureDef.xml,def
-VREA_Sear.label,bomb,label,ToolCapacityDef/ToolCapacityDef.xml,def
-VREA_Sear.label,sear,label,DamageDef/DamageDef.xml,def
-VREA_Sear.deathMessage,{0} has been seared to death.,deathMessage,DamageDef/DamageDef.xml,def
-VREA_Sear.label,sear,label,HediffDef/HediffDef.xml,def
-VREA_Sear.labelNoun,a sear,labelNoun,HediffDef/HediffDef.xml,def
-VREA_Sear.description,A sear.,description,HediffDef/HediffDef.xml,def
-VREA_Sear.comps.0.labelTendedWell,bandaged,labelTendedWell,HediffDef/HediffDef.xml,def
-VREA_Sear.comps.0.labelTendedWellInner,sutured,labelTendedWellInner,HediffDef/HediffDef.xml,def
-VREA_Sear.comps.0.labelSolidTendedWell,set,labelSolidTendedWell,HediffDef/HediffDef.xml,def
-VREA_Sear.comps.2.permanentLabel,sear scar,permanentLabel,HediffDef/HediffDef.xml,def
-VREA_Sear.injuryProps.destroyedLabel,Seared off,destroyedLabel,HediffDef/HediffDef.xml,def
-VREA_Sear.injuryProps.destroyedOutLabel,Seared out,destroyedOutLabel,HediffDef/HediffDef.xml,def
-VRE_Archons.label,archons,label,FactionDef/FactionDef.xml,def
-VRE_Archons.pawnSingular,archon,pawnSingular,FactionDef/FactionDef.xml,def
-VRE_Archons.pawnsPlural,archons,pawnsPlural,FactionDef/FactionDef.xml,def
-VRE_Archons.fixedName,Archons,fixedName,FactionDef/FactionDef.xml,def
-VRE_EarlyMaturity.label,early maturity,label,GeneDef/GeneDef.xml,def
-VRE_EarlyMaturity.description,"Carriers of this gene reach skill maturity significantly earlier than others. They can do majority of tasks at the age of 4, and can do wardening, doctoring and construction at the age of 7.",description,GeneDef/GeneDef.xml,def
-VRE_Transcendent.label,transcendent,label,GeneDef/GeneDef.xml,def
-VRE_Transcendent.description,"Carriers of this gene have a direct link to a distant archotech, and part of their essence exists outside of our dimension. They are capable of using archon equipment, and in the event of death, they will skip back to another dimension only to return unscathed after some time has passed.",description,GeneDef/GeneDef.xml,def
-VRE_InnatePsylink.label,natural psylink,label,GeneDef/GeneDef.xml,def
-VRE_InnatePsylink.description,"Carriers of this gene have a slightly restructured brain, which provides them with a natural psylink.",description,GeneDef/GeneDef.xml,def
-VRE_PsychicAbility_MoreExtreme.label,extremely psy-sensitive,label,GeneDef/GeneDef.xml,def
-VRE_PsychicAbility_MoreExtreme.description,Carriers of this gene have archite-enhanced connection to the psychic. They have greatly enhanced psychic sensitivity and gain significantly more focus from meditation.,description,GeneDef/GeneDef.xml,def
-VRE_LeapjumpLegs.label,leapjump legs,label,GeneDef/GeneDef.xml,def
-VRE_LeapjumpLegs.description,"Carriers have special archite-powered muscle fibers in their legs which allow them to jump extremely great distances, causing blunt trauma to anyone unfortunate enough to be in the landing zone.",description,GeneDef/GeneDef.xml,def
-VRE_FastMeleeHitter.label,fast melee hitter,label,GeneDef/GeneDef.xml,def
-VRE_FastMeleeHitter.description,Carriers of this gene attack much quicker in close-quarters combat. Extra-fast muscle fibers make their strikes much faster.,description,GeneDef/GeneDef.xml,def
-VRE_SlowMeleeHitter.label,slow melee hitter,label,GeneDef/GeneDef.xml,def
-VRE_SlowMeleeHitter.description,Carriers of this gene attack significantly slower in close-quarters combat. Weak muscle fibers make their strikes much slower.,description,GeneDef/GeneDef.xml,def
-VRE_FastShooter.label,fast shooter,label,GeneDef/GeneDef.xml,def
-VRE_FastShooter.description,"Carriers of this gene have enhanced reflexes, allowing them to fire their ranged weapons significantly faster.",description,GeneDef/GeneDef.xml,def
-VRE_SlowShooter.label,slow shooter,label,GeneDef/GeneDef.xml,def
-VRE_SlowShooter.description,Carriers of this gene have lowered reflexes and take significantly longer to aim their shots.,description,GeneDef/GeneDef.xml,def
-VRE_SerratedEars.label,serrated ears,label,GeneDef/GeneDef.xml,def
-VRE_SerratedEars.description,"Carriers of this gene have long, serrated ears.",description,GeneDef/GeneDef.xml,def
-VRE_FacialSpots.label,facial spots,label,GeneDef/GeneDef.xml,def
-VRE_FacialSpots.description,Carriers of this gene have small pigmentation spots on their face.,description,GeneDef/GeneDef.xml,def
-VRE_DreadHair.label,dread hair,label,GeneDef/GeneDef.xml,def
-VRE_DreadHair.description,Carriers of this gene grow hair that naturally forms thick dreadlocks.,description,GeneDef/GeneDef.xml,def
-VRE_Leatherskin.label,leatherskin,label,GeneDef/GeneDef.xml,def
-VRE_Leatherskin.description,"Carriers of this gene are covered in a thick, rigged leather, which provides a higher sharp and blunt defense.",description,GeneDef/GeneDef.xml,def
-VRE_ExtremeMeditation.label,extreme meditation,label,GeneDef/GeneDef.xml,def
-VRE_ExtremeMeditation.description,Carriers of this gene are capable of having much more impactful meditation sessions. They will regenerate psyfocus significantly quicker.,description,GeneDef/GeneDef.xml,def
-VRE_SwiftMeditation.label,swift meditation,label,GeneDef/GeneDef.xml,def
-VRE_SwiftMeditation.description,Carriers of this gene are capable of having a faster meditation sessions. They will regenerate psyfocus slightly faster than usual.,description,GeneDef/GeneDef.xml,def
-VRE_SlowMeditation.label,slow meditation,label,GeneDef/GeneDef.xml,def
-VRE_SlowMeditation.description,Carriers of this gene are finding it difficult to focus during meditation sessions. They will regenerate psyfocus significantly slower than usual.,description,GeneDef/GeneDef.xml,def
-VRE_WeakEntropyCapacity.label,weak entropy capacity,label,GeneDef/GeneDef.xml,def
-VRE_WeakEntropyCapacity.description,Carriers of this gene have a much lower capacity to withstand the chaotic psychic energy accumulated via psychic powers they use.,description,GeneDef/GeneDef.xml,def
-VRE_HighEntropyCapacity.label,high entropy capacity,label,GeneDef/GeneDef.xml,def
-VRE_HighEntropyCapacity.description,Carriers of this gene have a higher capacity to withstand the chaotic psychic energy accumulated via psychic powers they use.,description,GeneDef/GeneDef.xml,def
-VRE_ExtremeEntropyCapacity.label,extreme entropy capacity,label,GeneDef/GeneDef.xml,def
-VRE_ExtremeEntropyCapacity.description,Carriers of this gene have a much higher capacity to withstand the chaotic psychic energy accumulated via psychic powers they use.,description,GeneDef/GeneDef.xml,def
-VRE_LongPregnancy.label,long pregnancy,label,GeneDef/GeneDef.xml,def
-VRE_LongPregnancy.description,Carriers of this gene take twice as long to develop a child during pregnancy. Pregnancy lasts three hexamesters - 36 days.,description,GeneDef/GeneDef.xml,def
-VRE_ShortPregnancy.label,short pregnancy,label,GeneDef/GeneDef.xml,def
-VRE_ShortPregnancy.description,Carriers of this gene develop a child during pregnancy much faster. Pregnancy lasts 3 bimesters - 12 days.,description,GeneDef/GeneDef.xml,def
-VRE_Maniac.label,maniac,label,GeneDef/GeneDef.xml,def
-VRE_Maniac.description,Carriers of this gene lack any sort of empathy. They do not care about the suffering of others and take no pleasure from socialising with others.,description,GeneDef/GeneDef.xml,def
-VRE_Aggression_ExtremelyAggressive.label,extremely aggressive,label,GeneDef/GeneDef.xml,def
-VRE_Aggression_ExtremelyAggressive.description,"Carriers of this gene are incredibly aggressive and are offended by almost anything. They will always respond to insults and slights with a social fight, and will not hesitate to use their melee weapons to get their point across. Mental breaks are always violent.",description,GeneDef/GeneDef.xml,def
-VRE_Archon.label,archon,label,XenotypeDef/XenotypeDef.xml,def
-VRE_Archon.description,"A complete mystery whose earliest recorded appearance has been tied to the development of archotechnology and the first occurrences of Transcendence, the archons are an enigmatic race of quasi-humans capable of moving between dimensions. They have an optimized physiology for psycasting and are renowned for extreme levels of aggression even amongst themselves.\n\nDue to lack of communication between humans and archons, very little concrete information has been gleaned from what few interactions have been documented amongst the stars. However, there are numerous instances of archons kidnapping humans throughout the entirety of known space and any attempts at killing them are thwarted by the dimensional rifts from which they appear. No current technology exists that can observe, much less cross, different dimensions, and yet these archons appear without warning, following no pattern, and always exploiting any vulnerabilities. Their equipment appears to be of archotech origin, aligning with reports of planets with a significant human presence undergoing Transcendence, exhibiting a correspondingly elevated presence of archons.",description,XenotypeDef/XenotypeDef.xml,def
-VRE_Archon.descriptionShort,"A complete mystery whose earliest recorded appearance has been tied to the development of archotechnology and the first occurrences of Transcendence, the archons are an enigmatic race of quasi-humans capable of moving between dimensions. They have an optimized physiology for psycasting and are renowned for extreme levels of aggression even amongst themselves.",descriptionShort,XenotypeDef/XenotypeDef.xml,def
-VRE_ArchonHairs.label,archon,label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
-VRE_Hair_Constant.label,constant,label,HairDef/HairDef.xml,def
-VRE_Hair_Cosmos.label,cosmos,label,HairDef/HairDef.xml,def
-VRE_Hair_Exoplanet.label,exoplanet,label,HairDef/HairDef.xml,def
-VRE_Hair_Expanse.label,expanse,label,HairDef/HairDef.xml,def
-VRE_Hair_Horizon.label,horizon,label,HairDef/HairDef.xml,def
-VRE_Hair_Nebula.label,nebula,label,HairDef/HairDef.xml,def
-VRE_Hair_Neutron.label,neutron,label,HairDef/HairDef.xml,def
-VRE_Hair_Quasar.label,quasar,label,HairDef/HairDef.xml,def
-VRE_Hair_Redshift.label,redshift,label,HairDef/HairDef.xml,def
-VRE_Hair_Relativity.label,relativity,label,HairDef/HairDef.xml,def
-VRE_Hair_Singularity.label,singularity,label,HairDef/HairDef.xml,def
-VRE_Transcendent.label,transcendent,label,HediffDef/HediffDef.xml,def
-VRE_Transcendent.description,"This person has a direct link to a distant archotech, and part of their essence exists outside of our dimension. They are capable of using archon equipment, and in the event of death, they will skip back to another dimension only to return unscathed after some time has passed.",description,HediffDef/HediffDef.xml,def
-VREA_PsychicallyWarped.label,psychically warped,label,HediffDef/HediffDef.xml,def
-VREA_PsychicallyWarped.description,"Armor is psychically stripped to 0. Upon an impact of psychic throw, this character will detonate in a small radius.",description,HediffDef/HediffDef.xml,def
-VREA_PsychicStorm.label,psychic storm,label,IncidentDef/IncidentDef.xml,def
-VREA_PsychicStorm.letterLabel,Psychic storm,letterLabel,IncidentDef/IncidentDef.xml,def
-VREA_PsychicStorm.label,psychic storm,label,GameConditionDef/GameConditionDef.xml,def
-VREA_PsychicStorm.description,"A supernatural psychic phenomena is happening over this entire region. Psychic energy will strike in random locations, damaging whatever is hit. Psychic sensitivity of everyone affected is doubled.",description,GameConditionDef/GameConditionDef.xml,def
-VREA_PsychicStorm.endMessage,The psychic storm is ending.,endMessage,GameConditionDef/GameConditionDef.xml,def
-VREA_PsychicStorm.letterText,"A supernatural psychic phenomena causes a great disturbance in the area.\n\nPsychic energy will strike at random, and every living being will have their psychic sensitivity doubled.\n\nIt will last for anywhere between a few days to over a quadrum.",letterText,GameConditionDef/GameConditionDef.xml,def
-VREA_ArchonRaid.label,archon raid,label,IncidentDef/IncidentDef.xml,def
-VREA_ArchonRaid.letterLabel,archon raid,letterLabel,IncidentDef/IncidentDef.xml,def
-VREA_ArchonRaid.letterText,Text.todo,letterText,IncidentDef/IncidentDef.xml,def
-VRE_ArmedSocialFight.reportString,fighting with TargetA.,reportString,JobDef/JobDef.xml,def
-ArchonWarrior.label,archon warrior,label,PawnKindDef/PawnKindDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.0,r_weapon_name(p=4)->[archoNoun][archoVerber],li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.1,r_weapon_name(p=3)->[archoBeginSyl][archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.2,r_weapon_name(p=2)->[archoBeginSyl][archoMiddleSyl][archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.3,r_weapon_name(p=1)->[archoBeginSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.4,r_weapon_name(p=1)->[archoBeginSyl][archoMiddleSyl][archoEndSyl][archoVerber],li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.5,archoNoun->zar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.6,archoNoun->ki,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.7,archoNoun->yank,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.8,archoNoun->vith,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.9,archoNoun->lak,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.10,archoNoun->raeth,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.11,archoNoun->archo,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.12,archoNoun->zera,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.13,archoNoun->thra,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.14,archoNoun->vark,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.15,archoNoun->ril,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.16,archoNoun->zal,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.17,archoVerber->slayer,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.18,archoVerber->wielder,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.19,archoVerber->caller,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.20,archoVerber->binder,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.21,archoVerber->seer,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.22,archoVerber->walker,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.23,archoVerber->chanter,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.24,archoVerber->forger,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.25,archoVerber->keeper,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.26,archoVerber->bringer,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.27,archoVerber->sender,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.28,archoVerber->giver,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.29,archoVerber->maker,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.30,archoVerber->crusher,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.31,archoVerber->breaker,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.32,archoVerber->smasher,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.33,archoVerber->bender,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.34,archoVerber->knower,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.35,archoVerber->doer,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.36,archoBeginSyl->zar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.37,archoBeginSyl->ki,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.38,archoBeginSyl->yank,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.39,archoBeginSyl->vith,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.40,archoBeginSyl->thra,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.41,archoBeginSyl->vark,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.42,archoBeginSyl->ril,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.43,archoBeginSyl->zal,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.44,archoBeginSyl->drak,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.45,archoBeginSyl->thor,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.46,archoBeginSyl->lir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.47,archoMiddleSyl->lak,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.48,archoMiddleSyl->rae,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.49,archoMiddleSyl->archo,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.50,archoMiddleSyl->zera,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.51,archoMiddleSyl->thor,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.52,archoMiddleSyl->drak,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.53,archoMiddleSyl->lir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.54,archoMiddleSyl->vark,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.55,archoMiddleSyl->thra,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.56,archoEndSyl->th,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.57,archoEndSyl->ki,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.58,archoEndSyl->zar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.59,archoEndSyl->rae,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.60,archoEndSyl->lir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.61,archoEndSyl->vark,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.62,archoEndSyl->thra,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.63,archoEndSyl->zal,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponArchon.rulePack.rulesStrings.64,archoEndSyl->drak,li,RulePackDef/RulePackDef.xml,def
+VRE_LeapjumpLegs.label,猛跃下肢,label,AbilityDef/LeapjumpLegs.xml,def
+VRE_LeapjumpLegs.description,这种基因的携带者在下肢长有特殊的以超凡微械驱动的肌肉纤维，他们可以借此轻松跳跃极长的距离，降落在目标地点后会对附近3x3范围内所有单位造成钝器伤害。,description,AbilityDef/LeapjumpLegs.xml,def
+VRE_LeapjumpLegs.verbProperties.label,迅猛长跃,label,AbilityDef/LeapjumpLegs.xml,def
+Transcendent.label,飞升,label,CultureDef/Cultures.xml,def
+Transcendent.description,源自另一个神秘维度的文化集合。,description,CultureDef/Cultures.xml,def
+VREA_Sear.label,折跃,label,ToolCapacityDef/Damages.xml,def
+VREA_Sear.label,折跃,label,DamageDef/Damages.xml,def
+VREA_Sear.deathMessage,{0}死于折跃割伤。,deathMessage,DamageDef/Damages.xml,def
+VREA_Sear.label,折跃,label,HediffDef/Damages.xml,def
+VREA_Sear.labelNoun,折跃割伤,labelNoun,HediffDef/Damages.xml,def
+VREA_Sear.description,折跃割伤伤口。,description,HediffDef/Damages.xml,def
+VREA_Sear.comps.0.labelTendedWell,缠着绷带的,labelTendedWell,HediffDef/Damages.xml,def
+VREA_Sear.comps.0.labelTendedWellInner,缝合的,labelTendedWellInner,HediffDef/Damages.xml,def
+VREA_Sear.comps.0.labelSolidTendedWell,放,labelSolidTendedWell,HediffDef/Damages.xml,def
+VREA_Sear.comps.2.permanentLabel,灼伤疤痕,permanentLabel,HediffDef/Damages.xml,def
+VREA_Sear.injuryProps.destroyedLabel,被切除（折跃）,destroyedLabel,HediffDef/Damages.xml,def
+VREA_Sear.injuryProps.destroyedOutLabel,被切掉（折跃）,destroyedOutLabel,HediffDef/Damages.xml,def
+VRE_Archons.label,超凡战士,label,FactionDef/Factions_Hidden.xml,def
+VRE_Archons.pawnSingular,超凡种,pawnSingular,FactionDef/Factions_Hidden.xml,def
+VRE_Archons.pawnsPlural,超凡种,pawnsPlural,FactionDef/Factions_Hidden.xml,def
+VRE_Archons.fixedName,超凡战士,fixedName,FactionDef/Factions_Hidden.xml,def
+VRE_EarlyMaturity.label,技能早熟,label,GeneDef/GeneDefs_Aging.xml,def
+VRE_EarlyMaturity.description,这种基因的携带者在技能方面要比其他人更早熟。他们4岁时就能从事大多数种类的工作，而7岁时则可以执行专业性更强的“监管”、“医生”和“建造”工作。,description,GeneDef/GeneDefs_Aging.xml,def
+VRE_Transcendent.label,超凡飞升,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_Transcendent.description,这种基因的携带者与遥远的超凡智能建立起了直接联系，且有部分本质留存在了我们所处的维度之外。他们可以使用并装备超凡战刃与超凡战甲，即使被杀死也会被折跃至另一维度，并在一段时间过后完好如初地回归。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_InnatePsylink.label,天生启灵,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_InnatePsylink.description,这种基因的携带者大脑经过部分调整重构，天生便拥有启灵神经。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_PsychicAbility_MoreExtreme.label,心灵超敏,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_PsychicAbility_MoreExtreme.description,这种基因的携带者被超凡微械所强化，他们拥有极高的心灵敏感度与冥想效力。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_LeapjumpLegs.label,猛跃下肢,label,GeneDef/GeneDefs_Archite.xml,def
+VRE_LeapjumpLegs.description,这种基因的携带者在下肢长有特殊的以超凡微械驱动的肌肉纤维，他们可以借此轻松跳跃极长的距离，降落在目标地点后会对附近3x3范围内所有单位造成钝器伤害。,description,GeneDef/GeneDefs_Archite.xml,def
+VRE_FastMeleeHitter.label,快速近战,label,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_FastMeleeHitter.description,这种基因的携带者长有经过强化的肌肉纤维，他们的近战攻击速度要比正常人更快。,description,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_SlowMeleeHitter.label,缓慢近战,label,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_SlowMeleeHitter.description,这种基因的携带者长有经过弱化的肌肉纤维，他们的近战攻击速度要比正常人更慢。,description,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_FastShooter.label,快速射击,label,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_FastShooter.description,这种基因的携带者具有经过强化的反应能力，他们的远程攻击速度要比正常人更快。,description,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_SlowShooter.label,缓慢射击,label,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_SlowShooter.description,这种基因的携带者具有经过弱化的反应能力，他们的远程攻击速度要比正常人更慢。,description,GeneDef/GeneDefs_CombatStats.xml,def
+VRE_SerratedEars.label,锯齿耳,label,GeneDef/GeneDefs_Cosmetics.xml,def
+VRE_SerratedEars.description,这种基因的携带者有着锯齿状的长耳朵。,description,GeneDef/GeneDefs_Cosmetics.xml,def
+VRE_FacialSpots.label,面部色斑,label,GeneDef/GeneDefs_Cosmetics.xml,def
+VRE_FacialSpots.description,这种基因的携带者面部有着因色素沉积而产生的小斑点。,description,GeneDef/GeneDefs_Cosmetics.xml,def
+VRE_DreadHair.label,狂野发,label,GeneDef/GeneDefs_Cosmetics.xml,def
+VRE_DreadHair.description,这种基因的携带者的头发会自然地变成狂野骇人的粗脏辫。,description,GeneDef/GeneDefs_Cosmetics.xml,def
+VRE_Leatherskin.label,革质皮肤,label,GeneDef/GeneDefs_Heads.xml,def
+VRE_Leatherskin.description,这种基因的携带者有着质地如同皮革般粗糙厚重的皮肤，能提高他们的利器与钝器防护。,description,GeneDef/GeneDefs_Heads.xml,def
+VRE_ExtremeMeditation.label,超效冥想,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_ExtremeMeditation.description,这种基因的携带者具有极高的冥想效力，他们恢复精神力的速度要比正常人快得多。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_SwiftMeditation.label,高效冥想,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_SwiftMeditation.description,这种基因的携带者具有很高的冥想效力，他们恢复精神力的速度要比正常人快一些。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_SlowMeditation.label,低效冥想,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_SlowMeditation.description,这种基因的携带者具有很低的冥想效力，他们恢复精神力的速度要比正常人慢一些。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_WeakEntropyCapacity.label,低容心熵,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_WeakEntropyCapacity.description,这种基因的携带者的心灵熵阈值要比正常人低一些。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_HighEntropyCapacity.label,高容心熵,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_HighEntropyCapacity.description,这种基因的携带者的心灵熵阈值要比正常人高一些。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_ExtremeEntropyCapacity.label,超容心熵,label,GeneDef/GeneDefs_Psychic.xml,def
+VRE_ExtremeEntropyCapacity.description,这种基因的携带者的心灵熵阈值要比正常人高得多。,description,GeneDef/GeneDefs_Psychic.xml,def
+VRE_LongPregnancy.label,缓慢妊娠,label,GeneDef/GeneDefs_Reproduction.xml,def
+VRE_LongPregnancy.description,这种基因的携带者孕育后代的速度要比正常人更慢，他们的妊娠期将延长至36天。,description,GeneDef/GeneDefs_Reproduction.xml,def
+VRE_ShortPregnancy.label,快速妊娠,label,GeneDef/GeneDefs_Reproduction.xml,def
+VRE_ShortPregnancy.description,这种基因的携带者孕育后代的速度要比正常人更快，他们的妊娠期将缩短至12天。,description,GeneDef/GeneDefs_Reproduction.xml,def
+VRE_Maniac.label,心理变态,label,GeneDef/GeneDefs_Traits.xml,def
+VRE_Maniac.description,这种基因的携带者目空一切，从来不同情任何人。别人的痛苦对他们来说毫无意义，他们和别人聊天时也不会提升心情。,description,GeneDef/GeneDefs_Traits.xml,def
+VRE_Aggression_ExtremelyAggressive.label,极度好斗,label,GeneDef/GeneDefs_Violence.xml,def
+VRE_Aggression_ExtremelyAggressive.description,这种基因的携带者极具攻击性，像炸药桶一样点火就着。他们总是喜欢通过打架来回击侮辱和怠慢，且会毫无顾忌地挥动近战武器以表明自己的意见。他们精神崩溃后必定会进行暴力行为。,description,GeneDef/GeneDefs_Violence.xml,def
+VRE_Archon.label,超凡种,label,XenotypeDef/XenotypeDefs.xml,def
+VRE_Archon.description,超凡种是几乎全然成谜的神秘存在。他们拥有异常出色的灵能天赋与在维度间穿梭的奇特能力，且装备着可能源自超凡智能的强力武器护甲，但生性仇外好战，崇尚以武力解决问题。根据资料记载，超凡种的初次现身与人类开始深入研究超凡科技造物和首例“飞升”现象的发生有关。\n\n虽然超凡种很少和同族之外的人类进行交流，各个星球间也罕有同他们沟通过的具体记录，但有关他们四处掳掠的报告却在与日俱增。他们总是会毫无预兆地突然出现，从薄弱点侵入殖民地绑架人类。维度裂缝的干扰使任何试图杀死超凡种的行动均以失败告终，而无论是观测还是穿越其他维度，仅凭人类现有的科技水平根本无法做到。从现有情报来看，随着一颗人口众多的星球被超凡智能的“飞升”工程改造后，当地星系便会有疑似超凡种的身影出现。,description,XenotypeDef/XenotypeDefs.xml,def
+VRE_Archon.descriptionShort,超凡种是几乎全然成谜的神秘存在。他们拥有异常出色的灵能天赋与在维度间穿梭的奇特能力，且装备着可能源自超凡智能的强力武器护甲，但生性仇外好战，崇尚以武力解决问题。根据资料记载，超凡种的初次现身与人类开始深入研究超凡科技造物和首例“飞升”现象的发生有关。,descriptionShort,XenotypeDef/XenotypeDefs.xml,def
+VRE_ArchonHairs.label,超凡种,label,StyleItemCategoryDef/HairDefs.xml,def
+VRE_Hair_Constant.label,永恒,label,HairDef/HairDefs.xml,def
+VRE_Hair_Cosmos.label,宇宙,label,HairDef/HairDefs.xml,def
+VRE_Hair_Exoplanet.label,异星,label,HairDef/HairDefs.xml,def
+VRE_Hair_Expanse.label,浩瀚,label,HairDef/HairDefs.xml,def
+VRE_Hair_Horizon.label,界限,label,HairDef/HairDefs.xml,def
+VRE_Hair_Nebula.label,星云,label,HairDef/HairDefs.xml,def
+VRE_Hair_Neutron.label,中子,label,HairDef/HairDefs.xml,def
+VRE_Hair_Quasar.label,类星体,label,HairDef/HairDefs.xml,def
+VRE_Hair_Redshift.label,红移,label,HairDef/HairDefs.xml,def
+VRE_Hair_Relativity.label,相对论,label,HairDef/HairDefs.xml,def
+VRE_Hair_Singularity.label,奇点,label,HairDef/HairDefs.xml,def
+VRE_Transcendent.label,超凡飞升,label,HediffDef/Hediffs_Health.xml,def
+VRE_Transcendent.description,这种基因的携带者与遥远的超凡智能建立起了直接联系，且有部分本质留存在了我们所处的维度之外。他们可以使用并装备超凡战刃与超凡战甲，即使被杀死也会被折跃至另一维度，并在一段时间过后完好如初地回归。,description,HediffDef/Hediffs_Health.xml,def
+VREA_PsychicallyWarped.label,心灵扭曲,label,HediffDef/Hediffs_Health.xml,def
+VREA_PsychicallyWarped.description,此单位的护甲已被快速扭曲的多维度折跃门撕得粉碎。继续对其使用心灵投掷将会引发心灵连爆。,description,HediffDef/Hediffs_Health.xml,def
+VREA_PsychicStorm.label,心灵风暴,label,IncidentDef/Incidents.xml,def
+VREA_PsychicStorm.letterLabel,心灵风暴,letterLabel,IncidentDef/Incidents.xml,def
+VREA_PsychicStorm.label,心灵风暴,label,GameConditionDef/Incidents.xml,def
+VREA_PsychicStorm.description,因超自然的心灵现象而引发的心灵风暴将使所有单位的心灵敏感度变为原本的两倍。,description,GameConditionDef/Incidents.xml,def
+VREA_PsychicStorm.endMessage,心灵风暴结束了。,endMessage,GameConditionDef/Incidents.xml,def
+VREA_PsychicStorm.letterText,一种超自然的心灵现象正在影响这片区域。\n\n由心灵能量汇聚成的闪电将持续轰击本地的随机位置，任何被劈中的物体都将受到伤害。在此期间，所有单位的心灵敏感度都将变为原本的两倍。\n\n心灵风暴将会在几天至一象时间内持续存在。,letterText,GameConditionDef/Incidents.xml,def
+VREA_ArchonRaid.label,袭击,label,IncidentDef/Incidents.xml,def
+VREA_ArchonRaid.letterLabel,袭击,letterLabel,IncidentDef/Incidents.xml,def
+VREA_ArchonRaid.letterText,袭击,letterText,IncidentDef/Incidents.xml,def
+VRE_ArmedSocialFight.reportString,攻击TargetA。,reportString,JobDef/JobDefs.xml,def
+ArchonWarrior.label,超凡战士,label,PawnKindDef/PawnKinds_Archotech.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.0,r_weapon_name(p=4)->[archoNoun][archoVerber],li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.1,r_weapon_name(p=3)->[archoBeginSyl][archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.2,r_weapon_name(p=2)->[archoBeginSyl][archoMiddleSyl][archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.3,r_weapon_name(p=1)->[archoBeginSyl][archoEndSyl],li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.4,r_weapon_name(p=1)->[archoBeginSyl][archoMiddleSyl][archoEndSyl][archoVerber],li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.5,archoNoun->扎尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.6,archoNoun->吉斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.7,archoNoun->洋基,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.8,archoNoun->维斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.9,archoNoun->拉克,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.10,archoNoun->拉斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.11,archoNoun->超凡,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.12,archoNoun->泽拉,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.13,archoNoun->斯拉,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.14,archoNoun->瓦克,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.15,archoNoun->瑞尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.16,archoNoun->扎尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.17,archoVerber->屠戮者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.18,archoVerber->御使者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.19,archoVerber->呼唤者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.20,archoVerber->束缚者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.21,archoVerber->预言者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.22,archoVerber->行者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.23,archoVerber->祷告者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.24,archoVerber->铸造者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.25,archoVerber->守护者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.26,archoVerber->使者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.27,archoVerber->散播者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.28,archoVerber->赋予者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.29,archoVerber->制造者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.30,archoVerber->毁灭者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.31,archoVerber->破坏者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.32,archoVerber->粉碎者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.33,archoVerber->狂暴者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.34,archoVerber->全知者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.35,archoVerber->执行者,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.36,archoBeginSyl->扎尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.37,archoBeginSyl->吉斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.38,archoBeginSyl->洋基,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.39,archoBeginSyl->维斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.40,archoBeginSyl->斯拉,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.41,archoBeginSyl->超凡,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.42,archoBeginSyl->莱尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.43,archoBeginSyl->吉里,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.44,archoBeginSyl->贾瑞克,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.45,archoBeginSyl->索,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.46,archoBeginSyl->利拉,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.47,archoMiddleSyl->勒卡,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.48,archoMiddleSyl->瑞伊,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.49,archoMiddleSyl->雅科,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.50,archoMiddleSyl->佳拉,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.51,archoMiddleSyl->托尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.52,archoMiddleSyl->特里科,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.53,archoMiddleSyl->瓦克,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.54,archoMiddleSyl->沙尔,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.55,archoEndSyl->斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.56,archoEndSyl->基,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.57,archoEndSyl->泽,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.58,archoEndSyl->雷,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.59,archoEndSyl->雷勒,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.60,archoEndSyl->沃克,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.61,archoEndSyl->萨雷,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.62,archoEndSyl->泽斯,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.63,archoEndSyl->德拉克,li,RulePackDef/RulePacks.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.64,archoEndSyl->德拉克,li,RulePackDef/RulePacks.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.0,r_name(p=2)->[archoNoun][archoMiddleSyl] [archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.1,r_name->[archoBeginSyl][archoEndSyl] [archoNoun],li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.2,r_name->[archoBeginSyl][archoMiddleSyl] [archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.3,r_name->[archoBeginSyl][archoEndSyl] [archoBeginSyl][archoEndSyl],li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.4,r_name->[archoBeginSyl][archoMiddleSyl] [archoEndSyl],li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.5,archoNoun->zar,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.6,archoNoun->ki,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.7,archoNoun->yank,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.8,archoNoun->vith,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.9,archoNoun->lak,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.10,archoNoun->raeth,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.11,archoNoun->archo,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.12,archoNoun->zera,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.13,archoNoun->thra,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.14,archoNoun->vark,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.15,archoNoun->ril,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.16,archoNoun->zal,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.17,archoBeginSyl->zar,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.18,archoBeginSyl->ki,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.19,archoBeginSyl->yank,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.20,archoBeginSyl->vith,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.21,archoBeginSyl->thra,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.22,archoBeginSyl->vark,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.23,archoBeginSyl->ril,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.24,archoBeginSyl->zal,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.25,archoBeginSyl->drak,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.26,archoBeginSyl->thor,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.27,archoBeginSyl->lir,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.28,archoMiddleSyl->lak,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.29,archoMiddleSyl->rae,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.30,archoMiddleSyl->archo,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.31,archoMiddleSyl->zera,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.32,archoMiddleSyl->thor,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.33,archoMiddleSyl->drak,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.34,archoMiddleSyl->lir,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.35,archoMiddleSyl->vark,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.36,archoMiddleSyl->thra,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.37,archoEndSyl->th,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.38,archoEndSyl->ki,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.39,archoEndSyl->zar,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.40,archoEndSyl->rae,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.41,archoEndSyl->lir,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.42,archoEndSyl->vark,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.43,archoEndSyl->thra,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.44,archoEndSyl->zal,li,RulePackDef/RulePacks_Namers_People.xml,def
+NamerPersonTranscendent.rulePack.rulesStrings.45,archoEndSyl->drak,li,RulePackDef/RulePacks_Namers_People.xml,def
+VREA_Apparel_Archoplate.label,超凡战甲,label,ThingDef/Apparel_Various.xml,def
+VREA_Apparel_Archoplate.description,由来历不明的材料制成的神秘装甲。虽然它无法为穿戴者提供全身防护，但其中蕴含的心灵能量可形成一个能阻挡大量远程投射物的心灵护盾。归功于所用材料异常轻巧的质地，超凡战甲不会对穿戴者的灵活性和移动速度造成影响。\n\n这种贵重且华丽的装甲通常由神秘的维度旅者超凡种所持有，它的灵质内衬能大幅提高穿戴者的心灵敏感度。,description,ThingDef/Apparel_Various.xml,def
+VREA_PsychicThrow.label,心灵投掷,label,ThingDef/Projectiles.xml,def
+VREA_PsychicWarp.label,心灵扭曲,label,ThingDef/Projectiles.xml,def
+VREA_PsychicLance.label,心灵标枪,label,ThingDef/Projectiles.xml,def
+VREA_PsychicStorm.label,心灵风暴,label,WeatherDef/Weathers.xml,def
+VREA_PsychicStorm.description,因超自然的心灵现象而引发的心灵风暴将使所有单位的心灵敏感度变为原本的两倍。,description,WeatherDef/Weathers.xml,def
+VREA_VoidStrider.title,虚空神行者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidStrider.titleShort,神行者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidStrider.baseDesc,[PAWN_nameDef]漫步于无因次虚空的深处，摄取并操纵着其中蕴藏的能量。作为最早被超凡智能“飞升”改造过的人之一，[PAWN_pronoun]很快便掌握了掳获灵魂的技巧。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalSmith.title,维度武器匠,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalSmith.titleShort,武器匠,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalSmith.baseDesc,[PAWN_nameDef]是最出色的武器匠之一，[PAWN_pronoun]可以利用虚空能量和超凡种所居维度的结构来锻造出最致命的武器。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidWhisperer.title,虚语者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidWhisperer.titleShort,虚语者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidWhisperer.baseDesc,[PAWN_nameDef]曾试图与超凡智能交流，将祂的目的翻译并转达给超凡种同胞们。由于这种行为引发的负面影响，[PAWN_pronoun]被从物质领域剥离了出去。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_NexusGuard.title,枢纽守卫,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_NexusGuard.titleShort,守卫,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_NexusGuard.baseDesc,[PAWN_nameDef]精通刀剑与枪械，是超凡种所居维度入口的守卫。[PAWN_pronoun]平日主要负责警戒瞭望，确保没有不速之客可以对他们的领域造成威胁。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_AstralHunter.title,星际猎人,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_AstralHunter.titleShort,猎人,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_AstralHunter.baseDesc,[PAWN_nameDef]常常游荡于群星之间，掳掠来自各个星球的生物。精通隐秘行动与出奇制胜的[PAWN_pronoun]是被众多文明所畏惧的恐怖化身。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidPhilosopher.title,虚空哲学家,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidPhilosopher.titleShort,哲学家,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidPhilosopher.baseDesc,[PAWN_nameDef]是真理的探求者。[PAWN_pronoun]渴望在无穷无尽的虚空中寻找答案，并试图通过深入钻研存在主义问题来了解超凡种在宇宙中的地位。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_StellarAgriculturist.title,星际农学家,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_StellarAgriculturist.titleShort,农学家,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_StellarAgriculturist.baseDesc,[PAWN_nameDef]培育着以虚空能量为生的奇怪作物。[PAWN_pronoun]用自己掌握的知识帮助超凡种殖民地发展壮大，从所居维度的结构中摄取生活所需的养分。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_HarmonicTuner.title,谐和调律师,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_HarmonicTuner.titleShort,调律师,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_HarmonicTuner.baseDesc,[PAWN_nameDef]是负责维护超凡种所居维度平衡的调律师。[PAWN_pronoun]可以使用特殊的乐器来调和能量，确保这里以外的混沌领域保持稳定。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_StellarCartographer.title,星际制图师,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_StellarCartographer.titleShort,制图师,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_StellarCartographer.baseDesc,在浩瀚繁多、交错复杂的维度中，[PAWN_nameDef]绘制了那些前所未见的能量与道路。脉冲星、黑洞、星云...所有的这些都被[PAWN_pronoun]记录归档，以确保超凡种同胞们不会迷踪失路。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidHarmonizer.title,虚空乐者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidHarmonizer.titleShort,乐者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidHarmonizer.baseDesc,作为一名虚空艺术家，[PAWN_nameDef]所谱写的交响曲能与虚空的结构产生共鸣。[PAWN_pronoun]的音乐可以为超凡种同胞们带去慰藉和内省，让他们与往昔过去再度联系起来。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_EtherealAgriculturist.title,虚空农学家,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_EtherealAgriculturist.titleShort,农学家,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_EtherealAgriculturist.baseDesc,[PAWN_nameDef]在其所居领域内的光谱位面上栽种了蕴含虚空能量的作物。这些作物不仅养活了许多超凡种，还能满足他们的身心需求。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalPhilosopher.title,维度哲学家,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalPhilosopher.titleShort,哲学家,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalPhilosopher.baseDesc,[PAWN_nameDef]一直在思考超凡种的生存方式和他们被束缚住的天性。通过内省、探讨与辩论， [PAWN_pronoun]试图揭开这背后所隐藏的意义与目的。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidMediator.title,虚空调停者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidMediator.titleShort,调停者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidMediator.baseDesc,对一个由战士和潜修者组成的社会而言，冲突是难以避免的事情。作为一名调停者，[PAWN_nameDef]擅长以对超凡种习俗的深刻理解和维度政治的复杂舞蹈来平息纷争。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidVanguard.title,虚空斥候,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidVanguard.titleShort,斥候,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidVanguard.baseDesc,[PAWN_nameDef]是首批突破入口前往未知维度的人之一。[PAWN_pronoun]在超凡种大军发起冲锋前就侦察了敌人的领域，确保随后而来的同胞们能在这里立足。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_EtherealAssassin.title,虚空刺客,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_EtherealAssassin.titleShort,刺客,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_EtherealAssassin.baseDesc,[PAWN_nameDef]是隐遁于虚空之中的无形威胁。作为一名受过专业训练的刺客，[PAWN_pronoun]的职责便是为那些敢于忤逆超凡种的高知名度目标降下恐惧。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalStrategist.title,维度谋略家,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalStrategist.titleShort,谋略家,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalStrategist.baseDesc,[PAWN_nameDef]是负责主导超凡种大举入侵的谋略家之一，精通多维度作战技巧的[PAWN_pronoun]在数不尽的现实中扭转了战局走向。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_WarpBladesman.title,扭曲剑士,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_WarpBladesman.titleShort,剑士,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_WarpBladesman.baseDesc,[PAWN_nameDef]是一名擅长使用扭曲之刃的剑士，这种武器可以轻易地将维度撕裂。经过长期刻苦训练，[PAWN_pronoun]的近战技巧已达到了登峰造极的地步。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidshieldGuardian.title,虚空盾卫,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidshieldGuardian.titleShort,盾卫,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidshieldGuardian.baseDesc,[PAWN_nameDef]装备着能吸收虚空能量的盾牌，恪尽职守地防卫着超凡种的重要据点。在[PAWN_possessive]警戒下，任何敌人都无法踏入这里。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchohavenArchitect.title,超凡圣域建筑师,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchohavenArchitect.titleShort,建筑师,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchohavenArchitect.baseDesc,有传言说，[PAWN_nameDef]是高深莫测的隐世之地——“超凡圣域”的建造者。[PAWN_pronoun]利用早已失传的知识筑起了通往那里的入口，里面藏着连其他超凡种同胞都不曾知晓的辛秘。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalWarden.title,维度守门人,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalWarden.titleShort,守门人,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalWarden.baseDesc,游走在虚实之间的[PAWN_nameDef]是超凡圣域的守门人。[PAWN_pronoun]平日主要负责维护这片神秘之地的圣洁性，以及赶走那些不受欢迎的入侵者。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidHarmonizer2.title,虚空乐者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidHarmonizer2.titleShort,乐者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidHarmonizer2.baseDesc,[PAWN_nameDef]能用如同低语般轻柔的歌声维护超凡圣域脆弱的平衡。[PAWN_pronoun]伴随着虚空能量的歌声可以确保超凡圣域入口的稳定和隐蔽性，即使它们的位置对星辰本身而言都是个秘密。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_EclipsedGeneral.title,常胜将军,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_EclipsedGeneral.titleShort,将军,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_EclipsedGeneral.baseDesc,自虚空的至暗角落现身，[PAWN_nameDef]是名才华横溢的战术大师。[PAWN_pronoun]隐于战场幕后，凭自己绝伦的谋略带领超凡种战士们赢下了一场场重大战役。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_AstralVanguard.title,星际尖兵,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_AstralVanguard.titleShort,尖兵,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_AstralVanguard.baseDesc,作为超凡种精英先遣部队的领袖，[PAWN_nameDef]在作战时总是会身先士卒和独自断后。[PAWN_pronoun]拓开了通往不同维度的道路，凭借坚定的信念带领众人向几乎难以跨越的逆境发起冲锋。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_CelestialStrategist.title,至高谋略家,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_CelestialStrategist.titleShort,谋略家,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_CelestialStrategist.baseDesc,利用从无数领域中习得的知识，[PAWN_nameDef]策划着超凡种的宏图大业。 [PAWN_possessive]谋略如同星座般复杂周密，任何与其为敌的对手都会在心怀畏惧的同时步入绝望的深渊。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidMarauder.title,虚空掠夺者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidMarauder.titleShort,掠夺者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidMarauder.baseDesc,[PAWN_nameDef]是超凡种阶层中难以控制的混沌力量。[PAWN_pronoun]嗜好冒险发动突击，也渴望战斗带来的那种刺激感。为将恐惧带至星系中心，[PAWN_pronoun]甘愿成为入侵大军的前锋部队。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalNomad.title,维度游民,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalNomad.titleShort,游民,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalNomad.baseDesc,[PAWN_nameDef]总是喜欢在各个维度中漫游探索。这场无穷无尽的旅途让[PAWN_pronoun]逐渐培养出了强烈的求生意识、敏锐的思维以及远超常人的适应能力。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_HarmonicArtisan.title,谐和匠人,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_HarmonicArtisan.titleShort,匠人,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_HarmonicArtisan.baseDesc,[PAWN_nameDef]和宇宙能量间有着很深的关联，[PAWN_pronoun]可以创造出具有超俗之美的神器。 [PAWN_possessive]作品是创造力与才智的体现，能与维度的核心实质产生共鸣。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_OmnipotentGardener.title,全能的园丁,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_OmnipotentGardener.titleShort,园丁,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_OmnipotentGardener.baseDesc,[PAWN_nameDef]是一名能力非凡、学识渊博的园丁。[PAWN_pronoun]可以将现实融入至所栽培的植物中，让最荒芜的维度也能盛开鲜花。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_CelestialDiplomat.title,至高外交官,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_CelestialDiplomat.titleShort,外交官,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_CelestialDiplomat.baseDesc,作为超凡种对外交流的“口舌”，[PAWN_nameDef]负责与各维度的生物协商谈判。[PAWN_pronoun]的话术精湛巧妙，擅长以刚柔并济之道来确保超凡种在宇宙秩序中的地位。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidFarmer.title,虚空农民,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidFarmer.titleShort,农民,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_VoidFarmer.baseDesc,在超凡种领域外围，[PAWN_nameDef]于虚空之地上栽培作物。[PAWN_pronoun]用自己特殊的技术和宇宙能量培育了大量非凡超俗的植物。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_StarWhisperer.title,星语者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_StarWhisperer.titleShort,星语者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_StarWhisperer.baseDesc,[PAWN_nameDef]和宇宙紧密相连，对了解天体有着超乎寻常的热爱。[PAWN_pronoun]可以与星辰沟通，并以此来收集有关宇宙和其运作奥秘的知识。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalArtisan.title,维度匠人,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalArtisan.titleShort,匠人,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_DimensionalArtisan.baseDesc,[PAWN_nameDef]是抽象概念的建筑师，可以将维度的结构扭曲成自己想要的样子。[PAWN_pronoun]将美观与实用这两点以难以置信的方式融合为一，打造出了旁人无法理解其内涵的纪念碑。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexScholar.title,灵质学者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexScholar.titleShort,学者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexScholar.baseDesc,自年幼起，[PAWN_nameDef]就醉心于灵质所蕴藏的奥秘。[PAWN_pronoun]穷极一生都在研究灵质的特性与潜在用途，也因此成了相关领域最著名的专家之一。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexAlchemist.title,灵质炼金术士,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexAlchemist.titleShort,炼金术士,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexAlchemist.baseDesc,在先进科技的帮助下，[PAWN_nameDef]学会了如何将灵质精炼成强效药饮。这种药饮不仅可以增幅心灵能力，还能作为价值不菲的商品出售，[PAWN_nameDef]也因此广受各维度居民们的欢迎。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexHunter.title,灵质猎人,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexHunter.titleShort,猎人,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_EltexHunter.baseDesc,[PAWN_nameDef]天生就拥有跨越维度感知灵质的罕见能力。作为一名灵质猎人，[PAWN_pronoun]旅行于各个不稳定的现实间，冒着难以想象的风险为超凡种同胞们寻找这种价值连城的资源。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonPsyLord.title,灵能尊者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonPsyLord.titleShort,灵能尊者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonPsyLord.baseDesc,作为一名灵能尊者，[PAWN_nameDef]操纵心灵能量的本领可谓炉火纯青。凭借古老的技艺，[PAWN_pronoun]训练出了许多优秀的超凡种战士。而仅需一个念想，[PAWN_pronoun]就能重塑现实或令某人的心灵臣服于[PAWN_possessive]的意志。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonMindweaver.title,心灵编织者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonMindweaver.titleShort,心灵编织者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonMindweaver.baseDesc,[PAWN_nameDef]对复杂的精神心智有着较为深入的研究。作为一名心灵编织者，[PAWN_pronoun]掌握着编织想法、记忆和情感的奇特能力，且可以用它们制作出令人神魂颠倒或心生畏惧的知悟挂毯。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDreamseer.title,梦境先知,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDreamseer.titleShort,梦境先知,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDreamseer.baseDesc,[PAWN_nameDef]是一名敢于冒险深入梦境中的精英灵能者。在这思想交错万变的缥缈领域内，[PAWN_pronoun]可以挖掘秘密、传达信息乃至在潜意识深处植入暗示。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDreamchild.title,梦境之子,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDreamchild.titleShort,梦境之子,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDreamchild.baseDesc,自年幼起，[PAWN_nameDef]就拥有在缥缈梦境中徜徉的奇特能力。见其如此天赋异禀，长老们便开始教[PAWN_pronoun]如何阐释梦境内的预兆，以及同灵魂们交谈。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonVoidwalker.title,新晋虚空行者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonVoidwalker.titleShort,虚空行者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonVoidwalker.baseDesc,[PAWN_nameDef]对虚空有着非同寻常的兴趣，[PAWN_pronoun]常常会漫游至那些与虚空有接触的遥远地方。年幼时的这些经历使[PAWN_pronoun]和无穷的未知间有着深远的联系。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNexusborn.title,枢纽之子,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNexusborn.titleShort,枢纽之子,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNexusborn.baseDesc,[PAWN_nameDef]在强大的超凡枢纽附近出生，因而与心灵能量产生了某种共鸣。[PAWN_pronoun]年幼时便展现出了极高的悟性与预知能力，是同龄人中的奇才。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStarwhisperer.title,星语者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStarwhisperer.titleShort,星语者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStarwhisperer.baseDesc,自年幼起，[PAWN_nameDef]就在超凡种长老们的教导下学习如何解读遥远星辰的低语。久而久之，[PAWN_pronoun]不仅拥有了优秀的判断力，对宇宙律动的理解也更深刻了。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNoviceCasterChild.title,灵能新秀,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNoviceCasterChild.titleShort,灵能新秀,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNoviceCasterChild.baseDesc,[PAWN_nameDef]从小就在一处训练超凡种灵能者的隐世飞地里长大。虽然以[PAWN_pronoun]目前的水平还无法独当一面，但经过长期练习后已经掌握了比较基础的心灵能量操纵技巧。与同龄人玩耍时，[PAWN_pronoun]常常会使用灵能把勺子掰弯或让物体浮空。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonChildExplorer.title,维度探索者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonChildExplorer.titleShort,探索者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonChildExplorer.baseDesc,自年幼起，[PAWN_nameDef]就对超凡种殖民地周围的维度裂缝产生了兴趣。[PAWN_pronoun]常常会和朋友们深入其中探索，学习如何穿越未知地形和调查途经所见的奇特动植物。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStarChild.title,星之子,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStarChild.titleShort,星之子,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStarChild.baseDesc,[PAWN_nameDef]伴随着星云旋动产生的能量出生，[PAWN_pronoun]自年幼起就熟悉并适应了宇宙。当同龄的超凡种儿童在现世领域里嬉戏玩闹时，[PAWN_pronoun]眺望满天星辰，梦想着有朝一日能到遥远的星系和宇宙中冒险。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonVoidrunner.title,虚空跑者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonVoidrunner.titleShort,虚空跑者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonVoidrunner.baseDesc,年幼的[PAWN_nameDef]是个有些调皮的孩子，喜欢在维度裂隙间穿梭赛跑。[PAWN_pronoun]常常会带着同龄的伙伴们悄悄通过现实的夹缝，尽情地跨越时间与空间玩耍。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNexusScholar.title,枢纽学者,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNexusScholar.titleShort,学者,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonNexusScholar.baseDesc,作为一名枢纽学者，[PAWN_nameDef]一直在调查维度间的古老关联。虽然[PAWN_pronoun]常常会因自身过于旺盛的求知欲而陷入各种麻烦中，但也对超凡种所生活的广大领域有了更深入的了解。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonLuminaryApprentice.title,名师学徒,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonLuminaryApprentice.titleShort,学徒,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonLuminaryApprentice.baseDesc,[PAWN_nameDef]是某位名师门下的学徒。[PAWN_pronoun]平时负责在工坊内整理水晶和清洁工具，有时也会协助完成一些简单的实验。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDimensionalFarmer.title,维度农民,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDimensionalFarmer.titleShort,农民,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonDimensionalFarmer.baseDesc,[PAWN_nameDef]从小就在一座培育跨维度作物的农场里长大。[PAWN_pronoun]几乎每天都在照顾作物，以及学习各个维度的季节更替规律。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonCrystalCarver.title,水晶雕刻师,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonCrystalCarver.titleShort,雕刻师,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonCrystalCarver.baseDesc,自年幼起，[PAWN_nameDef]就学会了如何在各种各样的水晶上雕刻精美复杂的图案。对于超凡种而言，这些水晶既是漂亮的装饰品，也是具有实际用途的道具。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStrategyProdigy.title,奇才谋士,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStrategyProdigy.titleShort,奇才,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonStrategyProdigy.baseDesc,自年幼起，[PAWN_nameDef]就展现出了超乎寻常的战术与谋略天赋。进入知名的超凡种军事学院深造后，[PAWN_pronoun]常常与导师们进行高等级的战争模拟。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonCadet.title,军校学员,title,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonCadet.titleShort,学员,titleShort,BackstoryDef/Archon_Backstories.xml,def
+VREA_ArchonCadet.baseDesc,自年幼起，[PAWN_nameDef]就被送入超凡种的精英军事学院里进行深造。[PAWN_pronoun]学会了恪守纪律、基本战斗要领和忠于超凡种伟大事业的重要性。,baseDesc,BackstoryDef/Archon_Backstories.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.label,超凡战刃,label,ThingDef/ArchonBladelink.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.description,于神秘的超凡锻炉中铸造而成的华丽武器，构成它的材料与技术对所有人来说都是个谜。超凡战刃拥有异常奇特的相位贯通能力，它可以轻易穿透敌人的护甲与血肉，通过直接将细胞组织折跃削除以在其体内留下令人痛不欲生的可怖创伤。\n\n超凡战刃仅会与像超凡种这样受超凡智能“眷顾”的使用者产生共鸣，并赋予他们额外的心灵能力。\n\n这种武器自身具备智能人格只能与一名使用者进行绑定。持有者和智能武器可以同调两者之间的本能反应以及攻击步调、准确性、创造力。一但与持有者绑定，这种武器的智能人格将拒绝其它人的使用。,description,ThingDef/ArchonBladelink.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.tools.0.label,处理,label,ThingDef/ArchonBladelink.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.tools.1.label,刀刃,label,ThingDef/ArchonBladelink.xml,def
+VRE_LeapjumpLegs.description,这种基因的携带者在下肢长有特殊的以超凡微械驱动的肌肉纤维，他们可以借此轻松跳跃极长的距离，降落在目标地点后会对附近3x3范围内所有单位造成钝器伤害。,VRE_LeapjumpLegs.description,AbilityDef/AbilityDef.xml,def
+VRE_LeapjumpLegs.label,猛跃下肢,VRE_LeapjumpLegs.label,AbilityDef/AbilityDef.xml,def
+VRE_LeapjumpLegs.verbProperties.label,迅猛长跃,VRE_LeapjumpLegs.verbProperties.label,AbilityDef/AbilityDef.xml,def
+VREA_ArchohavenArchitect.baseDesc,有传言说，[PAWN_nameDef]是高深莫测的隐世之地——“超凡圣域”的建造者。[PAWN_pronoun]利用早已失传的知识筑起了通往那里的入口，里面藏着连其他超凡种同胞都不曾知晓的辛秘。,VREA_ArchohavenArchitect.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchohavenArchitect.title,超凡圣域建筑师,VREA_ArchohavenArchitect.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchohavenArchitect.titleShort,建筑师,VREA_ArchohavenArchitect.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonCadet.baseDesc,自年幼起，[PAWN_nameDef]就被送入超凡种的精英军事学院里进行深造。[PAWN_pronoun]学会了恪守纪律、基本战斗要领和忠于超凡种伟大事业的重要性。,VREA_ArchonCadet.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonCadet.title,军校学员,VREA_ArchonCadet.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonCadet.titleShort,学员,VREA_ArchonCadet.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonChildExplorer.baseDesc,自年幼起，[PAWN_nameDef]就对超凡种殖民地周围的维度裂缝产生了兴趣。[PAWN_pronoun]常常会和朋友们深入其中探索，学习如何穿越未知地形和调查途经所见的奇特动植物。,VREA_ArchonChildExplorer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonChildExplorer.title,维度探索者,VREA_ArchonChildExplorer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonChildExplorer.titleShort,探索者,VREA_ArchonChildExplorer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonCrystalCarver.baseDesc,自年幼起，[PAWN_nameDef]就学会了如何在各种各样的水晶上雕刻精美复杂的图案。对于超凡种而言，这些水晶既是漂亮的装饰品，也是具有实际用途的道具。,VREA_ArchonCrystalCarver.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonCrystalCarver.title,水晶雕刻师,VREA_ArchonCrystalCarver.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonCrystalCarver.titleShort,雕刻师,VREA_ArchonCrystalCarver.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDimensionalFarmer.baseDesc,[PAWN_nameDef]从小就在一座培育跨维度作物的农场里长大。[PAWN_pronoun]几乎每天都在照顾作物，以及学习各个维度的季节更替规律。,VREA_ArchonDimensionalFarmer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDimensionalFarmer.title,维度农民,VREA_ArchonDimensionalFarmer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDimensionalFarmer.titleShort,农民,VREA_ArchonDimensionalFarmer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDreamchild.baseDesc,自年幼起，[PAWN_nameDef]就拥有在缥缈梦境中徜徉的奇特能力。见其如此天赋异禀，长老们便开始教[PAWN_pronoun]如何阐释梦境内的预兆，以及同灵魂们交谈。,VREA_ArchonDreamchild.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDreamchild.title,梦境之子,VREA_ArchonDreamchild.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDreamchild.titleShort,梦境之子,VREA_ArchonDreamchild.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDreamseer.baseDesc,[PAWN_nameDef]是一名敢于冒险深入梦境中的精英灵能者。在这思想交错万变的缥缈领域内，[PAWN_pronoun]可以挖掘秘密、传达信息乃至在潜意识深处植入暗示。,VREA_ArchonDreamseer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDreamseer.title,梦境先知,VREA_ArchonDreamseer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonDreamseer.titleShort,梦境先知,VREA_ArchonDreamseer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonLuminaryApprentice.baseDesc,[PAWN_nameDef]是某位名师门下的学徒。[PAWN_pronoun]平时负责在工坊内整理水晶和清洁工具，有时也会协助完成一些简单的实验。,VREA_ArchonLuminaryApprentice.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonLuminaryApprentice.title,名师学徒,VREA_ArchonLuminaryApprentice.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonLuminaryApprentice.titleShort,学徒,VREA_ArchonLuminaryApprentice.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonMindweaver.baseDesc,[PAWN_nameDef]对复杂的精神心智有着较为深入的研究。作为一名心灵编织者，[PAWN_pronoun]掌握着编织想法、记忆和情感的奇特能力，且可以用它们制作出令人神魂颠倒或心生畏惧的知悟挂毯。,VREA_ArchonMindweaver.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonMindweaver.title,心灵编织者,VREA_ArchonMindweaver.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonMindweaver.titleShort,心灵编织者,VREA_ArchonMindweaver.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNexusScholar.baseDesc,作为一名枢纽学者，[PAWN_nameDef]一直在调查维度间的古老关联。虽然[PAWN_pronoun]常常会因自身过于旺盛的求知欲而陷入各种麻烦中，但也对超凡种所生活的广大领域有了更深入的了解。,VREA_ArchonNexusScholar.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNexusScholar.title,枢纽学者,VREA_ArchonNexusScholar.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNexusScholar.titleShort,学者,VREA_ArchonNexusScholar.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNexusborn.baseDesc,[PAWN_nameDef]在强大的超凡枢纽附近出生，因而与心灵能量产生了某种共鸣。[PAWN_pronoun]年幼时便展现出了极高的悟性与预知能力，是同龄人中的奇才。,VREA_ArchonNexusborn.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNexusborn.title,枢纽之子,VREA_ArchonNexusborn.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNexusborn.titleShort,枢纽之子,VREA_ArchonNexusborn.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNoviceCasterChild.baseDesc,[PAWN_nameDef]从小就在一处训练超凡种灵能者的隐世飞地里长大。虽然以[PAWN_pronoun]目前的水平还无法独当一面，但经过长期练习后已经掌握了比较基础的心灵能量操纵技巧。与同龄人玩耍时，[PAWN_pronoun]常常会使用灵能把勺子掰弯或让物体浮空。,VREA_ArchonNoviceCasterChild.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNoviceCasterChild.title,灵能新秀,VREA_ArchonNoviceCasterChild.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonNoviceCasterChild.titleShort,灵能新秀,VREA_ArchonNoviceCasterChild.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonPsyLord.baseDesc,作为一名灵能尊者，[PAWN_nameDef]操纵心灵能量的本领可谓炉火纯青。凭借古老的技艺，[PAWN_pronoun]训练出了许多优秀的超凡种战士。而仅需一个念想，[PAWN_pronoun]就能重塑现实或令某人的心灵臣服于[PAWN_possessive]的意志。,VREA_ArchonPsyLord.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonPsyLord.title,灵能尊者,VREA_ArchonPsyLord.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonPsyLord.titleShort,灵能尊者,VREA_ArchonPsyLord.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStarChild.baseDesc,[PAWN_nameDef]伴随着星云旋动产生的能量出生，[PAWN_pronoun]自年幼起就熟悉并适应了宇宙。当同龄的超凡种儿童在现世领域里嬉戏玩闹时，[PAWN_pronoun]眺望满天星辰，梦想着有朝一日能到遥远的星系和宇宙中冒险。,VREA_ArchonStarChild.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStarChild.title,星之子,VREA_ArchonStarChild.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStarChild.titleShort,星之子,VREA_ArchonStarChild.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStarwhisperer.baseDesc,自年幼起，[PAWN_nameDef]就在超凡种长老们的教导下学习如何解读遥远星辰的低语。久而久之，[PAWN_pronoun]不仅拥有了优秀的判断力，对宇宙律动的理解也更深刻了。,VREA_ArchonStarwhisperer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStarwhisperer.title,星语者,VREA_ArchonStarwhisperer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStarwhisperer.titleShort,星语者,VREA_ArchonStarwhisperer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStrategyProdigy.baseDesc,自年幼起，[PAWN_nameDef]就展现出了超乎寻常的战术与谋略天赋。进入知名的超凡种军事学院深造后，[PAWN_pronoun]常常与导师们进行高等级的战争模拟。,VREA_ArchonStrategyProdigy.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStrategyProdigy.title,奇才谋士,VREA_ArchonStrategyProdigy.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonStrategyProdigy.titleShort,奇才,VREA_ArchonStrategyProdigy.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonVoidrunner.baseDesc,年幼的[PAWN_nameDef]是个有些调皮的孩子，喜欢在维度裂隙间穿梭赛跑。[PAWN_pronoun]常常会带着同龄的伙伴们悄悄通过现实的夹缝，尽情地跨越时间与空间玩耍。,VREA_ArchonVoidrunner.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonVoidrunner.title,虚空跑者,VREA_ArchonVoidrunner.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonVoidrunner.titleShort,虚空跑者,VREA_ArchonVoidrunner.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonVoidwalker.baseDesc,[PAWN_nameDef]对虚空有着非同寻常的兴趣，[PAWN_pronoun]常常会漫游至那些与虚空有接触的遥远地方。年幼时的这些经历使[PAWN_pronoun]和无穷的未知间有着深远的联系。,VREA_ArchonVoidwalker.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonVoidwalker.title,新晋虚空行者,VREA_ArchonVoidwalker.title,BackstoryDef/BackstoryDef.xml,def
+VREA_ArchonVoidwalker.titleShort,虚空行者,VREA_ArchonVoidwalker.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_AstralHunter.baseDesc,[PAWN_nameDef]常常游荡于群星之间，掳掠来自各个星球的生物。精通隐秘行动与出奇制胜的[PAWN_pronoun]是被众多文明所畏惧的恐怖化身。,VREA_AstralHunter.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_AstralHunter.title,星际猎人,VREA_AstralHunter.title,BackstoryDef/BackstoryDef.xml,def
+VREA_AstralHunter.titleShort,猎人,VREA_AstralHunter.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_AstralVanguard.baseDesc,作为超凡种精英先遣部队的领袖，[PAWN_nameDef]在作战时总是会身先士卒和独自断后。[PAWN_pronoun]拓开了通往不同维度的道路，凭借坚定的信念带领众人向几乎难以跨越的逆境发起冲锋。,VREA_AstralVanguard.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_AstralVanguard.title,星际尖兵,VREA_AstralVanguard.title,BackstoryDef/BackstoryDef.xml,def
+VREA_AstralVanguard.titleShort,尖兵,VREA_AstralVanguard.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_CelestialDiplomat.baseDesc,作为超凡种对外交流的“口舌”，[PAWN_nameDef]负责与各维度的生物协商谈判。[PAWN_pronoun]的话术精湛巧妙，擅长以刚柔并济之道来确保超凡种在宇宙秩序中的地位。,VREA_CelestialDiplomat.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_CelestialDiplomat.title,至高外交官,VREA_CelestialDiplomat.title,BackstoryDef/BackstoryDef.xml,def
+VREA_CelestialDiplomat.titleShort,外交官,VREA_CelestialDiplomat.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_CelestialStrategist.baseDesc,利用从无数领域中习得的知识，[PAWN_nameDef]策划着超凡种的宏图大业。 [PAWN_possessive]谋略如同星座般复杂周密，任何与其为敌的对手都会在心怀畏惧的同时步入绝望的深渊。,VREA_CelestialStrategist.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_CelestialStrategist.title,至高谋略家,VREA_CelestialStrategist.title,BackstoryDef/BackstoryDef.xml,def
+VREA_CelestialStrategist.titleShort,谋略家,VREA_CelestialStrategist.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalArtisan.baseDesc,[PAWN_nameDef]是抽象概念的建筑师，可以将维度的结构扭曲成自己想要的样子。[PAWN_pronoun]将美观与实用这两点以难以置信的方式融合为一，打造出了旁人无法理解其内涵的纪念碑。,VREA_DimensionalArtisan.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalArtisan.title,维度匠人,VREA_DimensionalArtisan.title,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalArtisan.titleShort,匠人,VREA_DimensionalArtisan.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalNomad.baseDesc,[PAWN_nameDef]总是喜欢在各个维度中漫游探索。这场无穷无尽的旅途让[PAWN_pronoun]逐渐培养出了强烈的求生意识、敏锐的思维以及远超常人的适应能力。,VREA_DimensionalNomad.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalNomad.title,维度游民,VREA_DimensionalNomad.title,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalNomad.titleShort,游民,VREA_DimensionalNomad.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalPhilosopher.baseDesc,[PAWN_nameDef]一直在思考超凡种的生存方式和他们被束缚住的天性。通过内省、探讨与辩论， [PAWN_pronoun]试图揭开这背后所隐藏的意义与目的。,VREA_DimensionalPhilosopher.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalPhilosopher.title,维度哲学家,VREA_DimensionalPhilosopher.title,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalPhilosopher.titleShort,哲学家,VREA_DimensionalPhilosopher.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalSmith.baseDesc,[PAWN_nameDef]是最出色的武器匠之一，[PAWN_pronoun]可以利用虚空能量和超凡种所居维度的结构来锻造出最致命的武器。,VREA_DimensionalSmith.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalSmith.title,维度武器匠,VREA_DimensionalSmith.title,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalSmith.titleShort,武器匠,VREA_DimensionalSmith.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalStrategist.baseDesc,[PAWN_nameDef]是负责主导超凡种大举入侵的谋略家之一，精通多维度作战技巧的[PAWN_pronoun]在数不尽的现实中扭转了战局走向。,VREA_DimensionalStrategist.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalStrategist.title,维度谋略家,VREA_DimensionalStrategist.title,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalStrategist.titleShort,谋略家,VREA_DimensionalStrategist.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalWarden.baseDesc,游走在虚实之间的[PAWN_nameDef]是超凡圣域的守门人。[PAWN_pronoun]平日主要负责维护这片神秘之地的圣洁性，以及赶走那些不受欢迎的入侵者。,VREA_DimensionalWarden.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalWarden.title,维度守门人,VREA_DimensionalWarden.title,BackstoryDef/BackstoryDef.xml,def
+VREA_DimensionalWarden.titleShort,守门人,VREA_DimensionalWarden.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_EclipsedGeneral.baseDesc,自虚空的至暗角落现身，[PAWN_nameDef]是名才华横溢的战术大师。[PAWN_pronoun]隐于战场幕后，凭自己绝伦的谋略带领超凡种战士们赢下了一场场重大战役。,VREA_EclipsedGeneral.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_EclipsedGeneral.title,常胜将军,VREA_EclipsedGeneral.title,BackstoryDef/BackstoryDef.xml,def
+VREA_EclipsedGeneral.titleShort,将军,VREA_EclipsedGeneral.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexAlchemist.baseDesc,在先进科技的帮助下，[PAWN_nameDef]学会了如何将灵质精炼成强效药饮。这种药饮不仅可以增幅心灵能力，还能作为价值不菲的商品出售，[PAWN_nameDef]也因此广受各维度居民们的欢迎。,VREA_EltexAlchemist.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexAlchemist.title,灵质炼金术士,VREA_EltexAlchemist.title,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexAlchemist.titleShort,炼金术士,VREA_EltexAlchemist.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexHunter.baseDesc,[PAWN_nameDef]天生就拥有跨越维度感知灵质的罕见能力。作为一名灵质猎人，[PAWN_pronoun]旅行于各个不稳定的现实间，冒着难以想象的风险为超凡种同胞们寻找这种价值连城的资源。,VREA_EltexHunter.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexHunter.title,灵质猎人,VREA_EltexHunter.title,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexHunter.titleShort,猎人,VREA_EltexHunter.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexScholar.baseDesc,自年幼起，[PAWN_nameDef]就醉心于灵质所蕴藏的奥秘。[PAWN_pronoun]穷极一生都在研究灵质的特性与潜在用途，也因此成了相关领域最著名的专家之一。,VREA_EltexScholar.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexScholar.title,灵质学者,VREA_EltexScholar.title,BackstoryDef/BackstoryDef.xml,def
+VREA_EltexScholar.titleShort,学者,VREA_EltexScholar.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_EtherealAgriculturist.baseDesc,[PAWN_nameDef]在其所居领域内的光谱位面上栽种了蕴含虚空能量的作物。这些作物不仅养活了许多超凡种，还能满足他们的身心需求。,VREA_EtherealAgriculturist.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_EtherealAgriculturist.title,虚空农学家,VREA_EtherealAgriculturist.title,BackstoryDef/BackstoryDef.xml,def
+VREA_EtherealAgriculturist.titleShort,农学家,VREA_EtherealAgriculturist.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_EtherealAssassin.baseDesc,[PAWN_nameDef]是隐遁于虚空之中的无形威胁。作为一名受过专业训练的刺客，[PAWN_pronoun]的职责便是为那些敢于忤逆超凡种的高知名度目标降下恐惧。,VREA_EtherealAssassin.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_EtherealAssassin.title,虚空刺客,VREA_EtherealAssassin.title,BackstoryDef/BackstoryDef.xml,def
+VREA_EtherealAssassin.titleShort,刺客,VREA_EtherealAssassin.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_HarmonicArtisan.baseDesc,[PAWN_nameDef]和宇宙能量间有着很深的关联，[PAWN_pronoun]可以创造出具有超俗之美的神器。 [PAWN_possessive]作品是创造力与才智的体现，能与维度的核心实质产生共鸣。,VREA_HarmonicArtisan.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_HarmonicArtisan.title,谐和匠人,VREA_HarmonicArtisan.title,BackstoryDef/BackstoryDef.xml,def
+VREA_HarmonicArtisan.titleShort,匠人,VREA_HarmonicArtisan.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_HarmonicTuner.baseDesc,[PAWN_nameDef]是负责维护超凡种所居维度平衡的调律师。[PAWN_pronoun]可以使用特殊的乐器来调和能量，确保这里以外的混沌领域保持稳定。,VREA_HarmonicTuner.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_HarmonicTuner.title,谐和调律师,VREA_HarmonicTuner.title,BackstoryDef/BackstoryDef.xml,def
+VREA_HarmonicTuner.titleShort,调律师,VREA_HarmonicTuner.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_NexusGuard.baseDesc,[PAWN_nameDef]精通刀剑与枪械，是超凡种所居维度入口的守卫。[PAWN_pronoun]平日主要负责警戒瞭望，确保没有不速之客可以对他们的领域造成威胁。,VREA_NexusGuard.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_NexusGuard.title,枢纽守卫,VREA_NexusGuard.title,BackstoryDef/BackstoryDef.xml,def
+VREA_NexusGuard.titleShort,守卫,VREA_NexusGuard.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_OmnipotentGardener.baseDesc,[PAWN_nameDef]是一名能力非凡、学识渊博的园丁。[PAWN_pronoun]可以将现实融入至所栽培的植物中，让最荒芜的维度也能盛开鲜花。,VREA_OmnipotentGardener.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_OmnipotentGardener.title,全能的园丁,VREA_OmnipotentGardener.title,BackstoryDef/BackstoryDef.xml,def
+VREA_OmnipotentGardener.titleShort,园丁,VREA_OmnipotentGardener.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_StarWhisperer.baseDesc,[PAWN_nameDef]和宇宙紧密相连，对了解天体有着超乎寻常的热爱。[PAWN_pronoun]可以与星辰沟通，并以此来收集有关宇宙和其运作奥秘的知识。,VREA_StarWhisperer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_StarWhisperer.title,星语者,VREA_StarWhisperer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_StarWhisperer.titleShort,星语者,VREA_StarWhisperer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_StellarAgriculturist.baseDesc,[PAWN_nameDef]培育着以虚空能量为生的奇怪作物。[PAWN_pronoun]用自己掌握的知识帮助超凡种殖民地发展壮大，从所居维度的结构中摄取生活所需的养分。,VREA_StellarAgriculturist.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_StellarAgriculturist.title,星际农学家,VREA_StellarAgriculturist.title,BackstoryDef/BackstoryDef.xml,def
+VREA_StellarAgriculturist.titleShort,农学家,VREA_StellarAgriculturist.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_StellarCartographer.baseDesc,在浩瀚繁多、交错复杂的维度中，[PAWN_nameDef]绘制了那些前所未见的能量与道路。脉冲星、黑洞、星云...所有的这些都被[PAWN_pronoun]记录归档，以确保超凡种同胞们不会迷踪失路。,VREA_StellarCartographer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_StellarCartographer.title,星际制图师,VREA_StellarCartographer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_StellarCartographer.titleShort,制图师,VREA_StellarCartographer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidFarmer.baseDesc,在超凡种领域外围，[PAWN_nameDef]于虚空之地上栽培作物。[PAWN_pronoun]用自己特殊的技术和宇宙能量培育了大量非凡超俗的植物。,VREA_VoidFarmer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidFarmer.title,虚空农民,VREA_VoidFarmer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidFarmer.titleShort,农民,VREA_VoidFarmer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidHarmonizer.baseDesc,作为一名虚空艺术家，[PAWN_nameDef]所谱写的交响曲能与虚空的结构产生共鸣。[PAWN_pronoun]的音乐可以为超凡种同胞们带去慰藉和内省，让他们与往昔过去再度联系起来。,VREA_VoidHarmonizer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidHarmonizer.title,虚空乐者,VREA_VoidHarmonizer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidHarmonizer.titleShort,乐者,VREA_VoidHarmonizer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidHarmonizer2.baseDesc,[PAWN_nameDef]能用如同低语般轻柔的歌声维护超凡圣域脆弱的平衡。[PAWN_pronoun]伴随着虚空能量的歌声可以确保超凡圣域入口的稳定和隐蔽性，即使它们的位置对星辰本身而言都是个秘密。,VREA_VoidHarmonizer2.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidHarmonizer2.title,虚空乐者,VREA_VoidHarmonizer2.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidHarmonizer2.titleShort,乐者,VREA_VoidHarmonizer2.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidMarauder.baseDesc,[PAWN_nameDef]是超凡种阶层中难以控制的混沌力量。[PAWN_pronoun]嗜好冒险发动突击，也渴望战斗带来的那种刺激感。为将恐惧带至星系中心，[PAWN_pronoun]甘愿成为入侵大军的前锋部队。,VREA_VoidMarauder.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidMarauder.title,虚空掠夺者,VREA_VoidMarauder.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidMarauder.titleShort,掠夺者,VREA_VoidMarauder.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidMediator.baseDesc,对一个由战士和潜修者组成的社会而言，冲突是难以避免的事情。作为一名调停者，[PAWN_nameDef]擅长以对超凡种习俗的深刻理解和维度政治的复杂舞蹈来平息纷争。,VREA_VoidMediator.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidMediator.title,虚空调停者,VREA_VoidMediator.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidMediator.titleShort,调停者,VREA_VoidMediator.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidPhilosopher.baseDesc,[PAWN_nameDef]是真理的探求者。[PAWN_pronoun]渴望在无穷无尽的虚空中寻找答案，并试图通过深入钻研存在主义问题来了解超凡种在宇宙中的地位。,VREA_VoidPhilosopher.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidPhilosopher.title,虚空哲学家,VREA_VoidPhilosopher.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidPhilosopher.titleShort,哲学家,VREA_VoidPhilosopher.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidStrider.baseDesc,[PAWN_nameDef]漫步于无因次虚空的深处，摄取并操纵着其中蕴藏的能量。作为最早被超凡智能“飞升”改造过的人之一，[PAWN_pronoun]很快便掌握了掳获灵魂的技巧。,VREA_VoidStrider.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidStrider.title,虚空神行者,VREA_VoidStrider.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidStrider.titleShort,神行者,VREA_VoidStrider.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidVanguard.baseDesc,[PAWN_nameDef]是首批突破入口前往未知维度的人之一。[PAWN_pronoun]在超凡种大军发起冲锋前就侦察了敌人的领域，确保随后而来的同胞们能在这里立足。,VREA_VoidVanguard.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidVanguard.title,虚空斥候,VREA_VoidVanguard.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidVanguard.titleShort,斥候,VREA_VoidVanguard.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidWhisperer.baseDesc,[PAWN_nameDef]曾试图与超凡智能交流，将祂的目的翻译并转达给超凡种同胞们。由于这种行为引发的负面影响，[PAWN_pronoun]被从物质领域剥离了出去。,VREA_VoidWhisperer.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidWhisperer.title,虚语者,VREA_VoidWhisperer.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidWhisperer.titleShort,虚语者,VREA_VoidWhisperer.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidshieldGuardian.baseDesc,[PAWN_nameDef]装备着能吸收虚空能量的盾牌，恪尽职守地防卫着超凡种的重要据点。在[PAWN_possessive]警戒下，任何敌人都无法踏入这里。,VREA_VoidshieldGuardian.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidshieldGuardian.title,虚空盾卫,VREA_VoidshieldGuardian.title,BackstoryDef/BackstoryDef.xml,def
+VREA_VoidshieldGuardian.titleShort,盾卫,VREA_VoidshieldGuardian.titleShort,BackstoryDef/BackstoryDef.xml,def
+VREA_WarpBladesman.baseDesc,[PAWN_nameDef]是一名擅长使用扭曲之刃的剑士，这种武器可以轻易地将维度撕裂。经过长期刻苦训练，[PAWN_pronoun]的近战技巧已达到了登峰造极的地步。,VREA_WarpBladesman.baseDesc,BackstoryDef/BackstoryDef.xml,def
+VREA_WarpBladesman.title,扭曲剑士,VREA_WarpBladesman.title,BackstoryDef/BackstoryDef.xml,def
+VREA_WarpBladesman.titleShort,剑士,VREA_WarpBladesman.titleShort,BackstoryDef/BackstoryDef.xml,def
+Transcendent.description,源自另一个神秘维度的文化集合。,Transcendent.description,CultureDef/CultureDef.xml,def
+Transcendent.label,飞升,Transcendent.label,CultureDef/CultureDef.xml,def
+VREA_Sear.deathMessage,{0}死于折跃割伤。,VREA_Sear.deathMessage,DamageDef/DamageDef.xml,def
+VREA_Sear.label,折跃,VREA_Sear.label,DamageDef/DamageDef.xml,def
+VRE_Archons.fixedName,超凡战士,VRE_Archons.fixedName,FactionDef/FactionDef.xml,def
+VRE_Archons.label,超凡战士,VRE_Archons.label,FactionDef/FactionDef.xml,def
+VRE_Archons.pawnSingular,超凡种,VRE_Archons.pawnSingular,FactionDef/FactionDef.xml,def
+VRE_Archons.pawnsPlural,超凡种,VRE_Archons.pawnsPlural,FactionDef/FactionDef.xml,def
+VREA_PsychicStorm.description,因超自然的心灵现象而引发的心灵风暴将使所有单位的心灵敏感度变为原本的两倍。,VREA_PsychicStorm.description,GameConditionDef/GameConditionDef.xml,def
+VREA_PsychicStorm.endMessage,心灵风暴结束了。,VREA_PsychicStorm.endMessage,GameConditionDef/GameConditionDef.xml,def
+VREA_PsychicStorm.label,心灵风暴,VREA_PsychicStorm.label,GameConditionDef/GameConditionDef.xml,def
+VREA_PsychicStorm.letterText,一种超自然的心灵现象正在影响这片区域。\n\n由心灵能量汇聚成的闪电将持续轰击本地的随机位置，任何被劈中的物体都将受到伤害。在此期间，所有单位的心灵敏感度都将变为原本的两倍。\n\n心灵风暴将会在几天至一象时间内持续存在。,VREA_PsychicStorm.letterText,GameConditionDef/GameConditionDef.xml,def
+VRE_Aggression_ExtremelyAggressive.description,这种基因的携带者极具攻击性，像炸药桶一样点火就着。他们总是喜欢通过打架来回击侮辱和怠慢，且会毫无顾忌地挥动近战武器以表明自己的意见。他们精神崩溃后必定会进行暴力行为。,VRE_Aggression_ExtremelyAggressive.description,GeneDef/GeneDef.xml,def
+VRE_Aggression_ExtremelyAggressive.label,极度好斗,VRE_Aggression_ExtremelyAggressive.label,GeneDef/GeneDef.xml,def
+VRE_DreadHair.description,这种基因的携带者的头发会自然地变成狂野骇人的粗脏辫。,VRE_DreadHair.description,GeneDef/GeneDef.xml,def
+VRE_DreadHair.label,狂野发,VRE_DreadHair.label,GeneDef/GeneDef.xml,def
+VRE_EarlyMaturity.description,这种基因的携带者在技能方面要比其他人更早熟。他们4岁时就能从事大多数种类的工作，而7岁时则可以执行专业性更强的“监管”、“医生”和“建造”工作。,VRE_EarlyMaturity.description,GeneDef/GeneDef.xml,def
+VRE_EarlyMaturity.label,技能早熟,VRE_EarlyMaturity.label,GeneDef/GeneDef.xml,def
+VRE_ExtremeEntropyCapacity.description,这种基因的携带者的心灵熵阈值要比正常人高得多。,VRE_ExtremeEntropyCapacity.description,GeneDef/GeneDef.xml,def
+VRE_ExtremeEntropyCapacity.label,超容心熵,VRE_ExtremeEntropyCapacity.label,GeneDef/GeneDef.xml,def
+VRE_ExtremeMeditation.description,这种基因的携带者具有极高的冥想效力，他们恢复精神力的速度要比正常人快得多。,VRE_ExtremeMeditation.description,GeneDef/GeneDef.xml,def
+VRE_ExtremeMeditation.label,超效冥想,VRE_ExtremeMeditation.label,GeneDef/GeneDef.xml,def
+VRE_FacialSpots.description,这种基因的携带者面部有着因色素沉积而产生的小斑点。,VRE_FacialSpots.description,GeneDef/GeneDef.xml,def
+VRE_FacialSpots.label,面部色斑,VRE_FacialSpots.label,GeneDef/GeneDef.xml,def
+VRE_FastMeleeHitter.description,这种基因的携带者长有经过强化的肌肉纤维，他们的近战攻击速度要比正常人更快。,VRE_FastMeleeHitter.description,GeneDef/GeneDef.xml,def
+VRE_FastMeleeHitter.label,快速近战,VRE_FastMeleeHitter.label,GeneDef/GeneDef.xml,def
+VRE_FastShooter.description,这种基因的携带者具有经过强化的反应能力，他们的远程攻击速度要比正常人更快。,VRE_FastShooter.description,GeneDef/GeneDef.xml,def
+VRE_FastShooter.label,快速射击,VRE_FastShooter.label,GeneDef/GeneDef.xml,def
+VRE_HighEntropyCapacity.description,这种基因的携带者的心灵熵阈值要比正常人高一些。,VRE_HighEntropyCapacity.description,GeneDef/GeneDef.xml,def
+VRE_HighEntropyCapacity.label,高容心熵,VRE_HighEntropyCapacity.label,GeneDef/GeneDef.xml,def
+VRE_InnatePsylink.description,这种基因的携带者大脑经过部分调整重构，天生便拥有启灵神经。,VRE_InnatePsylink.description,GeneDef/GeneDef.xml,def
+VRE_InnatePsylink.label,天生启灵,VRE_InnatePsylink.label,GeneDef/GeneDef.xml,def
+VRE_LeapjumpLegs.description,这种基因的携带者在下肢长有特殊的以超凡微械驱动的肌肉纤维，他们可以借此轻松跳跃极长的距离，降落在目标地点后会对附近3x3范围内所有单位造成钝器伤害。,VRE_LeapjumpLegs.description,GeneDef/GeneDef.xml,def
+VRE_LeapjumpLegs.label,猛跃下肢,VRE_LeapjumpLegs.label,GeneDef/GeneDef.xml,def
+VRE_Leatherskin.description,这种基因的携带者有着质地如同皮革般粗糙厚重的皮肤，能提高他们的利器与钝器防护。,VRE_Leatherskin.description,GeneDef/GeneDef.xml,def
+VRE_Leatherskin.label,革质皮肤,VRE_Leatherskin.label,GeneDef/GeneDef.xml,def
+VRE_LongPregnancy.description,这种基因的携带者孕育后代的速度要比正常人更慢，他们的妊娠期将延长至36天。,VRE_LongPregnancy.description,GeneDef/GeneDef.xml,def
+VRE_LongPregnancy.label,缓慢妊娠,VRE_LongPregnancy.label,GeneDef/GeneDef.xml,def
+VRE_Maniac.description,这种基因的携带者目空一切，从来不同情任何人。别人的痛苦对他们来说毫无意义，他们和别人聊天时也不会提升心情。,VRE_Maniac.description,GeneDef/GeneDef.xml,def
+VRE_Maniac.label,心理变态,VRE_Maniac.label,GeneDef/GeneDef.xml,def
+VRE_PsychicAbility_MoreExtreme.description,这种基因的携带者被超凡微械所强化，他们拥有极高的心灵敏感度与冥想效力。,VRE_PsychicAbility_MoreExtreme.description,GeneDef/GeneDef.xml,def
+VRE_PsychicAbility_MoreExtreme.label,心灵超敏,VRE_PsychicAbility_MoreExtreme.label,GeneDef/GeneDef.xml,def
+VRE_SerratedEars.description,这种基因的携带者有着锯齿状的长耳朵。,VRE_SerratedEars.description,GeneDef/GeneDef.xml,def
+VRE_SerratedEars.label,锯齿耳,VRE_SerratedEars.label,GeneDef/GeneDef.xml,def
+VRE_ShortPregnancy.description,这种基因的携带者孕育后代的速度要比正常人更快，他们的妊娠期将缩短至12天。,VRE_ShortPregnancy.description,GeneDef/GeneDef.xml,def
+VRE_ShortPregnancy.label,快速妊娠,VRE_ShortPregnancy.label,GeneDef/GeneDef.xml,def
+VRE_SlowMeditation.description,这种基因的携带者具有很低的冥想效力，他们恢复精神力的速度要比正常人慢一些。,VRE_SlowMeditation.description,GeneDef/GeneDef.xml,def
+VRE_SlowMeditation.label,低效冥想,VRE_SlowMeditation.label,GeneDef/GeneDef.xml,def
+VRE_SlowMeleeHitter.description,这种基因的携带者长有经过弱化的肌肉纤维，他们的近战攻击速度要比正常人更慢。,VRE_SlowMeleeHitter.description,GeneDef/GeneDef.xml,def
+VRE_SlowMeleeHitter.label,缓慢近战,VRE_SlowMeleeHitter.label,GeneDef/GeneDef.xml,def
+VRE_SlowShooter.description,这种基因的携带者具有经过弱化的反应能力，他们的远程攻击速度要比正常人更慢。,VRE_SlowShooter.description,GeneDef/GeneDef.xml,def
+VRE_SlowShooter.label,缓慢射击,VRE_SlowShooter.label,GeneDef/GeneDef.xml,def
+VRE_SwiftMeditation.description,这种基因的携带者具有很高的冥想效力，他们恢复精神力的速度要比正常人快一些。,VRE_SwiftMeditation.description,GeneDef/GeneDef.xml,def
+VRE_SwiftMeditation.label,高效冥想,VRE_SwiftMeditation.label,GeneDef/GeneDef.xml,def
+VRE_Transcendent.description,这种基因的携带者与遥远的超凡智能建立起了直接联系，且有部分本质留存在了我们所处的维度之外。他们可以使用并装备超凡战刃与超凡战甲，即使被杀死也会被折跃至另一维度，并在一段时间过后完好如初地回归。,VRE_Transcendent.description,GeneDef/GeneDef.xml,def
+VRE_Transcendent.label,超凡飞升,VRE_Transcendent.label,GeneDef/GeneDef.xml,def
+VRE_WeakEntropyCapacity.description,这种基因的携带者的心灵熵阈值要比正常人低一些。,VRE_WeakEntropyCapacity.description,GeneDef/GeneDef.xml,def
+VRE_WeakEntropyCapacity.label,低容心熵,VRE_WeakEntropyCapacity.label,GeneDef/GeneDef.xml,def
+VRE_Hair_Constant.label,永恒,VRE_Hair_Constant.label,HairDef/HairDef.xml,def
+VRE_Hair_Cosmos.label,宇宙,VRE_Hair_Cosmos.label,HairDef/HairDef.xml,def
+VRE_Hair_Exoplanet.label,异星,VRE_Hair_Exoplanet.label,HairDef/HairDef.xml,def
+VRE_Hair_Expanse.label,浩瀚,VRE_Hair_Expanse.label,HairDef/HairDef.xml,def
+VRE_Hair_Horizon.label,界限,VRE_Hair_Horizon.label,HairDef/HairDef.xml,def
+VRE_Hair_Nebula.label,星云,VRE_Hair_Nebula.label,HairDef/HairDef.xml,def
+VRE_Hair_Neutron.label,中子,VRE_Hair_Neutron.label,HairDef/HairDef.xml,def
+VRE_Hair_Quasar.label,类星体,VRE_Hair_Quasar.label,HairDef/HairDef.xml,def
+VRE_Hair_Redshift.label,红移,VRE_Hair_Redshift.label,HairDef/HairDef.xml,def
+VRE_Hair_Relativity.label,相对论,VRE_Hair_Relativity.label,HairDef/HairDef.xml,def
+VRE_Hair_Singularity.label,奇点,VRE_Hair_Singularity.label,HairDef/HairDef.xml,def
+VREA_PsychicallyWarped.description,此单位的护甲已被快速扭曲的多维度折跃门撕得粉碎。继续对其使用心灵投掷将会引发心灵连爆。,VREA_PsychicallyWarped.description,HediffDef/HediffDef.xml,def
+VREA_PsychicallyWarped.label,心灵扭曲,VREA_PsychicallyWarped.label,HediffDef/HediffDef.xml,def
+VREA_Sear.comps.0.labelSolidTendedWell,放,VREA_Sear.comps.0.labelSolidTendedWell,HediffDef/HediffDef.xml,def
+VREA_Sear.comps.0.labelTendedWell,缠着绷带的,VREA_Sear.comps.0.labelTendedWell,HediffDef/HediffDef.xml,def
+VREA_Sear.comps.0.labelTendedWellInner,缝合的,VREA_Sear.comps.0.labelTendedWellInner,HediffDef/HediffDef.xml,def
+VREA_Sear.comps.2.permanentLabel,灼伤疤痕,VREA_Sear.comps.2.permanentLabel,HediffDef/HediffDef.xml,def
+VREA_Sear.description,折跃割伤伤口。,VREA_Sear.description,HediffDef/HediffDef.xml,def
+VREA_Sear.injuryProps.destroyedLabel,被切除（折跃）,VREA_Sear.injuryProps.destroyedLabel,HediffDef/HediffDef.xml,def
+VREA_Sear.injuryProps.destroyedOutLabel,被切掉（折跃）,VREA_Sear.injuryProps.destroyedOutLabel,HediffDef/HediffDef.xml,def
+VREA_Sear.label,折跃,VREA_Sear.label,HediffDef/HediffDef.xml,def
+VREA_Sear.labelNoun,折跃割伤,VREA_Sear.labelNoun,HediffDef/HediffDef.xml,def
+VRE_Transcendent.description,这种基因的携带者与遥远的超凡智能建立起了直接联系，且有部分本质留存在了我们所处的维度之外。他们可以使用并装备超凡战刃与超凡战甲，即使被杀死也会被折跃至另一维度，并在一段时间过后完好如初地回归。,VRE_Transcendent.description,HediffDef/HediffDef.xml,def
+VRE_Transcendent.label,超凡飞升,VRE_Transcendent.label,HediffDef/HediffDef.xml,def
+VREA_ArchonRaid.label,袭击,VREA_ArchonRaid.label,IncidentDef/IncidentDef.xml,def
+VREA_ArchonRaid.letterLabel,袭击,VREA_ArchonRaid.letterLabel,IncidentDef/IncidentDef.xml,def
+VREA_ArchonRaid.letterText,袭击,VREA_ArchonRaid.letterText,IncidentDef/IncidentDef.xml,def
+VREA_PsychicStorm.label,心灵风暴,VREA_PsychicStorm.label,IncidentDef/IncidentDef.xml,def
+VREA_PsychicStorm.letterLabel,心灵风暴,VREA_PsychicStorm.letterLabel,IncidentDef/IncidentDef.xml,def
+VRE_ArmedSocialFight.reportString,攻击TargetA。,VRE_ArmedSocialFight.reportString,JobDef/JobDef.xml,def
+ArchonWarrior.label,超凡战士,ArchonWarrior.label,PawnKindDef/PawnKindDef.xml,def
 NamerPersonTranscendent.rulePack.rulesStrings.0,r_name(p=2)->[archoNoun][archoMiddleSyl] [archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
 NamerPersonTranscendent.rulePack.rulesStrings.1,r_name->[archoBeginSyl][archoEndSyl] [archoNoun],li,RulePackDef/RulePackDef.xml,def
 NamerPersonTranscendent.rulePack.rulesStrings.2,r_name->[archoBeginSyl][archoMiddleSyl] [archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
@@ -212,170 +668,84 @@ NamerPersonTranscendent.rulePack.rulesStrings.42,archoEndSyl->vark,li,RulePackDe
 NamerPersonTranscendent.rulePack.rulesStrings.43,archoEndSyl->thra,li,RulePackDef/RulePackDef.xml,def
 NamerPersonTranscendent.rulePack.rulesStrings.44,archoEndSyl->zal,li,RulePackDef/RulePackDef.xml,def
 NamerPersonTranscendent.rulePack.rulesStrings.45,archoEndSyl->drak,li,RulePackDef/RulePackDef.xml,def
-VREA_Apparel_Archoplate.label,archoplate,label,ThingDef/ThingDef.xml,def
-VREA_Apparel_Archoplate.description,"A suit of mystical armor created out of unidentified materials. It hums with psychic energy, and while it does not provide full body coverage, the wearer benefits from a nigh impenetrable psychic barrier capable of stopping most of the ranged attacks. The material is incredibly light, and does not hinder movement in any way.\n\nExpensive and beautiful, archoplate is often seen on enigmatic dimension-travellers called archons. Eltex weave within the armor greatly enhances the wearer's psychic sensitivity.",description,ThingDef/ThingDef.xml,def
-VREA_PsychicThrow.label,psychic throw,label,ThingDef/ThingDef.xml,def
-VREA_PsychicWarp.label,psychic warp,label,ThingDef/ThingDef.xml,def
-VREA_PsychicLance.label,psychic lance,label,ThingDef/ThingDef.xml,def
-VREA_PsychicStorm.label,psychic storm,label,WeatherDef/WeatherDef.xml,def
-VREA_PsychicStorm.description,Psychic storm is a supernatural phenomena that occurs during the periods of increased psychic activity.,description,WeatherDef/WeatherDef.xml,def
-VREA_MeleeWeapon_ArchobladeBladelink.label,archoblade,label,ThingDef/ThingDef.xml,def
-VREA_MeleeWeapon_ArchobladeBladelink.description,"An ethereal weapon forged in the enigmatic crucibles of archotech, the Archoblade is a fusion of unknown materials and arcane science and has the uncanny ability to phase through flesh, leaving behind agonizing scars by skipping tissue out of existence.\n\nArchoblade amplifies the psychic prowess of its bearer, resonating only with those who bear the archotech’s celestial touch. Archoblades are often imbued with powerful psycasts, and are almost always wielded exclusively by the enigmatic archons.",description,ThingDef/ThingDef.xml,def
-VREA_MeleeWeapon_ArchobladeBladelink.tools.0.label,handle,label,ThingDef/ThingDef.xml,def
-VREA_MeleeWeapon_ArchobladeBladelink.tools.1.label,blade,label,ThingDef/ThingDef.xml,def
-VREA_VoidStrider.title,void strider,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidStrider.titleShort,strider,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidStrider.baseDesc,"[PAWN_nameDef] wandered the depths of the dimensionless void, harnessing the energies within. As one of the first to be reshaped by the archotech, [PAWN_pronoun] quickly mastered the art of capturing souls.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalSmith.title,dimensional smith,title,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalSmith.titleShort,smith,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalSmith.baseDesc,"[PAWN_nameDef] crafted weapons using the energies of the void. Forged from the very fabric of their dimension, [PAWN_pronoun] became a master of crafting the most lethal weapons for the Archons.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidWhisperer.title,void whisperer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidWhisperer.titleShort,whisperer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidWhisperer.baseDesc,"[PAWN_nameDef] communicated with the archotech, channelling its intentions and translating them to the Archons. These communions took a toll, leaving [PAWN_objective] detached from the physical realm.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_NexusGuard.title,nexus guard,title,BackstoryDef/BackstoryDef.xml,def
-VREA_NexusGuard.titleShort,guard,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_NexusGuard.baseDesc,"Tasked with guarding the portals linking dimensions, [PAWN_nameDef] stood watch, ensuring no intruders threatened their realm and mastering both blade and bullet.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_AstralHunter.title,astral hunter,title,BackstoryDef/BackstoryDef.xml,def
-VREA_AstralHunter.titleShort,hunter,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_AstralHunter.baseDesc,"[PAWN_nameDef] prowled the stars, kidnapping beings from various planets. Skilled in stealth and surprise, [PAWN_pronoun] was the embodiment of fear for many civilizations.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidPhilosopher.title,void philosopher,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidPhilosopher.titleShort,philosopher,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidPhilosopher.baseDesc,"Seeking answers within the endless void, [PAWN_nameDef] became a seeker of truths. Delving deep into existential questions, [PAWN_pronoun] sought to understand the Archons' place in the universe.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_StellarAgriculturist.title,stellar agriculturist,title,BackstoryDef/BackstoryDef.xml,def
-VREA_StellarAgriculturist.titleShort,agriculturist,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_StellarAgriculturist.baseDesc,"[PAWN_nameDef] nurtured strange crops, born from the void's energies. With [PAWN_possessive] knowledge, Archon colonies thrived, drawing sustenance from the very fabric of their dimension.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_HarmonicTuner.title,harmonic tuner,title,BackstoryDef/BackstoryDef.xml,def
-VREA_HarmonicTuner.titleShort,tuner,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_HarmonicTuner.baseDesc,"[PAWN_nameDef] worked to maintain the balance of the Archons' dimension. Using unique instruments, [PAWN_pronoun] harmonized the energies, ensuring stability in their otherwise chaotic realm.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_StellarCartographer.title,stellar cartographer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_StellarCartographer.titleShort,cartographer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_StellarCartographer.baseDesc,"In the vast expanses of the alternate dimension, [PAWN_nameDef] mapped the unseen energies and pathways. Every pulsar, every black hole, every nebula, [PAWN_pronoun] documented, ensuring the Archons never lost their way.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidHarmonizer.title,void harmonizer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidHarmonizer.titleShort,harmonizer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidHarmonizer.baseDesc,"[PAWN_nameDef] was an artist of the ethereal, composing symphonies that resonated with the very fabric of the void. [PAWN_pronoun] brought solace and introspection to the Archons, connecting them to their lost past.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_EtherealAgriculturist.title,ethereal agriculturist,title,BackstoryDef/BackstoryDef.xml,def
-VREA_EtherealAgriculturist.titleShort,agriculturist,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_EtherealAgriculturist.baseDesc,"On the spectral planes of their realm, [PAWN_nameDef] cultivated crops imbued with the energies of the void. [PAWN_pronoun] nourished the Archons, ensuring they had sustenance both physical and ethereal.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalPhilosopher.title,dimensional philosopher,title,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalPhilosopher.titleShort,philosopher,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalPhilosopher.baseDesc,"[PAWN_nameDef] pondered the existence of the Archons and the nature of their captivity. Through introspection and debate, [PAWN_pronoun] sought to uncover the purpose and meaning behind their existence.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidMediator.title,void mediator,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidMediator.titleShort,mediator,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidMediator.baseDesc,"In a society of warriors and mystics, disputes were inevitable. [PAWN_nameDef] served as a mediator, employing deep understanding of Archon customs and the intricate dance of dimensional politics.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidVanguard.title,void vanguard,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidVanguard.titleShort,vanguard,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidVanguard.baseDesc,"[PAWN_nameDef] was among the first to breach portals into unknown dimensions. Leading the charge, [PAWN_pronoun] scouted hostile realms, ensuring a foothold for Archon forces that followed.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_EtherealAssassin.title,ethereal assassin,title,BackstoryDef/BackstoryDef.xml,def
-VREA_EtherealAssassin.titleShort,assassin,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_EtherealAssassin.baseDesc,"Moving silently through the void's shadows, [PAWN_nameDef] was an unseen threat. Trained to eliminate high-profile targets, [PAWN_pronoun] struck fear into the hearts of those who defied the Archons.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalStrategist.title,dimensional strategist,title,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalStrategist.titleShort,strategist,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalStrategist.baseDesc,"[PAWN_nameDef] excelled in the art of multi-dimensional warfare. Tasked with orchestrating vast invasions, [PAWN_pronoun] turned the tide of battles across countless realities.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_WarpBladesman.title,warp bladesman,title,BackstoryDef/BackstoryDef.xml,def
-VREA_WarpBladesman.titleShort,bladesman,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_WarpBladesman.baseDesc,"[PAWN_nameDef] was a master of the warp blade, a weapon that cuts through dimensions. Honed by relentless training, [PAWN_pronoun] was unmatched in close-quarters combat.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidshieldGuardian.title,voidshield guardian,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidshieldGuardian.titleShort,guardian,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidshieldGuardian.baseDesc,"Tasked with defending Archon strongholds, [PAWN_nameDef] wielded shields that absorbed the very energies of the void. Under [PAWN_possessive] watch, no enemy ever breached [PAWN_possessive] post.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchohavenArchitect.title,archohaven architect,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchohavenArchitect.titleShort,architect,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchohavenArchitect.baseDesc,"Whispered legends tell of [PAWN_nameDef], a builder of the elusive archohavens. Using knowledge lost to most, [PAWN_pronoun] shaped gateways to realms unfathomable, cloaked in secrets even other Archons could scarcely grasp.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalWarden.title,dimensional warden,title,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalWarden.titleShort,warden,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalWarden.baseDesc,"Within the shimmering veils of the archohavens, [PAWN_nameDef] stood guard. Tasked with keeping the sanctity of these mysterious realms, [PAWN_pronoun] navigated the thin line between reality and the unimaginable, ensuring no unwanted entity could intrude.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidHarmonizer2.title,void harmonizer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidHarmonizer2.titleShort,harmonizer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidHarmonizer2.baseDesc,"With a touch as light as a whisper, [PAWN_nameDef] maintained the delicate balance of the archohavens. [PAWN_pronoun] sang to the energies of the void, ensuring the portals remained stable and hidden, their locations a secret even to the stars themselves.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_EclipsedGeneral.title,eclipsed general,title,BackstoryDef/BackstoryDef.xml,def
-VREA_EclipsedGeneral.titleShort,general,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_EclipsedGeneral.baseDesc,"From the void's darkest corner, [PAWN_nameDef] emerged, an unmatched tactician. [PAWN_pronoun] led legions of Archons in their most pivotal campaigns, always a shadowy figure on the battlefield, directing the dance of war with inscrutable brilliance.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_AstralVanguard.title,astral vanguard,title,BackstoryDef/BackstoryDef.xml,def
-VREA_AstralVanguard.titleShort,vanguard,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_AstralVanguard.baseDesc,"[PAWN_nameDef] was the first into the fray and the last to retreat. As the leader of the Archon's elite vanguard, [PAWN_pronoun] carved paths through dimensions, leading the charge against insurmountable odds with unwavering resolve.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_CelestialStrategist.title,celestial strategist,title,BackstoryDef/BackstoryDef.xml,def
-VREA_CelestialStrategist.titleShort,strategist,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_CelestialStrategist.baseDesc,"Wielding knowledge from countless realms, [PAWN_nameDef] masterminded the Archons' grandest schemes. [PAWN_possessive] strategies were as intricate as constellations, leaving foes in awe and despair in equal measure.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidMarauder.title,void marauder,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidMarauder.titleShort,marauder,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidMarauder.baseDesc,"Leading from the front lines, [PAWN_nameDef] was a force of chaos amidst the Archon hierarchy. With a penchant for audacious assaults and a thirst for the thrill of battle, [PAWN_pronoun] spearheaded invasions that struck fear into the heart of galaxies.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalNomad.title,dimensional nomad,title,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalNomad.titleShort,nomad,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalNomad.baseDesc,"[PAWN_nameDef] wandered through dimensions, always seeking, always exploring. This endless journey instilled in [PAWN_objective] a keen sense of survival, a sharp mind, and unparalleled adaptability.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_HarmonicArtisan.title,harmonic artisan,title,BackstoryDef/BackstoryDef.xml,def
-VREA_HarmonicArtisan.titleShort,artisan,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_HarmonicArtisan.baseDesc,"With a deep connection to the cosmic energies, [PAWN_nameDef] crafted artifacts of otherworldly beauty. [PAWN_possessive] works resonated with the essence of dimensions, requiring both artistry and intellect.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_OmnipotentGardener.title,omnipotent gardener,title,BackstoryDef/BackstoryDef.xml,def
-VREA_OmnipotentGardener.titleShort,gardener,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_OmnipotentGardener.baseDesc,"[PAWN_nameDef] had a touch that could make even the most barren dimension bloom. [PAWN_possessive] knowledge of botany was unparalleled, as [PAWN_pronoun] cultivated plants that melded realities.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_CelestialDiplomat.title,celestial diplomat,title,BackstoryDef/BackstoryDef.xml,def
-VREA_CelestialDiplomat.titleShort,diplomat,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_CelestialDiplomat.baseDesc,"[PAWN_nameDef] acted as the Archon's voice, negotiating with interdimensional beings. With every conversation, [PAWN_pronoun] masterfully balanced the scales between peace and power, securing the Archon's place in the cosmic order.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidFarmer.title,void farmer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidFarmer.titleShort,farmer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_VoidFarmer.baseDesc,"On the fringes of the Archon realm, [PAWN_nameDef] cultivated crops in the emptiness of the void. Harnessing the energies of the cosmos, [PAWN_pronoun] nourished and grew otherworldly flora with [PAWN_possessive] unique techniques.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_StarWhisperer.title,star whisperer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_StarWhisperer.titleShort,whisperer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_StarWhisperer.baseDesc,"Bound to the cosmos, [PAWN_nameDef] had a unique affinity for understanding celestial bodies. [PAWN_pronoun] communicated with stars, gleaning knowledge about the universe and its mysterious workings.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalArtisan.title,dimensional artisan,title,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalArtisan.titleShort,artisan,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_DimensionalArtisan.baseDesc,"[PAWN_nameDef] was revered as an architect of the abstract, bending the very fabric of dimensions to [PAWN_possessive] will. [PAWN_pronoun] constructed monuments that defied comprehension, merging beauty with function in unimaginable ways.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexScholar.title,eltex scholar,title,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexScholar.titleShort,scholar,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexScholar.baseDesc,"From a young age, [PAWN_nameDef] was obsessed with the mysteries of eltex. [PAWN_pronoun] dedicated [PAWN_possessive] life to studying its properties and potential applications, becoming one of the foremost experts in its psychic-enhancing capabilities.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexAlchemist.title,eltex alchemist,title,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexAlchemist.titleShort,alchemist,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexAlchemist.baseDesc,"Using advanced techniques, [PAWN_nameDef] learned to harness and refine eltex into potent concoctions. These brews could amplify psychic abilities or be used as valuable trade items, making [PAWN_nameDef] sought after in various dimensions.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexHunter.title,eltex hunter,title,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexHunter.titleShort,hunter,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_EltexHunter.baseDesc,"[PAWN_nameDef] had a rare gift - the innate ability to sense eltex across dimensions. As an eltex hunter, [PAWN_pronoun] journeyed through unstable realities, braving unimaginable dangers to retrieve this invaluable resource for the Archons.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonPsyLord.title,psy-lord,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonPsyLord.titleShort,psy-lord,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonPsyLord.baseDesc,"As a Psy-Lord, [PAWN_nameDef] wielded an unparalleled mastery over psychic energies. [PAWN_pronoun] trained legions of Archons in the ancient arts, and with a mere thought, [PAWN_pronoun] could reshape realities or bend minds to [PAWN_possessive] will.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonMindweaver.title,mindweaver,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonMindweaver.titleShort,mindweaver,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonMindweaver.baseDesc,"[PAWN_nameDef] delved deep into the intricacies of the psyche. As a Mindweaver, [PAWN_pronoun] had the unique ability to weave thoughts, memories, and emotions, creating intricate tapestries of perception that could enthrall or terrify.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDreamseer.title,dreamseer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDreamseer.titleShort,dreamseer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDreamseer.baseDesc,"[PAWN_nameDef] was a Dreamseer, an elite psycaster who ventured into the dreamscape. Navigating the ephemeral realms of dream and thought, [PAWN_pronoun] could uncover secrets, deliver messages, or implant suggestions deep within the subconscious mind.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDreamchild.title,dreamchild,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDreamchild.titleShort,dreamchild,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDreamchild.baseDesc,"From a young age, [PAWN_nameDef] displayed an innate ability to navigate the ethereal realms of dreams. Elders nurtured [PAWN_possessive] gift, teaching [PAWN_objective] to interpret omens and converse with spirits in the dreamscape.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonVoidwalker.title,voidwalker initiate,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonVoidwalker.titleShort,initiate,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonVoidwalker.baseDesc,"Exhibiting an uncanny attraction to the void, [PAWN_nameDef] would often wander off to remote, void-touched places. These early experiences imbued [PAWN_objective] with a profound connection to the vast unknown.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNexusborn.title,nexusborn,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNexusborn.titleShort,nexusborn,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNexusborn.baseDesc,"Birthed near a powerful Archon nexus, [PAWN_nameDef]'s form resonated with psychic energies. [PAWN_possessive] childhood was marked by heightened sensitivities and precognitive events, making [PAWN_objective] a prodigy among peers.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStarwhisperer.title,starwhisperer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStarwhisperer.titleShort,starwhisperer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStarwhisperer.baseDesc,"[PAWN_nameDef] grew up under the guidance of the Archon elders, who taught [PAWN_objective] to decipher the whispers of distant stars. [PAWN_pronoun] developed an astute sense of direction and an understanding of cosmic rhythms.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNoviceCasterChild.title,novice caster,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNoviceCasterChild.titleShort,novice,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNoviceCasterChild.baseDesc,"[PAWN_nameDef] grew up in a secluded enclave of Archon psycasters. While [PAWN_pronoun] was not yet a master, [PAWN_pronoun] practiced regularly, showing promise in manipulating basic psychic forces. Games with peers often involved bending spoons or levitating objects.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonChildExplorer.title,dimensional explorer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonChildExplorer.titleShort,explorer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonChildExplorer.baseDesc,"From a young age, [PAWN_nameDef] was curious about the dimensional rifts surrounding Archon habitats. With friends, [PAWN_pronoun] would explore these pockets of reality, learning to navigate the unpredictable terrains and studying the unique flora and fauna.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStarChild.title,star-child,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStarChild.titleShort,child,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStarChild.baseDesc,"Born amidst the swirling energies of a nebula, [PAWN_nameDef] was attuned to the cosmos from a young age. While other Archon children played in temporal realms, [PAWN_pronoun] gazed at stars, dreaming of distant galaxies and cosmic adventures.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonVoidrunner.title,voidrunner,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonVoidrunner.titleShort,runner,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonVoidrunner.baseDesc,"[PAWN_nameDef]'s early years were spent racing through the gaps between dimensions. A mischievous child, [PAWN_pronoun] would often slip through cracks in reality, leading [PAWN_possessive] peers on wild chases through time and space.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNexusScholar.title,nexus scholar,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNexusScholar.titleShort,scholar,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonNexusScholar.baseDesc,"As a nexus scholar, [PAWN_nameDef] spent [PAWN_possessive] formative years studying the ancient connections between dimensions. While [PAWN_possessive] curiosity often led [PAWN_objective] into trouble, it also forged a deep understanding of the Archon's cosmic realm.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonLuminaryApprentice.title,luminary's apprentice,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonLuminaryApprentice.titleShort,apprentice,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonLuminaryApprentice.baseDesc,"[PAWN_nameDef] was an apprentice to a luminary, helping with basic tasks in the luminary's workshop. [PAWN_pronoun] spent most days sorting crystals, cleaning tools, and occasionally assisting in simple experiments.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDimensionalFarmer.title,dimensional farmer,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDimensionalFarmer.titleShort,farmer,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonDimensionalFarmer.baseDesc,[PAWN_nameDef] grew up on a farm that produced trans-dimensional crops. [PAWN_pronoun] spent [PAWN_possessive] days tending to the crops and learning about the seasonal shifts in various dimensions.,baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonCrystalCarver.title,crystal carver,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonCrystalCarver.titleShort,carver,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonCrystalCarver.baseDesc,"From a young age, [PAWN_nameDef] learned the delicate art of carving intricate patterns into various crystals. The crystals were used in daily Archon life for both practical and decorative purposes.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStrategyProdigy.title,strategy prodigy,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStrategyProdigy.titleShort,prodigy,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonStrategyProdigy.baseDesc,"[PAWN_nameDef]'s knack for tactics and strategy was evident from an early age. Admitted to a prestigious Archon military academy, [PAWN_pronoun] often played advanced war simulations against [PAWN_possessive] instructors.",baseDesc,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonCadet.title,academy cadet,title,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonCadet.titleShort,cadet,titleShort,BackstoryDef/BackstoryDef.xml,def
-VREA_ArchonCadet.baseDesc,"Even as a child, [PAWN_nameDef] was enrolled in one of the Archon's elite military academies. [PAWN_pronoun] learned discipline, basic combat techniques, and the importance of loyalty to the Archon cause.",baseDesc,BackstoryDef/BackstoryDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.0,r_weapon_name(p=4)->[archoNoun][archoVerber],li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.1,r_weapon_name(p=3)->[archoBeginSyl][archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.2,r_weapon_name(p=2)->[archoBeginSyl][archoMiddleSyl][archoMiddleSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.3,r_weapon_name(p=1)->[archoBeginSyl][archoEndSyl],li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.4,r_weapon_name(p=1)->[archoBeginSyl][archoMiddleSyl][archoEndSyl][archoVerber],li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.5,archoNoun->扎尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.6,archoNoun->吉斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.7,archoNoun->洋基,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.8,archoNoun->维斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.9,archoNoun->拉克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.10,archoNoun->拉斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.11,archoNoun->超凡,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.12,archoNoun->泽拉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.13,archoNoun->斯拉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.14,archoNoun->瓦克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.15,archoNoun->瑞尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.16,archoNoun->扎尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.17,archoVerber->屠戮者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.18,archoVerber->御使者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.19,archoVerber->呼唤者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.20,archoVerber->束缚者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.21,archoVerber->预言者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.22,archoVerber->行者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.23,archoVerber->祷告者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.24,archoVerber->铸造者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.25,archoVerber->守护者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.26,archoVerber->使者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.27,archoVerber->散播者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.28,archoVerber->赋予者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.29,archoVerber->制造者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.30,archoVerber->毁灭者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.31,archoVerber->破坏者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.32,archoVerber->粉碎者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.33,archoVerber->狂暴者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.34,archoVerber->全知者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.35,archoVerber->执行者,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.36,archoBeginSyl->扎尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.37,archoBeginSyl->吉斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.38,archoBeginSyl->洋基,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.39,archoBeginSyl->维斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.40,archoBeginSyl->斯拉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.41,archoBeginSyl->超凡,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.42,archoBeginSyl->莱尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.43,archoBeginSyl->吉里,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.44,archoBeginSyl->贾瑞克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.45,archoBeginSyl->索,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.46,archoBeginSyl->利拉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.47,archoMiddleSyl->勒卡,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.48,archoMiddleSyl->瑞伊,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.49,archoMiddleSyl->雅科,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.50,archoMiddleSyl->佳拉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.51,archoMiddleSyl->托尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.52,archoMiddleSyl->特里科,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.53,archoMiddleSyl->瓦克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.54,archoMiddleSyl->沙尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.55,archoEndSyl->斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.56,archoEndSyl->基,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.57,archoEndSyl->泽,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.58,archoEndSyl->雷,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.59,archoEndSyl->雷勒,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.60,archoEndSyl->沃克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.61,archoEndSyl->萨雷,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.62,archoEndSyl->泽斯,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.63,archoEndSyl->德拉克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponArchon.rulePack.rulesStrings.64,archoEndSyl->德拉克,li,RulePackDef/RulePackDef.xml,def
+VRE_ArchonHairs.label,超凡种,VRE_ArchonHairs.label,StyleItemCategoryDef/StyleItemCategoryDef.xml,def
+VREA_Apparel_Archoplate.description,由来历不明的材料制成的神秘装甲。虽然它无法为穿戴者提供全身防护，但其中蕴含的心灵能量可形成一个能阻挡大量远程投射物的心灵护盾。归功于所用材料异常轻巧的质地，超凡战甲不会对穿戴者的灵活性和移动速度造成影响。\n\n这种贵重且华丽的装甲通常由神秘的维度旅者超凡种所持有，它的灵质内衬能大幅提高穿戴者的心灵敏感度。,VREA_Apparel_Archoplate.description,ThingDef/ThingDef.xml,def
+VREA_Apparel_Archoplate.label,超凡战甲,VREA_Apparel_Archoplate.label,ThingDef/ThingDef.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.description,于神秘的超凡锻炉中铸造而成的华丽武器，构成它的材料与技术对所有人来说都是个谜。超凡战刃拥有异常奇特的相位贯通能力，它可以轻易穿透敌人的护甲与血肉，通过直接将细胞组织折跃削除以在其体内留下令人痛不欲生的可怖创伤。\n\n超凡战刃仅会与像超凡种这样受超凡智能“眷顾”的使用者产生共鸣，并赋予他们额外的心灵能力。\n\n这种武器自身具备智能人格只能与一名使用者进行绑定。持有者和智能武器可以同调两者之间的本能反应以及攻击步调、准确性、创造力。一但与持有者绑定，这种武器的智能人格将拒绝其它人的使用。,VREA_MeleeWeapon_ArchobladeBladelink.description,ThingDef/ThingDef.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.label,超凡战刃,VREA_MeleeWeapon_ArchobladeBladelink.label,ThingDef/ThingDef.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.tools.0.label,处理,VREA_MeleeWeapon_ArchobladeBladelink.tools.0.label,ThingDef/ThingDef.xml,def
+VREA_MeleeWeapon_ArchobladeBladelink.tools.1.label,刀刃,VREA_MeleeWeapon_ArchobladeBladelink.tools.1.label,ThingDef/ThingDef.xml,def
+VREA_PsychicLance.label,心灵标枪,VREA_PsychicLance.label,ThingDef/ThingDef.xml,def
+VREA_PsychicThrow.label,心灵投掷,VREA_PsychicThrow.label,ThingDef/ThingDef.xml,def
+VREA_PsychicWarp.label,心灵扭曲,VREA_PsychicWarp.label,ThingDef/ThingDef.xml,def
+VREA_Sear.label,折跃,VREA_Sear.label,ToolCapacityDef/ToolCapacityDef.xml,def
+VREA_PsychicStorm.description,因超自然的心灵现象而引发的心灵风暴将使所有单位的心灵敏感度变为原本的两倍。,VREA_PsychicStorm.description,WeatherDef/WeatherDef.xml,def
+VREA_PsychicStorm.label,心灵风暴,VREA_PsychicStorm.label,WeatherDef/WeatherDef.xml,def
+VRE_Archon.description,超凡种是几乎全然成谜的神秘存在。他们拥有异常出色的灵能天赋与在维度间穿梭的奇特能力，且装备着可能源自超凡智能的强力武器护甲，但生性仇外好战，崇尚以武力解决问题。根据资料记载，超凡种的初次现身与人类开始深入研究超凡科技造物和首例“飞升”现象的发生有关。\n\n虽然超凡种很少和同族之外的人类进行交流，各个星球间也罕有同他们沟通过的具体记录，但有关他们四处掳掠的报告却在与日俱增。他们总是会毫无预兆地突然出现，从薄弱点侵入殖民地绑架人类。维度裂缝的干扰使任何试图杀死超凡种的行动均以失败告终，而无论是观测还是穿越其他维度，仅凭人类现有的科技水平根本无法做到。从现有情报来看，随着一颗人口众多的星球被超凡智能的“飞升”工程改造后，当地星系便会有疑似超凡种的身影出现。,VRE_Archon.description,XenotypeDef/XenotypeDef.xml,def
+VRE_Archon.descriptionShort,超凡种是几乎全然成谜的神秘存在。他们拥有异常出色的灵能天赋与在维度间穿梭的奇特能力，且装备着可能源自超凡智能的强力武器护甲，但生性仇外好战，崇尚以武力解决问题。根据资料记载，超凡种的初次现身与人类开始深入研究超凡科技造物和首例“飞升”现象的发生有关。,VRE_Archon.descriptionShort,XenotypeDef/XenotypeDef.xml,def
+VRE_Archon.label,超凡种,VRE_Archon.label,XenotypeDef/XenotypeDef.xml,def

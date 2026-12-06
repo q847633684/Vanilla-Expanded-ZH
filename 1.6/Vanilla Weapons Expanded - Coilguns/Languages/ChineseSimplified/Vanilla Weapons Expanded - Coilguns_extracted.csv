@@ -1,23 +1,52 @@
 key,text,tag,file,type
-VWE_MassDrivers.label,mass drivers,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_MassDrivers.description,"Assemble weapons which utilize electromagnets to catapult sabots up to hypervelocity, penetrating thick armor and piercing through targets alike. Note that these also require advanced components.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VanillaExpanded.label,Vanilla Expanded,label,ResearchTabDef/ResearchTabDef.xml,def
-VWE_Gun_GaussRifle.label,gauss rifle,label,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussRifle.description,"A spacer-tech gauss rifle. A set of coils accelerate ferromagnetic sabots up to breakneck speeds, penetrating armor and piercing through multiple targets alike. These weapons are popular among frontline infantry fighting in mechanoid wars.",description,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussRifle.tools.0.label,stock,label,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussRifle.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_Bullet_GaussRifle.label,gauss rifle sabot,label,VFECore.ExpandableProjectileDef/VFECore.ExpandableProjectileDef.xml,def
-VWE_Gun_GaussMagnum.label,gauss magnum,label,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussMagnum.description,"A spacer-tech gauss pistol. An array of coils accelerate sabot projectiles from a revolving drum, penetrating armor and piercing through targets in its path. It charges quicker than most coilguns at the cost of decreased damage.",description,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussMagnum.tools.0.label,grip,label,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussMagnum.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_Bullet_GaussMagnum.label,gauss magnum sabot,label,VFECore.ExpandableProjectileDef/VFECore.ExpandableProjectileDef.xml,def
-VWE_Gun_GaussLance.label,gauss lance,label,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussLance.description,"A spacer-tech gauss lance. A series of electromagnetic coils catapult a single shot at hypervelocity, shredding armor and punching through any targets in its path. It is fired from the hip, utilizing an onboard computer to track and adjust to distant targets.",description,ThingDef/ThingDef.xml,def
-VWE_Gun_GaussLance.tools.0.label,barrel,label,ThingDef/ThingDef.xml,def
-VWE_Bullet_GaussLance.label,gauss lance sabot,label,VFECore.ExpandableProjectileDef/VFECore.ExpandableProjectileDef.xml,def
-VWE_MassDrivers.generalRules.rulesStrings.0,subject->velocity as a weapon,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_MassDrivers.generalRules.rulesStrings.1,"subject_story->mastered the physics of electromagnetic acceleration, creating weapons that launch projectiles at staggering speeds",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_MassDrivers.generalRules.rulesStrings.2,"subject_story->engineered mass drivers capable of breaching the most formidable armor, reshaping the principles of warfare and defense",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_MassDrivers.generalRules.rulesStrings.3,subject_story->unveiled a new era where kinetic energy defines the cutting edge of military technology,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VWE_MassDrivers.generalRules.rulesStrings.4,subject_gerund->harnessing the unstoppable force of hypervelocity for unmatched offensive capability,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.label,质量驱动装置,label,ResearchProjectDef/ResearchProjects.xml,def
+VWE_MassDrivers.description,解锁制作能用电磁线圈将穿甲弹以超高速弹射以击穿重甲，穿透多个目标的武器。需要高级零部件。,description,ResearchProjectDef/ResearchProjects.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.0,subject->高速武器,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.1,subject_story->掌握了电磁加速物理知识，打造了能以惊人的速度发射子弹的武器,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.2,subject_story->设计了能击穿最厚重的装甲的质量加速装置，重塑了战斗和防御的观念,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.3,subject_story->展示了以动能定义尖端军事科技的新时代,li,ResearchProjectDef/ResearchProjects.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.4,subject_gerund->将无法阻挡的超高速之力化作极强的攻击手段,li,ResearchProjectDef/ResearchProjects.xml,def
+VanillaExpanded.label,原版扩展,label,ResearchTabDef/ResearchTabs.xml,def
+VWE_Filth_BulletHole.label,bullet hole,label,ThingDef/Filth_Various.xml,def
+VWE_Gun_GaussRifle.label,电磁步枪,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussRifle.description,一把太空科技电磁步枪。装配的电磁线圈能将穿甲弹以超高速射出，击穿重甲并穿透弹道上的所有敌人。这种武器在机械体战争的前线步兵中广受欢迎。,description,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussRifle.verbs.0.label,low power shot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussRifle.verbs.1.label,high power shot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussRifle.tools.0.label,库存,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussRifle.tools.1.label,桶,label,ThingDef/RangedSpacer.xml,def
+VWE_Bullet_GaussRifle_LowPower.label,gauss rifle sabot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussMagnum.label,电磁马格南,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussMagnum.description,一把太空科技电磁马格南。装配的电磁线圈能将穿甲弹以超高速从旋转的弹筒弹筒中射出，击穿重甲并穿透弹道上的所有敌人。它的充能速度比大多数电磁武器快，但伤害较低。,description,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussMagnum.verbs.0.label,low power shot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussMagnum.verbs.1.label,high power shot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussMagnum.tools.0.label,紧握,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussMagnum.tools.1.label,桶,label,ThingDef/RangedSpacer.xml,def
+VWE_Bullet_GaussMagnum_LowPower.label,gauss revolver sabot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussLance.label,电磁标枪,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussLance.description,一把太空科技电磁标枪。装配的电磁线圈能将穿甲弹以超高速射出，击穿重甲并穿透弹道上的所有敌人。这种武器的穿甲弹能得到更强的加速，并利用枪载计算机跟踪和调整定位远距离目标。,description,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussLance.verbs.0.label,low power shot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussLance.verbs.1.label,high power shot,label,ThingDef/RangedSpacer.xml,def
+VWE_Gun_GaussLance.tools.0.label,桶,label,ThingDef/RangedSpacer.xml,def
+VWE_Bullet_GaussLance_LowPower.label,gauss lance sabot,label,ThingDef/RangedSpacer.xml,def
+VWE_MassDrivers.description,解锁制作能用电磁线圈将穿甲弹以超高速弹射以击穿重甲，穿透多个目标的武器。需要高级零部件。,VWE_MassDrivers.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.0,subject->高速武器,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.1,subject_story->掌握了电磁加速物理知识，打造了能以惊人的速度发射子弹的武器,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.2,subject_story->设计了能击穿最厚重的装甲的质量加速装置，重塑了战斗和防御的观念,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.3,subject_story->展示了以动能定义尖端军事科技的新时代,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.generalRules.rulesStrings.4,subject_gerund->将无法阻挡的超高速之力化作极强的攻击手段,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VWE_MassDrivers.label,质量驱动装置,VWE_MassDrivers.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VanillaExpanded.label,原版扩展,VanillaExpanded.label,ResearchTabDef/ResearchTabDef.xml,def
+VWE_Gun_GaussLance.description,一把太空科技电磁标枪。装配的电磁线圈能将穿甲弹以超高速射出，击穿重甲并穿透弹道上的所有敌人。这种武器的穿甲弹能得到更强的加速，并利用枪载计算机跟踪和调整定位远距离目标。,VWE_Gun_GaussLance.description,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussLance.label,电磁标枪,VWE_Gun_GaussLance.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussLance.tools.0.label,桶,VWE_Gun_GaussLance.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussMagnum.description,一把太空科技电磁马格南。装配的电磁线圈能将穿甲弹以超高速从旋转的弹筒弹筒中射出，击穿重甲并穿透弹道上的所有敌人。它的充能速度比大多数电磁武器快，但伤害较低。,VWE_Gun_GaussMagnum.description,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussMagnum.label,电磁马格南,VWE_Gun_GaussMagnum.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussMagnum.tools.0.label,紧握,VWE_Gun_GaussMagnum.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussMagnum.tools.1.label,桶,VWE_Gun_GaussMagnum.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussRifle.description,一把太空科技电磁步枪。装配的电磁线圈能将穿甲弹以超高速射出，击穿重甲并穿透弹道上的所有敌人。这种武器在机械体战争的前线步兵中广受欢迎。,VWE_Gun_GaussRifle.description,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussRifle.label,电磁步枪,VWE_Gun_GaussRifle.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussRifle.tools.0.label,库存,VWE_Gun_GaussRifle.tools.0.label,ThingDef/ThingDef.xml,def
+VWE_Gun_GaussRifle.tools.1.label,桶,VWE_Gun_GaussRifle.tools.1.label,ThingDef/ThingDef.xml,def
+VWE_Bullet_GaussLance.label,电磁标枪子弹,VWE_Bullet_GaussLance.label,VFECore.ExpandableProjectileDef/VFECore.ExpandableProjectileDef.xml,def
+VWE_Bullet_GaussMagnum.label,电磁马格南子弹,VWE_Bullet_GaussMagnum.label,VFECore.ExpandableProjectileDef/VFECore.ExpandableProjectileDef.xml,def
+VWE_Bullet_GaussRifle.label,电磁步枪子弹,VWE_Bullet_GaussRifle.label,VFECore.ExpandableProjectileDef/VFECore.ExpandableProjectileDef.xml,def

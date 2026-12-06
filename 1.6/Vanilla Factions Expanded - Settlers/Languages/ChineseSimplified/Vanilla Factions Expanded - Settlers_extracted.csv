@@ -1,203 +1,304 @@
 key,text,tag,file,type
-CaravanRaidLabel,Raid caravan from {0},CaravanRaidLabel,Messages.xml,keyed
-CaravanRaidDialogue,"You have received information of a caravan from {0} that has set up camp nearby. Now would be a good time to raid it, but be aware that caravans are usually guarded.",CaravanRaidDialogue,Messages.xml,keyed
-WantedLabel,Wanted by {0},WantedLabel,Messages.xml,keyed
-WantedDialogue,"{0} has put up a bounty for {PAWN_nameDef}, a most vile criminal with many atrocities under {PAWN_possessive} name. {PAWN_nameDef} from {1} is wanted for {2} silver if delivered dead, double if delivered alive to one of {0}'s settlements.",WantedDialogue,Messages.xml,keyed
-WantedTurnIn,Turn in {PAWN_nameDef},WantedTurnIn,Messages.xml,keyed
-WantedTurnInDescDead,Turn in the corpse of {PAWN_nameDef} for a reward.,WantedTurnInDescDead,Messages.xml,keyed
-WantedTurnInDescAlive,Turn in the criminal {PAWN_nameDef} for a reward.,WantedTurnInDescAlive,Messages.xml,keyed
-WantedTurnInLabel,Turned in {PAWN_nameDef}.,WantedTurnInLabel,Messages.xml,keyed
-WantedTurnInMessageDead,You've turned in the corpse of {PAWN_nameDef} for {0} silver.,WantedTurnInMessageDead,Messages.xml,keyed
-WantedTurnInMessageAlive,You've turned in criminal {PAWN_nameDef} alive for {0} silver.,WantedTurnInMessageAlive,Messages.xml,keyed
-WantedHediff,Wanted by {0} for {1} silver,WantedHediff,Messages.xml,keyed
-DefaultSettings,Default Settings,DefaultSettings,Messages.xml,keyed
-MinReward,Minimum reward for bounties: {0},MinReward,Messages.xml,keyed
-MaxReward,Maximum reward for bounties: {0},MaxReward,Messages.xml,keyed
-Chemsined,Should muffalo go for your chemshine: {0},Chemsined,Messages.xml,keyed
-ProtectionFeeLabel,Protection fee,ProtectionFeeLabel,Messages.xml,keyed
-ProtectionFeeDialogue,"A band of thugs sent by {0} call you from nearby. \n\n They offer to keep your colony safe from any threats, even the ones potentially caused by them, as long as you pay a fee of {1} silver. \n\n Be warned - refusal can anger the thugs.",ProtectionFeeDialogue,Messages.xml,keyed
-ProtectionFeeAgree,Accept the offer and pay,ProtectionFeeAgree,Messages.xml,keyed
-ProtectionFeeAgreeDialogue,The thugs from {0} seem happy with the deal and cut the communication.,ProtectionFeeAgreeDialogue,Messages.xml,keyed
-ProtectionFeeDisagree,Refuse the offer,ProtectionFeeDisagree,Messages.xml,keyed
-ProtectionFeeDisagreeDialogue,The thugs from {0} seem happy about you refusing their offer and cut the communication right after assuring you that they cannot guarantee your safety.,ProtectionFeeDisagreeDialogue,Messages.xml,keyed
-ProtectionFeeNotEnoughSilver,Not enough silver,ProtectionFeeNotEnoughSilver,Messages.xml,keyed
-DrunkMuffaloTitle,Chemshined Muffalos,DrunkMuffaloTitle,Messages.xml,keyed
-DrunkMuffaloMessage,"A small herd of muffalos have arrived in the area. It would seem they have found a secret stash of chemshine earlier, making them crave it even more. Watch out for their drunken shenanigans.",DrunkMuffaloMessage,Messages.xml,keyed
-ContainsChemfuel,Contains {0} / {1} chemfuel.,ContainsChemfuel,Messages.xml,keyed
-ContainsChemshine,Contains {0} / {1} chemshine.,ContainsChemshine,Messages.xml,keyed
-NoChemfuel,need chemfuel,NoChemfuel,Messages.xml,keyed
-VFES_InsertFirstItemDesc,Chemfuel,VFES_InsertFirstItemDesc,Messages.xml,keyed
-VFES_bringIngredientsText,Bring chemfuel,VFES_bringIngredientsText,Messages.xml,keyed
-VFES_bringIngredientsDesc,Bring chemfuel to the chemsine barrel to start fermentation,VFES_bringIngredientsDesc,Messages.xml,keyed
-VFES_cancelIngredientsText,Cancel bringing chemfuel,VFES_cancelIngredientsText,Messages.xml,keyed
-VFES_cancelIngredientsDesc,Cancel bringing chemfuel to the chemsine barrel.,VFES_cancelIngredientsDesc,Messages.xml,keyed
-VFES_removeProductText,Remove chemsine,VFES_removeProductText,Messages.xml,keyed
-VFES_removeProductDesc,Remove chemsine from the chemsine barrel.,VFES_removeProductDesc,Messages.xml,keyed
-VFES_Target,Bounty target,VFES_Target,Messages.xml,keyed
-VFES_TargetDesc,The bounty target {0} has been located at this outpost.,VFES_TargetDesc,Messages.xml,keyed
-Chemshine.label,chemshine,label,ThingDef/ThingDef.xml,def
-Chemshine.description,"A dangerous alcohol usually consumed by rimworld prospectors and industrial settlers. Whilst it takes away the sadness and pain, chemshine intoxicates the blood of the drinker with chemfuel, resulting in a powerful explosion upon death.",description,ThingDef/ThingDef.xml,def
-Chemshine.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-Chemshine.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VFES_PlayerSettlement.label,New Hideout,label,FactionDef/FactionDef.xml,def
-VFES_PlayerSettlement.description,A small hideout of gang members and criminals.,description,FactionDef/FactionDef.xml,def
-VFES_PlayerSettlement.pawnSingular,bandit,pawnSingular,FactionDef/FactionDef.xml,def
-VFES_PlayerSettlement.pawnsPlural,bandits,pawnsPlural,FactionDef/FactionDef.xml,def
-SettlerCivil.label,civil settlers,label,FactionDef/FactionDef.xml,def
-SettlerCivil.leaderTitle,mayor,leaderTitle,FactionDef/FactionDef.xml,def
-SettlerCivil.description,"These people have lived here for decades or centuries, and have lost most of the technology that brought them to this world. They are more than capable of defending themselves with basic gunpowder weaponry whilst they go about their every day routine of herding cattle, drinking chemshine and hunting down bounties.\n\nThey are concerned with the practical matters of trade, trust, and survival.\n\nThis particular group holds civil behavior in high regard.",description,FactionDef/FactionDef.xml,def
-SettlerRough.label,rough settlers,label,FactionDef/FactionDef.xml,def
-SettlerRough.description,"These people have lived here for decades or centuries, and have lost most of the technology that brought them to this world. They are more than capable of defending themselves with basic gunpowder weaponry whilst they go about their every day routine of herding cattle, drinking chemshine and hunting down bounties.\n\nThey are not concerned with the practical matters of trade and trust.\n\nThis particular group believes that noone is created equal, and only strength allows one to survive on the frontier.",description,FactionDef/FactionDef.xml,def
-SettlerSavage.label,bandits,label,FactionDef/FactionDef.xml,def
-SettlerSavage.description,"These people have lived here for decades or centuries, and have lost most of the technology that brought them to this world. They are a loose confederation of bandit gangs who've agreed to mostly fight outsiders instead of fighting each other.\n\nBandits don't sow, they don't build, and they rarely trade. Driven by a blood-and-honor culture that values personal strength and ruthlessness, they enrich themselves by raiding and robbing their more productive neighbors.",description,FactionDef/FactionDef.xml,def
-Chemshined.description,Seems someone drank something volatile.,description,HediffDef/HediffDef.xml,def
-Chemshined.label,chemshine,label,HediffDef/HediffDef.xml,def
-Chemshined.labelNoun,chemshined,labelNoun,HediffDef/HediffDef.xml,def
-Chemshined.stages.0.label,chemshined(minor),label,HediffDef/HediffDef.xml,def
-Chemshined.stages.1.label,chemshined,label,HediffDef/HediffDef.xml,def
-Chemshined.stages.2.label,chemshined(major),label,HediffDef/HediffDef.xml,def
-Chemshined.stages.3.label,chemshined(extreme),label,HediffDef/HediffDef.xml,def
-Wanted.description,This one is considered a criminal by a faction.,description,HediffDef/HediffDef.xml,def
-Wanted.label,wanted,label,HediffDef/HediffDef.xml,def
-Wanted.labelNoun,wanted,labelNoun,HediffDef/HediffDef.xml,def
-Wanted.stages.0.label,wanted,label,HediffDef/HediffDef.xml,def
-FillChemshineBarrel.reportString,filling TargetA.,reportString,JobDef/JobDef.xml,def
-TakeChemshineOutOfChemshineBarrel.reportString,taking chemshine out of TargetA.,reportString,JobDef/JobDef.xml,def
-Play_Faro.reportString,playing faro.,reportString,JobDef/JobDef.xml,def
-Play_FiveFingerFillet.reportString,playing five finger fillet.,reportString,JobDef/JobDef.xml,def
-Bandit.label,bandit,label,PawnKindDef/PawnKindDef.xml,def
-BountyHunter.label,bounty hunter,label,PawnKindDef/PawnKindDef.xml,def
-Outlaw.label,outlaw,label,PawnKindDef/PawnKindDef.xml,def
-Gunslinger.label,gunslinger,label,PawnKindDef/PawnKindDef.xml,def
-BanditLeader.label,bandit leader,label,PawnKindDef/PawnKindDef.xml,def
-BanditLeader.labelPlural,bandit leaders,labelPlural,PawnKindDef/PawnKindDef.xml,def
-VFES_Bandit.label,bandit,label,PawnKindDef/PawnKindDef.xml,def
-Settler.label,settler,label,PawnKindDef/PawnKindDef.xml,def
-Deputy.label,deputy,label,PawnKindDef/PawnKindDef.xml,def
-Militia.label,militia,label,PawnKindDef/PawnKindDef.xml,def
-Frontier_Trader.label,frontier trader,label,PawnKindDef/PawnKindDef.xml,def
-Sheriff.label,sheriff,label,PawnKindDef/PawnKindDef.xml,def
-Mayor.label,mayor,label,PawnKindDef/PawnKindDef.xml,def
-Mayor.labelPlural,mayors,labelPlural,PawnKindDef/PawnKindDef.xml,def
-Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->Bounty: [nameFull] [nickname],li,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,"questName->Wanted, Dead or Alive: [nickname]",li,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->[nickname]'s brigands,li,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,"questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name] hails us. Apparently, the notorious [criminal_nameFull] of [siteFaction_name] is hiding out in our vicinity.
-\n[asker_nameDef] is asking us to bring [nickname] to one of their settlements for a grand sum of [bounty] silver, double if alive. They are hiding in a safe house and it's probably guarded.
-\nIf we clear out their camp, [allRewardsDescriptions]",li,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.root.nodes.11.node.nodes.0.label,Quest expired: [resolvedQuestName],label,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.root.nodes.11.node.nodes.0.text,[criminal_nameFull] heard about their compromised position thus have decided to leave the area. The quest [resolvedQuestName] has expired.,text,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.root.nodes.12.node.nodes.0.label,Quest failed: [resolvedQuestName],label,QuestScriptDef/QuestScriptDef.xml,def
-Settlers_Wanted.root.nodes.12.node.nodes.0.text,The brigands has packed up and moved on.,text,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.questNameRules.rulesStrings.0,questName->Caravan [raid],li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.questNameRules.rulesStrings.1,questName->[asker_nameDef] and the Caravan [raid],li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.questNameRules.rulesStrings.2,raid->Raid,li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.questNameRules.rulesStrings.3,raid->Attack,li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.questNameRules.rulesStrings.4,raid->Ambush,li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.questDescriptionRules.rulesStrings.0,"questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] are resting with their beasts before continuing their journey.
-            \n[asker_nameDef] gave us their location, if we want to, we can go attack them.",li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.root.nodes.10.node.nodes.0.label,Quest expired: [resolvedQuestName],label,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.root.nodes.10.node.nodes.0.text,The [siteFaction_pawnsPlural] packed up their stuff and moved on. The quest [resolvedQuestName] has expired.,text,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.root.nodes.11.node.nodes.0.label,Quest failed: [resolvedQuestName],label,QuestScriptDef/QuestScriptDef.xml,def
-VFES_CaravanRaid.root.nodes.11.node.nodes.0.text,"After being discovered, the [siteFaction_pawnsPlural] left. The quest [resolvedQuestName] has ended.",text,QuestScriptDef/QuestScriptDef.xml,def
-NamerWantedNickname.rulePack.rulesStrings.0,defaultWantedNick->[wantedNoun] [wantedAdj],li,RulePackDef/RulePackDef.xml,def
-NamerFactionSettler.rulePack.rulesStrings.0,r_name->The [Color] [TerrainFeature] Settlement,li,RulePackDef/RulePackDef.xml,def
-NamerFactionBandits.rulePack.rulesStrings.0,r_name->The [Color] [TerrainFeature] Bandits,li,RulePackDef/RulePackDef.xml,def
-VFES_Bandits.label,Bandits,label,ScenarioDef/ScenarioDef.xml,def
-VFES_Bandits.description,"After the last job, which was meant to be the last, you and other members of your gang were forced to run without looking back. The only thing you have with you, are the things you managed to steal, extort or find along the way. Your savage ways have granted you a bad reputation, and mending relations with other factions will take a long time.\n\nNote: Since you start without any supplies and with every other faction hostile, this is a difficult scenario.",description,ScenarioDef/ScenarioDef.xml,def
-VFES_Bandits.scenario.summary,A group of bandits trying to make a name for themselves. Very Difficult.,summary,ScenarioDef/ScenarioDef.xml,def
-VFES_Bandits.scenario.description,"After the last job, which was meant to be the last, you and other members of your gang were forced to run without looking back. The only thing you have with you, are the things you managed to steal, extort or find along the way. Your savage ways have granted you a bad reputation, and mending relations with other factions will take a long time.
+VFES_Frontier.label,拓荒,label,CultureDef/Frontiers.xml,def
+VFES_Frontier.description,边缘世界定居者中常见的一种艰苦的工业文化。,description,CultureDef/Frontiers.xml,def
+Chemshine.label,光醚,label,ThingDef/Alcohol_Chemshine.xml,def
+Chemshine.description,类酒化学麻醉饮品，闪烁着危险的光芒，通过麻痹引用者的感官来帮助他们暂时忘却痛苦，在边缘世界的底层矿工、拓荒者之间非常流行。如果血液中光醚浓度太高，死亡后会原地爆炸。\n\n不知为何，光醚对雪牛有着难以抵挡的诱惑力。它们会痛饮所能遇到的任何光醚，直到醉倒为止。,description,ThingDef/Alcohol_Chemshine.xml,def
+Chemshine.ingestible.ingestCommandString,饮用{0},ingestCommandString,ThingDef/Alcohol_Chemshine.xml,def
+Chemshine.ingestible.ingestReportString,正在饮用{0}。,ingestReportString,ThingDef/Alcohol_Chemshine.xml,def
+VFES_PlayerSettlement.label,新藏身处,label,FactionDef/Factions_Player.xml,def
+VFES_PlayerSettlement.description,帮派成员和罪犯的小藏身之处。,description,FactionDef/Factions_Player.xml,def
+VFES_PlayerSettlement.pawnSingular,土匪,pawnSingular,FactionDef/Factions_Player.xml,def
+VFES_PlayerSettlement.pawnsPlural,土匪,pawnsPlural,FactionDef/Factions_Player.xml,def
+SettlerCivil.label,文明的拓荒团,label,FactionDef/Factions_Settlers.xml,def
+SettlerCivil.leaderTitle,市政官,leaderTitle,FactionDef/Factions_Settlers.xml,def
+SettlerCivil.description,这些人可能已经在这里生活了数十年甚至上百年，之前所掌握的大部分科技成果基本都已经失传了。他们使用高级的火药武器自卫，以放牧、饮酒、追金逐利为生。\n\n他们比较关心诸如贸易、信任以及生存等更为实际的事情。\n\n这个团体高度重视文明的行为。,description,FactionDef/Factions_Settlers.xml,def
+SettlerRough.label,粗野的拓荒团,label,FactionDef/Factions_Settlers.xml,def
+SettlerRough.description,这些人可能已经在这里生活了数十年甚至上百年，之前所掌握的大部分科技成果基本都已经失传了。他们使用高级的火药武器自卫，以放牧、饮酒、追金逐利为生。\n\n他们比较关心诸如贸易、信任以及生存等更为实际的事情。\n\n这个团体有野蛮暴力倾向。,description,FactionDef/Factions_Settlers.xml,def
+SettlerSavage.label,匪帮,label,FactionDef/Factions_Settlers.xml,def
+SettlerSavage.description,这些人可能已经在这里生活了数十年甚至上百年，之前所掌握的大部分科技成果基本都已经失传了。他们使用高级的火药武器自卫，组成一个松散的匪帮联盟，唯一的共识就是一致对外。\n\n匪帮不播种，不建设，也很少会做贸易。在重视个人力量和残酷无情的铁血荣誉文化的驱使下，他们基本靠掠夺与抢劫区域内的其他活跃组织使自己变为富有。,description,FactionDef/Factions_Settlers.xml,def
+Chemshined.description,此单位喝了性质非常不稳定的光醚。,description,HediffDef/Chemshined.xml,def
+Chemshined.label,光醚,label,HediffDef/Chemshined.xml,def
+Chemshined.labelNoun,光醚沉醉,labelNoun,HediffDef/Chemshined.xml,def
+Chemshined.stages.0.label,微醺,label,HediffDef/Chemshined.xml,def
+Chemshined.stages.1.label,酩酊大醉,label,HediffDef/Chemshined.xml,def
+Chemshined.stages.2.label,飘飘然,label,HediffDef/Chemshined.xml,def
+Chemshined.stages.3.label,光醚,label,HediffDef/Chemshined.xml,def
+Wanted.description,此人被某派系视为罪犯。,description,HediffDef/Wanted.xml,def
+Wanted.label,受通缉,label,HediffDef/Wanted.xml,def
+Wanted.labelNoun,受通缉,labelNoun,HediffDef/Wanted.xml,def
+Wanted.stages.0.label,受通缉,label,HediffDef/Wanted.xml,def
+Play_Faro.reportString,玩法罗牌。,reportString,JobDef/Jobs_JoySettler.xml,def
+Play_FiveFingerFillet.reportString,玩五指圆角。,reportString,JobDef/Jobs_JoySettler.xml,def
+Bandit.label,匪徒,label,PawnKindDef/PawnKinds_Bandits.xml,def
+BountyHunter.label,赏金猎人,label,PawnKindDef/PawnKinds_Bandits.xml,def
+Outlaw.label,法外狂徒,label,PawnKindDef/PawnKinds_Bandits.xml,def
+Gunslinger.label,枪手,label,PawnKindDef/PawnKinds_Bandits.xml,def
+BanditLeader.label,匪首,label,PawnKindDef/PawnKinds_Bandits.xml,def
+BanditLeader.labelPlural,匪首,labelPlural,PawnKindDef/PawnKinds_Bandits.xml,def
+VFES_Bandit.label,匪徒,label,PawnKindDef/PawnKinds_Player.xml,def
+Settler.label,拓荒者,label,PawnKindDef/PawnKinds_Settlers.xml,def
+Deputy.label,警官,label,PawnKindDef/PawnKinds_Settlers.xml,def
+Militia.label,民兵,label,PawnKindDef/PawnKinds_Settlers.xml,def
+Frontier_Trader.label,拓荒商人,label,PawnKindDef/PawnKinds_Settlers.xml,def
+Sheriff.label,治安官,label,PawnKindDef/PawnKinds_Settlers.xml,def
+Mayor.label,市政官,label,PawnKindDef/PawnKinds_Settlers.xml,def
+Mayor.labelPlural,市政官,labelPlural,PawnKindDef/PawnKinds_Settlers.xml,def
+VFES_ChemfuelToChemshine.label,将 chemfuel 发酵成 chemshine,label,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VFES_ChemfuelToChemshine.description,将 50 化学燃料转化为 25 化学光。,description,PipeSystem.ProcessDef/ProcessDefs.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->悬赏：[nameFull][nickname],li,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->通缉[nickname]：不论死活,li,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->缉拿[nickname],li,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.3,questDescription->[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]呼叫了我们。看起来，[siteFaction_name]臭名昭著的[criminal_nameFull]正躲在我们附近。\n\n[asker_nameDef]要求我们将[nickname]带至他们的一个定居点。作为报酬，他们会支付赏金[bounty]银，如果目标活着则翻倍。[nickname]躲在一个安全屋里，且可能有护卫存在。\n\n如果我们能成功摧毁[nickname]的藏身处，[allRewardsDescriptions],li,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.root.nodes.11.node.nodes.0.label,任务已过期：[resolvedQuestName],label,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.root.nodes.11.node.nodes.0.text,[criminal_nameFull] 听说他们的立场受到损害，因此决定离开该地区。任务 [resolvedQuestName] 已过期。,text,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.root.nodes.12.node.nodes.0.label,任务失败：[resolvedQuestName],label,QuestScriptDef/QuestScripts.xml,def
+VFES_Wanted.root.nodes.12.node.nodes.0.text,强盗们已经收拾行装继续前行。,text,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.0,questName->[raid]商队,li,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.1,questName->[asker_nameDef]的[raid]商队机会,li,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.2,raid->袭击,li,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.3,raid->攻击,li,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.4,raid->伏击,li,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription->[asker_nameFull]、[asker_faction_leaderTitle] 向我们发送了一条消息。显然，[siteFaction_pawnsPlural]正在和他们的野兽一起休息，然后继续他们的旅程。
+ 
+[asker_nameDef]给了我们他们的位置，如果我们愿意，我们可以去攻击他们。",li,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.root.nodes.10.node.nodes.0.label,任务已过期：[resolvedQuestName],label,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.root.nodes.10.node.nodes.0.text,[siteFaction_pawnsPlural] 收拾好东西继续前进。任务 [resolvedQuestName] 已过期。,text,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.root.nodes.11.node.nodes.0.label,任务失败：[resolvedQuestName],label,QuestScriptDef/QuestScripts.xml,def
+VFES_CaravanRaid.root.nodes.11.node.nodes.0.text,被发现后，[siteFaction_pawnsPlural]离开了。任务 [resolvedQuestName] 已结束。,text,QuestScriptDef/QuestScripts.xml,def
+NamerWantedNickname.rulePack.rulesStrings.0,defaultWantedNick->[wantedNoun][wantedAdj],li,RulePackDef/RulePacks_Nickname.xml,def
+NamerFactionSettler.rulePack.rulesStrings.0,r_name->[Color][TerrainFeature]拓荒团,li,RulePackDef/RulePacks_Settlers.xml,def
+NamerFactionBandits.rulePack.rulesStrings.0,r_name->[Color][TerrainFeature]窝点,li,RulePackDef/RulePacks_Settlers.xml,def
+VFES_Bandits.label,亡命匪徒,label,ScenarioDef/Scenarios_Classic.xml,def
+VFES_Bandits.description,在干完最后一票后，你和其他几名帮派成员被迫踏上了逃亡之旅。你们身上带着的东西只有一路上偷窃、抢劫和寻获到的物资。你们堪称野蛮的作案手法为自己赢得了远扬的臭名，再想要取得他人的信任可要花上很长一段时间了。\n\n注意：你的开局不但没有任何补给，还会与其他派系交恶。这是个高难度的剧本。,description,ScenarioDef/Scenarios_Classic.xml,def
+VFES_Bandits.scenario.summary,一伙匪徒尝试在此金盆洗手。高难度。,summary,ScenarioDef/Scenarios_Classic.xml,def
+VFES_Bandits.scenario.description,在干完最后一票后，你和其他几名帮派成员被迫踏上了逃亡之旅。你们身上带着的东西只有一路上偷窃、抢劫和寻获到的物资。你们堪称野蛮的作案手法为自己赢得了远扬的臭名，再想要取得他人的信任可要花上很长一段时间了。\n\n注意：你的开局不但没有任何补给，还会与其他派系交恶。这是个高难度的剧本。,description,ScenarioDef/Scenarios_Classic.xml,def
+VFES_Bandits.scenario.parts.3.text,在完成最后一份工作（这本来就是最后一份工作）之后，你和你的团伙的其他成员被迫头也不回地逃跑。你唯一拥有的东西，就是你一路上偷窃、勒索或找到的东西。你们的野蛮行径给你们带来了坏名声，修复与其他派系的关系需要很长时间。,text,ScenarioDef/Scenarios_Classic.xml,def
+CaravanRaid.label,商队落脚处,label,SitePartDef/CaravanRaid.xml,def
+CaravanRaid.description,一支不知名的商队在此休息。,description,SitePartDef/CaravanRaid.xml,def
+WantedHideout.label,藏身处,label,SitePartDef/Wanted.xml,def
+WantedHideout.description,一名通缉犯的藏身处。,description,SitePartDef/Wanted.xml,def
+VFES_DD.label,亡命之徒迭戈,label,StorytellerDef/Storyteller.xml,def
+VFES_DD.description,身为亡命之徒的迭戈崇尚暴力美学。他坚信真正的的猛士，敢于直面惨淡的人生，敢于正视淋漓的鲜血！最好的故事应是在火药的闪光中追逐荣耀！,description,StorytellerDef/Storyteller.xml,def
+ChemBoiler.label,燃油加热炉,label,ThingDef/ChemBoiler.xml,def
+ChemBoiler.description,将化合燃料转化为热量的设备。由于结构简单，它并不具备调节温度的功能。,description,ThingDef/ChemBoiler.xml,def
+Chemlamp.label,燃油灯,label,ThingDef/Chemlamp.xml,def
+Chemlamp.description,使用化合燃料的燃油灯。可安全地放在室外。,description,ThingDef/Chemlamp.xml,def
+ChemlampPost.label,燃油灯柱,label,ThingDef/ChemlampPost.xml,def
+ChemlampPost.description,安装有燃油灯的立柱。可安全地放在室外。,description,ThingDef/ChemlampPost.xml,def
+Building_ChemshineBarrel.label,光醚发酵桶,label,ThingDef/ChemshineBarrel.xml,def
+Building_ChemshineBarrel.description,一个将化合燃料发酵成光醚的桶。,description,ThingDef/ChemshineBarrel.xml,def
+DoorSaloon.label,沙龙门,label,ThingDef/DoorSaloon.xml,def
+DoorSaloon.description,美观大方的沙龙门。虽然非常脆弱，但能以极快的速度开关。,description,ThingDef/DoorSaloon.xml,def
+Post.label,立柱,label,ThingDef/Post.xml,def
+Post.description,用来支撑屋顶的老式柱子。,description,ThingDef/Post.xml,def
+StoolBar.label,吧台凳,label,ThingDef/StoolBar.xml,def
+StoolBar.description,简单的吧台凳。,description,ThingDef/StoolBar.xml,def
+TableCircular.label,圆桌,label,ThingDef/TableCircular.xml,def
+TableCircular.description,当放置有朝向桌子的椅子时，人们会在上面吃饭。,description,ThingDef/TableCircular.xml,def
+TableFaro.label,法罗牌桌,label,ThingDef/TableFaro.xml,def
+TableFaro.description,用于打法罗牌的小桌。一次最多允许两名玩家。,description,ThingDef/TableFaro.xml,def
+TableFiveFingerFilet.label,五指圆角桌,label,ThingDef/TableFiveFingerFilet.xml,def
+TableFiveFingerFilet.description,经典的小游戏，可能会导致手指受伤，可以训练格斗技能。,description,ThingDef/TableFiveFingerFilet.xml,def
+Gun_GatlingGun.label,加特林机枪,label,ThingDef/TurretGatlingGun.xml,def
+Gun_GatlingGun.description,安装在炮塔上的简易加特林机枪。,description,ThingDef/TurretGatlingGun.xml,def
+Bullet_GatlingGun.label,弹雨,label,ThingDef/TurretGatlingGun.xml,def
+Turret_GatlingGun.label,加特林机枪塔,label,ThingDef/TurretGatlingGun.xml,def
+Turret_GatlingGun.description,老式的便携机枪塔。长时间使用后需要大量的钢铁维护炮管。射击时间越长，冷却越短。损坏时可能会爆炸。,description,ThingDef/TurretGatlingGun.xml,def
+Windmill.label,风车,label,ThingDef/Windmill.xml,def
+Windmill.description,老式风力驱动的发电机，前后需要较大的空旷空间，以获得最理想的气流。,description,ThingDef/Windmill.xml,def
+VFES_Headgear_Bandana.label,方巾,label,ThingDef/Apparel_Headgear.xml,def
+VFES_Headgear_Bandana.description,温暖的长条型织物，保护颌部免遭风吹日晒，也能掩盖自己的相貌。,description,ThingDef/Apparel_Headgear.xml,def
+VFES_Headgear_Sombrero.label,宽边帽,label,ThingDef/Apparel_Headgear.xml,def
+VFES_Headgear_Sombrero.description,为穿戴着遮挡毒辣的阳光。,description,ThingDef/Apparel_Headgear.xml,def
+VFES_Headgear_FlatCap.label,平顶帽,label,ThingDef/Apparel_Headgear.xml,def
+VFES_Headgear_FlatCap.description,平顶便帽，可以防晒，拓荒者们在工作时常戴的帽子。,description,ThingDef/Apparel_Headgear.xml,def
+Apparel_Vest.description,简约而不简单的背心，隔热保温能力优秀，对社交也有相当的助力。,description,ThingDef/Apparel_Various.xml,def
+Apparel_Vest.label,背心,label,ThingDef/Apparel_Various.xml,def
+Apparel_GreatDress.description,女士、议员们钟爱的华服，对社交也有相当的助力。,description,ThingDef/Apparel_Various.xml,def
+Apparel_GreatDress.label,华服,label,ThingDef/Apparel_Various.xml,def
+Plant_Chemroot.label,油气参,label,ThingDef/Chemroot.xml,def
+Plant_Chemroot.description,这种植物高挥发性的根系可用来提取化合燃料。它很难收获，只能在极其肥沃的土壤中生长。尽管存在大规模连锁爆炸的风险，但油气参经常被濒临破产的农场主和唯利是图的帝国农业公司等耕种。,description,ThingDef/Chemroot.xml,def
+Chemshined.stages.0.label,chemshined,label,ThoughtDef/ThoughtDef.xml,def
+VFES_Gun_DoubleActionRevolver.label,双动左轮手枪,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleActionRevolver.description,古老的双动式左轮手枪。准头较差，射速一般，冷却时间短。,description,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleActionRevolver.tools.0.label,紧握,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleActionRevolver.tools.1.label,桶,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleBarreledShotgun.label,双管霰弹枪,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleBarreledShotgun.description,古老的双管独立填充式霰弹枪，能发射出密集的小弹丸。,description,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleBarreledShotgun.tools.0.label,库存,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_DoubleBarreledShotgun.tools.1.label,桶,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_HuntingRifle.label,猎枪,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_HuntingRifle.description,古老的栓动式步枪，配备有瞄准镜。射程极远，射速低，不容易吸引到猎物的仇恨，非常适合打猎。,description,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_HuntingRifle.tools.0.label,库存,label,ThingDef/RangedIndustrial.xml,def
+VFES_Gun_HuntingRifle.tools.1.label,桶,label,ThingDef/RangedIndustrial.xml,def
+VFES_Weapon_GrenadeDynamite.label,雷管,label,ThingDef/RangedIndustrialGrenades.xml,def
+VFES_Weapon_GrenadeDynamite.description,填充了化合燃料的简陋炸药棒。可以近距离投掷，一段时间后会爆炸。,description,ThingDef/RangedIndustrialGrenades.xml,def
+VFES_Weapon_GrenadeDynamite.verbs.0.label,扔炸药,label,ThingDef/RangedIndustrialGrenades.xml,def
+VFES_Proj_Dynamite.label,雷管破片,label,ThingDef/RangedIndustrialGrenades.xml,def
+VFES_Tomahawk.label,飞斧,label,ThingDef/RangedMedieval.xml,def
+VFES_Tomahawk.description,一样类似斧头的单手飞斧。十分轻巧，在中程投掷时精准度很高。,description,ThingDef/RangedMedieval.xml,def
+VFES_Tomahawk.tools.0.label,处理,label,ThingDef/RangedMedieval.xml,def
+VFES_Tomahawk.tools.1.label,刀刃,label,ThingDef/RangedMedieval.xml,def
+VFES_Tomahawk_Thrown.label,投掷飞斧,label,ThingDef/RangedMedieval.xml,def
+VFES_Frontier.description,边缘世界定居者中常见的一种艰苦的工业文化。,VFES_Frontier.description,CultureDef/CultureDef.xml,def
+VFES_Frontier.label,拓荒,VFES_Frontier.label,CultureDef/CultureDef.xml,def
+SettlerCivil.description,这些人可能已经在这里生活了数十年甚至上百年，之前所掌握的大部分科技成果基本都已经失传了。他们使用高级的火药武器自卫，以放牧、饮酒、追金逐利为生。\n\n他们比较关心诸如贸易、信任以及生存等更为实际的事情。\n\n这个团体高度重视文明的行为。,SettlerCivil.description,FactionDef/FactionDef.xml,def
+SettlerCivil.label,文明的拓荒团,SettlerCivil.label,FactionDef/FactionDef.xml,def
+SettlerCivil.leaderTitle,市政官,SettlerCivil.leaderTitle,FactionDef/FactionDef.xml,def
+SettlerRough.description,这些人可能已经在这里生活了数十年甚至上百年，之前所掌握的大部分科技成果基本都已经失传了。他们使用高级的火药武器自卫，以放牧、饮酒、追金逐利为生。\n\n他们比较关心诸如贸易、信任以及生存等更为实际的事情。\n\n这个团体有野蛮暴力倾向。,SettlerRough.description,FactionDef/FactionDef.xml,def
+SettlerRough.label,粗野的拓荒团,SettlerRough.label,FactionDef/FactionDef.xml,def
+SettlerSavage.description,这些人可能已经在这里生活了数十年甚至上百年，之前所掌握的大部分科技成果基本都已经失传了。他们使用高级的火药武器自卫，组成一个松散的匪帮联盟，唯一的共识就是一致对外。\n\n匪帮不播种，不建设，也很少会做贸易。在重视个人力量和残酷无情的铁血荣誉文化的驱使下，他们基本靠掠夺与抢劫区域内的其他活跃组织使自己变为富有。,SettlerSavage.description,FactionDef/FactionDef.xml,def
+SettlerSavage.label,匪帮,SettlerSavage.label,FactionDef/FactionDef.xml,def
+VFES_PlayerSettlement.description,帮派成员和罪犯的小藏身之处。,VFES_PlayerSettlement.description,FactionDef/FactionDef.xml,def
+VFES_PlayerSettlement.label,新藏身处,VFES_PlayerSettlement.label,FactionDef/FactionDef.xml,def
+VFES_PlayerSettlement.pawnSingular,土匪,VFES_PlayerSettlement.pawnSingular,FactionDef/FactionDef.xml,def
+VFES_PlayerSettlement.pawnsPlural,土匪,VFES_PlayerSettlement.pawnsPlural,FactionDef/FactionDef.xml,def
+Chemshined.description,此单位喝了性质非常不稳定的光醚。,Chemshined.description,HediffDef/HediffDef.xml,def
+Chemshined.label,光醚,Chemshined.label,HediffDef/HediffDef.xml,def
+Chemshined.labelNoun,光醚沉醉,Chemshined.labelNoun,HediffDef/HediffDef.xml,def
+Chemshined.stages.0.label,微醺,Chemshined.stages.0.label,HediffDef/HediffDef.xml,def
+Chemshined.stages.1.label,酩酊大醉,Chemshined.stages.1.label,HediffDef/HediffDef.xml,def
+Chemshined.stages.2.label,飘飘然,Chemshined.stages.2.label,HediffDef/HediffDef.xml,def
+Chemshined.stages.3.label,光醚,Chemshined.stages.3.label,HediffDef/HediffDef.xml,def
+Wanted.description,此人被某派系视为罪犯。,Wanted.description,HediffDef/HediffDef.xml,def
+Wanted.label,受通缉,Wanted.label,HediffDef/HediffDef.xml,def
+Wanted.labelNoun,受通缉,Wanted.labelNoun,HediffDef/HediffDef.xml,def
+Wanted.stages.0.label,受通缉,Wanted.stages.0.label,HediffDef/HediffDef.xml,def
+DrunkMuffalos.label,喝醉的野牛,DrunkMuffalos.label,IncidentDef/IncidentDef.xml,def
+DrunkMuffalosLTS.label,喝醉的野牛,DrunkMuffalosLTS.label,IncidentDef/IncidentDef.xml,def
+FillChemshineBarrel.reportString,填充目标A.,FillChemshineBarrel.reportString,JobDef/JobDef.xml,def
+Play_Faro.reportString,玩法罗牌。,Play_Faro.reportString,JobDef/JobDef.xml,def
+Play_FiveFingerFillet.reportString,玩五指圆角。,Play_FiveFingerFillet.reportString,JobDef/JobDef.xml,def
+TakeChemshineOutOfChemshineBarrel.reportString,从 TargetA 中取出 chemshine。,TakeChemshineOutOfChemshineBarrel.reportString,JobDef/JobDef.xml,def
+Bandit.label,匪徒,Bandit.label,PawnKindDef/PawnKindDef.xml,def
+BanditLeader.label,匪首,BanditLeader.label,PawnKindDef/PawnKindDef.xml,def
+BanditLeader.labelPlural,匪首,BanditLeader.labelPlural,PawnKindDef/PawnKindDef.xml,def
+BountyHunter.label,赏金猎人,BountyHunter.label,PawnKindDef/PawnKindDef.xml,def
+Deputy.label,警官,Deputy.label,PawnKindDef/PawnKindDef.xml,def
+Frontier_Trader.label,拓荒商人,Frontier_Trader.label,PawnKindDef/PawnKindDef.xml,def
+Gunslinger.label,枪手,Gunslinger.label,PawnKindDef/PawnKindDef.xml,def
+Mayor.label,市政官,Mayor.label,PawnKindDef/PawnKindDef.xml,def
+Mayor.labelPlural,市政官,Mayor.labelPlural,PawnKindDef/PawnKindDef.xml,def
+Militia.label,民兵,Militia.label,PawnKindDef/PawnKindDef.xml,def
+Outlaw.label,法外狂徒,Outlaw.label,PawnKindDef/PawnKindDef.xml,def
+Settler.label,拓荒者,Settler.label,PawnKindDef/PawnKindDef.xml,def
+Sheriff.label,治安官,Sheriff.label,PawnKindDef/PawnKindDef.xml,def
+VFES_Bandit.label,匪徒,VFES_Bandit.label,PawnKindDef/PawnKindDef.xml,def
+VFES_ChemfuelToChemshine.description,将 50 化学燃料转化为 25 化学光。,VFES_ChemfuelToChemshine.description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+VFES_ChemfuelToChemshine.label,将 chemfuel 发酵成 chemshine,VFES_ChemfuelToChemshine.label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->赏金：[nameFull] [nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->生死通缉：[nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->[nickname]的强盗,li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.questDescriptionAndNameRules.rulesStrings.3,"questDescription->[asker_nameFull]、[asker_faction_name] 的 [asker_faction_leaderTitle] 向我们致敬。显然，臭名昭著的 [siteFaction_name] 的 [criminal_nameFull] 就藏在我们附近。
 
-Note: Since you start with high wealth every other faction hostile, this is a very difficult scenario.",description,ScenarioDef/ScenarioDef.xml,def
-VFES_Bandits.scenario.parts.3.text,"After the last job, which was meant to be the last, you and other members of your gang were forced to run without looking back. The only thing you have with you, are the things you managed to steal, extort or find along the way. Your savage ways have granted you a bad reputation, and mending relations with other factions will take a long time.",text,ScenarioDef/ScenarioDef.xml,def
-CaravanRaid.label,caravan stop,label,SitePartDef/SitePartDef.xml,def
-CaravanRaid.description,An unknowing caravan.,description,SitePartDef/SitePartDef.xml,def
-WantedHideout.label,safe house,label,SitePartDef/SitePartDef.xml,def
-WantedHideout.description,A safe house for a wanted criminal.,description,SitePartDef/SitePartDef.xml,def
-ProtectionFee.label,Protection fee demand,label,IncidentDef/IncidentDef.xml,def
-DrunkMuffalos.label,Drunk muffalos,label,IncidentDef/IncidentDef.xml,def
-ProtectionFeeLTS.label,Protection fee demand,label,IncidentDef/IncidentDef.xml,def
-DrunkMuffalosLTS.label,Drunk muffalos,label,IncidentDef/IncidentDef.xml,def
-VFES_DD.label,Diego Dire,label,StorytellerDef/StorytellerDef.xml,def
-VFES_DD.description,"Diego Dire believes the best stories are the violent ones, facing unfavourable odds and going down in a blaze of glory with exploding muffalos and drunks.",description,StorytellerDef/StorytellerDef.xml,def
-ChemBoiler.label,chemboiler,label,ThingDef/ThingDef.xml,def
-ChemBoiler.description,A device that converts chemfuel into heat. Simple machinery doesn't allow the temperature to be adjusted.,description,ThingDef/ThingDef.xml,def
-Chemlamp.label,chemlamp,label,ThingDef/ThingDef.xml,def
-Chemlamp.description,A lamp fueled by chemfuel. Can be safely placed outside.,description,ThingDef/ThingDef.xml,def
-ChemlampPost.label,chemlamp post,label,ThingDef/ThingDef.xml,def
-ChemlampPost.description,A post with a pre-industrial chemfuel lamp. Can be safely placed outside.,description,ThingDef/ThingDef.xml,def
-Building_ChemshineBarrel.label,chemshine barrel,label,ThingDef/ThingDef.xml,def
-Building_ChemshineBarrel.description,A barrel for fermenting chemshine.,description,ThingDef/ThingDef.xml,def
-DoorSaloon.label,saloon door,label,ThingDef/ThingDef.xml,def
-DoorSaloon.description,"A saloon door for your country needs. Whilst it doesn't provide much protection, it swings open nearly instantaneously.",description,ThingDef/ThingDef.xml,def
-Post.label,post,label,ThingDef/ThingDef.xml,def
-Post.description,An old-styled post to hold down a roof.,description,ThingDef/ThingDef.xml,def
-StoolBar.label,bar stool,label,ThingDef/ThingDef.xml,def
-StoolBar.description,A simple bar stool.,description,ThingDef/ThingDef.xml,def
-TableCircular.label,Circular table,label,ThingDef/ThingDef.xml,def
-TableCircular.description,"Simple, circular table that can be eaten off of.",description,ThingDef/ThingDef.xml,def
-TableFaro.label,faro table,label,ThingDef/ThingDef.xml,def
-TableFaro.description,A soft-topped bound table for playing faro. Allows up to two players at a time.,description,ThingDef/ThingDef.xml,def
-TableFiveFingerFilet.label,five finger fillet table,label,ThingDef/ThingDef.xml,def
-TableFiveFingerFilet.description,"A wooden table for playing five finger fillet. Might lose a finger or two.\n\nWhilst this activity leads to cuts on the fingers of players, it also slowly trains melee skill.",description,ThingDef/ThingDef.xml,def
-Gun_GatlingGun.label,gatling gun,label,ThingDef/ThingDef.xml,def
-Gun_GatlingGun.description,A simple automatic gun made to be mounted on a turret.,description,ThingDef/ThingDef.xml,def
-Bullet_GatlingGun.label,gattling bullet,label,ThingDef/ThingDef.xml,def
-Turret_GatlingGun.label,gatling gun turret,label,ThingDef/ThingDef.xml,def
-Turret_GatlingGun.description,"A portable, old time turret. Needs to be manned in order to be operated. Requires steel to refurbish its barrel after heavy use. Firing speed increases the longer this turret fires. May explode when damaged.",description,ThingDef/ThingDef.xml,def
-Windmill.label,windmill,label,ThingDef/ThingDef.xml,def
-Windmill.description,A wind-powered electrical generator of older make. Requires a large clear space in front and behind for optimal air flow.,description,ThingDef/ThingDef.xml,def
-VFES_Headgear_Bandana.label,bandana,label,ThingDef/ThingDef.xml,def
-VFES_Headgear_Bandana.description,A warm and long piece of fabric protecting the jaw from exposure to wind. Makes one hard to remember.,description,ThingDef/ThingDef.xml,def
-VFES_Headgear_Sombrero.label,sombrero,label,ThingDef/ThingDef.xml,def
-VFES_Headgear_Sombrero.description,Used to shield the wearer from the sun. Required for any kind of stand-off.,description,ThingDef/ThingDef.xml,def
-VFES_Headgear_FlatCap.label,flat cap,label,ThingDef/ThingDef.xml,def
-VFES_Headgear_FlatCap.description,A flat and handy cap. Somewhat protecting from the sun. Worn by settlers and colonists during their daily occupations.,description,ThingDef/ThingDef.xml,def
-Apparel_Vest.description,"A simple vest, providing a decent layer of insulation from both heat and cold. Greatly enhances social interactions.",description,ThingDef/ThingDef.xml,def
-Apparel_Vest.label,vest,label,ThingDef/ThingDef.xml,def
-Apparel_GreatDress.description,"A great dress, most often worn by ladies and suffragettes. Greatly enhances social interactions.",description,ThingDef/ThingDef.xml,def
-Apparel_GreatDress.label,great dress,label,ThingDef/ThingDef.xml,def
-Plant_Chemroot.label,chemroot,label,ThingDef/ThingDef.xml,def
-Plant_Chemroot.description,"This highly volatile root is farmed for its chemfuel. It's difficult to harvest and only grows in extremely fertile soil. Despite the risk of a large, chain explosion, these plants are frequently farmed by desperate ranchers and imperial agro-companies alike.",description,ThingDef/ThingDef.xml,def
-Chemshined.stages.0.description,"I feel energized, I'm on fire, witness me!",description,ThoughtDef/ThoughtDef.xml,def
-TakeChemshineOutOfChemshineBarrel.label,take chemshine out of chemshine barrels,label,WorkGiverDef/WorkGiverDef.xml,def
-TakeChemshineOutOfChemshineBarrel.verb,take chemshine,verb,WorkGiverDef/WorkGiverDef.xml,def
-TakeChemshineOutOfChemshineBarrel.gerund,taking chemshine from,gerund,WorkGiverDef/WorkGiverDef.xml,def
-FillChemshineBarrel.label,fill chemshine barrels,label,WorkGiverDef/WorkGiverDef.xml,def
-FillChemshineBarrel.verb,fill,verb,WorkGiverDef/WorkGiverDef.xml,def
-FillChemshineBarrel.gerund,filling,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VFES_Gun_DoubleActionRevolver.label,double-action revolver,label,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleActionRevolver.description,"An ancient pattern double-action revolver. It's not very accurate, but has a decent firing speed for a pistol and is quick on the draw.",description,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleActionRevolver.tools.0.label,grip,label,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleActionRevolver.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleBarreledShotgun.label,double-barreled shotgun,label,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleBarreledShotgun.description,"An ancient design of shotgun with two individually loaded barrels, that emits a tight-packed spray of pellets.",description,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleBarreledShotgun.tools.0.label,stock,label,ThingDef/ThingDef.xml,def
-VFES_Gun_DoubleBarreledShotgun.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VFES_Gun_HuntingRifle.label,hunting rifle,label,ThingDef/ThingDef.xml,def
-VFES_Gun_HuntingRifle.description,"An ancient pattern bolt-action rifle with a scope. With its exceptional range, and low fire rate, it is unlikely to drive animals to revenge, which makes it an excellent choice for hunting.",description,ThingDef/ThingDef.xml,def
-VFES_Gun_HuntingRifle.tools.0.label,stock,label,ThingDef/ThingDef.xml,def
-VFES_Gun_HuntingRifle.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VFES_Weapon_GrenadeDynamite.label,dynamite,label,ThingDef/ThingDef.xml,def
-VFES_Weapon_GrenadeDynamite.description,"A makeshift explosive stick of chemfuel. They can be thrown a short distance, where it will explode after a random amount of time.",description,ThingDef/ThingDef.xml,def
-VFES_Weapon_GrenadeDynamite.verbs.0.label,throw dynamite,label,ThingDef/ThingDef.xml,def
-VFES_Proj_Dynamite.label,frag grenade,label,ThingDef/ThingDef.xml,def
-VFES_Tomahawk.label,tomahawk,label,ThingDef/ThingDef.xml,def
-VFES_Tomahawk.description,A single-handed axe resembling of a hatchet. Light enough to be thrown accurately at medium range.,description,ThingDef/ThingDef.xml,def
-VFES_Tomahawk.tools.0.label,handle,label,ThingDef/ThingDef.xml,def
-VFES_Tomahawk.tools.1.label,blade,label,ThingDef/ThingDef.xml,def
-VFES_Tomahawk_Thrown.label,throwing tomahawk,label,ThingDef/ThingDef.xml,def
-VFES_Frontier.label,frontier,label,CultureDef/CultureDef.xml,def
-VFES_Frontier.description,A hardy industrial culture common among rimworld settlers.,description,CultureDef/CultureDef.xml,def
-VFES_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->Bounty: [nameFull] [nickname],li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.questDescriptionAndNameRules.rulesStrings.1,"questName->Wanted, Dead or Alive: [nickname]",li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->[nickname]'s brigands,li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.questDescriptionAndNameRules.rulesStrings.3,"questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name] hails us. Apparently, the notorious [criminal_nameFull] of [siteFaction_name] is hiding out in our vicinity.
-\n[asker_nameDef] is asking us to bring [nickname] to one of their settlements for a grand sum of [bounty] silver, double if alive. They are hiding in a safe house and it's probably guarded.
-\nIf we clear out their camp, [allRewardsDescriptions]",li,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.root.nodes.11.node.nodes.0.label,Quest expired: [resolvedQuestName],label,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.root.nodes.11.node.nodes.0.text,[criminal_nameFull] heard about their compromised position thus have decided to leave the area. The quest [resolvedQuestName] has expired.,text,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.root.nodes.12.node.nodes.0.label,Quest failed: [resolvedQuestName],label,QuestScriptDef/QuestScriptDef.xml,def
-VFES_Wanted.root.nodes.12.node.nodes.0.text,The brigands has packed up and moved on.,text,QuestScriptDef/QuestScriptDef.xml,def
-VFES_ChemfuelToChemshine.label,Ferment chemfuel into chemshine,label,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
-VFES_ChemfuelToChemshine.description,Turns 50 chemfuel into 25 chemshine.,description,PipeSystem.ProcessDef/PipeSystem.ProcessDef.xml,def
+[asker_nameDef] 要求我们将 [nickname] 带到他们的一个定居点，以获取一大笔 [bounty] 银子，如果活着的话，银子是双倍的。他们躲在一个安全屋里，而且可能有人看守。
+
+如果我们清理掉他们的营地，[allRewardsDescriptions]",li,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.11.node.nodes.0.label,任务已过期：[resolvedQuestName],Settlers_Wanted.root.nodes.11.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.11.node.nodes.0.text,[criminal_nameFull] 听说他们的立场受到损害，因此决定离开该地区。任务 [resolvedQuestName] 已过期。,Settlers_Wanted.root.nodes.11.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.12.node.nodes.0.label,任务失败：[resolvedQuestName],Settlers_Wanted.root.nodes.12.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+Settlers_Wanted.root.nodes.12.node.nodes.0.text,强盗们已经收拾行装继续前行。,Settlers_Wanted.root.nodes.12.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription->[asker_nameFull]、[asker_faction_leaderTitle] 向我们发送了一条消息。显然，[siteFaction_pawnsPlural]正在和他们的野兽一起休息，然后继续他们的旅程。
+ 
+[asker_nameDef]给了我们他们的位置，如果我们愿意，我们可以去攻击他们。",li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.0,questName->[raid]商队,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.1,questName->[asker_nameDef]的[raid]商队机会,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.2,raid->袭击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.3,raid->攻击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.questNameRules.rulesStrings.4,raid->伏击,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.root.nodes.10.node.nodes.0.label,任务已过期：[resolvedQuestName],VFES_CaravanRaid.root.nodes.10.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.root.nodes.10.node.nodes.0.text,[siteFaction_pawnsPlural] 收拾好东西继续前进。任务 [resolvedQuestName] 已过期。,VFES_CaravanRaid.root.nodes.10.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.root.nodes.11.node.nodes.0.label,任务失败：[resolvedQuestName],VFES_CaravanRaid.root.nodes.11.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+VFES_CaravanRaid.root.nodes.11.node.nodes.0.text,被发现后，[siteFaction_pawnsPlural]离开了。任务 [resolvedQuestName] 已结束。,VFES_CaravanRaid.root.nodes.11.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.0,questName->悬赏：[nameFull][nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.1,questName->通缉[nickname]：不论死活,li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.2,questName->缉拿[nickname],li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.questDescriptionAndNameRules.rulesStrings.3,questDescription->[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]呼叫了我们。看起来，[siteFaction_name]臭名昭著的[criminal_nameFull]正躲在我们附近。\n\n[asker_nameDef]要求我们将[nickname]带至他们的一个定居点。作为报酬，他们会支付赏金[bounty]银，如果目标活着则翻倍。[nickname]躲在一个安全屋里，且可能有护卫存在。\n\n如果我们能成功摧毁[nickname]的藏身处，[allRewardsDescriptions],li,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.root.nodes.11.node.nodes.0.label,任务已过期：[resolvedQuestName],VFES_Wanted.root.nodes.11.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.root.nodes.11.node.nodes.0.text,[criminal_nameFull] 听说他们的立场受到损害，因此决定离开该地区。任务 [resolvedQuestName] 已过期。,VFES_Wanted.root.nodes.11.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.root.nodes.12.node.nodes.0.label,任务失败：[resolvedQuestName],VFES_Wanted.root.nodes.12.node.nodes.0.label,QuestScriptDef/QuestScriptDef.xml,def
+VFES_Wanted.root.nodes.12.node.nodes.0.text,强盗们已经收拾行装继续前行。,VFES_Wanted.root.nodes.12.node.nodes.0.text,QuestScriptDef/QuestScriptDef.xml,def
+NamerFactionBandits.rulePack.rulesStrings.0,r_name->[Color][TerrainFeature]窝点,li,RulePackDef/RulePackDef.xml,def
+NamerFactionSettler.rulePack.rulesStrings.0,r_name->[Color][TerrainFeature]拓荒团,li,RulePackDef/RulePackDef.xml,def
+NamerWantedNickname.rulePack.rulesStrings.0,defaultWantedNick->[wantedNoun][wantedAdj],li,RulePackDef/RulePackDef.xml,def
+VFES_Bandits.description,在干完最后一票后，你和其他几名帮派成员被迫踏上了逃亡之旅。你们身上带着的东西只有一路上偷窃、抢劫和寻获到的物资。你们堪称野蛮的作案手法为自己赢得了远扬的臭名，再想要取得他人的信任可要花上很长一段时间了。\n\n注意：你的开局不但没有任何补给，还会与其他派系交恶。这是个高难度的剧本。,VFES_Bandits.description,ScenarioDef/ScenarioDef.xml,def
+VFES_Bandits.label,亡命匪徒,VFES_Bandits.label,ScenarioDef/ScenarioDef.xml,def
+VFES_Bandits.scenario.description,在干完最后一票后，你和其他几名帮派成员被迫踏上了逃亡之旅。你们身上带着的东西只有一路上偷窃、抢劫和寻获到的物资。你们堪称野蛮的作案手法为自己赢得了远扬的臭名，再想要取得他人的信任可要花上很长一段时间了。\n\n注意：你的开局不但没有任何补给，还会与其他派系交恶。这是个高难度的剧本。,VFES_Bandits.scenario.description,ScenarioDef/ScenarioDef.xml,def
+VFES_Bandits.scenario.parts.3.text,在完成最后一份工作（这本来就是最后一份工作）之后，你和你的团伙的其他成员被迫头也不回地逃跑。你唯一拥有的东西，就是你一路上偷窃、勒索或找到的东西。你们的野蛮行径给你们带来了坏名声，修复与其他派系的关系需要很长时间。,VFES_Bandits.scenario.parts.3.text,ScenarioDef/ScenarioDef.xml,def
+VFES_Bandits.scenario.summary,一伙匪徒尝试在此金盆洗手。高难度。,VFES_Bandits.scenario.summary,ScenarioDef/ScenarioDef.xml,def
+CaravanRaid.description,一支不知名的商队在此休息。,CaravanRaid.description,SitePartDef/SitePartDef.xml,def
+CaravanRaid.label,商队落脚处,CaravanRaid.label,SitePartDef/SitePartDef.xml,def
+WantedHideout.description,一名通缉犯的藏身处。,WantedHideout.description,SitePartDef/SitePartDef.xml,def
+WantedHideout.label,藏身处,WantedHideout.label,SitePartDef/SitePartDef.xml,def
+VFES_DD.description,身为亡命之徒的迭戈崇尚暴力美学。他坚信真正的的猛士，敢于直面惨淡的人生，敢于正视淋漓的鲜血！最好的故事应是在火药的闪光中追逐荣耀！,VFES_DD.description,StorytellerDef/StorytellerDef.xml,def
+VFES_DD.label,亡命之徒迭戈,VFES_DD.label,StorytellerDef/StorytellerDef.xml,def
+Apparel_GreatDress.description,女士、议员们钟爱的华服，对社交也有相当的助力。,Apparel_GreatDress.description,ThingDef/ThingDef.xml,def
+Apparel_GreatDress.label,华服,Apparel_GreatDress.label,ThingDef/ThingDef.xml,def
+Apparel_Vest.description,简约而不简单的背心，隔热保温能力优秀，对社交也有相当的助力。,Apparel_Vest.description,ThingDef/ThingDef.xml,def
+Apparel_Vest.label,背心,Apparel_Vest.label,ThingDef/ThingDef.xml,def
+Building_ChemshineBarrel.description,一个将化合燃料发酵成光醚的桶。,Building_ChemshineBarrel.description,ThingDef/ThingDef.xml,def
+Building_ChemshineBarrel.label,光醚发酵桶,Building_ChemshineBarrel.label,ThingDef/ThingDef.xml,def
+Bullet_GatlingGun.label,弹雨,Bullet_GatlingGun.label,ThingDef/ThingDef.xml,def
+ChemBoiler.description,将化合燃料转化为热量的设备。由于结构简单，它并不具备调节温度的功能。,ChemBoiler.description,ThingDef/ThingDef.xml,def
+ChemBoiler.label,燃油加热炉,ChemBoiler.label,ThingDef/ThingDef.xml,def
+Chemlamp.description,使用化合燃料的燃油灯。可安全地放在室外。,Chemlamp.description,ThingDef/ThingDef.xml,def
+Chemlamp.label,燃油灯,Chemlamp.label,ThingDef/ThingDef.xml,def
+ChemlampPost.description,安装有燃油灯的立柱。可安全地放在室外。,ChemlampPost.description,ThingDef/ThingDef.xml,def
+ChemlampPost.label,燃油灯柱,ChemlampPost.label,ThingDef/ThingDef.xml,def
+Chemshine.description,类酒化学麻醉饮品，闪烁着危险的光芒，通过麻痹引用者的感官来帮助他们暂时忘却痛苦，在边缘世界的底层矿工、拓荒者之间非常流行。如果血液中光醚浓度太高，死亡后会原地爆炸。\n\n不知为何，光醚对雪牛有着难以抵挡的诱惑力。它们会痛饮所能遇到的任何光醚，直到醉倒为止。,Chemshine.description,ThingDef/ThingDef.xml,def
+Chemshine.ingestible.ingestCommandString,饮用{0},Chemshine.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+Chemshine.ingestible.ingestReportString,正在饮用{0}。,Chemshine.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+Chemshine.label,光醚,Chemshine.label,ThingDef/ThingDef.xml,def
+DoorSaloon.description,美观大方的沙龙门。虽然非常脆弱，但能以极快的速度开关。,DoorSaloon.description,ThingDef/ThingDef.xml,def
+DoorSaloon.label,沙龙门,DoorSaloon.label,ThingDef/ThingDef.xml,def
+Gun_GatlingGun.description,安装在炮塔上的简易加特林机枪。,Gun_GatlingGun.description,ThingDef/ThingDef.xml,def
+Gun_GatlingGun.label,加特林机枪,Gun_GatlingGun.label,ThingDef/ThingDef.xml,def
+Plant_Chemroot.description,这种植物高挥发性的根系可用来提取化合燃料。它很难收获，只能在极其肥沃的土壤中生长。尽管存在大规模连锁爆炸的风险，但油气参经常被濒临破产的农场主和唯利是图的帝国农业公司等耕种。,Plant_Chemroot.description,ThingDef/ThingDef.xml,def
+Plant_Chemroot.label,油气参,Plant_Chemroot.label,ThingDef/ThingDef.xml,def
+Post.description,用来支撑屋顶的老式柱子。,Post.description,ThingDef/ThingDef.xml,def
+Post.label,立柱,Post.label,ThingDef/ThingDef.xml,def
+StoolBar.description,简单的吧台凳。,StoolBar.description,ThingDef/ThingDef.xml,def
+StoolBar.label,吧台凳,StoolBar.label,ThingDef/ThingDef.xml,def
+TableCircular.description,当放置有朝向桌子的椅子时，人们会在上面吃饭。,TableCircular.description,ThingDef/ThingDef.xml,def
+TableCircular.label,圆桌,TableCircular.label,ThingDef/ThingDef.xml,def
+TableFaro.description,用于打法罗牌的小桌。一次最多允许两名玩家。,TableFaro.description,ThingDef/ThingDef.xml,def
+TableFaro.label,法罗牌桌,TableFaro.label,ThingDef/ThingDef.xml,def
+TableFiveFingerFilet.description,经典的小游戏，可能会导致手指受伤，可以训练格斗技能。,TableFiveFingerFilet.description,ThingDef/ThingDef.xml,def
+TableFiveFingerFilet.label,五指圆角桌,TableFiveFingerFilet.label,ThingDef/ThingDef.xml,def
+Turret_GatlingGun.description,老式的便携机枪塔。长时间使用后需要大量的钢铁维护炮管。射击时间越长，冷却越短。损坏时可能会爆炸。,Turret_GatlingGun.description,ThingDef/ThingDef.xml,def
+Turret_GatlingGun.label,加特林机枪塔,Turret_GatlingGun.label,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleActionRevolver.description,古老的双动式左轮手枪。准头较差，射速一般，冷却时间短。,VFES_Gun_DoubleActionRevolver.description,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleActionRevolver.label,双动左轮手枪,VFES_Gun_DoubleActionRevolver.label,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleActionRevolver.tools.0.label,紧握,VFES_Gun_DoubleActionRevolver.tools.0.label,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleActionRevolver.tools.1.label,桶,VFES_Gun_DoubleActionRevolver.tools.1.label,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleBarreledShotgun.description,古老的双管独立填充式霰弹枪，能发射出密集的小弹丸。,VFES_Gun_DoubleBarreledShotgun.description,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleBarreledShotgun.label,双管霰弹枪,VFES_Gun_DoubleBarreledShotgun.label,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleBarreledShotgun.tools.0.label,库存,VFES_Gun_DoubleBarreledShotgun.tools.0.label,ThingDef/ThingDef.xml,def
+VFES_Gun_DoubleBarreledShotgun.tools.1.label,桶,VFES_Gun_DoubleBarreledShotgun.tools.1.label,ThingDef/ThingDef.xml,def
+VFES_Gun_HuntingRifle.description,古老的栓动式步枪，配备有瞄准镜。射程极远，射速低，不容易吸引到猎物的仇恨，非常适合打猎。,VFES_Gun_HuntingRifle.description,ThingDef/ThingDef.xml,def
+VFES_Gun_HuntingRifle.label,猎枪,VFES_Gun_HuntingRifle.label,ThingDef/ThingDef.xml,def
+VFES_Gun_HuntingRifle.tools.0.label,库存,VFES_Gun_HuntingRifle.tools.0.label,ThingDef/ThingDef.xml,def
+VFES_Gun_HuntingRifle.tools.1.label,桶,VFES_Gun_HuntingRifle.tools.1.label,ThingDef/ThingDef.xml,def
+VFES_Headgear_Bandana.description,温暖的长条型织物，保护颌部免遭风吹日晒，也能掩盖自己的相貌。,VFES_Headgear_Bandana.description,ThingDef/ThingDef.xml,def
+VFES_Headgear_Bandana.label,方巾,VFES_Headgear_Bandana.label,ThingDef/ThingDef.xml,def
+VFES_Headgear_FlatCap.description,平顶便帽，可以防晒，拓荒者们在工作时常戴的帽子。,VFES_Headgear_FlatCap.description,ThingDef/ThingDef.xml,def
+VFES_Headgear_FlatCap.label,平顶帽,VFES_Headgear_FlatCap.label,ThingDef/ThingDef.xml,def
+VFES_Headgear_Sombrero.description,为穿戴着遮挡毒辣的阳光。,VFES_Headgear_Sombrero.description,ThingDef/ThingDef.xml,def
+VFES_Headgear_Sombrero.label,宽边帽,VFES_Headgear_Sombrero.label,ThingDef/ThingDef.xml,def
+VFES_Proj_Dynamite.label,雷管破片,VFES_Proj_Dynamite.label,ThingDef/ThingDef.xml,def
+VFES_Tomahawk.description,一样类似斧头的单手飞斧。十分轻巧，在中程投掷时精准度很高。,VFES_Tomahawk.description,ThingDef/ThingDef.xml,def
+VFES_Tomahawk.label,飞斧,VFES_Tomahawk.label,ThingDef/ThingDef.xml,def
+VFES_Tomahawk.tools.0.label,处理,VFES_Tomahawk.tools.0.label,ThingDef/ThingDef.xml,def
+VFES_Tomahawk.tools.1.label,刀刃,VFES_Tomahawk.tools.1.label,ThingDef/ThingDef.xml,def
+VFES_Tomahawk_Thrown.label,投掷飞斧,VFES_Tomahawk_Thrown.label,ThingDef/ThingDef.xml,def
+VFES_Weapon_GrenadeDynamite.description,填充了化合燃料的简陋炸药棒。可以近距离投掷，一段时间后会爆炸。,VFES_Weapon_GrenadeDynamite.description,ThingDef/ThingDef.xml,def
+VFES_Weapon_GrenadeDynamite.label,雷管,VFES_Weapon_GrenadeDynamite.label,ThingDef/ThingDef.xml,def
+VFES_Weapon_GrenadeDynamite.verbs.0.label,扔炸药,VFES_Weapon_GrenadeDynamite.verbs.0.label,ThingDef/ThingDef.xml,def
+Windmill.description,老式风力驱动的发电机，前后需要较大的空旷空间，以获得最理想的气流。,Windmill.description,ThingDef/ThingDef.xml,def
+Windmill.label,风车,Windmill.label,ThingDef/ThingDef.xml,def
+FillChemshineBarrel.gerund,填充,FillChemshineBarrel.gerund,WorkGiverDef/WorkGiverDef.xml,def
+FillChemshineBarrel.label,填充Chemshine桶,FillChemshineBarrel.label,WorkGiverDef/WorkGiverDef.xml,def
+FillChemshineBarrel.verb,充满,FillChemshineBarrel.verb,WorkGiverDef/WorkGiverDef.xml,def
+TakeChemshineOutOfChemshineBarrel.gerund,从中获取化学光泽,TakeChemshineOutOfChemshineBarrel.gerund,WorkGiverDef/WorkGiverDef.xml,def
+TakeChemshineOutOfChemshineBarrel.label,从 chemshine 桶中取出 chemshine,TakeChemshineOutOfChemshineBarrel.label,WorkGiverDef/WorkGiverDef.xml,def
+TakeChemshineOutOfChemshineBarrel.verb,服用化学光,TakeChemshineOutOfChemshineBarrel.verb,WorkGiverDef/WorkGiverDef.xml,def

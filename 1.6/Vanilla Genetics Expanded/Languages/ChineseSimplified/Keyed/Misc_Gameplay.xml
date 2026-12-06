@@ -255,9 +255,13 @@
   <!--EN: The frequency of the abandoned lab quest being offered is multiplied by this number (with a multiplier of 1, it is offered every between 10 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal quests, it works independently.-->
   <GR_QuestRateTooltip>废弃实验基地任务的出现几率会乘以此项的数值（乘数为1时，将会在每10~30天内随机出现一次）。值小于1时会减少出现时间，大于1时会增加出现时间。注意：此任务并不会覆盖或挤掉其他任务的出现几率。</GR_QuestRateTooltip>
   <!--EN: "Roaming monstrosities" raids multiplier (lower means getting the event more often)-->
-  <GR_RaidsRate>“彷徨畸兽”袭击几率乘数</GR_RaidsRate>
+  <!--英文源已更新，待重新翻译；原译文: '“彷徨畸兽”袭击几率乘数', 原英文: '"Roaming monstrosities" raids multiplier (lower means getting the event more often)' -> 新英文: '"Roaming monstrosities" raids multiplier', 更新于2026-12-06-->
+  <!--EN: "Roaming monstrosities" raids multiplier-->
+  <GR_RaidsRate>"Roaming monstrosities" raids multiplier</GR_RaidsRate>
   <!--EN: The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 10 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.-->
-  <GR_RaidsRateTooltip>“彷徨畸兽”袭击事件的出现几率会乘以此项的数值（乘数为1时，将会在每10~30天内随机出现一次）。值小于1时会减少出现时间，大于1时会增加出现时间。注意：此袭击并不会覆盖或挤掉其他袭击的出现几率。</GR_RaidsRateTooltip>
+  <!--英文源已更新，待重新翻译；原译文: '“彷徨畸兽”袭击事件的出现几率会乘以此项的数值（乘数为1时，将会在每10~30天内随机出现一次）。值小于1时会减少出现时间，大于1时会增加出现时间。注意：此袭击并不会覆盖或挤掉其他袭击的出现几率。', 原英文: 'The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 10 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.' -> 新英文: 'The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 30 and 40 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.', 更新于2026-12-06-->
+  <!--EN: The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 30 and 40 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.-->
+  <GR_RaidsRateTooltip>The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 30 and 40 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.</GR_RaidsRateTooltip>
   <!--EN: Randomize all-->
   <GR_RandomizeAll>完全随机</GR_RandomizeAll>
   <!--EN: Release Insect Clouds-->
@@ -414,4 +418,10 @@
   <TentacleGrowth>触手生长进度</TentacleGrowth>
   <!--EN: Insect jelly fullness-->
   <VanillaJellyGrowth>虫胶产出进度</VanillaJellyGrowth>
+  <!--翻译内容: 'A growth cell without two genomes or without genoframe was created and therefore failed. You should report this as a bug!',新增于2026-12-06-->
+  <!--EN: A growth cell without two genomes or without genoframe was created and therefore failed. You should report this as a bug!-->
+  <GR_Malformed_GrowthCell>A growth cell without two genomes or without genoframe was created and therefore failed. You should report this as a bug!</GR_Malformed_GrowthCell>
+  <!--翻译内容: '(every {0} to {1} days)',新增于2026-12-06-->
+  <!--EN: (every {0} to {1} days)-->
+  <GR_RaidsRateDetails>(every {0} to {1} days)</GR_RaidsRateDetails>
 </LanguageData>

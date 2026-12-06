@@ -1,550 +1,1118 @@
 key,text,tag,file,type
-VQE_AirlockJammed,Airlock jammed shut. Must be forced open.,VQE_AirlockJammed,Keys.xml,keyed
-VQE_ScavengeDesc,Clean up the {0} while searching for valuable materials.,VQE_ScavengeDesc,Keys.xml,keyed
-VQE_Scavenge,Scavenge {0},VQE_Scavenge,Keys.xml,keyed
-VQE_CancelScavenge,Cancel,VQE_CancelScavenge,Keys.xml,keyed
-VQE_CancelScavengeDesc,Cancel scavenging this object.,VQE_CancelScavengeDesc,Keys.xml,keyed
-VQE_StudyBlueprints,Study ancient blueprints,VQE_StudyBlueprints,Keys.xml,keyed
-VQE_StudyBlueprintsDesc,Study the ancient blueprints and diagrams to gain inspiration for the next crafting project.,VQE_StudyBlueprintsDesc,Keys.xml,keyed
-VQE_StudyBlackBox,Study ancient black box,VQE_StudyBlackBox,Keys.xml,keyed
-VQE_StudyBlackBoxDesc,Access the data on the black box to find out what transpired.,VQE_StudyBlackBoxDesc,Keys.xml,keyed
-VQE_InitiateScan,Initiate scan,VQE_InitiateScan,Keys.xml,keyed
-VQE_InitiateScanDesc,Initiate the proximity scan to find large signatures in the area. The scan is bound to generate enough of an energy signature to attract a mechanoid hive.,VQE_InitiateScanDesc,Keys.xml,keyed
-VQE_RestartGenerator,Restart generator,VQE_RestartGenerator,Keys.xml,keyed
-VQE_RestartGeneratorDesc,"Restart the cryptogenerator. It has enough fuel to run continuously for three days, after which it will critically meltdown. The strong energy signature is bound to attract the mechanoid hive.",VQE_RestartGeneratorDesc,Keys.xml,keyed
-VQE_RestartWarning,Restarting the cryptogenerator will cause continuous mechanoid attacks.,VQE_RestartWarning,Keys.xml,keyed
-VQE_LootChunk,Scavenge,VQE_LootChunk,Keys.xml,keyed
-VQE_ScanStarted,The scan will take some time to complete. Leaving the site will cancel the scan.,VQE_ScanStarted,Keys.xml,keyed
-VQE_ScanComplete,The scan has completed.,VQE_ScanComplete,Keys.xml,keyed
-VQE_Alert_CriticalCryptoGenerators,Cryptogenerator running low,VQE_Alert_CriticalCryptoGenerators,Keys.xml,keyed
-VQE_Alert_CriticalCryptoGenerators_Desc,"A cryptogenerator only has enough fuel left for less than a day. When fuel runs out, it will meltdown, destroying everything in radius.",VQE_Alert_CriticalCryptoGenerators_Desc,Keys.xml,keyed
-VQE_QuestCompletedMessage,"This is the only opportunity to craft more legendary crypto gear, provided you have the resources to do so. You can secure the site and send more resources in, but once you leave it, you will never be able to find it again.",VQE_QuestCompletedMessage,Keys.xml,keyed
-VQE_HeroJoins,{PAWN_nameDef} joins,VQE_HeroJoins,Keys.xml,keyed
-VQE_HeroJoinsDesc,"The {PAWN_title} known as {PAWN_nameDef} has emerged from a cryptosleep casket in a daze. Once they regain their bearings, they will join your colony.\n\n{PAWN_nameFull} is the legendary blacksmith of a renowned spacefaring civilization, famed for their mastery of cryptoparticle technology. A gifted crafter and battle-hardened warrior, {PAWN_labelShort} wears a set of cryptotech armor from their lost people. But beneath their skill and strength lies a heavy burden of guilt, a unique psychological condition born from the crushing sorrow of being the last living member of their civilization. This grief gnaws at {PAWN_possessive} mind over time, slowly deepening into despair. However, engaging in work that aligns with their passions: especially crafting, can slow the progression. If managed carefully, the guilt will eventually transform into acceptance, and with time, begin to fade.",VQE_HeroJoinsDesc,Keys.xml,keyed
-VQE_ExtinguishCryptofreeze.label,extinguish,label,DamageDef/DamageDef.xml,def
-VQE_CryptoCut.label,crypto cut,label,DamageDef/DamageDef.xml,def
-VQE_CryptoSlowdown.label,crypto slowdown,label,HediffDef/HediffDef.xml,def
-VQE_CryptoSlowdown.description,"A chilling affliction caused by exposure to cryptofreeze energy. It weakens the target’s heat armor while simultaneously increasing their minimum comfortable temperature, making them more vulnerable to both extreme cold and heat while significantly reducing movement speed. If crypto slowdown reaches the maximum effect, the target becomes completely engulfed in cryptofreeze, causing severe damage.",description,HediffDef/HediffDef.xml,def
-VQE_CryptoSlowdown.stages.0.label,minor,label,HediffDef/HediffDef.xml,def
-VQE_CryptoSlowdown.stages.1.label,moderate,label,HediffDef/HediffDef.xml,def
-VQE_CryptoSlowdown.stages.2.label,major,label,HediffDef/HediffDef.xml,def
-VQE_CryptoSlowdown.stages.3.label,severe,label,HediffDef/HediffDef.xml,def
-VQE_CryptoSlowdown.stages.4.label,extreme,label,HediffDef/HediffDef.xml,def
-VQE_IceCrawlerHediff.description,The Ice crawler becomes more dangerous if it’s exposed to extremely cold temperatures.,description,HediffDef/HediffDef.xml,def
-VQE_IceCrawlerHediff.label,exposed to extreme cold,label,HediffDef/HediffDef.xml,def
-VQE_MegamidgeHediff.description,The Megamidge becomes more dangerous if it’s exposed to extremely cold temperatures.,description,HediffDef/HediffDef.xml,def
-VQE_MegamidgeHediff.label,exposed to extreme cold,label,HediffDef/HediffDef.xml,def
-VQE_MegamidgeHediff.comps.0.tools.0.label,head claw,label,HediffDef/HediffDef.xml,def
-VQE_BleedrateCrypto_5.stages.0.label,Armour,label,HediffDef/HediffDef.xml,def
-VQE_BleedrateCrypto_10.stages.0.label,Armour,label,HediffDef/HediffDef.xml,def
-VQE_BleedrateCrypto_20.stages.0.label,Armour,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.label,guilt,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.description,"A deep psychological burden stemming from overwhelming remorse and sorrow caused by being the last remaining member of one's faction. This condition gradually consumes the mind with grief and despair, leading to worsening depression over time.",description,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.0.label,lingering guilt,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.1.label,growing remorse,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.2.label,deep regret,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.3.label,crushing guilt,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.4.label,tormenting sorrow,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.5.label,despairing isolation,label,HediffDef/HediffDef.xml,def
-VQE_Guilt.stages.6.label,guilt (acceptance),label,HediffDef/HediffDef.xml,def
-VQE_Loot.reportString,scavenging TargetA.,reportString,JobDef/JobDef.xml,def
-VQE_StudyBlueprints.reportString,studying TargetA.,reportString,JobDef/JobDef.xml,def
-VQE_InitiateScan.reportString,scanning at TargetA.,reportString,JobDef/JobDef.xml,def
-VQE_RestartGenerator.reportString,restarting TargetA.,reportString,JobDef/JobDef.xml,def
-VQE_BeatCryptofreeze.reportString,beating cryptofreeze out.,reportString,JobDef/JobDef.xml,def
-VQE_Play_WargamingTable.reportString,playing at wargaming table.,reportString,JobDef/JobDef.xml,def
-VQE_Gaming_StrategicPlay.label,strategic play,label,JoyKindDef/JoyKindDef.xml,def
-VQE_CryptoforgeQuestChain.label,The Cryptoforge,label,VFECore.QuestChainDef/VFECore.QuestChainDef.xml,def
-VQE_CryptoforgeQuestChain.description,"This quest chain will have you travel to the arctic regions to find the location of a legendary cryptoforge - an ancient space ship with a workshop capable of developing the cryptogear. Given enough time and skill, you may be able to craft the legendary ultratech gear of the nomadic space warriors.",description,VFECore.QuestChainDef/VFECore.QuestChainDef.xml,def
-VQE_Cryptoforge_Chapter1.questNameRules.rulesStrings.0,questName->Scanning for the Cryptoforge,li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter1.questDescriptionRules.rulesStrings.0,"questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has contacted us with news of a long-lost starship. Generations ago, a legendary vessel belonging to a nomadic warrior fleet crashed on this planet, its crew renowned for wielding cryptoparticles in battle. The cryptoforge ship shattered upon atmospheric entry, breaking into three massive fragments scattered across the surface. To locate them, we must reactivate an ancient scanning relay station. \n\n[asker_nameDef] says that initiating the scans will allow us to pinpoint the locations of the ship’s stern and bow, which may hold further clues to the whereabouts of the final, most crucial fragment. However, the relay station remains heavily secured - automated turrets still stand watch, and the surrounding grounds are riddled with a dense minefield. Worse yet, the power surge from the scan is certain to draw the attention of nearby mechanoids.\n\nComplete the scans on both relays to discover the location of the ship fragments.",li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter1.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==True)->We've uncovered information about a long-lost starship. Generations ago, a legendary vessel belonging to a nomadic warrior fleet crashed on this planet, its crew renowned for wielding cryptoparticles in battle. The cryptoforge ship shattered upon atmospheric entry, breaking into three massive fragments scattered across the surface. To locate them, we must reactivate an ancient scanning relay station. \n\nInitiating the scans will allow us to pinpoint the locations of the ship’s stern and bow, which may hold further clues to the whereabouts of the final, most crucial fragment. However, the relay station remains heavily secured - automated turrets still stand watch, and the surrounding grounds are riddled with a dense minefield. Worse yet, the power surge from the scan is certain to draw the attention of nearby mechanoids.\n\nComplete the scans on both relays to discover the location of the ship fragments.",li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter2.questNameRules.rulesStrings.0,questName->Cryptoforge stern,li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter2.questDescriptionRules.rulesStrings.0,"questDescription->Data retrieved from the ancient relay station confirms the crash site of the cryptoforge ship’s stern, located not far from the scanning facility. While this section does not contain the legendary cryptoforge itself, it holds a crucial black box. To pinpoint the final cryptoforge fragment, we must retrieve its data and pair it with the bow’s black box records. \n\nThe wreckage scan reveals a high concentration of dormant mechanoids aboard, making conflict likely. The ship’s hull is built from near-indestructible material, limiting possible entry points. Ancient airlocks might still be operational, though forcing them open will require effort. Some external turrets remain active, further complicating the approach. Inside, automated floor freezers keep the corridors at dangerously low temperatures, serving as a defensive measure against intruders. \n\nDespite these challenges, the wreckage contains valuable resources. Extracting as much salvage as possible will be essential for reactivating the cryptoforge and crafting the legendary cryptogear.\n\nAccording to the scan, the ship is protected by at least:\n[ListOfEnemies]",li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter3.questNameRules.rulesStrings.0,questName->Cryptoforge bow,li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter3.questDescriptionRules.rulesStrings.0,"questDescription->Data recovered from the ancient relay station has revealed the crash site of the cryptoforge ship’s bow, located not far from the scanning relay’s position. While this section does not house the cryptoforge itself, it contains a vital black box. To locate the final ship fragment, we must retrieve its data and pair it with the information from the stern’s black box. \n\nScans indicate a significant presence of insectoid lifeforms infesting the wreckage, making combat inevitable if we wish to reach the bridge where the black box is stored. The ship’s hull is composed of nearly indestructible material, limiting our means of entry. Some ancient airlocks may still function, but forcing them open will be necessary. A weak energy signature has also been detected within - likely from a dormant reactor. If reactivated, it may power the ship’s old floor heaters, weakening the cold-adapted insectoids inside.\n\nAlthough the cryptoforge itself is not housed within this wreckage, valuable resources remain, fused and reshaped by the ship’s violent descent. Extracting these materials will aid in restoring the cryptoforge and crafting the legendary cryptogear. Studying the black box should be our top priority.",li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter4.questNameRules.rulesStrings.0,questName->Legendary cryptoforge,li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_Cryptoforge_Chapter4.questDescriptionRules.rulesStrings.0,"questDescription->After analyzing the data from both black boxes, we have finally pinpointed the location of the last ship fragment - home to the legendary cryptoforge. This ancient ultratech workshop contains the lost knowledge and equipment necessary to craft cryptogear, a technology long thought to be impossible to recreate by any other means. This is our only chance to forge such items, so we must bring our best crafters and as many resources as possible.\n\nThe cryptoforge requires an immense amount of power to function, but the crash site still contains a dormant cryptogenerator. While it survived the descent, it only has enough fuel to run for 48 hours. Once activated, it will begin a countdown to meltdown, wiping the entire fragment from the planet’s surface, along with the cryptoforge. This limited time frame means we must work quickly, crafting as much cryptogear as possible before the generator’s collapse. Enabling the cryptogenerator will also reactivate the ship’s ancient defensive turrets, providing much-needed protection against the mechanoids that will inevitably arrive, drawn to the massive energy surge.\n\nBeyond the cryptoforge, the ship’s interior appears remarkably intact. The sealed structure has preserved valuable resources, food, and medicine, as well as functional sleeping quarters, a recreation area, and other remnants of cryptoforge technology. The environment will still be harsh, but the cryptogenerator will power the ship’s heaters and lights, making the space more suitable for extended work. One cryptosleep casket remains occupied, whoever is inside has been frozen for centuries. Freeing them could prove useful, though it is not essential to our mission.\n\nThis is our one and only opportunity. Once the generator melts down, the cryptoforge and its secrets will be lost forever. We must establish a strong defense, make the most of our limited time, and craft as much legendary cryptogear as possible before the clock runs out.",li,QuestScriptDef/QuestScriptDef.xml,def
-VQE_HeroMaleNames.rulePack.rulesStrings.0,r_first_name->[HeroNameFirstMale],li,RulePackDef/RulePackDef.xml,def
-VQE_HeroFemaleNames.rulePack.rulesStrings.0,r_first_name->[HeroNameFirstFemale],li,RulePackDef/RulePackDef.xml,def
-VQE_HeroLastNames.rulePack.rulesStrings.0,r_last_name->[HeroNameLast],li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.0,damage_source->[cryptofreeze] froze,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.1,cryptofreeze(p=3)->cryptofreeze,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.2,cryptofreeze(p=3)->a cryptofreeze,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.3,cryptofreeze(p=3)->the cryptofreeze,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.4,cryptofreeze->cold snap,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.5,cryptofreeze->a chill,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.6,cryptofreeze->a froststorm,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.7,damaged_present->freezing,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.8,damaged_present->numbing,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.9,damaged_present->biting cold,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.10,damaged_present->frosting over,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.11,destroyed_present->shattering,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.12,destroyed_present->crystallizing,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.13,destroyed_present->frostburning,li,RulePackDef/RulePackDef.xml,def
-VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.14,destroyed_present->encasing in ice,li,RulePackDef/RulePackDef.xml,def
-VQE_CryptoforgeChapter1Site.label,cryptoforge scanning site,label,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter1Site.description,An ancient scanning site used to locate the Cryptoforge.,description,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter2Site.label,cryptoforge stern wreckage,label,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter2Site.description,"The crash site of the Cryptoforge stern, containing the ship's black box.",description,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter3Site.label,cryptoforge bow wreckage,label,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter3Site.description,"The crash site of the Cryptoforge bow, containing the ship's black box.",description,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter4Site.label,legendary cryptoforge,label,SitePartDef/SitePartDef.xml,def
-VQE_CryptoforgeChapter4Site.description,"The crash site of the legendary cryptoforge, an ancient ultratech workshop.",description,SitePartDef/SitePartDef.xml,def
-VQE_AncientHullTile.label,ancient hull tile,label,TerrainDef/TerrainDef.xml,def
-VQE_AncientHullTile.description,An ancient hull tile of a colossal spacecraft.,description,TerrainDef/TerrainDef.xml,def
-VQE_AncientFrozenHullTile.label,ancient frozen hull tile,label,TerrainDef/TerrainDef.xml,def
-VQE_AncientFrozenHullTile.description,An ancient frozen hull tile of a colossal spacecraft.,description,TerrainDef/TerrainDef.xml,def
-VQE_AncientCarpet.label,ancient carpet,label,TerrainDef/TerrainDef.xml,def
-VQE_AncientCarpet.description,"An ancient, ripped carpet.",description,TerrainDef/TerrainDef.xml,def
-VQE_FrozenEmptyCryptosleepPod.label,empty ancient cryptosleep pod,label,ThingDef/ThingDef.xml,def
-VQE_FrozenEmptyCryptosleepPod.description,An old cryptosleep pod that has been opened. Whatever was inside is long gone.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenFailedCryptosleepPod.label,failed cryptosleep pod,label,ThingDef/ThingDef.xml,def
-VQE_FrozenFailedCryptosleepPod.description,A cryptosleep pod that suffered a critical failure. The occupant inside is long dead and most likely turned into dust.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenFadingCryptosleepPod.label,fading cryptosleep pod,label,ThingDef/ThingDef.xml,def
-VQE_FrozenFadingCryptosleepPod.description,A heavily damaged cryptosleep pod that is barely functioning. The occupant inside is still alive but in danger.,description,ThingDef/ThingDef.xml,def
-VQE_SpentCryptofusionCoil.label,spent cryptofusion coil,label,ThingDef/ThingDef.xml,def
-VQE_SpentCryptofusionCoil.description,"A depleted cryptofuel coil. Completely spent, it’s just another useless relic.",description,ThingDef/ThingDef.xml,def
-VQE_BustedShieldedTurret.label,busted shielded turret,label,ThingDef/ThingDef.xml,def
-VQE_BustedShieldedTurret.description,"An old, busted turret equipped with its own ballistic shield capable of deflecting some shots. Now, it’s little more than scrap metal.",description,ThingDef/ThingDef.xml,def
-VQE_BustedSpacerAutocannon.label,busted spacer autocannon,label,ThingDef/ThingDef.xml,def
-VQE_BustedSpacerAutocannon.description,"An ancient autocannon designed for ship-to-ship combat. Its barrel is shattered, and its targeting systems are fried.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenCryptoRailcannon.label,frozen crypto railcannon,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCryptoRailcannon.description,A cutting-edge railcannon encased in ice. It has been salvaged beyond usefulness.,description,ThingDef/ThingDef.xml,def
-VQE_AncientShipLandingBeacon.label,ancient ship landing beacon,label,ThingDef/ThingDef.xml,def
-VQE_AncientShipLandingBeacon.description,"A rusted ship landing beacon, still flickering with an ancient, failing signal. No ship will ever respond.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenMechanoidShell.label,frozen mechanoid shell,label,ThingDef/ThingDef.xml,def
-VQE_FrozenMechanoidShell.description,A frozen shell from a smashed mechanoid. It has been frozen for generations and the useful components have disintegrated.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoAncientTerminal.label,ancient terminal,label,ThingDef/ThingDef.xml,def
-VQE_CryptoAncientTerminal.description,"An ancient computer terminal. It’s disconnected from power, or simply not working.",description,ThingDef/ThingDef.xml,def
-VQE_CryptoAncientTerminalBank.label,ancient terminal bank,label,ThingDef/ThingDef.xml,def
-VQE_CryptoAncientTerminalBank.description,"An ancient set of computer terminals. It’s disconnected from power, or simply not working.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenCapacitor.label,frozen capacitor,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCapacitor.description,"A small, frost-covered energy capacitor. It no longer holds any residual charge.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenCapacitorLarge.label,large frozen capacitor,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCapacitorLarge.description,"A large, frost-covered energy capacitor. It no longer holds any residual charge.",description,ThingDef/ThingDef.xml,def
-VQE_RuinedHospitalBed.label,rusted ancient bed,label,ThingDef/ThingDef.xml,def
-VQE_RuinedHospitalBed.description,"A rusted-out bedframe, with a decently intact bedsheet. It offers little comfort.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenFuelTank.label,frozen fuel tank,label,ThingDef/ThingDef.xml,def
-VQE_FrozenFuelTank.description,"A frozen-over fuel tank, potentially filled with cryptofuel back in the day, now cracked and empty.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenThrusters.label,frozen thrusters,label,ThingDef/ThingDef.xml,def
-VQE_FrozenThrusters.description,"A set of smaller ship thrusters, now frozen solid and useless.",description,ThingDef/ThingDef.xml,def
-VQE_LargeFrozenThrusters.label,large frozen thrusters,label,ThingDef/ThingDef.xml,def
-VQE_LargeFrozenThrusters.description,A colossal set of frozen thrusters from the cryptoforge ship. They will never fire again.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenMachinery.label,frozen machinery,label,ThingDef/ThingDef.xml,def
-VQE_FrozenMachinery.description,"A tangle of ancient machinery, too damaged by frost and impact to be of any use.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenLifeSupport.label,frozen life support,label,ThingDef/ThingDef.xml,def
-VQE_FrozenLifeSupport.description,"A collapsed life support module, its systems dead and displays shattered. No air will flow through it again.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenSkyripper.label,frozen skyripper,label,ThingDef/ThingDef.xml,def
-VQE_FrozenSkyripper.description,"A high-altitude fighter jet, frozen and rusted beyond repair. Whatever battles it once fought are long forgotten.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenTorpedoBay.label,frozen torpedo bay,label,ThingDef/ThingDef.xml,def
-VQE_FrozenTorpedoBay.description,"A torpedo storage bay, frozen shut. Its launch systems are irreparably damaged.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenTorpedoLauncher.label,frozen torpedo launcher,label,ThingDef/ThingDef.xml,def
-VQE_FrozenTorpedoLauncher.description,"A large torpedo launcher, its firing mechanisms locked under a thick layer of ice.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenSmallShipConsole.label,frozen small ship console,label,ThingDef/ThingDef.xml,def
-VQE_FrozenSmallShipConsole.description,"A compact ship control panel, now frozen and non-functional.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenShipConsole.label,frozen ship console,label,ThingDef/ThingDef.xml,def
-VQE_FrozenShipConsole.description,"A standard ship control console, now frozen and non-functional.",description,ThingDef/ThingDef.xml,def
-VQE_AncientTransmitterBeacon.label,acient transmitter beacon,label,ThingDef/ThingDef.xml,def
-VQE_AncientTransmitterBeacon.description,A long-dead transmission beacon. Any components of value have long been removed.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenMinefieldSign.label,frozen minefield sign,label,ThingDef/ThingDef.xml,def
-VQE_FrozenMinefieldSign.description,"A half-buried warning sign, encased in ice. It reads: ""DANGER - ACTIVE MINEFIELD,"" but no mines can be seen.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenTorpedoCrate.label,frozen torpedo crate,label,ThingDef/ThingDef.xml,def
-VQE_FrozenTorpedoCrate.description,A sealed crate containing volatile torpedoes. A single shot could turn it into a catastrophic explosion.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenHive.label,frozen hive,label,ThingDef/ThingDef.xml,def
-VQE_FrozenHive.description,"A hive of giant insects, twisted by exposure to the crypto particles. If activated, it will spawn additional insects and hives over time, as well as valuable insect jelly.",description,ThingDef/ThingDef.xml,def
-VQE_TwistedMetal.label,twisted metal,label,ThingDef/ThingDef.xml,def
-VQE_TwistedMetal.description,"A mangled piece of metal, twisted from the sheer force of the cryptoforge spaceship crash. Some steel can still be salvaged.",description,ThingDef/ThingDef.xml,def
-VQE_LargeTwistedMetal.label,large twisted metal,label,ThingDef/ThingDef.xml,def
-VQE_LargeTwistedMetal.description,"A large mangled piece of metal, twisted from the sheer force of the cryptoforge spaceship crash. Some steel can still be salvaged.",description,ThingDef/ThingDef.xml,def
-VQE_HugeTwistedMetal.label,huge twisted metal,label,ThingDef/ThingDef.xml,def
-VQE_HugeTwistedMetal.description,"A huge mangled piece of metal, twisted from the sheer force of the cryptoforge spaceship crash. Some steel can still be salvaged.",description,ThingDef/ThingDef.xml,def
-VQE_TwistedComponents.label,twisted components,label,ThingDef/ThingDef.xml,def
-VQE_TwistedComponents.description,"A warped collection of machinery and circuits. While the original function is lost, some usable components can still be extracted.",description,ThingDef/ThingDef.xml,def
-VQE_TwistedAdvancedComponents.label,twisted advanced components,label,ThingDef/ThingDef.xml,def
-VQE_TwistedAdvancedComponents.description,"A pile of severely damaged high-tech components. While the original function is lost, some usable advanced components can still be extracted.",description,ThingDef/ThingDef.xml,def
-VQE_TwistedPlasteel.label,twisted plasteel,label,ThingDef/ThingDef.xml,def
-VQE_TwistedPlasteel.description,"A crumpled sheet of plasteel, scorched and bent beyond recognition. With enough effort, some of it could be salvaged.",description,ThingDef/ThingDef.xml,def
-VQE_GoldPile.label,gold pile,label,ThingDef/ThingDef.xml,def
-VQE_GoldPile.description,"A scattered pile of ancient gold coins, each stamped with cryptic serial codes. Their value is entirely theoretical - until someone decides otherwise.",description,ThingDef/ThingDef.xml,def
-VQE_EmptyFrozenCrate.label,empty frozen crate,label,ThingDef/ThingDef.xml,def
-VQE_EmptyFrozenCrate.description,"An empty crate, rusted and frozen solid. Its contents are long gone.",description,ThingDef/ThingDef.xml,def
-VQE_EmptyFrozenCrate_Small.label,frozen box,label,ThingDef/ThingDef.xml,def
-VQE_EmptyFrozenCrate_Small.description,"A frost-covered box that once contained something valuable. Now, it’s just junk.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenCrateOfMedicine.label,frozen crate of medicine,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCrateOfMedicine.description,A frozen crate containing medical supplies. The subzero temperatures have kept them well-preserved.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenCrateOfRations.label,frozen crate of rations,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCrateOfRations.description,"A supply crate filled with survival rations, flash-frozen in the wreckage. The food inside should still be edible.",description,ThingDef/ThingDef.xml,def
-VQE_EmptyBlueprintsBench.label,useless blueprints bench,label,ThingDef/ThingDef.xml,def
-VQE_EmptyBlueprintsBench.description,A pile of faded and illegible blueprints. Whatever knowledge they once held has long since faded away.,description,ThingDef/ThingDef.xml,def
-VQE_BlueprintsBench.label,ancient blueprints bench,label,ThingDef/ThingDef.xml,def
-VQE_BlueprintsBench.description,An old bench covered in pristine blueprints. Studying them could provide a rare burst of crafting inspiration.,description,ThingDef/ThingDef.xml,def
-VQE_CryptofusionCoil.label,cryptofusion coil,label,ThingDef/ThingDef.xml,def
-VQE_CryptofusionCoil.description,"A small coil that converts cryptofuel into power. Despite its age, it still operates at minimal capacity.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenCryptogenerator.label,frozen cryptogenerator,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCryptogenerator.description,A frozen cryptogenerator.,description,ThingDef/ThingDef.xml,def
-VQE_FrozenCryptogenerator_Off.label,frozen cryptogenerator,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCryptogenerator_Off.description,"An advanced generator that once powered cryptotech devices. Now, it hums faintly with dying energy. It can be restarted to once again provide power to the various subsystems, but the permanent damage to the critical component will cause the generator to become more and more unstable, eventually detonating in a devastating cryptoexplosion.",description,ThingDef/ThingDef.xml,def
-VQE_AncientCryptoforge.label,ancient cryptoforge,label,ThingDef/ThingDef.xml,def
-VQE_AncientCryptoforge.description,"An ancient workbench designed for crafting advanced crypto-technology weapons and armor. It features intricate mechanisms and a forging process that seems to defy conventional metallurgy. The tools and technology integrated into it are beyond modern understanding, utilizing encrypted blueprints and precision-tuned nano-assembly techniques.",description,ThingDef/ThingDef.xml,def
-VQE_AetherPressureTubes.label,aether pressure tubes,label,ThingDef/ThingDef.xml,def
-VQE_AetherPressureTubes.description,"A network of reinforced tubes that once regulated high-density ether coolant, allowing the cryptoforge to function at peak efficiency. The technology behind it is now lost.",description,ThingDef/ThingDef.xml,def
-VQE_CryptoInfusionCoils.label,crypto infusion coils,label,ThingDef/ThingDef.xml,def
-VQE_CryptoInfusionCoils.description,"These coils once channeled encrypted energy pulses to refine and enhance crypto-tech materials. Without a working power source, they are just intricate, useless relics.",description,ThingDef/ThingDef.xml,def
-VQE_SubZeroHammer.label,sub-zero hammer,label,ThingDef/ThingDef.xml,def
-VQE_SubZeroHammer.description,"A massive forging hammer designed to shape materials at near absolute zero, strengthening them beyond conventional limits. Now, it’s little more than an oversized chunk of frozen scrap.",description,ThingDef/ThingDef.xml,def
-VQE_CryptotechPrototypeBench.label,cryptotech prototype bench,label,ThingDef/ThingDef.xml,def
-VQE_CryptotechPrototypeBench.description,A specialized workbench used to design and iterate new crypto-tech blueprints. The trial and error carefully documented in the blueprints and prototypes is bound to speed up the work done on the cryptoforge greatly.,description,ThingDef/ThingDef.xml,def
-VQE_AncientBlackBox.label,ancient black box,label,ThingDef/ThingDef.xml,def
-VQE_AncientBlackBox.description,"A ship's black box recorder, filled with encrypted data. Given enough time, a skilled hacker may be able to extract critical information about what transpired.",description,ThingDef/ThingDef.xml,def
-VQE_AncientBlackBox_Off.label,disabled ancient black box,label,ThingDef/ThingDef.xml,def
-VQE_AncientBlackBox_Off.description,"A ship's black box recorder. Any important information has already been downloaded, and the black box is nothing but junk.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenScanningRelay.label,frozen scanning relay,label,ThingDef/ThingDef.xml,def
-VQE_FrozenScanningRelay.description,"A long-range scanning relay with some old alerts about an important event. If one was to initiate a scan, the location of a ship crash will be revealed. Initiating the scan will generate a strong enough power signature to attract a mechanoid hive.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenScanningRelay_Off.label,disabled frozen scanning relay,label,ThingDef/ThingDef.xml,def
-VQE_FrozenScanningRelay_Off.description,"A long-range scanning relay. Any notifications and data has been removed, and it’s nothing but a big hunk of junk.",description,ThingDef/ThingDef.xml,def
-VQE_AncientWargamingTable.label,ancient wargaming table,label,ThingDef/ThingDef.xml,def
-VQE_AncientWargamingTable.description,"An ancient, slightly rusted, sturdy table designed for strategic miniature wargames, featuring a spacious surface for terrain, armies, and battle plans. The diplomacy required by the rules trains social skill.",description,ThingDef/ThingDef.xml,def
-VQE_AncientShieldedTurret.label,ancient shielded turret,label,ThingDef/ThingDef.xml,def
-VQE_AncientShieldedTurret.description,"A portable automatic turret with a ballistic shield in front of it. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. The ballistic shield is capable of deflecting some shots.",description,ThingDef/ThingDef.xml,def
-VQE_AncientShieldedTurret_Bullet.label,mini-turret bullet,label,ThingDef/ThingDef.xml,def
-VQE_AncientShieldedTurret_Gun.label,ancient shielded turret,label,ThingDef/ThingDef.xml,def
-VQE_AncientShieldedTurret_Gun.description,A simple automatic gun made to be mounted on a turret.,description,ThingDef/ThingDef.xml,def
-VQE_AncientSpacerAutocannon.label,ancient spacer autocannon,label,ThingDef/ThingDef.xml,def
-VQE_AncientSpacerAutocannon.description,An ancient autocannon designed for ship-to-ship combat. It still appears to be functional. Its large-caliber shells do heavy damage over significant ranges.,description,ThingDef/ThingDef.xml,def
-VQE_AncientSpacerAutocannon_Bullet.label,ancient spacer autocannon shell,label,ThingDef/ThingDef.xml,def
-VQE_AncientSpacerAutocannon_Gun.label,ancient spacer autocannon,label,ThingDef/ThingDef.xml,def
-VQE_AncientSpacerAutocannon_Gun.description,todo.,description,ThingDef/ThingDef.xml,def
-VQE_AncientLandmine.label,ancient landmine,label,ThingDef/ThingDef.xml,def
-VQE_AncientLandmine.description,"An ancient, high-explosive payload connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. It’s impossible to detect it until triggered.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenLancer.label,frozen lancer,label,ThingDef/ThingDef.xml,def
-VQE_FrozenLancer.description,"A frozen shell containing a lancer.\n\nLong-dormant mechanoids can become encased in ice, preserving them for years. Though inert, they remain alert, scanning for movement. Any disturbance, such as footsteps, explosions, or shifting ice, can trigger a sudden reboot, shattering their frozen shell. Nearby frozen mechanoids may awaken in unison.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenCentipede.label,frozen centipede,label,ThingDef/ThingDef.xml,def
-VQE_FrozenCentipede.description,"A frozen shell containing a centipede.\n\nLong-dormant mechanoids can become encased in ice, preserving them for years. Though inert, they remain alert, scanning for movement. Any disturbance, such as footsteps, explosions, or shifting ice, can trigger a sudden reboot, shattering their frozen shell. Nearby frozen mechanoids may awaken in unison.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenScyther.label,frozen scyther,label,ThingDef/ThingDef.xml,def
-VQE_FrozenScyther.description,"A frozen shell containing a scyther.\n\nLong-dormant mechanoids can become encased in ice, preserving them for years. Though inert, they remain alert, scanning for movement. Any disturbance, such as footsteps, explosions, or shifting ice, can trigger a sudden reboot, shattering their frozen shell. Nearby frozen mechanoids may awaken in unison.",description,ThingDef/ThingDef.xml,def
-VQE_FrozenShipHull.label,frozen ship hull,label,ThingDef/ThingDef.xml,def
-VQE_FrozenShipHull.description,"An impassable, indestructible ship hull wall. Capable of holding up a roof.",description,ThingDef/ThingDef.xml,def
-VQE_FragileFrozenShipHull.label,fragile frozen ship hull,label,ThingDef/ThingDef.xml,def
-VQE_FragileFrozenShipHull.description,An impassable ship hull wall. The cracks and damage from the crash allow it to be destroyed. Capable of holding up a roof.,description,ThingDef/ThingDef.xml,def
-VQE_AncientAirlock.label,ancient airlock,label,ThingDef/ThingDef.xml,def
-VQE_AncientAirlock.description,A heavily reinforced airlock door. It is slow to open but very strong. The door requires walls on either side to function.,description,ThingDef/ThingDef.xml,def
-VQE_JammedAncientAirlock.label,stuck ancient airlock,label,ThingDef/ThingDef.xml,def
-VQE_JammedAncientAirlock.description,"A heavily reinforced airlock door. Due to malfunction or damage, it needs to be forced open. It is slow to open but very strong. The door requires walls on either side to function.",description,ThingDef/ThingDef.xml,def
-VQE_JammedAncientAirlock.comps.0.jobString,Force this ancient airlock open,jobString,ThingDef/ThingDef.xml,def
-VQE_ForcedAncientAirlock.label,forced ancient airlock,label,ThingDef/ThingDef.xml,def
-VQE_ForcedAncientAirlock.description,A heavily reinforced airlock door. It has been forced open and cannot be closed again.,description,ThingDef/ThingDef.xml,def
-VQE_AncientAirlock_Large.label,ancient large airlock,label,ThingDef/ThingDef.xml,def
-VQE_AncientAirlock_Large.description,"A large, heavily reinforced airlock door. It is slow to open but very strong. The door requires walls on either side to function.",description,ThingDef/ThingDef.xml,def
-VQE_JammedAncientAirlock_Large.label,stuck ancient large airlock,label,ThingDef/ThingDef.xml,def
-VQE_JammedAncientAirlock_Large.description,"A large, heavily reinforced airlock door. Due to malfunction or damage, it needs to be forced open. It is slow to open but very strong. The door requires walls on either side to function.",description,ThingDef/ThingDef.xml,def
-VQE_JammedAncientAirlock_Large.comps.0.jobString,Force this ancient large airlock open,jobString,ThingDef/ThingDef.xml,def
-VQE_ForcedAncientAirlock_Large.label,forced ancient large airlock,label,ThingDef/ThingDef.xml,def
-VQE_ForcedAncientAirlock_Large.description,A heavily reinforced large airlock door. It has been forced open and cannot be closed again.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull1x1Left.label,cryptoship hull,label,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull1x1Left.description,A fragment of the exterior hull of the cryptoforge ship.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull1x1Right.label,cryptoship hull,label,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull1x1Right.description,A fragment of the exterior hull of the cryptoforge ship.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull2x1Left.label,cryptoship hull,label,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull2x1Left.description,A fragment of the exterior hull of the cryptoforge ship.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull2x1Right.label,cryptoship hull,label,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull2x1Right.description,A fragment of the exterior hull of the cryptoforge ship.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull3x1Left.label,cryptoship hull,label,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull3x1Left.description,A fragment of the exterior hull of the cryptoforge ship.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull3x1Right.label,cryptoship hull,label,ThingDef/ThingDef.xml,def
-VQE_CryptoshipHull3x1Right.description,A fragment of the exterior hull of the cryptoforge ship.,description,ThingDef/ThingDef.xml,def
-VQE_SmallFlashfreezer.label,small flashfreezer,label,ThingDef/ThingDef.xml,def
-VQE_SmallFlashfreezer.description,A floor-mounted vent that continuously releases near-absolute-zero air. It could freeze anything given enough time.,description,ThingDef/ThingDef.xml,def
-VQE_AncientFloorHeater.label,ancient floor heater,label,ThingDef/ThingDef.xml,def
-VQE_AncientFloorHeater.description,"A large, outdated floor heater. If power is restored, it might still provide warmth.",description,ThingDef/ThingDef.xml,def
-VQE_UnfinishedCryptoArmor.label,unfinished crypto armor,label,ThingDef/ThingDef.xml,def
-VQE_UnfinishedCryptoArmor.description,An unfinished piece of metal armor.,description,ThingDef/ThingDef.xml,def
-VQE_CryptoArmor.label,crypto armor,label,ThingDef/ThingDef.xml,def
-VQE_CryptoArmor.description,"Low-powered plasteel carapace armor draped with an unknown but impossibly durable cloth sash affixed over one shoulder, the armor emits a low electrical hum and feels smooth to the touch. The power supply itself features embedded cryptocasket technology and will use a stasis effect to slow one's bleeding.",description,ThingDef/ThingDef.xml,def
-VQE_CryptoHeavyArmor.label,heavy crypto armor,label,ThingDef/ThingDef.xml,def
-VQE_CryptoHeavyArmor.description,"Heavy, high-powered plasteel plate armor affixed with an unknown but impossibly durable cloth cowl, the armor emits a low electrical hum and feels smooth to the touch. The power supply itself features embedded cryptocasket technology and will use a stasis effect to slow ones bleeding.",description,ThingDef/ThingDef.xml,def
-VQE_Apparel_CryptoLightHelmet.label,crypto helmet,label,ThingDef/ThingDef.xml,def
-VQE_Apparel_CryptoLightHelmet.description,A lower-powered helmet with an unknown but impossibly durable cloth hood. It's theorized that either a long-lost or far-advanced civilizations scout troopers would adorn this helmet before recon missions during the mechanoid wars. The helmet itself features embedded cryptocasket technology and will use a stasis effect to slow ones bleeding.,description,ThingDef/ThingDef.xml,def
-VQE_Apparel_CryptoHeavyHelmet.label,heavy crypto helmet,label,ThingDef/ThingDef.xml,def
-VQE_Apparel_CryptoHeavyHelmet.description,"A heavy, high-powered helmet complete with an embedded HUD system and diagnostics display. It's theorized that either a long-lost or far-advanced civilizations shock troopers would adorn this helmet before strike missions during the mechanoid wars. The helmet itself features embedded cryptocasket technology and will use a stasis effect to slow ones bleeding.",description,ThingDef/ThingDef.xml,def
-VQE_Cryptofreeze.label,cryptofreeze,label,ThingDef/ThingDef.xml,def
-VQE_CryptoSpark.label,cryptospark,label,ThingDef/ThingDef.xml,def
-VQE_UnfinishedCryptoWeapon.label,unfinished crypto weapon,label,ThingDef/ThingDef.xml,def
-VQE_UnfinishedCryptoWeapon.description,An unfinished crypto weapon.,description,ThingDef/ThingDef.xml,def
-VQE_MeleeWeapon_Cryptoaxe.label,cryptoaxe,label,ThingDef/ThingDef.xml,def
-VQE_MeleeWeapon_Cryptoaxe.description,"A heavy, high-tech axe with a cryogenic-coated edge that delivers crushing strikes. On impact, it inflicts deep frostburns, flash-freezing flesh and lacing wounds with cryptofreeze, slowing movement and dealing substantial hypothermic damage over time.",description,ThingDef/ThingDef.xml,def
-VQE_MeleeWeapon_Cryptoaxe.tools.0.label,handle,label,ThingDef/ThingDef.xml,def
-VQE_MeleeWeapon_Cryptoaxe.tools.1.label,edge,label,ThingDef/ThingDef.xml,def
-VQE_CryptoaxeCut.label,cut,label,ToolCapacityDef/ToolCapacityDef.xml,def
-VQE_Weapon_Cryptobolter.label,cryptobolter,label,ThingDef/ThingDef.xml,def
-VQE_Weapon_Cryptobolter.description,"A high-tech crossbow rifle that fires cryogenic-coated bolts with devastating impact. On penetration, the bolts inflict deep frostburns, flash-freezing flesh and lacing wounds with cryptofreeze, drastically slowing movement and causing severe hypothermic damage over time.",description,ThingDef/ThingDef.xml,def
-VQE_Weapon_Cryptobolter.tools.0.label,stock,label,ThingDef/ThingDef.xml,def
-VQE_Weapon_Cryptobolter.tools.1.label,barrel,label,ThingDef/ThingDef.xml,def
-VQE_Weapon_Cryptobolter.tools.2.label,barrel,label,ThingDef/ThingDef.xml,def
-VQE_Bullet_Cryptobolter.label,cryptobolter shot,label,ThingDef/ThingDef.xml,def
+VQE_ExtinguishCryptofreeze.label,熄灭,label,DamageDef/Damages_Misc.xml,def
+VQE_CryptoCut.label,加密切割,label,DamageDef/Damages_Misc.xml,def
+VQE_CryptoSlowdown.label,加密货币放缓,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_CryptoSlowdown.description,因暴露于加密冷冻能量而引起的令人毛骨悚然的痛苦。它削弱了目标的热甲，同时提高了他们的最低舒适温度，使他们更容易受到极冷和极热的影响，同时显着降低移动速度。如果加密减速达到最大效果，目标将完全被加密冻结吞没，造成严重伤害。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_CryptoSlowdown.stages.0.label,次要的,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_CryptoSlowdown.stages.1.label,缓和,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_CryptoSlowdown.stages.2.label,主要的,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_CryptoSlowdown.stages.3.label,严重,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_CryptoSlowdown.stages.4.label,极端,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_IceCrawlerHediff.description,如果冰履带 暴露 处于极冷的温度下，它会变得更加危险。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_IceCrawlerHediff.label,暴露 极度寒冷,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_MegamidgeHediff.description,如果巨型蚊子 暴露 处于极冷的温度下，它会变得更加危险。,description,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_MegamidgeHediff.label,暴露 极度寒冷,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_MegamidgeHediff.comps.0.tools.0.label,头爪,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_BleedrateCrypto_5.stages.0.label,盔甲,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_BleedrateCrypto_10.stages.0.label,盔甲,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_BleedrateCrypto_20.stages.0.label,盔甲,label,HediffDef/Hediffs_Global_Misc.xml,def
+VQE_Guilt.label,有罪,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.description,因成为派系最后一名成员而产生的巨大悔恨和悲伤而产生的深深的心理负担。这种情况逐渐让人们充满悲伤和绝望，导致抑郁症随着时间的推移而恶化。,description,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.0.label,挥之不去的愧疚感,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.1.label,日益悔恨,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.2.label,深感遗憾,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.3.label,沉重的负罪感,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.4.label,折磨人的悲伤,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.5.label,绝望的孤立,label,HediffDef/Hediff_Guilt.xml,def
+VQE_Guilt.stages.6.label,内疚（接受）,label,HediffDef/Hediff_Guilt.xml,def
+VQE_InitiateScan.reportString,在 TargetA 处扫描。,reportString,JobDef/Jobs_Work.xml,def
+VQE_RestartGenerator.reportString,重新启动 TargetA。,reportString,JobDef/Jobs_Work.xml,def
+VQE_BeatCryptofreeze.reportString,击败 cryptofreeze。,reportString,JobDef/Jobs_Work.xml,def
+VGE_ExtinguishCryptofreezeNearby.reportString,扑灭附近的加密冰冻。,reportString,JobDef/Jobs_Work.xml,def
+VGE_ExtinguishSelfCryptofreeze.reportString,熄灭自我。,reportString,JobDef/Jobs_Work.xml,def
+VQE_Play_WargamingTable.reportString,在兵棋推演桌上玩。,reportString,JobDef/Jobs_Work.xml,def
+VQE_Gaming_StrategicPlay.label,策略游戏,label,JoyKindDef/JoyKinds.xml,def
+VQE_CryptoforgeQuestChain.label,The Cryptoforge,label,VEF.Storyteller.QuestChainDef/QuestChains.xml,def
+VQE_CryptoforgeQuestChain.description,"This quest chain will have you travel to the arctic regions to find the location of a legendary cryptoforge - an ancient space ship with a workshop capable of developing the cryptogear. Given enough time and skill, you may be able to craft the legendary ultratech gear of the nomadic space warriors.",description,VEF.Storyteller.QuestChainDef/QuestChains.xml,def
+VQE_Cryptoforge_Chapter1.questNameRules.rulesStrings.0,questName->扫描 Cryptoforge,li,QuestScriptDef/Quest_Cryptoforge_Chapter1.xml,def
+VQE_Cryptoforge_Chapter1.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameDef]、[asker_faction_leaderTitle] 与我们联系，报告了一艘失踪已久的星舰的消息。几代人以前，一艘属于游牧战士舰队的传奇船只在这个星球上坠毁，其船员因在战斗中使用加密粒子而闻名。加密铸造船在进入大气层时破碎，分成三块巨大的碎片，散落在地表。为了找到它们，我们必须重新激活一个古老的扫描中继站。 
+
+[asker_nameDef]表示，启动扫描将使我们能够查明船尾和船头的位置，这可能会为最终、最关键的碎片的下落提供进一步的线索。然而，中继站仍然戒备森严——自动化炮塔仍然严阵以待，周围的地面布满了密集的雷区。更糟糕的是，扫描产生的电涌肯定会引起附近机械体的注意。
+
+完成两个继电器上的扫描，以发现船舶碎片的位置。",li,QuestScriptDef/Quest_Cryptoforge_Chapter1.xml,def
+VQE_Cryptoforge_Chapter1.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==True)->我们发现了一艘失踪已久的星舰的信息。几代人以前，一艘属于游牧战士舰队的传奇船只在这个星球上坠毁，其船员因在战斗中使用加密粒子而闻名。加密铸造船在进入大气层时破碎，分成三块巨大的碎片，散落在地表。为了找到它们，我们必须重新激活一个古老的扫描中继站。 
+
+启动扫描将使我们能够查明船尾和船头的位置，这可能会为最终、最关键的碎片的下落提供进一步的线索。然而，中继站仍然戒备森严——自动化炮塔仍然严阵以待，周围的地面布满了密集的雷区。更糟糕的是，扫描产生的电涌肯定会引起附近机械体的注意。
+
+完成两个继电器上的扫描，以发现船舶碎片的位置。",li,QuestScriptDef/Quest_Cryptoforge_Chapter1.xml,def
+VQE_Cryptoforge_Chapter2.questNameRules.rulesStrings.0,questName->Cryptoforge 船尾,li,QuestScriptDef/Quest_Cryptoforge_Chapter2.xml,def
+VQE_Cryptoforge_Chapter2.questDescriptionRules.rulesStrings.0,"questDescription->从古代中继站检索到的数据证实了加密锻造船船尾的坠毁地点，距离扫描设施不远。虽然本部分不包含传奇的 cryptoforge 本身，但它包含一个至关重要的黑匣子。为了精确定位最终的 cryptoforge 片段，我们必须检索其数据并将其与弓的黑匣子记录配对。 
+
+残骸扫描显示船上有高度集中的休眠机械体，很可能发生冲突。该船的船体由几乎坚不可摧的材料制成，限制了可能的进入点。古老的气闸可能仍然可以使用，尽管强行打开它们需要付出努力。一些外部炮塔仍然处于活动状态，使方法进一步复杂化。在内部，自动落地冰柜将走廊保持在危险的低温下，作为抵御入侵者的防御措施。 
+
+尽管面临这些挑战，残骸中仍然蕴藏着宝贵的资源。提取尽可能多的废品对于重新激活加密铸造厂和制作传奇的加密齿轮至关重要。
+
+根据扫描，该船至少受到以下保护：
+[ListOfEnemies]",li,QuestScriptDef/Quest_Cryptoforge_Chapter2.xml,def
+VQE_Cryptoforge_Chapter3.questNameRules.rulesStrings.0,questName->Cryptoforge 弓,li,QuestScriptDef/Quest_Cryptoforge_Chapter3.xml,def
+VQE_Cryptoforge_Chapter3.questDescriptionRules.rulesStrings.0,"questDescription->从古代中继站恢复的数据显示了加密锻造船船头的坠毁地点，距离扫描中继站的位置不远。虽然该部分不包含 cryptoforge 本身，但它包含一个重要的黑匣子。为了找到最终的船舶碎片，我们必须检索其数据并将其与船尾黑匣子中的信息配对。 
+
+扫描表明残骸中大量存在类昆虫生命体，如果我们想到达存放黑匣子的桥梁，战斗就不可避免。船体由几乎坚不可摧的材料组成，限制了我们的进入方式。一些古老的气闸可能仍然有效，但有必要强行打开它们。内部也检测到了微弱的能量信号——可能来自休眠反应堆。如果重新激活，它可能会为船上的旧地板加热器提供动力，从而削弱内部适应寒冷的昆虫。
+
+尽管加密熔炉本身并不位于此残骸中，但宝贵的资源仍然存在，并因船舶的剧烈下降而融合和重塑。提取这些材料将有助于恢复加密熔炉并制作传奇的加密装备。研究黑匣子应该是我们的首要任务。",li,QuestScriptDef/Quest_Cryptoforge_Chapter3.xml,def
+VQE_Cryptoforge_Chapter4.questNameRules.rulesStrings.0,questName->传奇的加密铸造,li,QuestScriptDef/Quest_Cryptoforge_Chapter4.xml,def
+VQE_Cryptoforge_Chapter4.questDescriptionRules.rulesStrings.0,"questDescription->分析了两个黑匣子的数据后，我们终于查明了最后一块船碎片的位置——传说中的加密铸造厂的所在地。这个古老的超技术车间包含失落的知识和制造加密装备所需的设备，长期以来人们认为这种技术无法通过任何其他方式重新创造。这是我们锻造此类物品的唯一机会，因此我们必须带上最好的工匠和尽可能多的资源。
+
+加密铸造厂需要大量的电力才能运行，但崩溃站点仍然包含一个休眠的加密发生器。虽然它在下降过程中幸存下来，但它的燃料只够运行 48 小时。一旦激活，它将开始熔化倒计时，从行星表面抹去整个碎片以及加密熔炉。有限的时间意味着我们必须快速工作，在发电机崩溃之前制造出尽可能多的加密装备。启用密码生成器还将重新激活飞船古老的防御炮塔，提供急需的保护，防止不可避免地到来的、被巨大能量激增所吸引的机械人。
+
+在密码铸造之外，飞船的内部看起来非常完好。这个密封的结构保存了宝贵的资源、食物和药品，以及功能性的睡眠区、休闲区和其他加密技术的残余物。环境仍然很恶劣，但加密发电机将为船上的加热器和灯供电，使该空间更适合长时间工作。一个加密睡眠棺材仍然被占用，里面的人都已经被冰冻了几个世纪。释放他们可能会很有用，尽管这对于我们的任务来说并不是必需的。
+
+这是我们唯一的机会。一旦发电机熔化，加密铸造厂及其秘密将丢失永远。我们必须建立强大的防御，充分利用有限的时间，在时间耗尽之前制造尽可能多的传奇加密装备。",li,QuestScriptDef/Quest_Cryptoforge_Chapter4.xml,def
+VQE_HeroMaleNames.rulePack.rulesStrings.0,r_first_name->[HeroNameFirstMale],li,RulePackDef/RulePackDef_HeroName.xml,def
+VQE_HeroFemaleNames.rulePack.rulesStrings.0,r_first_name->[HeroNameFirstFemale],li,RulePackDef/RulePackDef_HeroName.xml,def
+VQE_HeroLastNames.rulePack.rulesStrings.0,r_last_name->[HeroNameLast],li,RulePackDef/RulePackDef_HeroName.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.0,damage_source->[cryptofreeze] 冻结,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.1,cryptofreeze(p=3)->加密冻结,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.2,cryptofreeze(p=3)->加密冻结,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.3,cryptofreeze(p=3)->加密冻结,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.4,cryptofreeze->寒流,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.5,cryptofreeze->一阵寒意,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.6,cryptofreeze->霜冻风暴,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.7,damaged_present->冻结,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.8,damaged_present->麻木,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.9,damaged_present->刺骨的寒冷,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.10,damaged_present->结霜,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.11,destroyed_present->破碎,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.12,destroyed_present->结晶,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.13,destroyed_present->霜冻,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.14,destroyed_present->用冰包裹,li,RulePackDef/RulePacks_DamageEvent.xml,def
+VQE_CryptoforgeChapter1Site.label,cryptoforge 扫描站点,label,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter1Site.description,一个古老的扫描站点，用于定位 Cryptoforge。,description,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter2Site.label,Cryptoforge 船尾残骸,label,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter2Site.description,Cryptoforge 船尾的坠机现场，包含该船的黑匣子。,description,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter3Site.label,Cryptoforge弓残骸,label,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter3Site.description,Cryptoforge 船头的坠毁地点，包含该船的黑匣子。,description,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter4Site.label,传奇的加密铸造厂,label,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_CryptoforgeChapter4Site.description,传说中的 Cryptoforge 的坠机地点，这是一个古老的超技术车间。,description,SitePartDef/SiteParts_Cryptoforge.xml,def
+VQE_AncientHullTile.label,古代船体瓦片,label,TerrainDef/Terrain_Floors.xml,def
+VQE_AncientHullTile.description,巨型宇宙飞船的古老船体瓦片。,description,TerrainDef/Terrain_Floors.xml,def
+VQE_AncientFrozenHullTile.label,古代冰冻船体瓦片,label,TerrainDef/Terrain_Floors.xml,def
+VQE_AncientFrozenHullTile.description,一艘巨大航天器的古老冰冻船体瓦片。,description,TerrainDef/Terrain_Floors.xml,def
+VQE_AncientCarpet.label,古代地毯,label,TerrainDef/Terrain_Floors.xml,def
+VQE_AncientCarpet.description,一张古老的、破烂的地毯。,description,TerrainDef/Terrain_Floors.xml,def
+VQE_FrozenEmptyCryptosleepPod.label,空的古代密码睡眠舱,label,ThingDef/Buildings_Cryptopods.xml,def
+VQE_FrozenEmptyCryptosleepPod.description,一个已打开的旧加密睡眠舱。里面的东西早已不复存在。,description,ThingDef/Buildings_Cryptopods.xml,def
+VQE_FrozenFailedCryptosleepPod.label,加密睡眠 Pod 失败,label,ThingDef/Buildings_Cryptopods.xml,def
+VQE_FrozenFailedCryptosleepPod.description,一个遭受严重故障的加密睡眠舱。里面的人早已死亡，很可能已经化为尘土。,description,ThingDef/Buildings_Cryptopods.xml,def
+VQE_FrozenFadingCryptosleepPod.label,褪色的加密睡眠舱,label,ThingDef/Buildings_Cryptopods.xml,def
+VQE_FrozenFadingCryptosleepPod.description,一个严重损坏的加密睡眠舱，几乎无法正常工作。里面的人还活着，但处于危险之中。,description,ThingDef/Buildings_Cryptopods.xml,def
+VQE_SpentCryptofusionCoil.label,用过的密码融合线圈,label,ThingDef/Buildings_Decorative.xml,def
+VQE_SpentCryptofusionCoil.description,耗尽的加密燃料线圈。完全用完了，它只是又一个无用的遗物。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_BustedShieldedTurret.label,损坏的防护炮塔,label,ThingDef/Buildings_Decorative.xml,def
+VQE_BustedShieldedTurret.description,一座破旧的炮塔，配备有自己的防弹盾，能够偏转一些炮弹。现在，它只不过是废金属而已。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_BustedSpacerAutocannon.label,损坏的间隔器自动炮,label,ThingDef/Buildings_Decorative.xml,def
+VQE_BustedSpacerAutocannon.description,一门古老的自动炮，专为舰对舰作战而设计。它的枪管被打碎，瞄准系统也被炸毁。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenCryptoRailcannon.label,冷冻加密轨道炮,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenCryptoRailcannon.description,一门被冰包裹的尖端轨道炮。它已被抢救至无用处。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_AncientShipLandingBeacon.label,古代船舶登陆航标,label,ThingDef/Buildings_Decorative.xml,def
+VQE_AncientShipLandingBeacon.description,一座生锈的船舶着陆灯塔，仍然闪烁着古老的、失效的信号。没有船会回应。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenMechanoidShell.label,冷冻机械体 贝壳,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenMechanoidShell.description,来自被粉碎的机械体的冰冻外壳。它已经被冻结了好几代，有用的成分已经分解。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_CryptoAncientTerminal.label,古代码头,label,ThingDef/Buildings_Decorative.xml,def
+VQE_CryptoAncientTerminal.description,一种古老的计算机终端。它已断电，或者根本无法工作。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_CryptoAncientTerminalBank.label,古代码头银行,label,ThingDef/Buildings_Decorative.xml,def
+VQE_CryptoAncientTerminalBank.description,一套古老的计算机终端。它已断电，或者根本无法工作。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenCapacitor.label,冷冻电容器,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenCapacitor.description,一个小型的、被霜覆盖的能量电容器。它不再保留任何残余电荷。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenCapacitorLarge.label,大型冷冻电容器,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenCapacitorLarge.description,一个巨大的、被霜覆盖的能量电容器。它不再保留任何残余电荷。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_RuinedHospitalBed.label,生锈的古床,label,ThingDef/Buildings_Decorative.xml,def
+VQE_RuinedHospitalBed.description,生锈的床架，床单完好无损。它几乎没有提供任何舒适感。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenFuelTank.label,冷冻油箱,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenFuelTank.description,一个结冰的油箱，当时可能装满了加密燃料，现在已经破裂并空了。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenThrusters.label,冷冻推进器,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenThrusters.description,一套较小的船舶推进器，现在已经冻成固体，毫无用处。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_LargeFrozenThrusters.label,大型冷冻推进器,label,ThingDef/Buildings_Decorative.xml,def
+VQE_LargeFrozenThrusters.description,来自加密锻造船的一组巨大的冷冻推进器。他们永远不会再开火。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenMachinery.label,冷冻机械,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenMachinery.description,一堆古老的机器，由于霜冻和撞击而损坏得无法使用。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenLifeSupport.label,冷冻生命支持,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenLifeSupport.description,生命维持模块倒塌，系统瘫痪，显示器破碎。没有空气会再次流过它。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenSkyripper.label,冰冻的天空撕裂者,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenSkyripper.description,一架高空战斗机，被冰冻且生锈，无法修复。无论它曾经进行过什么战斗，都早已被遗忘。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenTorpedoBay.label,冰冻鱼雷舱,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenTorpedoBay.description,一个鱼雷储存舱，被冻住了。其发射系统遭到不可修复的损坏。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenTorpedoLauncher.label,冷冻鱼雷发射器,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenTorpedoLauncher.description,大型鱼雷发射器，其发射装置被锁在厚厚的冰层下。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenSmallShipConsole.label,冷冻小型船舶控制台,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenSmallShipConsole.description,紧凑型船舶控制面板，现已冻结且无法使用。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenShipConsole.label,冷冻船控制台,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenShipConsole.description,标准船舶控制台，现已冻结且无法使用。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_AncientTransmitterBeacon.label,古代发射信标,label,ThingDef/Buildings_Decorative.xml,def
+VQE_AncientTransmitterBeacon.description,一个早已失效的传输信标。任何有价值的组成部分早已被删除。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenMinefieldSign.label,冰冻雷区标志,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenMinefieldSign.description,一个半埋在冰中的警告标志。上面写着：“危险 - 活跃雷场”，但看不到地雷。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenTorpedoCrate.label,冷冻鱼雷箱,label,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenTorpedoCrate.description,装有挥发性鱼雷的密封板条箱。一次射击可能会导致灾难性的爆炸。,description,ThingDef/Buildings_Decorative.xml,def
+VQE_FrozenHive.label,冰冻蜂巢,label,ThingDef/Buildings_Insectoid.xml,def
+VQE_FrozenHive.description,巨大昆虫的蜂巢，由于暴露在加密粒子中而扭曲。如果激活，它会随着时间的推移产生更多的昆虫和蜂巢，以及有价值的昆虫果冻。,description,ThingDef/Buildings_Insectoid.xml,def
+VQE_TwistedMetal.label,扭曲金属,label,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedMetal.description,一块破碎的金属，因加密铸造宇宙飞船坠毁的巨大力量而扭曲。一些钢材仍然可以回收。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_LargeTwistedMetal.label,大扭曲金属,label,ThingDef/Buildings_Lootables.xml,def
+VQE_LargeTwistedMetal.description,一块大而破碎的金属，因加密铸造宇宙飞船坠毁的巨大力量而扭曲。一些钢材仍然可以回收。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_HugeTwistedMetal.label,巨大的扭曲金属,label,ThingDef/Buildings_Lootables.xml,def
+VQE_HugeTwistedMetal.description,一块巨大的破碎金属，因加密铸造宇宙飞船坠毁的巨大力量而扭曲。一些钢材仍然可以回收。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedComponents.label,扭曲的组件,label,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedComponents.description,扭曲的机械和电路集合。虽然失去了原有的功能，但仍然可以提取一些可用的组件。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedAdvancedComponents.label,扭曲的先进组件,label,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedAdvancedComponents.description,一堆严重损坏的高科技组件。虽然失去了原有的功能，但仍然可以提取一些可用的高级组件。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedPlasteel.label,扭曲塑料,label,ThingDef/Buildings_Lootables.xml,def
+VQE_TwistedPlasteel.description,一张皱巴巴的塑料钢板，被烧焦，弯曲得面目全非。只要付出足够的努力，其中一些是可以挽救的。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_GoldPile.label,金堆,label,ThingDef/Buildings_Lootables.xml,def
+VQE_GoldPile.description,一堆散乱的古代金币，每枚都刻有神秘的序列码。它们的价值完全是理论上的——直到有人做出相反的决定。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_EmptyFrozenCrate.label,空冷冻箱,label,ThingDef/Buildings_Lootables.xml,def
+VQE_EmptyFrozenCrate.description,一个空的板条箱，生锈了，冻得硬邦邦的。其内容早已不复存在。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_EmptyFrozenCrate_Small.label,冷冻盒,label,ThingDef/Buildings_Lootables.xml,def
+VQE_EmptyFrozenCrate_Small.description,一个结霜的盒子，里面曾经装过一些值钱的东西。现在，它只是垃圾。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_FrozenCrateOfMedicine.label,冷冻药品箱,label,ThingDef/Buildings_Lootables.xml,def
+VQE_FrozenCrateOfMedicine.description,装有医疗用品的冷冻板条箱。零度以下的气温使它们保存完好。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_FrozenCrateOfRations.label,冷冻口粮箱,label,ThingDef/Buildings_Lootables.xml,def
+VQE_FrozenCrateOfRations.description,一个装满生存口粮的补给箱，在残骸中被速冻。里面的食物应该还是可以吃的。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_EmptyBlueprintsBench.label,无用的蓝图长凳,label,ThingDef/Buildings_Lootables.xml,def
+VQE_EmptyBlueprintsBench.description,一堆褪色且难以辨认的设计图。他们曾经拥有的任何知识早已消失。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_BlueprintsBench.label,古代蓝图长凳,label,ThingDef/Buildings_Lootables.xml,def
+VQE_BlueprintsBench.description,一张旧长凳上覆盖着原始的蓝图。研究它们可以提供难得的制作灵感。,description,ThingDef/Buildings_Lootables.xml,def
+VQE_CryptofusionCoil.label,密码融合线圈,label,ThingDef/Buildings_Power.xml,def
+VQE_CryptofusionCoil.description,一个将加密燃料转化为电力的小线圈。尽管年代久远，但它仍然以最低容量运行。,description,ThingDef/Buildings_Power.xml,def
+VQE_FrozenCryptogenerator.label,冻结密码生成器,label,ThingDef/Buildings_Power.xml,def
+VQE_FrozenCryptogenerator.description,冻结的密码生成器。,description,ThingDef/Buildings_Power.xml,def
+VQE_FrozenCryptogenerator_Off.label,冻结密码生成器,label,ThingDef/Buildings_Power.xml,def
+VQE_FrozenCryptogenerator_Off.description,一种曾经为加密技术设备提供动力的先进发电机。现在，它带着垂死的能量微弱地嗡嗡作响。它可以重新启动以再次为各个子系统提供电力，但关键部件的永久性损坏将导致发电机变得越来越不稳定，最终引发毁灭性的密码爆炸。,description,ThingDef/Buildings_Power.xml,def
+VQE_AncientCryptoforge.label,古代密码铸造厂,label,ThingDef/Buildings_Production.xml,def
+VQE_AncientCryptoforge.description,一个古老的工作台，专为制作先进的加密技术武器和盔甲而设计。它具有复杂的机制和似乎违背传统冶金学的锻造工艺。其中集成的工具和技术超出了现代人的理解，利用了加密的蓝图和精确调整的纳米组装技术。,description,ThingDef/Buildings_Production.xml,def
+VQE_AetherPressureTubes.label,乙醚压力管,label,ThingDef/Buildings_Production.xml,def
+VQE_AetherPressureTubes.description,一个强化管网络，曾经调节高密度以太冷却剂，使 Cryptoforge 能够以最高效率运行。其背后的技术现已失传。,description,ThingDef/Buildings_Production.xml,def
+VQE_CryptoInfusionCoils.label,加密输液线圈,label,ThingDef/Buildings_Production.xml,def
+VQE_CryptoInfusionCoils.description,这些线圈曾经引导加密的能量脉冲来提炼和增强加密技术材料。如果没有工作电源，它们就只是错综复杂、无用的遗物。,description,ThingDef/Buildings_Production.xml,def
+VQE_SubZeroHammer.label,零下锤,label,ThingDef/Buildings_Production.xml,def
+VQE_SubZeroHammer.description,一种大型锻锤，旨在以接近绝对零的速度对材料进行成型，使其强度超越传统极限。现在，它只不过是一块超大的冷冻废料。,description,ThingDef/Buildings_Production.xml,def
+VQE_CryptotechPrototypeBench.label,加密技术原型台,label,ThingDef/Buildings_Production.xml,def
+VQE_CryptotechPrototypeBench.description,用于设计和迭代新的加密技术蓝图的专用工作台。蓝图和原型中仔细记录的试验和错误是绑住的，可以大大加快在 cryptoforge 上完成的工作。,description,ThingDef/Buildings_Production.xml,def
+VQE_AncientBlackBox.label,古老的黑匣子,label,ThingDef/Buildings_QuestStructures.xml,def
+VQE_AncientBlackBox.description,一艘船上的黑匣子记录器，里面充满了加密数据。如果有足够的时间，熟练的黑客也许能够提取有关所发生事件的关键信息。,description,ThingDef/Buildings_QuestStructures.xml,def
+VQE_AncientBlackBox_Off.label,禁用的古代黑匣子,label,ThingDef/Buildings_QuestStructures.xml,def
+VQE_AncientBlackBox_Off.description,船上的黑匣子记录器。所有重要信息都已经下载完毕，黑匣子只不过是垃圾。,description,ThingDef/Buildings_QuestStructures.xml,def
+VQE_FrozenScanningRelay.label,冻结扫描继电器,label,ThingDef/Buildings_QuestStructures.xml,def
+VQE_FrozenScanningRelay.description,远程扫描中继，带有一些有关重要事件的旧警报。如果启动扫描，就会显示船只失事的位置。启动扫描将产生足够强的能量信号来吸引机械蜂巢。,description,ThingDef/Buildings_QuestStructures.xml,def
+VQE_FrozenScanningRelay_Off.label,禁用冻结扫描继电器,label,ThingDef/Buildings_QuestStructures.xml,def
+VQE_FrozenScanningRelay_Off.description,远程扫描继电器。所有通知和数据都已被删除，只剩下一大堆垃圾。,description,ThingDef/Buildings_QuestStructures.xml,def
+VQE_AncientWargamingTable.label,古代兵棋推演桌,label,ThingDef/Buildings_Recreation.xml,def
+VQE_AncientWargamingTable.description,一张古老的、略带生锈的坚固桌子，专为战略性微型战争游戏而设计，具有宽敞的表面，可显示地形、军队和作战计划。规则所要求的外交训练社交技能。,description,ThingDef/Buildings_Recreation.xml,def
+VQE_AncientShieldedTurret.label,古代屏蔽炮塔,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientShieldedTurret.description,一个便携式自动炮塔，前面有一个防弹盾。大量使用后需要钢材来翻新其枪管。损坏时可能会爆炸。它的愚蠢的人工智能大脑无法直接控制，所以要小心友军火力。防弹盾能够偏转一些射击。,description,ThingDef/Buildings_Security.xml,def
+VQE_AncientShieldedTurret_Bullet.label,迷你炮塔子弹,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientShieldedTurret_Gun.label,古代屏蔽炮塔,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientShieldedTurret_Gun.description,一种安装在炮塔上的简单自动枪。,description,ThingDef/Buildings_Security.xml,def
+VQE_AncientSpacerAutocannon.label,古代间隔器自动炮,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientSpacerAutocannon.description,一门古老的自动炮，专为舰对舰作战而设计。它看起来仍然有效。其大口径 炮弹 在相当大的范围内造成严重伤害。,description,ThingDef/Buildings_Security.xml,def
+VQE_AncientSpacerAutocannon_Bullet.label,古代间隔物自动炮 炮弹,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientSpacerAutocannon_Gun.label,古代间隔器自动炮,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientSpacerAutocannon_Gun.description,全部。,description,ThingDef/Buildings_Security.xml,def
+VQE_AncientLandmine.label,古代地雷,label,ThingDef/Buildings_Security.xml,def
+VQE_AncientLandmine.description,一种古老的高爆有效载荷，连接到触发器，在触摸或子弹撞击时引爆。由于它隐藏在周围地形中，因此不能将其放置在与其他陷阱相邻的位置。在触发之前不可能检测到它。,description,ThingDef/Buildings_Security.xml,def
+VQE_FrozenLancer.label,冰冻枪骑兵,label,ThingDef/Buildings_Security.xml,def
+VQE_FrozenLancer.description,"一个包含长枪手的冰冻外壳。
+
+长期休眠的机械体可以被包裹在冰中，保存多年。虽然一动不动，但它们仍然保持警惕，扫描着动静。任何干扰，例如脚步声、爆炸或移动的冰，都可能引发突然重启，粉碎它们冰冻的外壳。附近的冰冻机械人可能会齐声醒来。",description,ThingDef/Buildings_Security.xml,def
+VQE_FrozenCentipede.label,冷冻蜈蚣,label,ThingDef/Buildings_Security.xml,def
+VQE_FrozenCentipede.description,"含有蜈蚣的冷冻壳。
+
+长期休眠的机械体可以被包裹在冰中，保存多年。虽然一动不动，但它们仍然保持警惕，扫描着动静。任何干扰，例如脚步声、爆炸或移动的冰，都可能引发突然重启，粉碎它们冰冻的外壳。附近的冰冻机械人可能会齐声醒来。",description,ThingDef/Buildings_Security.xml,def
+VQE_FrozenScyther.label,冰冻镰刀,label,ThingDef/Buildings_Security.xml,def
+VQE_FrozenScyther.description,"一个冷冻的外壳，里面有一把镰刀。
+
+长期休眠的机械体可以被包裹在冰中，保存多年。虽然一动不动，但它们仍然保持警惕，扫描着动静。任何干扰，例如脚步声、爆炸或移动的冰，都可能引发突然重启，粉碎它们冰冻的外壳。附近的冰冻机械人可能会齐声醒来。",description,ThingDef/Buildings_Security.xml,def
+VQE_FrozenShipHull.label,冰冻的船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_FrozenShipHull.description,无法逾越、坚不可摧的船体墙。能撑起屋顶。,description,ThingDef/Buildings_Structure.xml,def
+VQE_FragileFrozenShipHull.label,脆弱的冰冻船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_FragileFrozenShipHull.description,无法逾越的船体墙。碰撞造成的裂缝和损坏使其被毁坏。能撑起屋顶。,description,ThingDef/Buildings_Structure.xml,def
+VQE_AncientAirlock.label,古代气闸,label,ThingDef/Buildings_Structure.xml,def
+VQE_AncientAirlock.description,一扇经过严格加固的气闸门。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,description,ThingDef/Buildings_Structure.xml,def
+VQE_JammedAncientAirlock.label,卡住了古老的气闸,label,ThingDef/Buildings_Structure.xml,def
+VQE_JammedAncientAirlock.description,一扇经过严格加固的气闸门。由于故障或损坏，需要将其强制打开。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,description,ThingDef/Buildings_Structure.xml,def
+VQE_JammedAncientAirlock.comps.0.jobString,强行打开这个古老的气闸,jobString,ThingDef/Buildings_Structure.xml,def
+VQE_ForcedAncientAirlock.label,被迫古代气闸,label,ThingDef/Buildings_Structure.xml,def
+VQE_ForcedAncientAirlock.description,一扇经过严格加固的气闸门。它已强制打开，无法再次关闭。,description,ThingDef/Buildings_Structure.xml,def
+VQE_AncientAirlock_Large.label,古代大气闸,label,ThingDef/Buildings_Structure.xml,def
+VQE_AncientAirlock_Large.description,一扇巨大的、经过严格加固的气闸门。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,description,ThingDef/Buildings_Structure.xml,def
+VQE_JammedAncientAirlock_Large.label,卡住了古老的大型气闸,label,ThingDef/Buildings_Structure.xml,def
+VQE_JammedAncientAirlock_Large.description,一扇巨大的、经过严格加固的气闸门。由于故障或损坏，需要将其强制打开。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,description,ThingDef/Buildings_Structure.xml,def
+VQE_JammedAncientAirlock_Large.comps.0.jobString,强行打开这个古老的大型气闸,jobString,ThingDef/Buildings_Structure.xml,def
+VQE_ForcedAncientAirlock_Large.label,被迫古代大型气闸,label,ThingDef/Buildings_Structure.xml,def
+VQE_ForcedAncientAirlock_Large.description,一扇经过严格加固的大型气闸门。它已强制打开，无法再次关闭。,description,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull1x1Left.label,加密船船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull1x1Left.description,Cryptoforge 船的外部船体的碎片。,description,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull1x1Right.label,加密船船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull1x1Right.description,Cryptoforge 船的外部船体的碎片。,description,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull2x1Left.label,加密船船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull2x1Left.description,Cryptoforge 船的外部船体的碎片。,description,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull2x1Right.label,加密船船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull2x1Right.description,Cryptoforge 船的外部船体的碎片。,description,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull3x1Left.label,加密船船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull3x1Left.description,Cryptoforge 船的外部船体的碎片。,description,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull3x1Right.label,加密船船体,label,ThingDef/Buildings_Structure.xml,def
+VQE_CryptoshipHull3x1Right.description,Cryptoforge 船的外部船体的碎片。,description,ThingDef/Buildings_Structure.xml,def
+VQE_SmallFlashfreezer.label,小型速冻机,label,ThingDef/Buildings_Temperature.xml,def
+VQE_SmallFlashfreezer.description,落地式通风口，可连续释放接近绝对零的空气。如果有足够的时间，它可以冻结任何东西。,description,ThingDef/Buildings_Temperature.xml,def
+VQE_AncientFloorHeater.label,古代地暖器,label,ThingDef/Buildings_Temperature.xml,def
+VQE_AncientFloorHeater.description,一个大的、过时的地暖器。如果电力恢复，它仍可能提供热量。,description,ThingDef/Buildings_Temperature.xml,def
+VQE_UnfinishedCryptoArmor.label,未完成的加密盔甲,label,ThingDef/Apparel_Various.xml,def
+VQE_UnfinishedCryptoArmor.description,一块未完成的金属装甲。,description,ThingDef/Apparel_Various.xml,def
+VQE_CryptoArmor.label,加密盔甲,label,ThingDef/Apparel_Various.xml,def
+VQE_CryptoArmor.description,低功率的塑料甲壳装甲，披着一条未知但极其耐用的布带，固定在肩膀上，装甲发出低沉的电流嗡嗡声，摸起来很光滑触摸。电源本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,description,ThingDef/Apparel_Various.xml,def
+VQE_CryptoHeavyArmor.label,重型加密装甲,label,ThingDef/Apparel_Various.xml,def
+VQE_CryptoHeavyArmor.description,厚重、高能的塑料板甲，附有未知但极其耐用的布罩，盔甲发出低沉的电流嗡嗡声，并且触摸感觉光滑。电源本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,description,ThingDef/Apparel_Various.xml,def
+VQE_Apparel_CryptoLightHelmet.label,加密头盔,label,ThingDef/Apparel_Various.xml,def
+VQE_Apparel_CryptoLightHelmet.description,一种低功率头盔，带有未知但极其耐用的布质兜帽。据推测，在机械战争期间执行侦察任务之前，失落已久或先进文明的侦察兵会佩戴这顶头盔。头盔本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,description,ThingDef/Apparel_Various.xml,def
+VQE_Apparel_CryptoHeavyHelmet.label,重型加密头盔,label,ThingDef/Apparel_Various.xml,def
+VQE_Apparel_CryptoHeavyHelmet.description,重型、高性能头盔，配有嵌入式 HUD 系统和诊断显示器。据推测，在机械人战争期间，失落已久或先进文明的突击队员会在执行打击任务之前佩戴这顶头盔。头盔本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,description,ThingDef/Apparel_Various.xml,def
+VQE_Cryptofreeze.label,加密冻结,label,ThingDef/Things_Special.xml,def
+VQE_CryptoSpark.label,加密火花,label,ThingDef/Things_Special.xml,def
+VQE_UnfinishedCryptoWeapon.label,未完成的加密武器,label,ThingDef/Things_Weapons.xml,def
+VQE_UnfinishedCryptoWeapon.description,未完成的加密武器。,description,ThingDef/Things_Weapons.xml,def
+VQE_MeleeWeapon_Cryptoaxe.label,密码斧,label,ThingDef/Things_Weapons.xml,def
+VQE_MeleeWeapon_Cryptoaxe.description,一种重型高科技斧头，具有低温涂层边缘，可提供粉碎性打击。撞击时，它会造成深度冻伤、闪冻肉体并用密码冻结来绑扎伤口，随着时间的推移，它会减慢移动速度并造成严重的低温伤害。,description,ThingDef/Things_Weapons.xml,def
+VQE_MeleeWeapon_Cryptoaxe.tools.0.label,处理,label,ThingDef/Things_Weapons.xml,def
+VQE_MeleeWeapon_Cryptoaxe.tools.1.label,边缘,label,ThingDef/Things_Weapons.xml,def
+VQE_CryptoaxeCut.label,切,label,ToolCapacityDef/Things_Weapons.xml,def
+VQE_Weapon_Cryptobolter.label,加密螺栓,label,ThingDef/Things_Weapons.xml,def
+VQE_Weapon_Cryptobolter.description,一种高科技十字弓步枪，可发射具有毁灭性影响的低温涂层弩箭。在穿透上，箭矢会造成深度冻伤、闪冻肉体并用密码冻结来绑扎伤口，随着时间的推移，会大大减慢移动速度并造成严重的低温伤害。,description,ThingDef/Things_Weapons.xml,def
+VQE_Weapon_Cryptobolter.tools.0.label,库存,label,ThingDef/Things_Weapons.xml,def
+VQE_Weapon_Cryptobolter.tools.1.label,桶,label,ThingDef/Things_Weapons.xml,def
+VQE_Weapon_Cryptobolter.tools.2.label,桶,label,ThingDef/Things_Weapons.xml,def
+VQE_Bullet_Cryptobolter.label,加密爆弹,label,ThingDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.0,r_weapon_name(p=3)->[norseNoun][norseVerber],li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.1,r_weapon_name(p=2)->[norseBeginSyl][norseMiddleSyl][norseEndSyl],li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.2,r_weapon_name(p=1)->[norseBeginSyl][norseMiddleSyl][norseMiddleSyl][norseEndSyl],li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.3,r_weapon_name(p=1)->[norseBeginSyl][norseEndSyl],li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.4,r_weapon_name(p=1)->[NorseGod],li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.5,r_weapon_name(p=1)->[norseAnimal],li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.6,norseAnimal->芬里尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.7,norseAnimal->耶梦加德,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.8,norseAnimal->乌鸦,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.9,norseAnimal->狼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.10,norseAnimal->龙,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.11,norseAnimal->阿尔维特尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.12,norseAnimal->阿瓦克,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.13,norseAnimal->鲍德法西,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.14,北欧动物->Blodghófi,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.15,norseAnimal->麸皮,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.16,norseAnimal->布鲁尼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.17,norseAnimal->戴恩斯莱夫,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.18,norseAnimal->Dökkálfr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.19,norseAnimal->迪尔菲尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.20,norseAnimal->橡子,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.21,norseAnimal->法夫纳,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.22,norseAnimal->芬里森,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.23,norseAnimal->讨论,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.24,norseAnimal->复杂,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.25,norseAnimal->疾病,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.26,norseAnimal->加姆,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.27,norseAnimal->金刷,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.28,norseAnimal->吉利尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.29,norseAnimal->哈夫古法,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.30,norseAnimal->心,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.31,norseAnimal->豪格维格,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.32,norseAnimal->哈尔梅尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.33,norseAnimal->赫拉夫布洛德,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.34,norseAnimal->赫里姆法西,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.35,norseAnimal->受伤的证人,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.36,norseAnimal->冰猪,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.37,norseAnimal->亚恩比约恩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.38,norseAnimal->杰伦德,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.39,norseAnimal->克拉卡赫拉芬,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.40,norseAnimal->拟人化的动物角色，具有人的个性与特点。的猫头鹰,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.41,norseAnimal->米德加多姆,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.42,norseAnimal->莫兹古德,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.43,norseAnimal->纳格法里,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.44,norseAnimal->纳尔菲,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.45,norseAnimal->斯卡迪的尖牙,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.46,norseAnimal->烫伤熊,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.47,norseAnimal->冲洗,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.48,norseAnimal->风暴r,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.49,norseAnimal->苏尔特之爪,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.50,norseAnimal->瓦纳甘德,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.51,norseNoun->传奇,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.52,norseNoun->秃头,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.53,norseNoun->血,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.54,norseNoun->德拉帕,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.55,norseNoun->盔甲,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.56,norseNoun->护盾,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.57,norseNoun->风暴,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.58,norseNoun->乌鸦,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.59,norseNoun->阴影,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.60,norseNoun->vargr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.61,norseNoun->乔顿,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.62,norseNoun->不是,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.63,norseNoun->来源,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.64,norseNoun->血,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.65,norseNoun->品牌,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.66,norseNoun->盔甲,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.67,norseNoun->死亡,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.68,norseNoun->杀死,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.69,norseNoun->男孩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.70,norseNoun->判断,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.71,norseNoun->火灾,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.72,norseNoun->分,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.73,norseNoun->山,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.74,norseNoun->类别,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.75,norseNoun->冻结,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.76,norseNoun->galdr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.77,norseNoun->炉渣,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.78,norseNoun->网格,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.79,norseNoun->gunnr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.80,norseNoun->心,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.81,norseNoun->helgrindr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.82,norseNoun->乌鸦,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.83,norseNoun->时间,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.84,norseNoun->冰,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.85,norseNoun->铁,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.86,norseNoun->马槽,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.87,norseNoun->刀,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.88,norseNoun->乌鸦,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.89,norseNoun->拉古兹,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.90,norseNoun->光,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.91,norseNoun->myrkr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.92,norseNoun->需要,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.93,norseNoun->ormr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.94,norseNoun->建议,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.95,norseNoun->疯了,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.96,norseNoun->秘密,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.97,norseNoun->损坏,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.98,norseNoun->护盾,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.99,norseNoun->sorg,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.100,norseNoun->风暴,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.101,norseNoun->狼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.102,norseNoun->武器,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.103,norseVerber->smidr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.104,norseVerber->男孩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.105,norseVerber->巴尼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.106,norseVerber->里瓦,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.107,norseVerber->失败,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.108,norseVerber->粉碎,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.109,norseVerber->开关,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.110,norseVerber->巴纳尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.111,norseVerber->战斗,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.112,norseVerber->布伦纳,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.113,norseVerber->巴尼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.114,norseVerber->中断,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.115,norseVerber->烧伤,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.116,norseVerber->男孩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.117,挪威语动词->杀死,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.118,norseVerber->法里,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.119,norseVerber->fjǫrga,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.120,norseVerber->考古学,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.121,norseVerber->前任,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.122,norseVerber->格洛特,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.123,norseVerber->grindniðingr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.124,norseVerber->残酷,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.125,norseVerber->hǫggvar,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.126,挪威动词->恐怖,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.127,norseVerber->太棒了,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.128,norseVerber->jǫtunnbani,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.129,norseVerber->腹部,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.130,norseVerber->插图,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.131,norseVerber->羞辱,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.132,norseVerber->退化,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.133,norseVerber->rífr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.134,norseVerber->rooter,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.135,norseVerber->鲁纳里,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.136,norseVerber->胜利,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.137,norseVerber->恐慌,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.138,norseVerber->skǫglar,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.139,norseVerber->命中,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.140,norseVerber->曲线,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.141,norseVerber->两个,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.142,norseVerber->斗牛,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.143,norseVerber->狼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.144,norseVerber->维格兰迪,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.145,norseVerber->verndrengr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.146,norseVerber->维格,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.147,norseVerber->维京人,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.148,norseVerber->友好船,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.149,norseVerber->vǫrn,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.150,norseVerber->压倒性,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.151,norseVerber->ǫrr,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.152,NorseGod->奥丁,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.153,NorseGod->雷神,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.154,NorseGod->洛基,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.155,NorseGod->弗雷尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.156,NorseGod->芙蕾雅,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.157,NorseGod->巴尔德尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.158,NorseGod->塔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.159,NorseGod->尼约杜尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.160,NorseGod->海姆达尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.161,NorseGod->布拉吉,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.162,NorseGod->乌尔勒,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.163,NorseGod->维达尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.164,NorseGod->霍德尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.165,NorseGod->斯卡迪,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.166,NorseGod->主席,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.167,NorseGod->赫尼尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.168,NorseGod->西芙,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.169,NorseGod->冉,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.170,NorseGod->吉菲容,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.171,NorseGod->南娜,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.172,NorseGod->索尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.173,NorseGod->玛尼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.174,NorseGod->密米尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.175,NorseGod->哎呀,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.176,NorseGod->安格尔博达,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.177,NorseGod->芬里尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.178,NorseGod->耶梦加得,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.179,NorseGod->尤弥尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.180,NorseGod->苏尔特尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.181,NorseGod->金酊剂,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.182,NorseGod->方法,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.183,NorseGod->麦格尼,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.184,NorseGod->瓦利,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.185,NorseGod->摆动,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.186,NorseGod->克瓦西尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.187,NorseGod->心,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.188,NorseGod->学校,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.189,NorseGod->艾尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.190,NorseGod->Jord,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.191,NorseGod->纳尔菲,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.192,norseBeginSyl->hjal,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.193,norseBeginSyl->值,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.194,norseBeginSyl->ulf,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.195,norseBeginSyl->严峻,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.196,norseBeginSyl->抹布,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.197,norseBeginSyl->重,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.198,norseBeginSyl->斯科尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.199,norseBeginSyl->哈维,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.200,norseBeginSyl->比约恩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.201,norseBeginSyl->冈恩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.202,norseBeginSyl->排序,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.203,norseBeginSyl->霜冻,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.204,norseMiddleSyl->var,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.205,norseMiddleSyl->边缘,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.206,norseMiddleSyl->罐子,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.207,norseMiddleSyl->hraf,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.208,norseMiddleSyl->塔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.209,norseMiddleSyl->战斗,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.210,norseMiddleSyl->地狱,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.211,norseMiddleSyl->varg,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.212,norseMiddleSyl->比约恩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.213,norseMiddleSyl->和平,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.214,norseMiddleSyl->规模,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.215,norseEndSyl->ulf,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.216,norseEndSyl->规模,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.217,norseEndSyl->严峻,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.218,norseEndSyl->儿子,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.219,norseEndSyl->值,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.220,norseEndSyl->希尔德,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.221,norseEndSyl->金,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.222,norseEndSyl->塔尔,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.223,norseEndSyl->首页,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.224,norseEndSyl->比约恩,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.225,norseEndSyl->土地,li,RulePackDef/Things_Weapons.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.226,norseEndSyl->重,li,RulePackDef/Things_Weapons.xml,def
+VQE_IceCrawler.label,冰履带,label,ThingDef/Races_Animal_Insect.xml,def
+VQE_IceCrawler.description,一种中等大小的生物工程类昆虫，适应极冷环境。在寒冷的气温下，它的四肢会长出锋利的刀片，使它变成一种敏捷而致命的掠食者。然而，当暴露受到温暖时，刀片会缩回，生物会变得迟缓，动作缓慢且笨重。在冰冷的环境中非常危险，但在过热的情况下威胁要小得多。,description,ThingDef/Races_Animal_Insect.xml,def
+VQE_IceCrawler.tools.0.label,头爪,label,ThingDef/Races_Animal_Insect.xml,def
+VQE_IceCrawler.tools.1.label,头,label,ThingDef/Races_Animal_Insect.xml,def
+VQE_IceCrawler.label,ice crawler,label,PawnKindDef/Races_Animal_Insect.xml,def
+VQE_Megamidge.label,巨蚊,label,ThingDef/Races_Animal_Insect.xml,def
+VQE_Megamidge.description,巨型蠓实际上并不是蠓，而是一种经过基因工程改造的巨型昆虫，能够适应极端寒冷的环境。在冰冻温度下，致命的低温刀片从它的四肢伸出，使其能够进行毁灭性的切割，造成深伤口和严重的加密减速。然而，当暴露受到温暖时，它的刀片会缩回，并且变得迟缓并且危险性要小得多。在寒冷中敏捷而致命，但在炎热中却很脆弱。,description,ThingDef/Races_Animal_Insect.xml,def
+VQE_Megamidge.tools.0.label,头,label,ThingDef/Races_Animal_Insect.xml,def
+VQE_Megamidge.label,megamidge,label,PawnKindDef/Races_Animal_Insect.xml,def
+VQE_Guilt.stages.0.label,lingering guilt,label,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.0.description,我一直在想发生了什么。也许我可以做一些不同的事情。,description,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.1.label,growing remorse,label,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.1.description,我过去的决定的分量正在逐渐显现。我感到不安，就像我辜负了那些指望我的人一样。,description,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.2.label,deep regret,label,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.2.description,我应该做得更多。他们的声音在我脑海中回响，提醒我我失去了什么。,description,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.3.label,crushing guilt,label,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.3.description,每时刻，我都感受到失败的负担。这就像一种病一样，吞噬着我。,description,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.4.label,tormenting sorrow,label,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.4.description,在悲伤的重压下，我几乎无法正常工作。我在每一个阴影中都能看到他们的脸。,description,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.5.label,despairing isolation,label,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_Guilt.stages.5.description,这种痛苦是无法逃脱的。我是最后一个，但我不配成为最后一个。,description,ThoughtDef/Thought_Guilt_Situational.xml,def
+VQE_CryptoCut.label,crypto cut,label,ToolCapacityDef/ToolCapacity.xml,def
+VQE_InitiateScan.label,扫描,label,WorkGiverDef/WorkGivers.xml,def
+VQE_InitiateScan.verb,扫描,verb,WorkGiverDef/WorkGivers.xml,def
+VQE_InitiateScan.gerund,扫描,gerund,WorkGiverDef/WorkGivers.xml,def
+VQE_RestartGenerator.label,重新启动,label,WorkGiverDef/WorkGivers.xml,def
+VQE_RestartGenerator.verb,重新启动,verb,WorkGiverDef/WorkGivers.xml,def
+VQE_RestartGenerator.gerund,重新启动,gerund,WorkGiverDef/WorkGivers.xml,def
+VQE_FightCryptofreeze.label,对抗加密冻结,label,WorkGiverDef/WorkGivers.xml,def
+VQE_FightCryptofreeze.verb,熄灭,verb,WorkGiverDef/WorkGivers.xml,def
+VQE_FightCryptofreeze.gerund,灭火,gerund,WorkGiverDef/WorkGivers.xml,def
+VQE_DoBillsCryptoforge.label,在 Cryptoforge 工作,label,WorkGiverDef/WorkGivers.xml,def
+VQE_DoBillsCryptoforge.verb,工作,verb,WorkGiverDef/WorkGivers.xml,def
+VQE_DoBillsCryptoforge.gerund,工作于,gerund,WorkGiverDef/WorkGivers.xml,def
+VQE_ChildhoodLegendaryBlacksmith.title,锻造之子,title,BackstoryDef/Solid_Rare.xml,def
+VQE_ChildhoodLegendaryBlacksmith.titleShort,福格博恩,titleShort,BackstoryDef/Solid_Rare.xml,def
+VQE_ChildhoodLegendaryBlacksmith.description,[PAWN_nameDef] 出生在大熔炉高耸的烟囱下，在火和钢铁中长大，成为 [PAWN_possessive] 唯一的伙伴。当其他人玩耍时，[PAWN_pronoun] 观看铁匠大师将金属塑造成传奇武器。当 [PAWN_pronoun] 能够行走时，[PAWN_pronoun] 已经知道了锤子的重量。当[PAWN_pronoun]能够阅读时，[PAWN_pronoun]已经记住了杰作盔甲的蓝图。长老们低声说道，[PAWN_nameDef]注定会创造出超乎想象的奇迹，一个由铁砧上钢铁的响声塑造的未来。,description,BackstoryDef/Solid_Rare.xml,def
+VQE_LegendaryBlacksmithAdulthood.title,传奇铁匠,title,BackstoryDef/Solid_Rare.xml,def
+VQE_LegendaryBlacksmithAdulthood.titleShort,传奇史密斯,titleShort,BackstoryDef/Solid_Rare.xml,def
+VQE_LegendaryBlacksmithAdulthood.description,[PAWN_nameDef] 是最后的 [PAWN_possessive] 类型，是最后一位被时间遗忘的艺术大师。在一个钢铁已经过时的世界里，[PAWN_pronoun]锻造了可以切割塑料的武器和可以承受轨道炮火力的装甲。 [PAWN_possessive] 锤子的每次敲击都在回火合金、密码熔镀层和违背物理本身的武器中书写了历史。但当 [PAWN_possessive] 船沉没时，熔炉冷却，工艺的秘密逐渐消失为传说。现在，在[PAWN_possessive]过去的废墟中徘徊，[PAWN_pronoun]背负着逝去的时代的重量，以及作为最后一个时代的罪恶感。,description,BackstoryDef/Solid_Rare.xml,def
+VQE_ChildhoodLegendaryBlacksmith.description,[PAWN_nameDef] 出生在大熔炉高耸的烟囱下，在火和钢铁中长大，成为 [PAWN_possessive] 唯一的伙伴。当其他人玩耍时，[PAWN_pronoun] 观看铁匠大师将金属塑造成传奇武器。当 [PAWN_pronoun] 能够行走时，[PAWN_pronoun] 已经知道了锤子的重量。当[PAWN_pronoun]能够阅读时，[PAWN_pronoun]已经记住了杰作盔甲的蓝图。长老们低声说道，[PAWN_nameDef]注定会创造出超乎想象的奇迹，一个由铁砧上钢铁的响声塑造的未来。,VQE_ChildhoodLegendaryBlacksmith.description,BackstoryDef/BackstoryDef.xml,def
+VQE_ChildhoodLegendaryBlacksmith.title,锻造之子,VQE_ChildhoodLegendaryBlacksmith.title,BackstoryDef/BackstoryDef.xml,def
+VQE_ChildhoodLegendaryBlacksmith.titleShort,福格博恩,VQE_ChildhoodLegendaryBlacksmith.titleShort,BackstoryDef/BackstoryDef.xml,def
+VQE_LegendaryBlacksmithAdulthood.description,[PAWN_nameDef] 是最后的 [PAWN_possessive] 类型，是最后一位被时间遗忘的艺术大师。在一个钢铁已经过时的世界里，[PAWN_pronoun]锻造了可以切割塑料的武器和可以承受轨道炮火力的装甲。 [PAWN_possessive] 锤子的每次敲击都在回火合金、密码熔镀层和违背物理本身的武器中书写了历史。但当 [PAWN_possessive] 船沉没时，熔炉冷却，工艺的秘密逐渐消失为传说。现在，在[PAWN_possessive]过去的废墟中徘徊，[PAWN_pronoun]背负着逝去的时代的重量，以及作为最后一个时代的罪恶感。,VQE_LegendaryBlacksmithAdulthood.description,BackstoryDef/BackstoryDef.xml,def
+VQE_LegendaryBlacksmithAdulthood.title,传奇铁匠,VQE_LegendaryBlacksmithAdulthood.title,BackstoryDef/BackstoryDef.xml,def
+VQE_LegendaryBlacksmithAdulthood.titleShort,传奇史密斯,VQE_LegendaryBlacksmithAdulthood.titleShort,BackstoryDef/BackstoryDef.xml,def
+VQE_CryptoCut.label,加密切割,VQE_CryptoCut.label,DamageDef/DamageDef.xml,def
+VQE_ExtinguishCryptofreeze.label,熄灭,VQE_ExtinguishCryptofreeze.label,DamageDef/DamageDef.xml,def
+VQE_BleedrateCrypto_10.stages.0.label,盔甲,VQE_BleedrateCrypto_10.stages.0.label,HediffDef/HediffDef.xml,def
+VQE_BleedrateCrypto_20.stages.0.label,盔甲,VQE_BleedrateCrypto_20.stages.0.label,HediffDef/HediffDef.xml,def
+VQE_BleedrateCrypto_5.stages.0.label,盔甲,VQE_BleedrateCrypto_5.stages.0.label,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.description,因暴露于加密冷冻能量而引起的令人毛骨悚然的痛苦。它削弱了目标的热甲，同时提高了他们的最低舒适温度，使他们更容易受到极冷和极热的影响，同时显着降低移动速度。如果加密减速达到最大效果，目标将完全被加密冻结吞没，造成严重伤害。,VQE_CryptoSlowdown.description,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.label,加密货币放缓,VQE_CryptoSlowdown.label,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.stages.0.label,次要的,VQE_CryptoSlowdown.stages.0.label,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.stages.1.label,缓和,VQE_CryptoSlowdown.stages.1.label,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.stages.2.label,主要的,VQE_CryptoSlowdown.stages.2.label,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.stages.3.label,严重,VQE_CryptoSlowdown.stages.3.label,HediffDef/HediffDef.xml,def
+VQE_CryptoSlowdown.stages.4.label,极端,VQE_CryptoSlowdown.stages.4.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.description,因成为派系最后一名成员而产生的巨大悔恨和悲伤而产生的深深的心理负担。这种情况逐渐让人们充满悲伤和绝望，导致抑郁症随着时间的推移而恶化。,VQE_Guilt.description,HediffDef/HediffDef.xml,def
+VQE_Guilt.label,有罪,VQE_Guilt.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.0.label,挥之不去的愧疚感,VQE_Guilt.stages.0.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.1.label,日益悔恨,VQE_Guilt.stages.1.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.2.label,深感遗憾,VQE_Guilt.stages.2.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.3.label,沉重的负罪感,VQE_Guilt.stages.3.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.4.label,折磨人的悲伤,VQE_Guilt.stages.4.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.5.label,绝望的孤立,VQE_Guilt.stages.5.label,HediffDef/HediffDef.xml,def
+VQE_Guilt.stages.6.label,内疚（接受）,VQE_Guilt.stages.6.label,HediffDef/HediffDef.xml,def
+VQE_IceCrawlerHediff.description,如果冰履带 暴露 处于极冷的温度下，它会变得更加危险。,VQE_IceCrawlerHediff.description,HediffDef/HediffDef.xml,def
+VQE_IceCrawlerHediff.label,暴露 极度寒冷,VQE_IceCrawlerHediff.label,HediffDef/HediffDef.xml,def
+VQE_MegamidgeHediff.comps.0.tools.0.label,头爪,VQE_MegamidgeHediff.comps.0.tools.0.label,HediffDef/HediffDef.xml,def
+VQE_MegamidgeHediff.description,如果巨型蚊子 暴露 处于极冷的温度下，它会变得更加危险。,VQE_MegamidgeHediff.description,HediffDef/HediffDef.xml,def
+VQE_MegamidgeHediff.label,暴露 极度寒冷,VQE_MegamidgeHediff.label,HediffDef/HediffDef.xml,def
+VGE_ExtinguishCryptofreezeNearby.reportString,扑灭附近的加密冰冻。,VGE_ExtinguishCryptofreezeNearby.reportString,JobDef/JobDef.xml,def
+VGE_ExtinguishSelfCryptofreeze.reportString,熄灭自我。,VGE_ExtinguishSelfCryptofreeze.reportString,JobDef/JobDef.xml,def
+VQE_BeatCryptofreeze.reportString,击败 cryptofreeze。,VQE_BeatCryptofreeze.reportString,JobDef/JobDef.xml,def
+VQE_InitiateScan.reportString,在 TargetA 处扫描。,VQE_InitiateScan.reportString,JobDef/JobDef.xml,def
+VQE_Loot.reportString,清除目标A。,VQE_Loot.reportString,JobDef/JobDef.xml,def
+VQE_Play_WargamingTable.reportString,在兵棋推演桌上玩。,VQE_Play_WargamingTable.reportString,JobDef/JobDef.xml,def
+VQE_RestartGenerator.reportString,重新启动 TargetA。,VQE_RestartGenerator.reportString,JobDef/JobDef.xml,def
+VQE_StudyBlueprints.reportString,学习目标A。,VQE_StudyBlueprints.reportString,JobDef/JobDef.xml,def
+VQE_Gaming_StrategicPlay.label,策略游戏,VQE_Gaming_StrategicPlay.label,JoyKindDef/JoyKindDef.xml,def
+VQE_Cryptoforge_Chapter1.questDescriptionRules.rulesStrings.0,"[asker_faction_name] 的 questDescription(asker_factionLeader==True)->[asker_nameDef]、[asker_faction_leaderTitle] 与我们联系，报告了一艘失踪已久的星舰的消息。几代人以前，一艘属于游牧战士舰队的传奇船只在这个星球上坠毁，其船员因在战斗中使用加密粒子而闻名。加密铸造船在进入大气层时破碎，分成三块巨大的碎片，散落在地表。为了找到它们，我们必须重新激活一个古老的扫描中继站。 
+
+[asker_nameDef]表示，启动扫描将使我们能够查明船尾和船头的位置，这可能会为最终、最关键的碎片的下落提供进一步的线索。然而，中继站仍然戒备森严——自动化炮塔仍然严阵以待，周围的地面布满了密集的雷区。更糟糕的是，扫描产生的电涌肯定会引起附近机械体的注意。
+
+完成两个继电器上的扫描，以发现船舶碎片的位置。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter1.questDescriptionRules.rulesStrings.1,"questDescription(askerIsNull==True)->我们发现了一艘失踪已久的星舰的信息。几代人以前，一艘属于游牧战士舰队的传奇船只在这个星球上坠毁，其船员因在战斗中使用加密粒子而闻名。加密铸造船在进入大气层时破碎，分成三块巨大的碎片，散落在地表。为了找到它们，我们必须重新激活一个古老的扫描中继站。 
+
+启动扫描将使我们能够查明船尾和船头的位置，这可能会为最终、最关键的碎片的下落提供进一步的线索。然而，中继站仍然戒备森严——自动化炮塔仍然严阵以待，周围的地面布满了密集的雷区。更糟糕的是，扫描产生的电涌肯定会引起附近机械体的注意。
+
+完成两个继电器上的扫描，以发现船舶碎片的位置。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter1.questNameRules.rulesStrings.0,questName->扫描 Cryptoforge,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter2.questDescriptionRules.rulesStrings.0,"questDescription->从古代中继站检索到的数据证实了加密锻造船船尾的坠毁地点，距离扫描设施不远。虽然本部分不包含传奇的 cryptoforge 本身，但它包含一个至关重要的黑匣子。为了精确定位最终的 cryptoforge 片段，我们必须检索其数据并将其与弓的黑匣子记录配对。 
+
+残骸扫描显示船上有高度集中的休眠机械体，很可能发生冲突。该船的船体由几乎坚不可摧的材料制成，限制了可能的进入点。古老的气闸可能仍然可以使用，尽管强行打开它们需要付出努力。一些外部炮塔仍然处于活动状态，使方法进一步复杂化。在内部，自动落地冰柜将走廊保持在危险的低温下，作为抵御入侵者的防御措施。 
+
+尽管面临这些挑战，残骸中仍然蕴藏着宝贵的资源。提取尽可能多的废品对于重新激活加密铸造厂和制作传奇的加密齿轮至关重要。
+
+根据扫描，该船至少受到以下保护：
+[ListOfEnemies]",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter2.questNameRules.rulesStrings.0,questName->Cryptoforge 船尾,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter3.questDescriptionRules.rulesStrings.0,"questDescription->从古代中继站恢复的数据显示了加密锻造船船头的坠毁地点，距离扫描中继站的位置不远。虽然该部分不包含 cryptoforge 本身，但它包含一个重要的黑匣子。为了找到最终的船舶碎片，我们必须检索其数据并将其与船尾黑匣子中的信息配对。 
+
+扫描表明残骸中大量存在类昆虫生命体，如果我们想到达存放黑匣子的桥梁，战斗就不可避免。船体由几乎坚不可摧的材料组成，限制了我们的进入方式。一些古老的气闸可能仍然有效，但有必要强行打开它们。内部也检测到了微弱的能量信号——可能来自休眠反应堆。如果重新激活，它可能会为船上的旧地板加热器提供动力，从而削弱内部适应寒冷的昆虫。
+
+尽管加密熔炉本身并不位于此残骸中，但宝贵的资源仍然存在，并因船舶的剧烈下降而融合和重塑。提取这些材料将有助于恢复加密熔炉并制作传奇的加密装备。研究黑匣子应该是我们的首要任务。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter3.questNameRules.rulesStrings.0,questName->Cryptoforge 弓,li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter4.questDescriptionRules.rulesStrings.0,"questDescription->分析了两个黑匣子的数据后，我们终于查明了最后一块船碎片的位置——传说中的加密铸造厂的所在地。这个古老的超技术车间包含失落的知识和制造加密装备所需的设备，长期以来人们认为这种技术无法通过任何其他方式重新创造。这是我们锻造此类物品的唯一机会，因此我们必须带上最好的工匠和尽可能多的资源。
+
+加密铸造厂需要大量的电力才能运行，但崩溃站点仍然包含一个休眠的加密发生器。虽然它在下降过程中幸存下来，但它的燃料只够运行 48 小时。一旦激活，它将开始熔化倒计时，从行星表面抹去整个碎片以及加密熔炉。有限的时间意味着我们必须快速工作，在发电机崩溃之前制造出尽可能多的加密装备。启用密码生成器还将重新激活飞船古老的防御炮塔，提供急需的保护，防止不可避免地到来的、被巨大能量激增所吸引的机械人。
+
+在密码铸造之外，飞船的内部看起来非常完好。这个密封的结构保存了宝贵的资源、食物和药品，以及功能性的睡眠区、休闲区和其他加密技术的残余物。环境仍然很恶劣，但加密发电机将为船上的加热器和灯供电，使该空间更适合长时间工作。一个加密睡眠棺材仍然被占用，里面的人都已经被冰冻了几个世纪。释放他们可能会很有用，尽管这对于我们的任务来说并不是必需的。
+
+这是我们唯一的机会。一旦发电机熔化，加密铸造厂及其秘密将丢失永远。我们必须建立强大的防御，充分利用有限的时间，在时间耗尽之前制造尽可能多的传奇加密装备。",li,QuestScriptDef/QuestScriptDef.xml,def
+VQE_Cryptoforge_Chapter4.questNameRules.rulesStrings.0,questName->传奇的加密铸造,li,QuestScriptDef/QuestScriptDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.0,r_weapon_name(p=3)->[norseNoun][norseVerber],li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.1,r_weapon_name(p=2)->[norseBeginSyl][norseMiddleSyl][norseEndSyl],li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.2,r_weapon_name(p=1)->[norseBeginSyl][norseMiddleSyl][norseMiddleSyl][norseEndSyl],li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.3,r_weapon_name(p=1)->[norseBeginSyl][norseEndSyl],li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.4,r_weapon_name(p=1)->[NorseGod],li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.5,r_weapon_name(p=1)->[norseAnimal],li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.6,norseAnimal->Fenrir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.7,norseAnimal->Jörmungandr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.8,norseAnimal->Hrafn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.9,norseAnimal->Ulv,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.10,norseAnimal->Dreki,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.11,norseAnimal->Alvitr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.12,norseAnimal->Arvakr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.13,norseAnimal->Baldfaxi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.14,norseAnimal->Blodughófi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.15,norseAnimal->Bran,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.16,norseAnimal->Bruni,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.17,norseAnimal->Dainsleif,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.6,norseAnimal->芬里尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.7,norseAnimal->耶梦加德,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.8,norseAnimal->乌鸦,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.9,norseAnimal->狼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.10,norseAnimal->龙,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.11,norseAnimal->阿尔维特尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.12,norseAnimal->阿瓦克,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.13,norseAnimal->鲍德法西,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.14,北欧动物->Blodghófi,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.15,norseAnimal->麸皮,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.16,norseAnimal->布鲁尼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.17,norseAnimal->戴恩斯莱夫,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.18,norseAnimal->Dökkálfr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.19,norseAnimal->Dyrfjall,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.20,norseAnimal->Eikþyrnir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.21,norseAnimal->Fafnir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.22,norseAnimal->Fenrisson,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.23,norseAnimal->Fjalar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.24,norseAnimal->Flóki,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.25,norseAnimal->Galar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.26,norseAnimal->Garmr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.27,norseAnimal->Gullinbursti,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.28,norseAnimal->Gyllir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.29,norseAnimal->Hafgufa,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.30,norseAnimal->Hati,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.31,norseAnimal->Haugvígr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.32,norseAnimal->Hjalmþér,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.33,norseAnimal->Hrafnblod,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.34,norseAnimal->Hrimfaxi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.35,norseAnimal->Hróðvitnir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.36,norseAnimal->Íssvín,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.37,norseAnimal->Járnbjörn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.38,norseAnimal->Jörundr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.39,norseAnimal->Klakahrafn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.40,norseAnimal->Loddfáfnir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.41,norseAnimal->Miðgarðsormr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.42,norseAnimal->Móðgudr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.43,norseAnimal->Naglfari,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.44,norseAnimal->Narfi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.45,norseAnimal->Skaði’s Fang,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.46,norseAnimal->Skaldbjörn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.47,norseAnimal->Sköll,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.48,norseAnimal->Stórrormr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.49,norseAnimal->Surtr’s Claw,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.50,norseAnimal->Vánagandr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.51,norseNoun->saga,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.52,norseNoun->skald,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.53,norseNoun->blod,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.54,norseNoun->drapa,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.55,norseNoun->brynja,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.56,norseNoun->skjold,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.57,norseNoun->storm,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.58,norseNoun->hrafn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.59,norseNoun->skugga,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.19,norseAnimal->迪尔菲尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.20,norseAnimal->橡子,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.21,norseAnimal->法夫纳,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.22,norseAnimal->芬里森,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.23,norseAnimal->讨论,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.24,norseAnimal->复杂,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.25,norseAnimal->疾病,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.26,norseAnimal->加姆,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.27,norseAnimal->金刷,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.28,norseAnimal->吉利尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.29,norseAnimal->哈夫古法,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.30,norseAnimal->心,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.31,norseAnimal->豪格维格,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.32,norseAnimal->哈尔梅尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.33,norseAnimal->赫拉夫布洛德,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.34,norseAnimal->赫里姆法西,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.35,norseAnimal->受伤的证人,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.36,norseAnimal->冰猪,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.37,norseAnimal->亚恩比约恩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.38,norseAnimal->杰伦德,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.39,norseAnimal->克拉卡赫拉芬,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.40,norseAnimal->拟人化的动物角色，具有人的个性与特点。的猫头鹰,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.41,norseAnimal->米德加多姆,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.42,norseAnimal->莫兹古德,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.43,norseAnimal->纳格法里,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.44,norseAnimal->纳尔菲,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.45,norseAnimal->斯卡迪的尖牙,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.46,norseAnimal->烫伤熊,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.47,norseAnimal->冲洗,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.48,norseAnimal->风暴r,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.49,norseAnimal->苏尔特之爪,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.50,norseAnimal->瓦纳甘德,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.51,norseNoun->传奇,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.52,norseNoun->秃头,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.53,norseNoun->血,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.54,norseNoun->德拉帕,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.55,norseNoun->盔甲,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.56,norseNoun->护盾,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.57,norseNoun->风暴,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.58,norseNoun->乌鸦,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.59,norseNoun->阴影,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.60,norseNoun->vargr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.61,norseNoun->jotunn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.62,norseNoun->nid,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.63,norseNoun->aska,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.64,norseNoun->blod,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.65,norseNoun->brandr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.66,norseNoun->brynja,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.67,norseNoun->dauði,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.68,norseNoun->drepa,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.69,norseNoun->drengr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.70,norseNoun->dómi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.71,norseNoun->eldur,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.72,norseNoun->fen,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.73,norseNoun->fjall,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.74,norseNoun->flokkr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.75,norseNoun->frysta,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.61,norseNoun->乔顿,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.62,norseNoun->不是,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.63,norseNoun->来源,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.64,norseNoun->血,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.65,norseNoun->品牌,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.66,norseNoun->盔甲,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.67,norseNoun->死亡,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.68,norseNoun->杀死,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.69,norseNoun->男孩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.70,norseNoun->判断,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.71,norseNoun->火灾,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.72,norseNoun->分,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.73,norseNoun->山,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.74,norseNoun->类别,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.75,norseNoun->冻结,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.76,norseNoun->galdr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.77,norseNoun->gjöll,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.78,norseNoun->grið,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.77,norseNoun->炉渣,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.78,norseNoun->网格,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.79,norseNoun->gunnr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.80,norseNoun->hati,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.80,norseNoun->心,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.81,norseNoun->helgrindr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.82,norseNoun->hrafn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.83,norseNoun->hríð,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.84,norseNoun->íss,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.85,norseNoun->járn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.86,norseNoun->jötunn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.87,norseNoun->knifr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.88,norseNoun->kráka,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.89,norseNoun->laguz,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.90,norseNoun->ljós,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.82,norseNoun->乌鸦,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.83,norseNoun->时间,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.84,norseNoun->冰,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.85,norseNoun->铁,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.86,norseNoun->马槽,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.87,norseNoun->刀,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.88,norseNoun->乌鸦,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.89,norseNoun->拉古兹,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.90,norseNoun->光,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.91,norseNoun->myrkr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.92,norseNoun->níð,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.92,norseNoun->需要,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.93,norseNoun->ormr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.94,norseNoun->ráð,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.95,norseNoun->reið,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.96,norseNoun->rún,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.97,norseNoun->skaði,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.98,norseNoun->skjold,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.94,norseNoun->建议,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.95,norseNoun->疯了,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.96,norseNoun->秘密,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.97,norseNoun->损坏,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.98,norseNoun->护盾,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.99,norseNoun->sorg,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.100,norseNoun->stormr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.101,norseNoun->úlfur,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.102,norseNoun->vápn,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.100,norseNoun->风暴,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.101,norseNoun->狼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.102,norseNoun->武器,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.103,norseVerber->smidr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.104,norseVerber->drengr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.105,norseVerber->bani,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.106,norseVerber->riva,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.107,norseVerber->falla,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.108,norseVerber->knuser,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.109,norseVerber->bryter,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.110,norseVerber->banar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.111,norseVerber->strid,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.112,norseVerber->brenner,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.113,norseVerber->bani,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.114,norseVerber->brjótr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.115,norseVerber->brennir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.116,norseVerber->drengr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.117,norseVerber->dreper,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.118,norseVerber->fari,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.104,norseVerber->男孩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.105,norseVerber->巴尼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.106,norseVerber->里瓦,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.107,norseVerber->失败,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.108,norseVerber->粉碎,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.109,norseVerber->开关,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.110,norseVerber->巴纳尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.111,norseVerber->战斗,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.112,norseVerber->布伦纳,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.113,norseVerber->巴尼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.114,norseVerber->中断,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.115,norseVerber->烧伤,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.116,norseVerber->男孩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.117,挪威语动词->杀死,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.118,norseVerber->法里,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.119,norseVerber->fjǫrga,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.120,norseVerber->fornleif,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.121,norseVerber->fǫrumaðr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.122,norseVerber->glöttr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.123,norseVerber->griðníðingr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.124,norseVerber->grimmir,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.120,norseVerber->考古学,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.121,norseVerber->前任,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.122,norseVerber->格洛特,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.123,norseVerber->grindniðingr,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.124,norseVerber->残酷,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.125,norseVerber->hǫggvar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.126,norseVerber->hrjóðr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.127,norseVerber->hugprúðr,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.126,挪威动词->恐怖,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.127,norseVerber->太棒了,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.128,norseVerber->jǫtunnbani,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.129,norseVerber->kviðr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.130,norseVerber->lýstr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.131,norseVerber->móðníðingr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.132,norseVerber->níðingr,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.129,norseVerber->腹部,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.130,norseVerber->插图,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.131,norseVerber->羞辱,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.132,norseVerber->退化,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.133,norseVerber->rífr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.134,norseVerber->róttari,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.135,norseVerber->runari,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.136,norseVerber->sigrverðugr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.137,norseVerber->skelfir,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.134,norseVerber->rooter,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.135,norseVerber->鲁纳里,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.136,norseVerber->胜利,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.137,norseVerber->恐慌,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.138,norseVerber->skǫglar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.139,norseVerber->sleggja,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.140,norseVerber->sveigir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.141,norseVerber->tveggjar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.142,norseVerber->týrstríðandi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.143,norseVerber->vargur,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.144,norseVerber->vegrandi,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.139,norseVerber->命中,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.140,norseVerber->曲线,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.141,norseVerber->两个,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.142,norseVerber->斗牛,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.143,norseVerber->狼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.144,norseVerber->维格兰迪,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.145,norseVerber->verndrengr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.146,norseVerber->vígr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.147,norseVerber->víkingr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.148,norseVerber->vinfári,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.146,norseVerber->维格,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.147,norseVerber->维京人,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.148,norseVerber->友好船,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.149,norseVerber->vǫrn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.150,norseVerber->yrkjandi,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.150,norseVerber->压倒性,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.151,norseVerber->ǫrr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.152,NorseGod->Odin,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.153,NorseGod->Thor,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.154,NorseGod->Loki,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.155,NorseGod->Freyr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.156,NorseGod->Freyja,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.157,NorseGod->Baldr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.158,NorseGod->Tyr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.159,NorseGod->Njörðr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.160,NorseGod->Heimdallr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.161,NorseGod->Bragi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.162,NorseGod->Ullr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.163,NorseGod->Vidar,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.164,NorseGod->Höðr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.165,NorseGod->Skadi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.166,NorseGod->Forseti,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.167,NorseGod->Hœnir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.168,NorseGod->Sif,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.169,NorseGod->Ran,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.170,NorseGod->Gefjon,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.171,NorseGod->Nanna,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.172,NorseGod->Sol,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.173,NorseGod->Mani,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.174,NorseGod->Mimir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.175,NorseGod->Hel,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.176,NorseGod->Angrboda,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.177,NorseGod->Fenrir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.178,NorseGod->Jormungandr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.179,NorseGod->Ymir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.180,NorseGod->Surtr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.181,NorseGod->Gullveig,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.182,NorseGod->Modi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.183,NorseGod->Magni,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.184,NorseGod->Vali,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.185,NorseGod->Sigyn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.186,NorseGod->Kvasir,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.187,NorseGod->Hati,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.188,NorseGod->Skoll,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.189,NorseGod->Eir,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.152,NorseGod->奥丁,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.153,NorseGod->雷神,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.154,NorseGod->洛基,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.155,NorseGod->弗雷尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.156,NorseGod->芙蕾雅,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.157,NorseGod->巴尔德尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.158,NorseGod->塔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.159,NorseGod->尼约杜尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.160,NorseGod->海姆达尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.161,NorseGod->布拉吉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.162,NorseGod->乌尔勒,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.163,NorseGod->维达尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.164,NorseGod->霍德尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.165,NorseGod->斯卡迪,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.166,NorseGod->主席,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.167,NorseGod->赫尼尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.168,NorseGod->西芙,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.169,NorseGod->冉,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.170,NorseGod->吉菲容,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.171,NorseGod->南娜,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.172,NorseGod->索尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.173,NorseGod->玛尼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.174,NorseGod->密米尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.175,NorseGod->哎呀,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.176,NorseGod->安格尔博达,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.177,NorseGod->芬里尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.178,NorseGod->耶梦加得,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.179,NorseGod->尤弥尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.180,NorseGod->苏尔特尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.181,NorseGod->金酊剂,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.182,NorseGod->方法,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.183,NorseGod->麦格尼,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.184,NorseGod->瓦利,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.185,NorseGod->摆动,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.186,NorseGod->克瓦西尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.187,NorseGod->心,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.188,NorseGod->学校,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.189,NorseGod->艾尔,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.190,NorseGod->Jord,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.191,NorseGod->Narfi,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.191,NorseGod->纳尔菲,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.192,norseBeginSyl->hjal,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.193,norseBeginSyl->val,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.193,norseBeginSyl->值,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.194,norseBeginSyl->ulf,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.195,norseBeginSyl->grim,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.196,norseBeginSyl->ragn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.197,norseBeginSyl->thrym,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.198,norseBeginSyl->skol,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.199,norseBeginSyl->havi,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.200,norseBeginSyl->bjorn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.201,norseBeginSyl->gunn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.202,norseBeginSyl->surt,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.203,norseBeginSyl->frost,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.195,norseBeginSyl->严峻,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.196,norseBeginSyl->抹布,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.197,norseBeginSyl->重,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.198,norseBeginSyl->斯科尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.199,norseBeginSyl->哈维,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.200,norseBeginSyl->比约恩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.201,norseBeginSyl->冈恩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.202,norseBeginSyl->排序,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.203,norseBeginSyl->霜冻,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.204,norseMiddleSyl->var,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.205,norseMiddleSyl->brim,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.206,norseMiddleSyl->jarn,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.205,norseMiddleSyl->边缘,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.206,norseMiddleSyl->罐子,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.207,norseMiddleSyl->hraf,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.208,norseMiddleSyl->tyr,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.209,norseMiddleSyl->strid,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.210,norseMiddleSyl->hell,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.208,norseMiddleSyl->塔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.209,norseMiddleSyl->战斗,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.210,norseMiddleSyl->地狱,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.211,norseMiddleSyl->varg,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.212,norseMiddleSyl->bjorn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.213,norseMiddleSyl->frid,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.214,norseMiddleSyl->skel,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.212,norseMiddleSyl->比约恩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.213,norseMiddleSyl->和平,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.214,norseMiddleSyl->规模,li,RulePackDef/RulePackDef.xml,def
 NamerWeaponCryptoNorse.rulePack.rulesStrings.215,norseEndSyl->ulf,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.216,norseEndSyl->skel,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.217,norseEndSyl->grim,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.218,norseEndSyl->son,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.219,norseEndSyl->val,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.220,norseEndSyl->hild,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.221,norseEndSyl->gald,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.222,norseEndSyl->thal,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.223,norseEndSyl->heim,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.224,norseEndSyl->bjorn,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.225,norseEndSyl->jord,li,RulePackDef/RulePackDef.xml,def
-NamerWeaponCryptoNorse.rulePack.rulesStrings.226,norseEndSyl->thrym,li,RulePackDef/RulePackDef.xml,def
-VQE_IceCrawler.label,ice crawler,label,ThingDef/ThingDef.xml,def
-VQE_IceCrawler.description,"A medium-sized bioengineered insectoid adapted for extreme cold. In frigid temperatures, razor-sharp blades emerge from its limbs, turning it into a swift and deadly predator. However, when exposed to warmth, the blades retract, and the creature becomes sluggish, its movements slow and cumbersome. Highly dangerous in icy environments but far less threatening when overheated.",description,ThingDef/ThingDef.xml,def
-VQE_IceCrawler.tools.0.label,head claw,label,ThingDef/ThingDef.xml,def
-VQE_IceCrawler.tools.1.label,head,label,ThingDef/ThingDef.xml,def
-VQE_Megamidge.label,megamidge,label,ThingDef/ThingDef.xml,def
-VQE_Megamidge.description,"Not actually a midge, the megamidge is a genetically-engineered giant insectoid adapted for extreme cold. In freezing temperatures, deadly cryogenic blades extend from its limbs, allowing it to deliver devastating slashes that inflict deep wounds and crippling crypto slowdown. However, when exposed to warmth, its blades retract, and it becomes sluggish and far less dangerous. Agile and lethal in the cold, but vulnerable in heat.",description,ThingDef/ThingDef.xml,def
-VQE_Megamidge.tools.0.label,head,label,ThingDef/ThingDef.xml,def
-VQE_Guilt.stages.0.description,I keep thinking about what happened. Maybe I could have done something differently.,description,ThoughtDef/ThoughtDef.xml,def
-VQE_Guilt.stages.1.description,"The weight of my past decisions is sinking in. I feel uneasy, like I failed those who counted on me.",description,ThoughtDef/ThoughtDef.xml,def
-VQE_Guilt.stages.2.description,"I should have done more. Their voices echo in my mind, reminding me of what I’ve lost.",description,ThoughtDef/ThoughtDef.xml,def
-VQE_Guilt.stages.3.description,"Every moment, I feel the burden of my failure. It’s like a sickness, gnawing away at me.",description,ThoughtDef/ThoughtDef.xml,def
-VQE_Guilt.stages.4.description,I can barely function under the weight of my grief. I see their faces in every shadow.,description,ThoughtDef/ThoughtDef.xml,def
-VQE_Guilt.stages.5.description,"There’s no escape from this agony. I am the last, and I don't deserve to be.",description,ThoughtDef/ThoughtDef.xml,def
-VQE_Loot.label,scavenge objects,label,WorkGiverDef/WorkGiverDef.xml,def
-VQE_Loot.verb,scavenge,verb,WorkGiverDef/WorkGiverDef.xml,def
-VQE_Loot.gerund,scavenging,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VQE_StudyBlueprints.label,study blueprints,label,WorkGiverDef/WorkGiverDef.xml,def
-VQE_StudyBlueprints.verb,study,verb,WorkGiverDef/WorkGiverDef.xml,def
-VQE_StudyBlueprints.gerund,studying,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VQE_InitiateScan.label,scan,label,WorkGiverDef/WorkGiverDef.xml,def
-VQE_InitiateScan.verb,scan,verb,WorkGiverDef/WorkGiverDef.xml,def
-VQE_InitiateScan.gerund,scanning,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VQE_RestartGenerator.label,restart,label,WorkGiverDef/WorkGiverDef.xml,def
-VQE_RestartGenerator.verb,restart,verb,WorkGiverDef/WorkGiverDef.xml,def
-VQE_RestartGenerator.gerund,restarting,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VQE_FightCryptofreeze.label,fight cryptofreeze,label,WorkGiverDef/WorkGiverDef.xml,def
-VQE_FightCryptofreeze.verb,extinguish,verb,WorkGiverDef/WorkGiverDef.xml,def
-VQE_FightCryptofreeze.gerund,extinguishing,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VQE_DoBillsCryptoforge.label,work at cryptoforge,label,WorkGiverDef/WorkGiverDef.xml,def
-VQE_DoBillsCryptoforge.verb,work,verb,WorkGiverDef/WorkGiverDef.xml,def
-VQE_DoBillsCryptoforge.gerund,working at,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VQE_ChildhoodLegendaryBlacksmith.title,child of the forge,title,BackstoryDef/BackstoryDef.xml,def
-VQE_ChildhoodLegendaryBlacksmith.titleShort,forgeborn,titleShort,BackstoryDef/BackstoryDef.xml,def
-VQE_ChildhoodLegendaryBlacksmith.description,"Born beneath the towering chimneys of the Grand Forge, [PAWN_nameDef] grew up with fire and steel as [PAWN_possessive] only companions. While others played, [PAWN_pronoun] watched the master smiths shape metal into weapons of legend. By the time [PAWN_pronoun] could walk, [PAWN_pronoun] had learned the weight of a hammer. By the time [PAWN_pronoun] could read, [PAWN_pronoun] had memorized the blueprints of masterwork armor. Elders whispered that [PAWN_nameDef] was destined to craft wonders beyond imagination, a future shaped by the ringing of steel on anvil.",description,BackstoryDef/BackstoryDef.xml,def
-VQE_LegendaryBlacksmithAdulthood.title,legendary blacksmith,title,BackstoryDef/BackstoryDef.xml,def
-VQE_LegendaryBlacksmithAdulthood.titleShort,legendary smith,titleShort,BackstoryDef/BackstoryDef.xml,def
-VQE_LegendaryBlacksmithAdulthood.description,"[PAWN_nameDef] was the last of [PAWN_possessive] kind, the final master of an art lost to time. In a world where steel had become obsolete, [PAWN_pronoun] forged weapons that could cut through plasteel and armor that could withstand railgun fire. Every strike of [PAWN_possessive] hammer wrote history in tempered alloys, cryptofused plating, and weapons that defied physics itself. But when [PAWN_possessive] ship fell, the forges cooled and the secrets of the craft faded into legend. Now, wandering among the ruins of [PAWN_possessive] past, [PAWN_pronoun] carries the weight of a lost age, the guilt of being the last one.",description,BackstoryDef/BackstoryDef.xml,def
-VGE_ExtinguishCryptofreezeNearby.reportString,extinguishing cryptofreeze nearby.,reportString,JobDef/JobDef.xml,def
-VGE_ExtinguishSelfCryptofreeze.reportString,extinguishing self.,reportString,JobDef/JobDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.216,norseEndSyl->规模,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.217,norseEndSyl->严峻,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.218,norseEndSyl->儿子,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.219,norseEndSyl->值,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.220,norseEndSyl->希尔德,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.221,norseEndSyl->金,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.222,norseEndSyl->塔尔,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.223,norseEndSyl->首页,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.224,norseEndSyl->比约恩,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.225,norseEndSyl->土地,li,RulePackDef/RulePackDef.xml,def
+NamerWeaponCryptoNorse.rulePack.rulesStrings.226,norseEndSyl->重,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.0,damage_source->[cryptofreeze] 冻结,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.1,cryptofreeze(p=3)->加密冻结,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.2,cryptofreeze(p=3)->加密冻结,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.3,cryptofreeze(p=3)->加密冻结,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.4,cryptofreeze->寒流,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.5,cryptofreeze->一阵寒意,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.6,cryptofreeze->霜冻风暴,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.7,damaged_present->冻结,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.8,damaged_present->麻木,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.9,damaged_present->刺骨的寒冷,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.10,damaged_present->结霜,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.11,destroyed_present->破碎,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.12,destroyed_present->结晶,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.13,destroyed_present->霜冻,li,RulePackDef/RulePackDef.xml,def
+VQE_DamageEvent_CryptoFreeze.rulePack.rulesStrings.14,destroyed_present->用冰包裹,li,RulePackDef/RulePackDef.xml,def
+VQE_HeroFemaleNames.rulePack.rulesStrings.0,r_first_name->[HeroNameFirstFemale],li,RulePackDef/RulePackDef.xml,def
+VQE_HeroLastNames.rulePack.rulesStrings.0,r_last_name->[HeroNameLast],li,RulePackDef/RulePackDef.xml,def
+VQE_HeroMaleNames.rulePack.rulesStrings.0,r_first_name->[HeroNameFirstMale],li,RulePackDef/RulePackDef.xml,def
+VQE_CryptoforgeChapter1Site.description,一个古老的扫描站点，用于定位 Cryptoforge。,VQE_CryptoforgeChapter1Site.description,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter1Site.label,cryptoforge 扫描站点,VQE_CryptoforgeChapter1Site.label,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter2Site.description,Cryptoforge 船尾的坠机现场，包含该船的黑匣子。,VQE_CryptoforgeChapter2Site.description,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter2Site.label,Cryptoforge 船尾残骸,VQE_CryptoforgeChapter2Site.label,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter3Site.description,Cryptoforge 船头的坠毁地点，包含该船的黑匣子。,VQE_CryptoforgeChapter3Site.description,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter3Site.label,Cryptoforge弓残骸,VQE_CryptoforgeChapter3Site.label,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter4Site.description,传说中的 Cryptoforge 的坠机地点，这是一个古老的超技术车间。,VQE_CryptoforgeChapter4Site.description,SitePartDef/SitePartDef.xml,def
+VQE_CryptoforgeChapter4Site.label,传奇的加密铸造厂,VQE_CryptoforgeChapter4Site.label,SitePartDef/SitePartDef.xml,def
+VQE_AncientCarpet.description,一张古老的、破烂的地毯。,VQE_AncientCarpet.description,TerrainDef/TerrainDef.xml,def
+VQE_AncientCarpet.label,古代地毯,VQE_AncientCarpet.label,TerrainDef/TerrainDef.xml,def
+VQE_AncientFrozenHullTile.description,一艘巨大航天器的古老冰冻船体瓦片。,VQE_AncientFrozenHullTile.description,TerrainDef/TerrainDef.xml,def
+VQE_AncientFrozenHullTile.label,古代冰冻船体瓦片,VQE_AncientFrozenHullTile.label,TerrainDef/TerrainDef.xml,def
+VQE_AncientHullTile.description,巨型宇宙飞船的古老船体瓦片。,VQE_AncientHullTile.description,TerrainDef/TerrainDef.xml,def
+VQE_AncientHullTile.label,古代船体瓦片,VQE_AncientHullTile.label,TerrainDef/TerrainDef.xml,def
+VQE_AetherPressureTubes.description,一个强化管网络，曾经调节高密度以太冷却剂，使 Cryptoforge 能够以最高效率运行。其背后的技术现已失传。,VQE_AetherPressureTubes.description,ThingDef/ThingDef.xml,def
+VQE_AetherPressureTubes.label,乙醚压力管,VQE_AetherPressureTubes.label,ThingDef/ThingDef.xml,def
+VQE_AncientAirlock.description,一扇经过严格加固的气闸门。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,VQE_AncientAirlock.description,ThingDef/ThingDef.xml,def
+VQE_AncientAirlock.label,古代气闸,VQE_AncientAirlock.label,ThingDef/ThingDef.xml,def
+VQE_AncientAirlock_Large.description,一扇巨大的、经过严格加固的气闸门。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,VQE_AncientAirlock_Large.description,ThingDef/ThingDef.xml,def
+VQE_AncientAirlock_Large.label,古代大气闸,VQE_AncientAirlock_Large.label,ThingDef/ThingDef.xml,def
+VQE_AncientBlackBox.description,一艘船上的黑匣子记录器，里面充满了加密数据。如果有足够的时间，熟练的黑客也许能够提取有关所发生事件的关键信息。,VQE_AncientBlackBox.description,ThingDef/ThingDef.xml,def
+VQE_AncientBlackBox.label,古老的黑匣子,VQE_AncientBlackBox.label,ThingDef/ThingDef.xml,def
+VQE_AncientBlackBox_Off.description,船上的黑匣子记录器。所有重要信息都已经下载完毕，黑匣子只不过是垃圾。,VQE_AncientBlackBox_Off.description,ThingDef/ThingDef.xml,def
+VQE_AncientBlackBox_Off.label,禁用的古代黑匣子,VQE_AncientBlackBox_Off.label,ThingDef/ThingDef.xml,def
+VQE_AncientCryptoforge.description,一个古老的工作台，专为制作先进的加密技术武器和盔甲而设计。它具有复杂的机制和似乎违背传统冶金学的锻造工艺。其中集成的工具和技术超出了现代人的理解，利用了加密的蓝图和精确调整的纳米组装技术。,VQE_AncientCryptoforge.description,ThingDef/ThingDef.xml,def
+VQE_AncientCryptoforge.label,古代密码铸造厂,VQE_AncientCryptoforge.label,ThingDef/ThingDef.xml,def
+VQE_AncientFloorHeater.description,一个大的、过时的地暖器。如果电力恢复，它仍可能提供热量。,VQE_AncientFloorHeater.description,ThingDef/ThingDef.xml,def
+VQE_AncientFloorHeater.label,古代地暖器,VQE_AncientFloorHeater.label,ThingDef/ThingDef.xml,def
+VQE_AncientLandmine.description,一种古老的高爆有效载荷，连接到触发器，在触摸或子弹撞击时引爆。由于它隐藏在周围地形中，因此不能将其放置在与其他陷阱相邻的位置。在触发之前不可能检测到它。,VQE_AncientLandmine.description,ThingDef/ThingDef.xml,def
+VQE_AncientLandmine.label,古代地雷,VQE_AncientLandmine.label,ThingDef/ThingDef.xml,def
+VQE_AncientShieldedTurret.description,一个便携式自动炮塔，前面有一个防弹盾。大量使用后需要钢材来翻新其枪管。损坏时可能会爆炸。它的愚蠢的人工智能大脑无法直接控制，所以要小心友军火力。防弹盾能够偏转一些射击。,VQE_AncientShieldedTurret.description,ThingDef/ThingDef.xml,def
+VQE_AncientShieldedTurret.label,古代屏蔽炮塔,VQE_AncientShieldedTurret.label,ThingDef/ThingDef.xml,def
+VQE_AncientShieldedTurret_Bullet.label,迷你炮塔子弹,VQE_AncientShieldedTurret_Bullet.label,ThingDef/ThingDef.xml,def
+VQE_AncientShieldedTurret_Gun.description,一种安装在炮塔上的简单自动枪。,VQE_AncientShieldedTurret_Gun.description,ThingDef/ThingDef.xml,def
+VQE_AncientShieldedTurret_Gun.label,古代屏蔽炮塔,VQE_AncientShieldedTurret_Gun.label,ThingDef/ThingDef.xml,def
+VQE_AncientShipLandingBeacon.description,一座生锈的船舶着陆灯塔，仍然闪烁着古老的、失效的信号。没有船会回应。,VQE_AncientShipLandingBeacon.description,ThingDef/ThingDef.xml,def
+VQE_AncientShipLandingBeacon.label,古代船舶登陆航标,VQE_AncientShipLandingBeacon.label,ThingDef/ThingDef.xml,def
+VQE_AncientSpacerAutocannon.description,一门古老的自动炮，专为舰对舰作战而设计。它看起来仍然有效。其大口径 炮弹 在相当大的范围内造成严重伤害。,VQE_AncientSpacerAutocannon.description,ThingDef/ThingDef.xml,def
+VQE_AncientSpacerAutocannon.label,古代间隔器自动炮,VQE_AncientSpacerAutocannon.label,ThingDef/ThingDef.xml,def
+VQE_AncientSpacerAutocannon_Bullet.label,古代间隔物自动炮 炮弹,VQE_AncientSpacerAutocannon_Bullet.label,ThingDef/ThingDef.xml,def
+VQE_AncientSpacerAutocannon_Gun.description,全部。,VQE_AncientSpacerAutocannon_Gun.description,ThingDef/ThingDef.xml,def
+VQE_AncientSpacerAutocannon_Gun.label,古代间隔器自动炮,VQE_AncientSpacerAutocannon_Gun.label,ThingDef/ThingDef.xml,def
+VQE_AncientTransmitterBeacon.description,一个早已失效的传输信标。任何有价值的组成部分早已被删除。,VQE_AncientTransmitterBeacon.description,ThingDef/ThingDef.xml,def
+VQE_AncientTransmitterBeacon.label,古代发射信标,VQE_AncientTransmitterBeacon.label,ThingDef/ThingDef.xml,def
+VQE_AncientWargamingTable.description,一张古老的、略带生锈的坚固桌子，专为战略性微型战争游戏而设计，具有宽敞的表面，可显示地形、军队和作战计划。规则所要求的外交训练社交技能。,VQE_AncientWargamingTable.description,ThingDef/ThingDef.xml,def
+VQE_AncientWargamingTable.label,古代兵棋推演桌,VQE_AncientWargamingTable.label,ThingDef/ThingDef.xml,def
+VQE_Apparel_CryptoHeavyHelmet.description,重型、高性能头盔，配有嵌入式 HUD 系统和诊断显示器。据推测，在机械人战争期间，失落已久或先进文明的突击队员会在执行打击任务之前佩戴这顶头盔。头盔本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,VQE_Apparel_CryptoHeavyHelmet.description,ThingDef/ThingDef.xml,def
+VQE_Apparel_CryptoHeavyHelmet.label,重型加密头盔,VQE_Apparel_CryptoHeavyHelmet.label,ThingDef/ThingDef.xml,def
+VQE_Apparel_CryptoLightHelmet.description,一种低功率头盔，带有未知但极其耐用的布质兜帽。据推测，在机械战争期间执行侦察任务之前，失落已久或先进文明的侦察兵会佩戴这顶头盔。头盔本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,VQE_Apparel_CryptoLightHelmet.description,ThingDef/ThingDef.xml,def
+VQE_Apparel_CryptoLightHelmet.label,加密头盔,VQE_Apparel_CryptoLightHelmet.label,ThingDef/ThingDef.xml,def
+VQE_BlueprintsBench.description,一张旧长凳上覆盖着原始的蓝图。研究它们可以提供难得的制作灵感。,VQE_BlueprintsBench.description,ThingDef/ThingDef.xml,def
+VQE_BlueprintsBench.label,古代蓝图长凳,VQE_BlueprintsBench.label,ThingDef/ThingDef.xml,def
+VQE_Bullet_Cryptobolter.label,加密爆弹,VQE_Bullet_Cryptobolter.label,ThingDef/ThingDef.xml,def
+VQE_BustedShieldedTurret.description,一座破旧的炮塔，配备有自己的防弹盾，能够偏转一些炮弹。现在，它只不过是废金属而已。,VQE_BustedShieldedTurret.description,ThingDef/ThingDef.xml,def
+VQE_BustedShieldedTurret.label,损坏的防护炮塔,VQE_BustedShieldedTurret.label,ThingDef/ThingDef.xml,def
+VQE_BustedSpacerAutocannon.description,一门古老的自动炮，专为舰对舰作战而设计。它的枪管被打碎，瞄准系统也被炸毁。,VQE_BustedSpacerAutocannon.description,ThingDef/ThingDef.xml,def
+VQE_BustedSpacerAutocannon.label,损坏的间隔器自动炮,VQE_BustedSpacerAutocannon.label,ThingDef/ThingDef.xml,def
+VQE_CryptoAncientTerminal.description,一种古老的计算机终端。它已断电，或者根本无法工作。,VQE_CryptoAncientTerminal.description,ThingDef/ThingDef.xml,def
+VQE_CryptoAncientTerminal.label,古代码头,VQE_CryptoAncientTerminal.label,ThingDef/ThingDef.xml,def
+VQE_CryptoAncientTerminalBank.description,一套古老的计算机终端。它已断电，或者根本无法工作。,VQE_CryptoAncientTerminalBank.description,ThingDef/ThingDef.xml,def
+VQE_CryptoAncientTerminalBank.label,古代码头银行,VQE_CryptoAncientTerminalBank.label,ThingDef/ThingDef.xml,def
+VQE_CryptoArmor.description,低功率的塑料甲壳装甲，披着一条未知但极其耐用的布带，固定在肩膀上，装甲发出低沉的电流嗡嗡声，摸起来很光滑触摸。电源本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,VQE_CryptoArmor.description,ThingDef/ThingDef.xml,def
+VQE_CryptoArmor.label,加密盔甲,VQE_CryptoArmor.label,ThingDef/ThingDef.xml,def
+VQE_CryptoHeavyArmor.description,厚重、高能的塑料板甲，附有未知但极其耐用的布罩，盔甲发出低沉的电流嗡嗡声，并且触摸感觉光滑。电源本身采用嵌入式加密盒技术，并将利用停滞效应来减缓出血。,VQE_CryptoHeavyArmor.description,ThingDef/ThingDef.xml,def
+VQE_CryptoHeavyArmor.label,重型加密装甲,VQE_CryptoHeavyArmor.label,ThingDef/ThingDef.xml,def
+VQE_CryptoInfusionCoils.description,这些线圈曾经引导加密的能量脉冲来提炼和增强加密技术材料。如果没有工作电源，它们就只是错综复杂、无用的遗物。,VQE_CryptoInfusionCoils.description,ThingDef/ThingDef.xml,def
+VQE_CryptoInfusionCoils.label,加密输液线圈,VQE_CryptoInfusionCoils.label,ThingDef/ThingDef.xml,def
+VQE_CryptoSpark.label,加密火花,VQE_CryptoSpark.label,ThingDef/ThingDef.xml,def
+VQE_Cryptofreeze.label,加密冻结,VQE_Cryptofreeze.label,ThingDef/ThingDef.xml,def
+VQE_CryptofusionCoil.description,一个将加密燃料转化为电力的小线圈。尽管年代久远，但它仍然以最低容量运行。,VQE_CryptofusionCoil.description,ThingDef/ThingDef.xml,def
+VQE_CryptofusionCoil.label,密码融合线圈,VQE_CryptofusionCoil.label,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull1x1Left.description,Cryptoforge 船的外部船体的碎片。,VQE_CryptoshipHull1x1Left.description,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull1x1Left.label,加密船船体,VQE_CryptoshipHull1x1Left.label,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull1x1Right.description,Cryptoforge 船的外部船体的碎片。,VQE_CryptoshipHull1x1Right.description,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull1x1Right.label,加密船船体,VQE_CryptoshipHull1x1Right.label,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull2x1Left.description,Cryptoforge 船的外部船体的碎片。,VQE_CryptoshipHull2x1Left.description,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull2x1Left.label,加密船船体,VQE_CryptoshipHull2x1Left.label,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull2x1Right.description,Cryptoforge 船的外部船体的碎片。,VQE_CryptoshipHull2x1Right.description,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull2x1Right.label,加密船船体,VQE_CryptoshipHull2x1Right.label,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull3x1Left.description,Cryptoforge 船的外部船体的碎片。,VQE_CryptoshipHull3x1Left.description,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull3x1Left.label,加密船船体,VQE_CryptoshipHull3x1Left.label,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull3x1Right.description,Cryptoforge 船的外部船体的碎片。,VQE_CryptoshipHull3x1Right.description,ThingDef/ThingDef.xml,def
+VQE_CryptoshipHull3x1Right.label,加密船船体,VQE_CryptoshipHull3x1Right.label,ThingDef/ThingDef.xml,def
+VQE_CryptotechPrototypeBench.description,用于设计和迭代新的加密技术蓝图的专用工作台。蓝图和原型中仔细记录的试验和错误是绑住的，可以大大加快在 cryptoforge 上完成的工作。,VQE_CryptotechPrototypeBench.description,ThingDef/ThingDef.xml,def
+VQE_CryptotechPrototypeBench.label,加密技术原型台,VQE_CryptotechPrototypeBench.label,ThingDef/ThingDef.xml,def
+VQE_EmptyBlueprintsBench.description,一堆褪色且难以辨认的设计图。他们曾经拥有的任何知识早已消失。,VQE_EmptyBlueprintsBench.description,ThingDef/ThingDef.xml,def
+VQE_EmptyBlueprintsBench.label,无用的蓝图长凳,VQE_EmptyBlueprintsBench.label,ThingDef/ThingDef.xml,def
+VQE_EmptyFrozenCrate.description,一个空的板条箱，生锈了，冻得硬邦邦的。其内容早已不复存在。,VQE_EmptyFrozenCrate.description,ThingDef/ThingDef.xml,def
+VQE_EmptyFrozenCrate.label,空冷冻箱,VQE_EmptyFrozenCrate.label,ThingDef/ThingDef.xml,def
+VQE_EmptyFrozenCrate_Small.description,一个结霜的盒子，里面曾经装过一些值钱的东西。现在，它只是垃圾。,VQE_EmptyFrozenCrate_Small.description,ThingDef/ThingDef.xml,def
+VQE_EmptyFrozenCrate_Small.label,冷冻盒,VQE_EmptyFrozenCrate_Small.label,ThingDef/ThingDef.xml,def
+VQE_ForcedAncientAirlock.description,一扇经过严格加固的气闸门。它已强制打开，无法再次关闭。,VQE_ForcedAncientAirlock.description,ThingDef/ThingDef.xml,def
+VQE_ForcedAncientAirlock.label,被迫古代气闸,VQE_ForcedAncientAirlock.label,ThingDef/ThingDef.xml,def
+VQE_ForcedAncientAirlock_Large.description,一扇经过严格加固的大型气闸门。它已强制打开，无法再次关闭。,VQE_ForcedAncientAirlock_Large.description,ThingDef/ThingDef.xml,def
+VQE_ForcedAncientAirlock_Large.label,被迫古代大型气闸,VQE_ForcedAncientAirlock_Large.label,ThingDef/ThingDef.xml,def
+VQE_FragileFrozenShipHull.description,无法逾越的船体墙。碰撞造成的裂缝和损坏使其被毁坏。能撑起屋顶。,VQE_FragileFrozenShipHull.description,ThingDef/ThingDef.xml,def
+VQE_FragileFrozenShipHull.label,脆弱的冰冻船体,VQE_FragileFrozenShipHull.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCapacitor.description,一个小型的、被霜覆盖的能量电容器。它不再保留任何残余电荷。,VQE_FrozenCapacitor.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCapacitor.label,冷冻电容器,VQE_FrozenCapacitor.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCapacitorLarge.description,一个巨大的、被霜覆盖的能量电容器。它不再保留任何残余电荷。,VQE_FrozenCapacitorLarge.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCapacitorLarge.label,大型冷冻电容器,VQE_FrozenCapacitorLarge.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCentipede.description,"含有蜈蚣的冷冻壳。
+
+长期休眠的机械体可以被包裹在冰中，保存多年。虽然一动不动，但它们仍然保持警惕，扫描着动静。任何干扰，例如脚步声、爆炸或移动的冰，都可能引发突然重启，粉碎它们冰冻的外壳。附近的冰冻机械人可能会齐声醒来。",VQE_FrozenCentipede.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCentipede.label,冷冻蜈蚣,VQE_FrozenCentipede.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCrateOfMedicine.description,装有医疗用品的冷冻板条箱。零度以下的气温使它们保存完好。,VQE_FrozenCrateOfMedicine.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCrateOfMedicine.label,冷冻药品箱,VQE_FrozenCrateOfMedicine.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCrateOfRations.description,一个装满生存口粮的补给箱，在残骸中被速冻。里面的食物应该还是可以吃的。,VQE_FrozenCrateOfRations.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCrateOfRations.label,冷冻口粮箱,VQE_FrozenCrateOfRations.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCryptoRailcannon.description,一门被冰包裹的尖端轨道炮。它已被抢救至无用处。,VQE_FrozenCryptoRailcannon.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCryptoRailcannon.label,冷冻加密轨道炮,VQE_FrozenCryptoRailcannon.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCryptogenerator.description,冻结的密码生成器。,VQE_FrozenCryptogenerator.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCryptogenerator.label,冻结密码生成器,VQE_FrozenCryptogenerator.label,ThingDef/ThingDef.xml,def
+VQE_FrozenCryptogenerator_Off.description,一种曾经为加密技术设备提供动力的先进发电机。现在，它带着垂死的能量微弱地嗡嗡作响。它可以重新启动以再次为各个子系统提供电力，但关键部件的永久性损坏将导致发电机变得越来越不稳定，最终引发毁灭性的密码爆炸。,VQE_FrozenCryptogenerator_Off.description,ThingDef/ThingDef.xml,def
+VQE_FrozenCryptogenerator_Off.label,冻结密码生成器,VQE_FrozenCryptogenerator_Off.label,ThingDef/ThingDef.xml,def
+VQE_FrozenEmptyCryptosleepPod.description,一个已打开的旧加密睡眠舱。里面的东西早已不复存在。,VQE_FrozenEmptyCryptosleepPod.description,ThingDef/ThingDef.xml,def
+VQE_FrozenEmptyCryptosleepPod.label,空的古代密码睡眠舱,VQE_FrozenEmptyCryptosleepPod.label,ThingDef/ThingDef.xml,def
+VQE_FrozenFadingCryptosleepPod.description,一个严重损坏的加密睡眠舱，几乎无法正常工作。里面的人还活着，但处于危险之中。,VQE_FrozenFadingCryptosleepPod.description,ThingDef/ThingDef.xml,def
+VQE_FrozenFadingCryptosleepPod.label,褪色的加密睡眠舱,VQE_FrozenFadingCryptosleepPod.label,ThingDef/ThingDef.xml,def
+VQE_FrozenFailedCryptosleepPod.description,一个遭受严重故障的加密睡眠舱。里面的人早已死亡，很可能已经化为尘土。,VQE_FrozenFailedCryptosleepPod.description,ThingDef/ThingDef.xml,def
+VQE_FrozenFailedCryptosleepPod.label,加密睡眠 Pod 失败,VQE_FrozenFailedCryptosleepPod.label,ThingDef/ThingDef.xml,def
+VQE_FrozenFuelTank.description,一个结冰的油箱，当时可能装满了加密燃料，现在已经破裂并空了。,VQE_FrozenFuelTank.description,ThingDef/ThingDef.xml,def
+VQE_FrozenFuelTank.label,冷冻油箱,VQE_FrozenFuelTank.label,ThingDef/ThingDef.xml,def
+VQE_FrozenHive.description,巨大昆虫的蜂巢，由于暴露在加密粒子中而扭曲。如果激活，它会随着时间的推移产生更多的昆虫和蜂巢，以及有价值的昆虫果冻。,VQE_FrozenHive.description,ThingDef/ThingDef.xml,def
+VQE_FrozenHive.label,冰冻蜂巢,VQE_FrozenHive.label,ThingDef/ThingDef.xml,def
+VQE_FrozenLancer.description,"一个包含长枪手的冰冻外壳。
+
+长期休眠的机械体可以被包裹在冰中，保存多年。虽然一动不动，但它们仍然保持警惕，扫描着动静。任何干扰，例如脚步声、爆炸或移动的冰，都可能引发突然重启，粉碎它们冰冻的外壳。附近的冰冻机械人可能会齐声醒来。",VQE_FrozenLancer.description,ThingDef/ThingDef.xml,def
+VQE_FrozenLancer.label,冰冻枪骑兵,VQE_FrozenLancer.label,ThingDef/ThingDef.xml,def
+VQE_FrozenLifeSupport.description,生命维持模块倒塌，系统瘫痪，显示器破碎。没有空气会再次流过它。,VQE_FrozenLifeSupport.description,ThingDef/ThingDef.xml,def
+VQE_FrozenLifeSupport.label,冷冻生命支持,VQE_FrozenLifeSupport.label,ThingDef/ThingDef.xml,def
+VQE_FrozenMachinery.description,一堆古老的机器，由于霜冻和撞击而损坏得无法使用。,VQE_FrozenMachinery.description,ThingDef/ThingDef.xml,def
+VQE_FrozenMachinery.label,冷冻机械,VQE_FrozenMachinery.label,ThingDef/ThingDef.xml,def
+VQE_FrozenMechanoidShell.description,来自被粉碎的机械体的冰冻外壳。它已经被冻结了好几代，有用的成分已经分解。,VQE_FrozenMechanoidShell.description,ThingDef/ThingDef.xml,def
+VQE_FrozenMechanoidShell.label,冷冻机械体 贝壳,VQE_FrozenMechanoidShell.label,ThingDef/ThingDef.xml,def
+VQE_FrozenMinefieldSign.description,一个半埋在冰中的警告标志。上面写着：“危险 - 活跃雷场”，但看不到地雷。,VQE_FrozenMinefieldSign.description,ThingDef/ThingDef.xml,def
+VQE_FrozenMinefieldSign.label,冰冻雷区标志,VQE_FrozenMinefieldSign.label,ThingDef/ThingDef.xml,def
+VQE_FrozenScanningRelay.description,远程扫描中继，带有一些有关重要事件的旧警报。如果启动扫描，就会显示船只失事的位置。启动扫描将产生足够强的能量信号来吸引机械蜂巢。,VQE_FrozenScanningRelay.description,ThingDef/ThingDef.xml,def
+VQE_FrozenScanningRelay.label,冻结扫描继电器,VQE_FrozenScanningRelay.label,ThingDef/ThingDef.xml,def
+VQE_FrozenScanningRelay_Off.description,远程扫描继电器。所有通知和数据都已被删除，只剩下一大堆垃圾。,VQE_FrozenScanningRelay_Off.description,ThingDef/ThingDef.xml,def
+VQE_FrozenScanningRelay_Off.label,禁用冻结扫描继电器,VQE_FrozenScanningRelay_Off.label,ThingDef/ThingDef.xml,def
+VQE_FrozenScyther.description,"一个冷冻的外壳，里面有一把镰刀。
+
+长期休眠的机械体可以被包裹在冰中，保存多年。虽然一动不动，但它们仍然保持警惕，扫描着动静。任何干扰，例如脚步声、爆炸或移动的冰，都可能引发突然重启，粉碎它们冰冻的外壳。附近的冰冻机械人可能会齐声醒来。",VQE_FrozenScyther.description,ThingDef/ThingDef.xml,def
+VQE_FrozenScyther.label,冰冻镰刀,VQE_FrozenScyther.label,ThingDef/ThingDef.xml,def
+VQE_FrozenShipConsole.description,标准船舶控制台，现已冻结且无法使用。,VQE_FrozenShipConsole.description,ThingDef/ThingDef.xml,def
+VQE_FrozenShipConsole.label,冷冻船控制台,VQE_FrozenShipConsole.label,ThingDef/ThingDef.xml,def
+VQE_FrozenShipHull.description,无法逾越、坚不可摧的船体墙。能撑起屋顶。,VQE_FrozenShipHull.description,ThingDef/ThingDef.xml,def
+VQE_FrozenShipHull.label,冰冻的船体,VQE_FrozenShipHull.label,ThingDef/ThingDef.xml,def
+VQE_FrozenSkyripper.description,一架高空战斗机，被冰冻且生锈，无法修复。无论它曾经进行过什么战斗，都早已被遗忘。,VQE_FrozenSkyripper.description,ThingDef/ThingDef.xml,def
+VQE_FrozenSkyripper.label,冰冻的天空撕裂者,VQE_FrozenSkyripper.label,ThingDef/ThingDef.xml,def
+VQE_FrozenSmallShipConsole.description,紧凑型船舶控制面板，现已冻结且无法使用。,VQE_FrozenSmallShipConsole.description,ThingDef/ThingDef.xml,def
+VQE_FrozenSmallShipConsole.label,冷冻小型船舶控制台,VQE_FrozenSmallShipConsole.label,ThingDef/ThingDef.xml,def
+VQE_FrozenThrusters.description,一套较小的船舶推进器，现在已经冻成固体，毫无用处。,VQE_FrozenThrusters.description,ThingDef/ThingDef.xml,def
+VQE_FrozenThrusters.label,冷冻推进器,VQE_FrozenThrusters.label,ThingDef/ThingDef.xml,def
+VQE_FrozenTorpedoBay.description,一个鱼雷储存舱，被冻住了。其发射系统遭到不可修复的损坏。,VQE_FrozenTorpedoBay.description,ThingDef/ThingDef.xml,def
+VQE_FrozenTorpedoBay.label,冰冻鱼雷舱,VQE_FrozenTorpedoBay.label,ThingDef/ThingDef.xml,def
+VQE_FrozenTorpedoCrate.description,装有挥发性鱼雷的密封板条箱。一次射击可能会导致灾难性的爆炸。,VQE_FrozenTorpedoCrate.description,ThingDef/ThingDef.xml,def
+VQE_FrozenTorpedoCrate.label,冷冻鱼雷箱,VQE_FrozenTorpedoCrate.label,ThingDef/ThingDef.xml,def
+VQE_FrozenTorpedoLauncher.description,大型鱼雷发射器，其发射装置被锁在厚厚的冰层下。,VQE_FrozenTorpedoLauncher.description,ThingDef/ThingDef.xml,def
+VQE_FrozenTorpedoLauncher.label,冷冻鱼雷发射器,VQE_FrozenTorpedoLauncher.label,ThingDef/ThingDef.xml,def
+VQE_GoldPile.description,一堆散乱的古代金币，每枚都刻有神秘的序列码。它们的价值完全是理论上的——直到有人做出相反的决定。,VQE_GoldPile.description,ThingDef/ThingDef.xml,def
+VQE_GoldPile.label,金堆,VQE_GoldPile.label,ThingDef/ThingDef.xml,def
+VQE_HugeTwistedMetal.description,一块巨大的破碎金属，因加密铸造宇宙飞船坠毁的巨大力量而扭曲。一些钢材仍然可以回收。,VQE_HugeTwistedMetal.description,ThingDef/ThingDef.xml,def
+VQE_HugeTwistedMetal.label,巨大的扭曲金属,VQE_HugeTwistedMetal.label,ThingDef/ThingDef.xml,def
+VQE_IceCrawler.description,一种中等大小的生物工程类昆虫，适应极冷环境。在寒冷的气温下，它的四肢会长出锋利的刀片，使它变成一种敏捷而致命的掠食者。然而，当暴露受到温暖时，刀片会缩回，生物会变得迟缓，动作缓慢且笨重。在冰冷的环境中非常危险，但在过热的情况下威胁要小得多。,VQE_IceCrawler.description,ThingDef/ThingDef.xml,def
+VQE_IceCrawler.label,冰履带,VQE_IceCrawler.label,ThingDef/ThingDef.xml,def
+VQE_IceCrawler.tools.0.label,头爪,VQE_IceCrawler.tools.0.label,ThingDef/ThingDef.xml,def
+VQE_IceCrawler.tools.1.label,头,VQE_IceCrawler.tools.1.label,ThingDef/ThingDef.xml,def
+VQE_JammedAncientAirlock.comps.0.jobString,强行打开这个古老的气闸,VQE_JammedAncientAirlock.comps.0.jobString,ThingDef/ThingDef.xml,def
+VQE_JammedAncientAirlock.description,一扇经过严格加固的气闸门。由于故障或损坏，需要将其强制打开。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,VQE_JammedAncientAirlock.description,ThingDef/ThingDef.xml,def
+VQE_JammedAncientAirlock.label,卡住了古老的气闸,VQE_JammedAncientAirlock.label,ThingDef/ThingDef.xml,def
+VQE_JammedAncientAirlock_Large.comps.0.jobString,强行打开这个古老的大型气闸,VQE_JammedAncientAirlock_Large.comps.0.jobString,ThingDef/ThingDef.xml,def
+VQE_JammedAncientAirlock_Large.description,一扇巨大的、经过严格加固的气闸门。由于故障或损坏，需要将其强制打开。打开速度很慢，但非常坚固。门需要两侧的墙壁才能发挥作用。,VQE_JammedAncientAirlock_Large.description,ThingDef/ThingDef.xml,def
+VQE_JammedAncientAirlock_Large.label,卡住了古老的大型气闸,VQE_JammedAncientAirlock_Large.label,ThingDef/ThingDef.xml,def
+VQE_LargeFrozenThrusters.description,来自加密锻造船的一组巨大的冷冻推进器。他们永远不会再开火。,VQE_LargeFrozenThrusters.description,ThingDef/ThingDef.xml,def
+VQE_LargeFrozenThrusters.label,大型冷冻推进器,VQE_LargeFrozenThrusters.label,ThingDef/ThingDef.xml,def
+VQE_LargeTwistedMetal.description,一块大而破碎的金属，因加密铸造宇宙飞船坠毁的巨大力量而扭曲。一些钢材仍然可以回收。,VQE_LargeTwistedMetal.description,ThingDef/ThingDef.xml,def
+VQE_LargeTwistedMetal.label,大扭曲金属,VQE_LargeTwistedMetal.label,ThingDef/ThingDef.xml,def
+VQE_Megamidge.description,巨型蠓实际上并不是蠓，而是一种经过基因工程改造的巨型昆虫，能够适应极端寒冷的环境。在冰冻温度下，致命的低温刀片从它的四肢伸出，使其能够进行毁灭性的切割，造成深伤口和严重的加密减速。然而，当暴露受到温暖时，它的刀片会缩回，并且变得迟缓并且危险性要小得多。在寒冷中敏捷而致命，但在炎热中却很脆弱。,VQE_Megamidge.description,ThingDef/ThingDef.xml,def
+VQE_Megamidge.label,巨蚊,VQE_Megamidge.label,ThingDef/ThingDef.xml,def
+VQE_Megamidge.tools.0.label,头,VQE_Megamidge.tools.0.label,ThingDef/ThingDef.xml,def
+VQE_MeleeWeapon_Cryptoaxe.description,一种重型高科技斧头，具有低温涂层边缘，可提供粉碎性打击。撞击时，它会造成深度冻伤、闪冻肉体并用密码冻结来绑扎伤口，随着时间的推移，它会减慢移动速度并造成严重的低温伤害。,VQE_MeleeWeapon_Cryptoaxe.description,ThingDef/ThingDef.xml,def
+VQE_MeleeWeapon_Cryptoaxe.label,密码斧,VQE_MeleeWeapon_Cryptoaxe.label,ThingDef/ThingDef.xml,def
+VQE_MeleeWeapon_Cryptoaxe.tools.0.label,处理,VQE_MeleeWeapon_Cryptoaxe.tools.0.label,ThingDef/ThingDef.xml,def
+VQE_MeleeWeapon_Cryptoaxe.tools.1.label,边缘,VQE_MeleeWeapon_Cryptoaxe.tools.1.label,ThingDef/ThingDef.xml,def
+VQE_RuinedHospitalBed.description,生锈的床架，床单完好无损。它几乎没有提供任何舒适感。,VQE_RuinedHospitalBed.description,ThingDef/ThingDef.xml,def
+VQE_RuinedHospitalBed.label,生锈的古床,VQE_RuinedHospitalBed.label,ThingDef/ThingDef.xml,def
+VQE_SmallFlashfreezer.description,落地式通风口，可连续释放接近绝对零的空气。如果有足够的时间，它可以冻结任何东西。,VQE_SmallFlashfreezer.description,ThingDef/ThingDef.xml,def
+VQE_SmallFlashfreezer.label,小型速冻机,VQE_SmallFlashfreezer.label,ThingDef/ThingDef.xml,def
+VQE_SpentCryptofusionCoil.description,耗尽的加密燃料线圈。完全用完了，它只是又一个无用的遗物。,VQE_SpentCryptofusionCoil.description,ThingDef/ThingDef.xml,def
+VQE_SpentCryptofusionCoil.label,用过的密码融合线圈,VQE_SpentCryptofusionCoil.label,ThingDef/ThingDef.xml,def
+VQE_SubZeroHammer.description,一种大型锻锤，旨在以接近绝对零的速度对材料进行成型，使其强度超越传统极限。现在，它只不过是一块超大的冷冻废料。,VQE_SubZeroHammer.description,ThingDef/ThingDef.xml,def
+VQE_SubZeroHammer.label,零下锤,VQE_SubZeroHammer.label,ThingDef/ThingDef.xml,def
+VQE_TwistedAdvancedComponents.description,一堆严重损坏的高科技组件。虽然失去了原有的功能，但仍然可以提取一些可用的高级组件。,VQE_TwistedAdvancedComponents.description,ThingDef/ThingDef.xml,def
+VQE_TwistedAdvancedComponents.label,扭曲的先进组件,VQE_TwistedAdvancedComponents.label,ThingDef/ThingDef.xml,def
+VQE_TwistedComponents.description,扭曲的机械和电路集合。虽然失去了原有的功能，但仍然可以提取一些可用的组件。,VQE_TwistedComponents.description,ThingDef/ThingDef.xml,def
+VQE_TwistedComponents.label,扭曲的组件,VQE_TwistedComponents.label,ThingDef/ThingDef.xml,def
+VQE_TwistedMetal.description,一块破碎的金属，因加密铸造宇宙飞船坠毁的巨大力量而扭曲。一些钢材仍然可以回收。,VQE_TwistedMetal.description,ThingDef/ThingDef.xml,def
+VQE_TwistedMetal.label,扭曲金属,VQE_TwistedMetal.label,ThingDef/ThingDef.xml,def
+VQE_TwistedPlasteel.description,一张皱巴巴的塑料钢板，被烧焦，弯曲得面目全非。只要付出足够的努力，其中一些是可以挽救的。,VQE_TwistedPlasteel.description,ThingDef/ThingDef.xml,def
+VQE_TwistedPlasteel.label,扭曲塑料,VQE_TwistedPlasteel.label,ThingDef/ThingDef.xml,def
+VQE_UnfinishedCryptoArmor.description,一块未完成的金属装甲。,VQE_UnfinishedCryptoArmor.description,ThingDef/ThingDef.xml,def
+VQE_UnfinishedCryptoArmor.label,未完成的加密盔甲,VQE_UnfinishedCryptoArmor.label,ThingDef/ThingDef.xml,def
+VQE_UnfinishedCryptoWeapon.description,未完成的加密武器。,VQE_UnfinishedCryptoWeapon.description,ThingDef/ThingDef.xml,def
+VQE_UnfinishedCryptoWeapon.label,未完成的加密武器,VQE_UnfinishedCryptoWeapon.label,ThingDef/ThingDef.xml,def
+VQE_Weapon_Cryptobolter.description,一种高科技十字弓步枪，可发射具有毁灭性影响的低温涂层弩箭。在穿透上，箭矢会造成深度冻伤、闪冻肉体并用密码冻结来绑扎伤口，随着时间的推移，会大大减慢移动速度并造成严重的低温伤害。,VQE_Weapon_Cryptobolter.description,ThingDef/ThingDef.xml,def
+VQE_Weapon_Cryptobolter.label,加密螺栓,VQE_Weapon_Cryptobolter.label,ThingDef/ThingDef.xml,def
+VQE_Weapon_Cryptobolter.tools.0.label,库存,VQE_Weapon_Cryptobolter.tools.0.label,ThingDef/ThingDef.xml,def
+VQE_Weapon_Cryptobolter.tools.1.label,桶,VQE_Weapon_Cryptobolter.tools.1.label,ThingDef/ThingDef.xml,def
+VQE_Weapon_Cryptobolter.tools.2.label,桶,VQE_Weapon_Cryptobolter.tools.2.label,ThingDef/ThingDef.xml,def
+VQE_Guilt.stages.0.description,我一直在想发生了什么。也许我可以做一些不同的事情。,VQE_Guilt.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VQE_Guilt.stages.1.description,我过去的决定的分量正在逐渐显现。我感到不安，就像我辜负了那些指望我的人一样。,VQE_Guilt.stages.1.description,ThoughtDef/ThoughtDef.xml,def
+VQE_Guilt.stages.2.description,我应该做得更多。他们的声音在我脑海中回响，提醒我我失去了什么。,VQE_Guilt.stages.2.description,ThoughtDef/ThoughtDef.xml,def
+VQE_Guilt.stages.3.description,每时刻，我都感受到失败的负担。这就像一种病一样，吞噬着我。,VQE_Guilt.stages.3.description,ThoughtDef/ThoughtDef.xml,def
+VQE_Guilt.stages.4.description,在悲伤的重压下，我几乎无法正常工作。我在每一个阴影中都能看到他们的脸。,VQE_Guilt.stages.4.description,ThoughtDef/ThoughtDef.xml,def
+VQE_Guilt.stages.5.description,这种痛苦是无法逃脱的。我是最后一个，但我不配成为最后一个。,VQE_Guilt.stages.5.description,ThoughtDef/ThoughtDef.xml,def
+VQE_CryptoaxeCut.label,切,VQE_CryptoaxeCut.label,ToolCapacityDef/ToolCapacityDef.xml,def
+VQE_CryptoforgeQuestChain.description,这个任务链将带你前往北极地区寻找传奇的加密铸造厂的位置 - 一艘古老的太空船，拥有一个能够开发加密齿轮的车间。如果有足够的时间和技能，您也许能够制作游牧太空战士的传奇超科技装备。,VQE_CryptoforgeQuestChain.description,VFECore.QuestChainDef/VFECore.QuestChainDef.xml,def
+VQE_CryptoforgeQuestChain.label,加密铸造厂,VQE_CryptoforgeQuestChain.label,VFECore.QuestChainDef/VFECore.QuestChainDef.xml,def
+VQE_DoBillsCryptoforge.gerund,工作于,VQE_DoBillsCryptoforge.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VQE_DoBillsCryptoforge.label,在 Cryptoforge 工作,VQE_DoBillsCryptoforge.label,WorkGiverDef/WorkGiverDef.xml,def
+VQE_DoBillsCryptoforge.verb,工作,VQE_DoBillsCryptoforge.verb,WorkGiverDef/WorkGiverDef.xml,def
+VQE_FightCryptofreeze.gerund,灭火,VQE_FightCryptofreeze.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VQE_FightCryptofreeze.label,对抗加密冻结,VQE_FightCryptofreeze.label,WorkGiverDef/WorkGiverDef.xml,def
+VQE_FightCryptofreeze.verb,熄灭,VQE_FightCryptofreeze.verb,WorkGiverDef/WorkGiverDef.xml,def
+VQE_InitiateScan.gerund,扫描,VQE_InitiateScan.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VQE_InitiateScan.label,扫描,VQE_InitiateScan.label,WorkGiverDef/WorkGiverDef.xml,def
+VQE_InitiateScan.verb,扫描,VQE_InitiateScan.verb,WorkGiverDef/WorkGiverDef.xml,def
+VQE_Loot.gerund,拾荒,VQE_Loot.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VQE_Loot.label,清理物体,VQE_Loot.label,WorkGiverDef/WorkGiverDef.xml,def
+VQE_Loot.verb,拾荒,VQE_Loot.verb,WorkGiverDef/WorkGiverDef.xml,def
+VQE_RestartGenerator.gerund,重新启动,VQE_RestartGenerator.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VQE_RestartGenerator.label,重新启动,VQE_RestartGenerator.label,WorkGiverDef/WorkGiverDef.xml,def
+VQE_RestartGenerator.verb,重新启动,VQE_RestartGenerator.verb,WorkGiverDef/WorkGiverDef.xml,def
+VQE_StudyBlueprints.gerund,学习,VQE_StudyBlueprints.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VQE_StudyBlueprints.label,学习蓝图,VQE_StudyBlueprints.label,WorkGiverDef/WorkGiverDef.xml,def
+VQE_StudyBlueprints.verb,学习,VQE_StudyBlueprints.verb,WorkGiverDef/WorkGiverDef.xml,def

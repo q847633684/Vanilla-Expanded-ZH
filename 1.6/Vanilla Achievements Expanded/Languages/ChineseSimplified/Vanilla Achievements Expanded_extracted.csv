@@ -1,226 +1,393 @@
 key,text,tag,file,type
-VAE,Vanilla Achievements Expanded,VAE,TranslationKeys.xml,keyed
-DebugWriter,Enable DebugWriter,DebugWriter,TranslationKeys.xml,keyed
-DebugWriterConfirmation,Are you sure you want to enable the DebugWriter? This will significantly decrease performance in return for Achievement related data. This should only be enabled to track valuable information for debugging.,DebugWriterConfirmation,TranslationKeys.xml,keyed
-GenerateLogInfo,Write to File,GenerateLogInfo,TranslationKeys.xml,keyed
-GenerateLogInfoTooltip,Push achievement related logs to file. For debugging purposes only.,GenerateLogInfoTooltip,TranslationKeys.xml,keyed
-SuccessfulWriteToFile,Successfully pushed achievement logs to AchievementLog.txt,SuccessfulWriteToFile,TranslationKeys.xml,keyed
-SideBarInfo,Unlock achievements and earn Storyteller points which you can redeem for various events.,SideBarInfo,TranslationKeys.xml,keyed
-VAE_SideBarInfoNoRedeem,Unlock achievements and earn Storyteller points to gauge your performance.,VAE_SideBarInfoNoRedeem,TranslationKeys.xml,keyed
-StorytellerPoints,Storyteller Points,StorytellerPoints,TranslationKeys.xml,keyed
-PointsRedeem,Redeem Points,PointsRedeem,TranslationKeys.xml,keyed
-PointsAvailable,Available: {0},PointsAvailable,TranslationKeys.xml,keyed
-PointsEarned,Total earnt: {0},PointsEarned,TranslationKeys.xml,keyed
-UnlockedDevMode,Unlocked with DevMode,UnlockedDevMode,TranslationKeys.xml,keyed
-AchievementLocked,Locked,AchievementLocked,TranslationKeys.xml,keyed
-AchievementsUnlocked,Achievements Unlocked: {0},AchievementsUnlocked,TranslationKeys.xml,keyed
-AchievementsTotalUnlocked,Total Achievements Unlocked: {0},AchievementsTotalUnlocked,TranslationKeys.xml,keyed
-AchievementUnlocked,Achievement Unlocked!,AchievementUnlocked,TranslationKeys.xml,keyed
-FailedRewardEvent,Failed to redeem reward {0},FailedRewardEvent,TranslationKeys.xml,keyed
-FailedTargetFinder,Must have map loaded or IncidentTarget object selected on World Map,FailedTargetFinder,TranslationKeys.xml,keyed
-NoValidMap,Must be purchased with PlayerHome map in view.,NoValidMap,TranslationKeys.xml,keyed
-IncidentNotAvailable,Incident not available right now.,IncidentNotAvailable,TranslationKeys.xml,keyed
-NotEnoughPoints,Not Enough Points,NotEnoughPoints,TranslationKeys.xml,keyed
-RandomQuestRewardItemLetter,Quest Item,RandomQuestRewardItemLetter,TranslationKeys.xml,keyed
-RandomQuestRewardItem,Random quest item dropped!,RandomQuestRewardItem,TranslationKeys.xml,keyed
-VAE_UsePointsSystem,Use achievement points reward system,VAE_UsePointsSystem,TranslationKeys.xml,keyed
-VAE_UsePointsSystemDesc,"By default, getting achievements rewards the player with points, which can be exchanged for trader caravans, events, raids, etc. Toggling this disables that system, with the points being there just as a tally count.",VAE_UsePointsSystemDesc,TranslationKeys.xml,keyed
-VAE_CollateModTabs,Collate mod tabs,VAE_CollateModTabs,TranslationKeys.xml,keyed
-VAE_CollateModTabsDesc,By checking this option all achievements from all mods will be joined into a single Mod tab. Use this if you have many achievement adding mods and your achievement window looks like a mess of infinite diminutive tabs,VAE_CollateModTabsDesc,TranslationKeys.xml,keyed
-VAE_AchievementHidden,Hidden until monolith level {0},VAE_AchievementHidden,TranslationKeys.xml,keyed
-VAE_VeryCapable.label,Very Capable,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_VeryCapable.description,Get a total of 100 abilities across your colonists. Hard mode: without DLC or mods (can't be done),description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-comfierThanUsual.label,Comfier Than Usual,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-comfierThanUsual.description,Construct a human leather armchair,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-theArchitect.label,The Architect,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-theArchitect.description,Build 1000 Walls,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-buildingTheSkynet.label,Building the Skynet,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-buildingTheSkynet.description,Construct 30 mini-turrets,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-itAintRocketScience.label,It Ain't Rocket Science,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-itAintRocketScience.description,Build a spaceship,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-iWillSurvive.label,I Will Survive,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-iWillSurvive.description,Have 7 colonists,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-imStillStanding.label,I'm Still Standing,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-imStillStanding.description,Have 12 colonists,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-imASurvivor.label,I'm a Survivor,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-imASurvivor.description,Have 18 colonists,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-aintNoStoppingUsNow.label,Ain't no Stopping us Now,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-aintNoStoppingUsNow.description,Have 33 colonists,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_IceCold.label,Ice Cold,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_IceCold.description,Have colonists consume 100 beers,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_Munchies.label,The Munchies,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_Munchies.description,Have your pawns eat 100 (non-veg or carnivore) lavish meals,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TastesLikePeanuts.label,Tastes Like Peanuts,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TastesLikePeanuts.description,Have your pawns eat 100 meals containing insect meat,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_NoEnergyNoTown.label,No Energy no Town,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_NoEnergyNoTown.description,Have pigs or wildboars feed on corpses 100 times,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TheOtherPig.label,The Other Pig,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TheOtherPig.description,Have colonists commit raw cannibalism 50 times,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_CaptainPlanetWouldGetAStroke.label,Captain Planet Would Have a Stroke,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_CaptainPlanetWouldGetAStroke.description,Have your pet thrumbos consume 50 trees,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-T-800.label,T-800,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-T-800.description,"Have a single pawn with bionic legs, arms, spine, ears and eyes",description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-imAPirate.label,I'm A Pirate!,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-imAPirate.description,Install a peg leg on a pawn,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-thatllShowHim.label,That'll Show Him,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-thatllShowHim.description,Starve a pawn to death,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-thisIsWhereTheFunBegins.label,This Is Where The Fun Begins,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-thisIsWhereTheFunBegins.description,Get raided for the first time,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-showMustGoOn.label,Show Must Go On,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-showMustGoOn.description,Have a man in black join your colony,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-brrr.label,Brrr,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-brrr.description,Have a coldsnap happen in winter,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-phew.label,Phew,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-phew.description,Have a heatwave happen in summer,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-outOfTheFryingPan.label,Out Of The Frying Pan,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-outOfTheFryingPan.description,Have a colonist develop a bond with a pig,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-intoTheFire.label,Into The Fire,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-intoTheFire.description,Have a bonded pig die on fire,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-blitzkrieg.label,Blitzkrieg,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-blitzkrieg.description,Destroy 5 faction bases,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-oneStepCloser.label,One Step Closer,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-oneStepCloser.description,Obtain an AI Persona Core,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-humanLeatherHat.label,Human Leather Cowboy Hat,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-humanLeatherHat.description,Craft a human leather cowboy hat,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-midas.label,Midas,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-midas.description,Have 5000 gold,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-fourtwentyblazeIt.label,4/20 Blaze It,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-fourtwentyblazeIt.description,Obtain 420 smokeleaf,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-silenceOfTheLambs.label,Silence of the Lambs,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-silenceOfTheLambs.description,Obtain 100 human meat,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-theStuffOfLegends.label,The Stuff Of Legends,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-theStuffOfLegends.description,Craft any legendary item,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-futureCaveman.label,Future Caveman,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-futureCaveman.description,Make a plasteel club,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_MidasTouch.label,Midas' Touch,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_MidasTouch.description,Craft a gold item of excellent quality or higher,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-firstBlood.label,First Blood,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-firstBlood.description,Kill another pawn,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-bloodlust.label,Bloodlust,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-bloodlust.description,Kill 100 humanlikes in total,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-bloodForTheBloodGod.label,Blood For The Blood God,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-bloodForTheBloodGod.description,Kill 1000 humanlikes in total,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-bigGameHunter.label,Big Game Hunter,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-bigGameHunter.description,Hunt and kill 20 Thrumbos,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-exterminator.label,Exterminator,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-exterminator.description,Kill 150 Insectoids,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-dragonSlayer.label,Dragon Slayer,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-dragonSlayer.description,Kill 50 Iguanas,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-australianRevenge.label,Australian Revenge,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-australianRevenge.description,Kill 30 Emus,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TacticalNukeInbound.label,Tactical Nuke Inbound,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TacticalNukeInbound.description,Kill a human with a doomsday rocket launcher,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TakeThatMickey.label,"Take That, Mickey",label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TakeThatMickey.description,Have a rat die by a spike trap,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-threeLittlePigs.label,Three Little Pigs,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-threeLittlePigs.description,Have 3 Pigs and 1 Timberwolf,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-lookAtAllThoseChickens.label,Look At All Those Chickens,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-lookAtAllThoseChickens.description,Have 20 Geese,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-sustainableFuelSource.label,Sustainable Fuel Source,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-sustainableFuelSource.description,Have 8 Boomalopes,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-muffaloRancher.label,Muffalo Rancher,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-muffaloRancher.description,Have 12 Muffalos,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-arkHalfFull.label,Ark Half Full,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-arkHalfFull.description,Have 1 of every vanilla animal at the same time.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-gentleGiant.label,Gentle Giant,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-gentleGiant.description,Tame a Thrumbo,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-aFormalComplaint.label,A Formal Complaint,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-aFormalComplaint.description,Have a pawn go berserk,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-callOfTheWild.label,Call Of The Wild,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-callOfTheWild.description,Have a pawn run wild,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-letsStartARevolution.label,Let's Start A Revolution,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-letsStartARevolution.description,Have 5 pawns on mental break at the same time,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-fiftyShadesOfGrey.label,50 Shades Of Grey,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-fiftyShadesOfGrey.description,Have a pawn go into a sadistic rage on a prisoner,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_BabysFirstMods.label,Baby’s First Mods,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_BabysFirstMods.description,Have 10 active mods in a modlist,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_NoRedErrors.label,No Red Errors,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_NoRedErrors.description,Have 100 active mods in a modlist,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TheyAreAllQoL.label,They Are All QoL!,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_TheyAreAllQoL.description,Have 500 active mods in a modlist,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-aHappyEnding.label,A Happy Ending,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-aHappyEnding.description,Have a 90% average mood in the colony,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-areYouNotEntertained.label,Are You Not Entertained?,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-areYouNotEntertained.description,Have a 5% average mood in the colony,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_FirstHarvest.label,First Harvest,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_FirstHarvest.description,Harvest 50 corn plants,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_FinestCloth.label,Finest cloth,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_FinestCloth.description,Harvest 100 Devilstrand,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_FreedomDenied.label,Freedom Denied,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_FreedomDenied.description,Have your first prisoner,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_RuraPenthe.label,Rura Penthe,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_RuraPenthe.description,Have 10 prisoners at the same time,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_PrisonArchitect.label,Prison Architect,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-VAE_PrisonArchitect.description,Capture 100 prisoners (cummulative),description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-mercenary.label,Mercenary,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-mercenary.description,Complete any 5 quests,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ambassadorOfPeace.label,Ambassador Of Peace,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ambassadorOfPeace.description,Complete 3 PeaceTalks quests,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-OneShotOneKill.label,One Shot One Kill,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-OneShotOneKill.description,Have a single pawn score 100 headshots.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-TriggerHappy.label,Trigger-Happy,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-TriggerHappy.description,Have a single pawn fire 2000 shots,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-OneSolidGardner.label,One Solid Gardner,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-OneSolidGardner.description,Have a single pawn sow 10000 plants.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-LifeSentence.label,Life Sentence,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-LifeSentence.description,Have a single prisoner for 2 years.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-IMightNeedAShrink.label,I Might Need A Shrink,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-IMightNeedAShrink.description,Have a single pawn spend 24 hours total in Mental Breaks.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-DrDolittle.label,Dr. Dolittle,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-DrDolittle.description,Have a single pawn tame 50 animals.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ProfessionalStripper.label,Professional Stripper,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ProfessionalStripper.description,Have a single pawn strip 100 bodies.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-BladeRunner.label,Blade Runner,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-BladeRunner.description,Have a single pawn kill 50 mechanoids,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ThreeStarMichelin.label,3 Star Michelin,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ThreeStarMichelin.description,Have a single pawn cook 10000 meals.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ScrubUp.label,Scrub Up,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ScrubUp.description,Perform a total of 50 operations.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-TheRimsBrightest.label,The Rim's Brightest,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-TheRimsBrightest.description,Spend a total of 2 years researching.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-IWishThisWasIkea.label,I Wish This Was IKEA,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-IWishThisWasIkea.description,Construct AND Disassemble a total of 100 structures.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ImOnFire.label,I'm On Fire!,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-ImOnFire.description,Have a single pawn spend a total of 3 days on fire.,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-sticksAndStones.label,Sticks And Stones,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-sticksAndStones.description,Research all neolithic technologies,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-outOfTheDarkAges.label,Out of the Dark Ages,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-outOfTheDarkAges.description,Research all medieval technologies,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-industrialRevolution.label,Industrial Revolution,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-industrialRevolution.description,Research all industrial technologies,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-offToTheStars.label,Off To The Stars,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-offToTheStars.description,Research all spacer technologies,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-sharpshooter.label,Sharpshooter,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-sharpshooter.description,Have a colonist reach level 20 in shooting,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-mrPresident.label,Mr. President,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-mrPresident.description,Have a colonist reach level 20 in Social,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-conanTheBarbarian.label,Conan The Barbarian,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-conanTheBarbarian.description,Have a colonist reach level 20 in Melee,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-couldBeWorse.label,Could Be Worse,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-couldBeWorse.description,Survive a Quadrum,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-itsAllDownhillFromHere.label,It's All Downhill From Here,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-itsAllDownhillFromHere.description,Survive a year,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-tenHoursWoah.label,10 Hours? Woah!,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-tenHoursWoah.description,Spend 10 hours playing the current colony,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-waitAMinute.label,Wait a Minute!,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-waitAMinute.description,Spend 100 hours playing the current colony,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-pabloEmilioEscobarGaviria.label,Pablo Emilio Escobar Gaviria,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-pabloEmilioEscobarGaviria.description,Sell 400 Yayo to a single trader in a single transaction,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-wolfOfWallStreet.label,Wolf Of Wall Street,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-wolfOfWallStreet.description,Earn 3000 silver from a single transaction,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-slaverScum.label,Slaver Scum,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-slaverScum.description,Sell 5 prisoners in a single transaction,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-inForAPenny.label,In For A Penny,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-inForAPenny.description,Amass colony wealth of 100000,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-inForAPound.label,In For A Pound,label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-inForAPound.description,Amass colony wealth of 1000000,description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
-Main.label,Main,label,AchievementsExpanded.AchievementTabDef/AchievementsExpanded.AchievementTabDef.xml,def
-VAE_ModsTab.label,Mods,label,AchievementsExpanded.AchievementTabDef/AchievementsExpanded.AchievementTabDef.xml,def
-Achievements.label,achievements,label,MainButtonDef/MainButtonDef.xml,def
-Achievements.description,"Unlock achievements, earn points, manage progress.",description,MainButtonDef/MainButtonDef.xml,def
-EnemyRaidReward.label,Summon A Raid,label,AchievementsExpanded.Reward_EnemyRaid/AchievementsExpanded.Reward_EnemyRaid.xml,def
-TradeCaravanReward.label,Summon a Trade Caravan,label,AchievementsExpanded.Reward_MapIncident/AchievementsExpanded.Reward_MapIncident.xml,def
-RandomEventReward.label,Random Event,label,AchievementsExpanded.Reward_RandomEvent/AchievementsExpanded.Reward_RandomEvent.xml,def
-CargoPodsReward.label,Spawn Cargo Pods,label,AchievementsExpanded.Reward_MapIncident/AchievementsExpanded.Reward_MapIncident.xml,def
-RandomRewardQuestItem.label,Random Quest Item,label,AchievementsExpanded.Reward_RandomQuestItem/AchievementsExpanded.Reward_RandomQuestItem.xml,def
-ManInBlackReward.label,Man in Black Joins,label,AchievementsExpanded.Reward_MapIncident/AchievementsExpanded.Reward_MapIncident.xml,def
+VAE_VeryCapable.label,非常有能力,label,AchievementsExpanded.AchievementDef/Abilities.xml,def
+VAE_VeryCapable.description,您的殖民者总共获得 100 种能力。困难模式：没有DLC或mod（无法完成）,description,AchievementsExpanded.AchievementDef/Abilities.xml,def
+comfierThanUsual.label,比平时更舒适,label,AchievementsExpanded.AchievementDef/Building.xml,def
+comfierThanUsual.description,制作一把人皮扶手椅,description,AchievementsExpanded.AchievementDef/Building.xml,def
+theArchitect.label,建筑师,label,AchievementsExpanded.AchievementDef/Building.xml,def
+theArchitect.description,建造 1000 堵墙,description,AchievementsExpanded.AchievementDef/Building.xml,def
+buildingTheSkynet.label,建设天网,label,AchievementsExpanded.AchievementDef/Building.xml,def
+buildingTheSkynet.description,建造 30 个迷你炮塔,description,AchievementsExpanded.AchievementDef/Building.xml,def
+itAintRocketScience.label,这不是火箭科学,label,AchievementsExpanded.AchievementDef/Building.xml,def
+itAintRocketScience.description,建造一艘宇宙飞船,description,AchievementsExpanded.AchievementDef/Building.xml,def
+iWillSurvive.label,我会活下去,label,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+iWillSurvive.description,有7个殖民者,description,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+imStillStanding.label,我依然站立,label,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+imStillStanding.description,有12个殖民者,description,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+imASurvivor.label,我是幸存者,label,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+imASurvivor.description,有18个殖民者,description,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+aintNoStoppingUsNow.label,现在没有人能阻止我们,label,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+aintNoStoppingUsNow.description,有33个殖民者,description,AchievementsExpanded.AchievementDef/ColonistCount.xml,def
+VAE_IceCold.label,冰冷,label,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_IceCold.description,让殖民者喝掉 100 瓶啤酒,description,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_Munchies.label,零食,label,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_Munchies.description,让你的小卒吃 100 顿（非素食或肉食动物）丰盛的大餐,description,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_TastesLikePeanuts.label,味道像花生,label,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_TastesLikePeanuts.description,让你的小卒吃 100 顿含有昆虫肉的食物,description,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_NoEnergyNoTown.label,没有能源就没有城镇,label,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_NoEnergyNoTown.description,让猪或野猪吃尸体 100 次,description,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_TheOtherPig.label,另一只猪,label,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_TheOtherPig.description,让殖民者实施原始同类相食 50 次,description,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_CaptainPlanetWouldGetAStroke.label,星球队长会中风,label,AchievementsExpanded.AchievementDef/Food.xml,def
+VAE_CaptainPlanetWouldGetAStroke.description,让你的宠物巨兽吃掉 50 棵树,description,AchievementsExpanded.AchievementDef/Food.xml,def
+T-800.label,T-800,label,AchievementsExpanded.AchievementDef/Hediffs.xml,def
+T-800.description,拥有一个带有仿生腿、手臂、脊柱、耳朵和眼睛的 pawn,description,AchievementsExpanded.AchievementDef/Hediffs.xml,def
+imAPirate.label,我是海盗！,label,AchievementsExpanded.AchievementDef/Hediffs.xml,def
+imAPirate.description,在 pawn 上安装挂钩,description,AchievementsExpanded.AchievementDef/Hediffs.xml,def
+thatllShowHim.label,那会告诉他,label,AchievementsExpanded.AchievementDef/Hediffs.xml,def
+thatllShowHim.description,将 pawn 饿死,description,AchievementsExpanded.AchievementDef/Hediffs.xml,def
+thisIsWhereTheFunBegins.label,这就是乐趣的开始,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+thisIsWhereTheFunBegins.description,第一次被袭击,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+showMustGoOn.label,演出必须继续,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+showMustGoOn.description,让一个黑衣人加入你的殖民地,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+brrr.label,布瑞尔,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+brrr.description,冬天会发生寒流吗,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+phew.label,唷,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+phew.description,夏天发生热浪,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+outOfTheFryingPan.label,出锅,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+outOfTheFryingPan.description,让殖民者与 猪 建立联系,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+intoTheFire.label,进入火中,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+intoTheFire.description,让保税的猪着火死去,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+blitzkrieg.label,闪电战,label,AchievementsExpanded.AchievementDef/Incidents.xml,def
+blitzkrieg.description,摧毁 5 个派系基地,description,AchievementsExpanded.AchievementDef/Incidents.xml,def
+oneStepCloser.label,更近了一步,label,AchievementsExpanded.AchievementDef/Items.xml,def
+oneStepCloser.description,获取 AI 角色核心,description,AchievementsExpanded.AchievementDef/Items.xml,def
+humanLeatherHat.label,人皮牛仔帽,label,AchievementsExpanded.AchievementDef/Items.xml,def
+humanLeatherHat.description,制作一顶人皮牛仔帽,description,AchievementsExpanded.AchievementDef/Items.xml,def
+midas.label,迈达斯,label,AchievementsExpanded.AchievementDef/Items.xml,def
+midas.description,拥有5000金币,description,AchievementsExpanded.AchievementDef/Items.xml,def
+fourtwentyblazeIt.label,4/20 燃烧它,label,AchievementsExpanded.AchievementDef/Items.xml,def
+fourtwentyblazeIt.description,获得 420 烟叶,description,AchievementsExpanded.AchievementDef/Items.xml,def
+silenceOfTheLambs.label,沉默的羔羊,label,AchievementsExpanded.AchievementDef/Items.xml,def
+silenceOfTheLambs.description,获得100人肉,description,AchievementsExpanded.AchievementDef/Items.xml,def
+theStuffOfLegends.label,传说中的东西,label,AchievementsExpanded.AchievementDef/Items.xml,def
+theStuffOfLegends.description,制作任何传奇物品,description,AchievementsExpanded.AchievementDef/Items.xml,def
+futureCaveman.label,未来穴居人,label,AchievementsExpanded.AchievementDef/Items.xml,def
+futureCaveman.description,制作一个塑料钢俱乐部,description,AchievementsExpanded.AchievementDef/Items.xml,def
+VAE_MidasTouch.label,点石成金,label,AchievementsExpanded.AchievementDef/Items.xml,def
+VAE_MidasTouch.description,制作品质优良或更高的黄金物品,description,AchievementsExpanded.AchievementDef/Items.xml,def
+firstBlood.label,第一滴血,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+firstBlood.description,杀死另一个 pawn,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+bloodlust.label,嗜血,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+bloodlust.description,总共杀死 100 名类人动物,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+bloodForTheBloodGod.label,以血换血神,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+bloodForTheBloodGod.description,总共杀死 1000 名类人动物,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+bigGameHunter.label,大型游戏猎人,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+bigGameHunter.description,追捕并杀死 20 个 Thrumbos,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+exterminator.label,灭虫者,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+exterminator.description,杀死 150 只昆虫,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+dragonSlayer.label,屠龙者,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+dragonSlayer.description,杀死 50 只鬣蜥,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+australianRevenge.label,澳大利亚复仇,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+australianRevenge.description,杀死 30 只鸸鹋,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+VAE_TacticalNukeInbound.label,战术核武器入境,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+VAE_TacticalNukeInbound.description,用末日火箭发射器杀死一个人,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+VAE_TakeThatMickey.label,拿着那个，米奇,label,AchievementsExpanded.AchievementDef/Kills.xml,def
+VAE_TakeThatMickey.description,用尖刺陷阱杀死一只老鼠,description,AchievementsExpanded.AchievementDef/Kills.xml,def
+threeLittlePigs.label,三只小猪,label,AchievementsExpanded.AchievementDef/Livestock.xml,def
+threeLittlePigs.description,有 3 只猪和 1 只森林狼,description,AchievementsExpanded.AchievementDef/Livestock.xml,def
+lookAtAllThoseChickens.label,看看那些鸡,label,AchievementsExpanded.AchievementDef/Livestock.xml,def
+lookAtAllThoseChickens.description,有20只鹅,description,AchievementsExpanded.AchievementDef/Livestock.xml,def
+sustainableFuelSource.label,可持续燃料来源,label,AchievementsExpanded.AchievementDef/Livestock.xml,def
+sustainableFuelSource.description,拥有 8 个 Boomalopes,description,AchievementsExpanded.AchievementDef/Livestock.xml,def
+muffaloRancher.label,穆法罗牧场主,label,AchievementsExpanded.AchievementDef/Livestock.xml,def
+muffaloRancher.description,拥有 12 个穆法罗,description,AchievementsExpanded.AchievementDef/Livestock.xml,def
+arkHalfFull.label,方舟半满,label,AchievementsExpanded.AchievementDef/Livestock.xml,def
+arkHalfFull.description,同时拥有每种香草动物 1 只。,description,AchievementsExpanded.AchievementDef/Livestock.xml,def
+gentleGiant.label,温柔的巨人,label,AchievementsExpanded.AchievementDef/Livestock.xml,def
+gentleGiant.description,驯服击球手,description,AchievementsExpanded.AchievementDef/Livestock.xml,def
+aFormalComplaint.label,正式投诉,label,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+aFormalComplaint.description,让 pawn 发狂,description,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+callOfTheWild.label,野性的呼唤,label,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+callOfTheWild.description,让 pawn 疯狂起来,description,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+letsStartARevolution.label,让我们开始一场革命,label,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+letsStartARevolution.description,同时有 5 个棋子精神崩溃,description,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+fiftyShadesOfGrey.label,50 度灰色,label,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+fiftyShadesOfGrey.description,让 pawn 对囚犯发狂,description,AchievementsExpanded.AchievementDef/MentalBreaks.xml,def
+VAE_BabysFirstMods.label,宝宝的第一个模组,label,AchievementsExpanded.AchievementDef/ModAmount.xml,def
+VAE_BabysFirstMods.description,模组列表中有 10 个活动模组,description,AchievementsExpanded.AchievementDef/ModAmount.xml,def
+VAE_NoRedErrors.label,没有红色错误,label,AchievementsExpanded.AchievementDef/ModAmount.xml,def
+VAE_NoRedErrors.description,mod 列表中有 100 个活跃 mod,description,AchievementsExpanded.AchievementDef/ModAmount.xml,def
+VAE_TheyAreAllQoL.label,他们都是生活质量！,label,AchievementsExpanded.AchievementDef/ModAmount.xml,def
+VAE_TheyAreAllQoL.description,Mod 列表中有 500 个活跃 Mod,description,AchievementsExpanded.AchievementDef/ModAmount.xml,def
+aHappyEnding.label,幸福的结局,label,AchievementsExpanded.AchievementDef/Mood.xml,def
+aHappyEnding.description,殖民地的平均情绪为 90%,description,AchievementsExpanded.AchievementDef/Mood.xml,def
+areYouNotEntertained.label,你不高兴吗？,label,AchievementsExpanded.AchievementDef/Mood.xml,def
+areYouNotEntertained.description,殖民地的平均情绪为 5%,description,AchievementsExpanded.AchievementDef/Mood.xml,def
+VAE_FirstHarvest.label,第一次收获,label,AchievementsExpanded.AchievementDef/Plants.xml,def
+VAE_FirstHarvest.description,收获 50 株玉米植株,description,AchievementsExpanded.AchievementDef/Plants.xml,def
+VAE_FinestCloth.label,最优质的布料,label,AchievementsExpanded.AchievementDef/Plants.xml,def
+VAE_FinestCloth.description,收获 100 恶魔海岸,description,AchievementsExpanded.AchievementDef/Plants.xml,def
+VAE_FreedomDenied.label,自由被剥夺,label,AchievementsExpanded.AchievementDef/Prisoners.xml,def
+VAE_FreedomDenied.description,拥有你的第一个囚犯,description,AchievementsExpanded.AchievementDef/Prisoners.xml,def
+VAE_RuraPenthe.label,鲁拉彭特,label,AchievementsExpanded.AchievementDef/Prisoners.xml,def
+VAE_RuraPenthe.description,同时关押10名囚犯,description,AchievementsExpanded.AchievementDef/Prisoners.xml,def
+VAE_PrisonArchitect.label,监狱建筑师,label,AchievementsExpanded.AchievementDef/Prisoners.xml,def
+VAE_PrisonArchitect.description,俘虏100名俘虏（累计）,description,AchievementsExpanded.AchievementDef/Prisoners.xml,def
+mercenary.label,雇佣兵,label,AchievementsExpanded.AchievementDef/Quests.xml,def
+mercenary.description,完成任意 5 个任务,description,AchievementsExpanded.AchievementDef/Quests.xml,def
+ambassadorOfPeace.label,和平大使,label,AchievementsExpanded.AchievementDef/Quests.xml,def
+ambassadorOfPeace.description,完成 3 个和平谈判任务,description,AchievementsExpanded.AchievementDef/Quests.xml,def
+OneShotOneKill.label,一枪一杀,label,AchievementsExpanded.AchievementDef/Records.xml,def
+OneShotOneKill.description,单次 pawn 爆头得分为 100 分。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+TriggerHappy.label,触发快乐,label,AchievementsExpanded.AchievementDef/Records.xml,def
+TriggerHappy.description,单次 pawn 射击 2000 发,description,AchievementsExpanded.AchievementDef/Records.xml,def
+OneSolidGardner.label,一位固体加德纳,label,AchievementsExpanded.AchievementDef/Records.xml,def
+OneSolidGardner.description,单个 pawn 播种 10000 株植物。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+LifeSentence.label,无期徒刑,label,AchievementsExpanded.AchievementDef/Records.xml,def
+LifeSentence.description,关押一名囚犯 2 年。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+IMightNeedAShrink.label,我可能需要心理咨询,label,AchievementsExpanded.AchievementDef/Records.xml,def
+IMightNeedAShrink.description,让一个 pawn 总共在精神休息中度过 24 小时。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+DrDolittle.label,杜立德博士,label,AchievementsExpanded.AchievementDef/Records.xml,def
+DrDolittle.description,让 pawn 驯服 50 只动物。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+ProfessionalStripper.label,专业脱衣舞娘,label,AchievementsExpanded.AchievementDef/Records.xml,def
+ProfessionalStripper.description,有一个 pawn 剥离 100 具尸体。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+BladeRunner.label,银翼杀手,label,AchievementsExpanded.AchievementDef/Records.xml,def
+BladeRunner.description,用一个 pawn 杀死 50 个机械人,description,AchievementsExpanded.AchievementDef/Records.xml,def
+ThreeStarMichelin.label,米其林三星级,label,AchievementsExpanded.AchievementDef/Records.xml,def
+ThreeStarMichelin.description,一次 pawn 煮 10000 顿饭。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+ScrubUp.label,擦洗,label,AchievementsExpanded.AchievementDef/Records.xml,def
+ScrubUp.description,总共执行 50 次操作。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+TheRimsBrightest.label,边缘最亮,label,AchievementsExpanded.AchievementDef/Records.xml,def
+TheRimsBrightest.description,总共花了2年时间进行研究。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+IWishThisWasIkea.label,我希望这是宜家,label,AchievementsExpanded.AchievementDef/Records.xml,def
+IWishThisWasIkea.description,建造和拆卸总共 100 个结构。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+ImOnFire.label,我着火了！,label,AchievementsExpanded.AchievementDef/Records.xml,def
+ImOnFire.description,让一个 pawn 总共着火 3 天。,description,AchievementsExpanded.AchievementDef/Records.xml,def
+sticksAndStones.label,棍棒和石头,label,AchievementsExpanded.AchievementDef/Research.xml,def
+sticksAndStones.description,研究所有新石器时代技术,description,AchievementsExpanded.AchievementDef/Research.xml,def
+outOfTheDarkAges.label,走出黑暗时代,label,AchievementsExpanded.AchievementDef/Research.xml,def
+outOfTheDarkAges.description,研究所有中世纪技术,description,AchievementsExpanded.AchievementDef/Research.xml,def
+industrialRevolution.label,工业革命,label,AchievementsExpanded.AchievementDef/Research.xml,def
+industrialRevolution.description,研究所有工业技术,description,AchievementsExpanded.AchievementDef/Research.xml,def
+offToTheStars.label,奔向星空,label,AchievementsExpanded.AchievementDef/Research.xml,def
+offToTheStars.description,研究所有垫片技术,description,AchievementsExpanded.AchievementDef/Research.xml,def
+sharpshooter.label,神枪手,label,AchievementsExpanded.AchievementDef/Skills.xml,def
+sharpshooter.description,让殖民者的射击等级达到 20 级,description,AchievementsExpanded.AchievementDef/Skills.xml,def
+mrPresident.label,总统先生,label,AchievementsExpanded.AchievementDef/Skills.xml,def
+mrPresident.description,让殖民者的社交达到 20 级,description,AchievementsExpanded.AchievementDef/Skills.xml,def
+conanTheBarbarian.label,野蛮人柯南,label,AchievementsExpanded.AchievementDef/Skills.xml,def
+conanTheBarbarian.description,让殖民者在近战中达到 20 级,description,AchievementsExpanded.AchievementDef/Skills.xml,def
+couldBeWorse.label,可能会更糟,label,AchievementsExpanded.AchievementDef/Time.xml,def
+couldBeWorse.description,四人生存,description,AchievementsExpanded.AchievementDef/Time.xml,def
+itsAllDownhillFromHere.label,从这里开始一切都是下坡路,label,AchievementsExpanded.AchievementDef/Time.xml,def
+itsAllDownhillFromHere.description,存活一年,description,AchievementsExpanded.AchievementDef/Time.xml,def
+tenHoursWoah.label,10小时？哇哦！,label,AchievementsExpanded.AchievementDef/Time.xml,def
+tenHoursWoah.description,花10个小时玩当前的殖民地,description,AchievementsExpanded.AchievementDef/Time.xml,def
+waitAMinute.label,等一下！,label,AchievementsExpanded.AchievementDef/Time.xml,def
+waitAMinute.description,花 100 小时玩当前的殖民地,description,AchievementsExpanded.AchievementDef/Time.xml,def
+pabloEmilioEscobarGaviria.label,巴勃罗·埃米利奥·埃斯科瓦尔·加维里亚,label,AchievementsExpanded.AchievementDef/Trade.xml,def
+pabloEmilioEscobarGaviria.description,在单笔交易中向单个交易者出售 400 Yayo,description,AchievementsExpanded.AchievementDef/Trade.xml,def
+wolfOfWallStreet.label,华尔街之狼,label,AchievementsExpanded.AchievementDef/Trade.xml,def
+wolfOfWallStreet.description,单笔交易赚取3000银子,description,AchievementsExpanded.AchievementDef/Trade.xml,def
+slaverScum.label,奴隶渣,label,AchievementsExpanded.AchievementDef/Trade.xml,def
+slaverScum.description,单笔交易出售 5 名囚犯,description,AchievementsExpanded.AchievementDef/Trade.xml,def
+inForAPenny.label,一分钱一分货,label,AchievementsExpanded.AchievementDef/Wealth.xml,def
+inForAPenny.description,积累10万殖民地财富,description,AchievementsExpanded.AchievementDef/Wealth.xml,def
+inForAPound.label,一磅,label,AchievementsExpanded.AchievementDef/Wealth.xml,def
+inForAPound.description,积累100万殖民地财富,description,AchievementsExpanded.AchievementDef/Wealth.xml,def
+Main.label,主要的,label,AchievementsExpanded.AchievementTabDef/AchievementTabDef_Main.xml,def
+VAE_ModsTab.label,模组,label,AchievementsExpanded.AchievementTabDef/AchievementTabDef_Main.xml,def
+Achievements.label,成就,label,MainButtonDef/MainButtons.xml,def
+Achievements.description,解锁成就、赚取积分、管理进度。,description,MainButtonDef/MainButtons.xml,def
+EnemyRaidReward.label,召唤突袭,label,AchievementsExpanded.Reward_EnemyRaid/Rewards.xml,def
+TradeCaravanReward.label,召唤贸易商队,label,AchievementsExpanded.Reward_MapIncident/Rewards.xml,def
+RandomEventReward.label,随机事件,label,AchievementsExpanded.Reward_RandomEvent/Rewards.xml,def
+CargoPodsReward.label,生成货物舱,label,AchievementsExpanded.Reward_MapIncident/Rewards.xml,def
+RandomRewardQuestItem.label,随机任务物品,label,AchievementsExpanded.Reward_RandomQuestItem/Rewards.xml,def
+ManInBlackReward.label,黑衣人加入,label,AchievementsExpanded.Reward_MapIncident/Rewards.xml,def
+BladeRunner.description,用一个 pawn 杀死 50 个机械人,BladeRunner.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+BladeRunner.label,银翼杀手,BladeRunner.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+DrDolittle.description,让 pawn 驯服 50 只动物。,DrDolittle.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+DrDolittle.label,杜立德博士,DrDolittle.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+IMightNeedAShrink.description,让一个 pawn 总共在精神休息中度过 24 小时。,IMightNeedAShrink.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+IMightNeedAShrink.label,我可能需要心理咨询,IMightNeedAShrink.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+IWishThisWasIkea.description,建造和拆卸总共 100 个结构。,IWishThisWasIkea.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+IWishThisWasIkea.label,我希望这是宜家,IWishThisWasIkea.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ImOnFire.description,让一个 pawn 总共着火 3 天。,ImOnFire.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ImOnFire.label,我着火了！,ImOnFire.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+LifeSentence.description,关押一名囚犯 2 年。,LifeSentence.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+LifeSentence.label,无期徒刑,LifeSentence.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+OneShotOneKill.description,单次 pawn 爆头得分为 100 分。,OneShotOneKill.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+OneShotOneKill.label,一枪一杀,OneShotOneKill.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+OneSolidGardner.description,单个 pawn 播种 10000 株植物。,OneSolidGardner.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+OneSolidGardner.label,一位固体加德纳,OneSolidGardner.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ProfessionalStripper.description,有一个 pawn 剥离 100 具尸体。,ProfessionalStripper.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ProfessionalStripper.label,专业脱衣舞娘,ProfessionalStripper.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ScrubUp.description,总共执行 50 次操作。,ScrubUp.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ScrubUp.label,擦洗,ScrubUp.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+T-800.description,拥有一个带有仿生腿、手臂、脊柱、耳朵和眼睛的 pawn,T-800.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+T-800.label,T-800,T-800.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+TheRimsBrightest.description,总共花了2年时间进行研究。,TheRimsBrightest.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+TheRimsBrightest.label,边缘最亮,TheRimsBrightest.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ThreeStarMichelin.description,一次 pawn 煮 10000 顿饭。,ThreeStarMichelin.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ThreeStarMichelin.label,米其林三星级,ThreeStarMichelin.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+TriggerHappy.description,单次 pawn 射击 2000 发,TriggerHappy.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+TriggerHappy.label,触发快乐,TriggerHappy.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_BabysFirstMods.description,模组列表中有 10 个活动模组,VAE_BabysFirstMods.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_BabysFirstMods.label,宝宝的第一个模组,VAE_BabysFirstMods.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_CaptainPlanetWouldGetAStroke.description,让你的宠物巨兽吃掉 50 棵树,VAE_CaptainPlanetWouldGetAStroke.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_CaptainPlanetWouldGetAStroke.label,星球队长会中风,VAE_CaptainPlanetWouldGetAStroke.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_FinestCloth.description,收获 100 恶魔海岸,VAE_FinestCloth.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_FinestCloth.label,最优质的布料,VAE_FinestCloth.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_FirstHarvest.description,收获 50 株玉米植株,VAE_FirstHarvest.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_FirstHarvest.label,第一次收获,VAE_FirstHarvest.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_FreedomDenied.description,拥有你的第一个囚犯,VAE_FreedomDenied.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_FreedomDenied.label,自由被剥夺,VAE_FreedomDenied.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_IceCold.description,让殖民者喝掉 100 瓶啤酒,VAE_IceCold.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_IceCold.label,冰冷,VAE_IceCold.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_MidasTouch.description,制作品质优良或更高的黄金物品,VAE_MidasTouch.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_MidasTouch.label,点石成金,VAE_MidasTouch.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_Munchies.description,让你的小卒吃 100 顿（非素食或肉食动物）丰盛的大餐,VAE_Munchies.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_Munchies.label,零食,VAE_Munchies.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_NoEnergyNoTown.description,让猪或野猪吃尸体 100 次,VAE_NoEnergyNoTown.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_NoEnergyNoTown.label,没有能源就没有城镇,VAE_NoEnergyNoTown.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_NoRedErrors.description,mod 列表中有 100 个活跃 mod,VAE_NoRedErrors.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_NoRedErrors.label,没有红色错误,VAE_NoRedErrors.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_PrisonArchitect.description,俘虏100名俘虏（累计）,VAE_PrisonArchitect.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_PrisonArchitect.label,监狱建筑师,VAE_PrisonArchitect.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_RuraPenthe.description,同时关押10名囚犯,VAE_RuraPenthe.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_RuraPenthe.label,鲁拉彭特,VAE_RuraPenthe.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TacticalNukeInbound.description,用末日火箭发射器杀死一个人,VAE_TacticalNukeInbound.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TacticalNukeInbound.label,战术核武器入境,VAE_TacticalNukeInbound.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TakeThatMickey.description,用尖刺陷阱杀死一只老鼠,VAE_TakeThatMickey.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TakeThatMickey.label,拿着那个，米奇,VAE_TakeThatMickey.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TastesLikePeanuts.description,让你的小卒吃 100 顿含有昆虫肉的食物,VAE_TastesLikePeanuts.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TastesLikePeanuts.label,味道像花生,VAE_TastesLikePeanuts.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TheOtherPig.description,让殖民者实施原始同类相食 50 次,VAE_TheOtherPig.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TheOtherPig.label,另一只猪,VAE_TheOtherPig.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TheyAreAllQoL.description,Mod 列表中有 500 个活跃 Mod,VAE_TheyAreAllQoL.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_TheyAreAllQoL.label,他们都是生活质量！,VAE_TheyAreAllQoL.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_VeryCapable.description,您的殖民者总共获得 100 种能力。困难模式：没有DLC或mod（无法完成）,VAE_VeryCapable.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+VAE_VeryCapable.label,非常有能力,VAE_VeryCapable.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+aFormalComplaint.description,让 pawn 发狂,aFormalComplaint.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+aFormalComplaint.label,正式投诉,aFormalComplaint.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+aHappyEnding.description,殖民地的平均情绪为 90%,aHappyEnding.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+aHappyEnding.label,幸福的结局,aHappyEnding.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+aintNoStoppingUsNow.description,有33个殖民者,aintNoStoppingUsNow.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+aintNoStoppingUsNow.label,现在没有人能阻止我们,aintNoStoppingUsNow.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ambassadorOfPeace.description,完成 3 个和平谈判任务,ambassadorOfPeace.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+ambassadorOfPeace.label,和平大使,ambassadorOfPeace.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+areYouNotEntertained.description,殖民地的平均情绪为 5%,areYouNotEntertained.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+areYouNotEntertained.label,你不高兴吗？,areYouNotEntertained.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+arkHalfFull.description,同时拥有每种香草动物 1 只。,arkHalfFull.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+arkHalfFull.label,方舟半满,arkHalfFull.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+australianRevenge.description,杀死 30 只鸸鹋,australianRevenge.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+australianRevenge.label,澳大利亚复仇,australianRevenge.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+bigGameHunter.description,追捕并杀死 20 个 Thrumbos,bigGameHunter.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+bigGameHunter.label,大型游戏猎人,bigGameHunter.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+blitzkrieg.description,摧毁 5 个派系基地,blitzkrieg.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+blitzkrieg.label,闪电战,blitzkrieg.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+bloodForTheBloodGod.description,总共杀死 1000 名类人动物,bloodForTheBloodGod.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+bloodForTheBloodGod.label,以血换血神,bloodForTheBloodGod.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+bloodlust.description,总共杀死 100 名类人动物,bloodlust.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+bloodlust.label,嗜血,bloodlust.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+brrr.description,冬天会发生寒流吗,brrr.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+brrr.label,布瑞尔,brrr.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+buildingTheSkynet.description,建造 30 个迷你炮塔,buildingTheSkynet.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+buildingTheSkynet.label,建设天网,buildingTheSkynet.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+callOfTheWild.description,让 pawn 疯狂起来,callOfTheWild.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+callOfTheWild.label,野性的呼唤,callOfTheWild.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+comfierThanUsual.description,制作一把人皮扶手椅,comfierThanUsual.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+comfierThanUsual.label,比平时更舒适,comfierThanUsual.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+conanTheBarbarian.description,让殖民者在近战中达到 20 级,conanTheBarbarian.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+conanTheBarbarian.label,野蛮人柯南,conanTheBarbarian.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+couldBeWorse.description,四人生存,couldBeWorse.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+couldBeWorse.label,可能会更糟,couldBeWorse.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+dragonSlayer.description,杀死 50 只鬣蜥,dragonSlayer.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+dragonSlayer.label,屠龙者,dragonSlayer.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+exterminator.description,杀死 150 只昆虫,exterminator.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+exterminator.label,灭虫者,exterminator.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+fiftyShadesOfGrey.description,让 pawn 对囚犯发狂,fiftyShadesOfGrey.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+fiftyShadesOfGrey.label,50 度灰色,fiftyShadesOfGrey.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+firstBlood.description,杀死另一个 pawn,firstBlood.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+firstBlood.label,第一滴血,firstBlood.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+fourtwentyblazeIt.description,获得 420 烟叶,fourtwentyblazeIt.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+fourtwentyblazeIt.label,4/20 燃烧它,fourtwentyblazeIt.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+futureCaveman.description,制作一个塑料钢俱乐部,futureCaveman.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+futureCaveman.label,未来穴居人,futureCaveman.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+gentleGiant.description,驯服击球手,gentleGiant.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+gentleGiant.label,温柔的巨人,gentleGiant.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+humanLeatherHat.description,制作一顶人皮牛仔帽,humanLeatherHat.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+humanLeatherHat.label,人皮牛仔帽,humanLeatherHat.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+iWillSurvive.description,有7个殖民者,iWillSurvive.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+iWillSurvive.label,我会活下去,iWillSurvive.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+imAPirate.description,在 pawn 上安装挂钩,imAPirate.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+imAPirate.label,我是海盗！,imAPirate.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+imASurvivor.description,有18个殖民者,imASurvivor.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+imASurvivor.label,我是幸存者,imASurvivor.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+imStillStanding.description,有12个殖民者,imStillStanding.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+imStillStanding.label,我依然站立,imStillStanding.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+inForAPenny.description,积累10万殖民地财富,inForAPenny.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+inForAPenny.label,一分钱一分货,inForAPenny.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+inForAPound.description,积累100万殖民地财富,inForAPound.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+inForAPound.label,一磅,inForAPound.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+industrialRevolution.description,研究所有工业技术,industrialRevolution.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+industrialRevolution.label,工业革命,industrialRevolution.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+intoTheFire.description,让保税的猪着火死去,intoTheFire.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+intoTheFire.label,进入火中,intoTheFire.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+itAintRocketScience.description,建造一艘宇宙飞船,itAintRocketScience.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+itAintRocketScience.label,这不是火箭科学,itAintRocketScience.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+itsAllDownhillFromHere.description,存活一年,itsAllDownhillFromHere.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+itsAllDownhillFromHere.label,从这里开始一切都是下坡路,itsAllDownhillFromHere.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+letsStartARevolution.description,同时有 5 个棋子精神崩溃,letsStartARevolution.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+letsStartARevolution.label,让我们开始一场革命,letsStartARevolution.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+lookAtAllThoseChickens.description,有20只鹅,lookAtAllThoseChickens.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+lookAtAllThoseChickens.label,看看那些鸡,lookAtAllThoseChickens.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+mercenary.description,完成任意 5 个任务,mercenary.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+mercenary.label,雇佣兵,mercenary.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+midas.description,拥有5000金币,midas.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+midas.label,迈达斯,midas.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+mrPresident.description,让殖民者的社交达到 20 级,mrPresident.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+mrPresident.label,总统先生,mrPresident.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+muffaloRancher.description,拥有 12 个穆法罗,muffaloRancher.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+muffaloRancher.label,穆法罗牧场主,muffaloRancher.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+offToTheStars.description,研究所有垫片技术,offToTheStars.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+offToTheStars.label,奔向星空,offToTheStars.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+oneStepCloser.description,获取 AI 角色核心,oneStepCloser.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+oneStepCloser.label,更近了一步,oneStepCloser.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+outOfTheDarkAges.description,研究所有中世纪技术,outOfTheDarkAges.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+outOfTheDarkAges.label,走出黑暗时代,outOfTheDarkAges.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+outOfTheFryingPan.description,让殖民者与 猪 建立联系,outOfTheFryingPan.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+outOfTheFryingPan.label,出锅,outOfTheFryingPan.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+pabloEmilioEscobarGaviria.description,在单笔交易中向单个交易者出售 400 Yayo,pabloEmilioEscobarGaviria.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+pabloEmilioEscobarGaviria.label,巴勃罗·埃米利奥·埃斯科瓦尔·加维里亚,pabloEmilioEscobarGaviria.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+phew.description,夏天发生热浪,phew.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+phew.label,唷,phew.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+sharpshooter.description,让殖民者的射击等级达到 20 级,sharpshooter.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+sharpshooter.label,神枪手,sharpshooter.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+showMustGoOn.description,让一个黑衣人加入你的殖民地,showMustGoOn.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+showMustGoOn.label,演出必须继续,showMustGoOn.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+silenceOfTheLambs.description,获得100人肉,silenceOfTheLambs.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+silenceOfTheLambs.label,沉默的羔羊,silenceOfTheLambs.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+slaverScum.description,单笔交易出售 5 名囚犯,slaverScum.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+slaverScum.label,奴隶渣,slaverScum.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+sticksAndStones.description,研究所有新石器时代技术,sticksAndStones.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+sticksAndStones.label,棍棒和石头,sticksAndStones.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+sustainableFuelSource.description,拥有 8 个 Boomalopes,sustainableFuelSource.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+sustainableFuelSource.label,可持续燃料来源,sustainableFuelSource.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+tenHoursWoah.description,花10个小时玩当前的殖民地,tenHoursWoah.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+tenHoursWoah.label,10小时？哇哦！,tenHoursWoah.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+thatllShowHim.description,将 pawn 饿死,thatllShowHim.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+thatllShowHim.label,那会告诉他,thatllShowHim.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+theArchitect.description,建造 1000 堵墙,theArchitect.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+theArchitect.label,建筑师,theArchitect.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+theStuffOfLegends.description,制作任何传奇物品,theStuffOfLegends.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+theStuffOfLegends.label,传说中的东西,theStuffOfLegends.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+thisIsWhereTheFunBegins.description,第一次被袭击,thisIsWhereTheFunBegins.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+thisIsWhereTheFunBegins.label,这就是乐趣的开始,thisIsWhereTheFunBegins.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+threeLittlePigs.description,有 3 只猪和 1 只森林狼,threeLittlePigs.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+threeLittlePigs.label,三只小猪,threeLittlePigs.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+waitAMinute.description,花 100 小时玩当前的殖民地,waitAMinute.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+waitAMinute.label,等一下！,waitAMinute.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+wolfOfWallStreet.description,单笔交易赚取3000银子,wolfOfWallStreet.description,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+wolfOfWallStreet.label,华尔街之狼,wolfOfWallStreet.label,AchievementsExpanded.AchievementDef/AchievementsExpanded.AchievementDef.xml,def
+Main.label,主要的,Main.label,AchievementsExpanded.AchievementTabDef/AchievementsExpanded.AchievementTabDef.xml,def
+VAE_ModsTab.label,模组,VAE_ModsTab.label,AchievementsExpanded.AchievementTabDef/AchievementsExpanded.AchievementTabDef.xml,def
+EnemyRaidReward.label,召唤突袭,EnemyRaidReward.label,AchievementsExpanded.Reward_EnemyRaid/AchievementsExpanded.Reward_EnemyRaid.xml,def
+CargoPodsReward.label,生成货物舱,CargoPodsReward.label,AchievementsExpanded.Reward_MapIncident/AchievementsExpanded.Reward_MapIncident.xml,def
+ManInBlackReward.label,黑衣人加入,ManInBlackReward.label,AchievementsExpanded.Reward_MapIncident/AchievementsExpanded.Reward_MapIncident.xml,def
+TradeCaravanReward.label,召唤贸易商队,TradeCaravanReward.label,AchievementsExpanded.Reward_MapIncident/AchievementsExpanded.Reward_MapIncident.xml,def
+RandomEventReward.label,随机事件,RandomEventReward.label,AchievementsExpanded.Reward_RandomEvent/AchievementsExpanded.Reward_RandomEvent.xml,def
+RandomRewardQuestItem.label,随机任务物品,RandomRewardQuestItem.label,AchievementsExpanded.Reward_RandomQuestItem/AchievementsExpanded.Reward_RandomQuestItem.xml,def
+Achievements.description,解锁成就、赚取积分、管理进度。,Achievements.description,MainButtonDef/MainButtonDef.xml,def
+Achievements.label,成就,Achievements.label,MainButtonDef/MainButtonDef.xml,def

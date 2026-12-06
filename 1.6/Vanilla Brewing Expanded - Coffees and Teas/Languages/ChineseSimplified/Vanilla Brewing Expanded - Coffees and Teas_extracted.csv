@@ -1,94 +1,185 @@
 key,text,tag,file,type
-VCE_CondimentEffectsMint,Consuming meals that include this condiment increases social impact by 10%.,VCE_CondimentEffectsMint,Misc_Gameplay.xml,keyed
-VBE_MakeCoffeeFast.label,make espresso coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeCoffeeFast.description,"Make a warm, bitter beverage usually complemented with milk and sugar. A favorite among students and office workers across the galaxy due to high caffeine content and pleasing aroma. Brewing coffee in a espresso machine is generally much faster.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeCoffeeFast.jobString,Making coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_ReheatCoffee.label,reheat iced coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_ReheatCoffee.description,This espresso machine has a small built-in grill to reheat iced coffee.,description,RecipeDef/RecipeDef.xml,def
-VBE_ReheatCoffee.jobString,Reheating iced coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_BrewLatteCoffee.label,brew latte coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_BrewLatteCoffee.description,Brew a potent espresso mixed with fresh milk to help ease bitterness before pouring and serving. Lattes have a reputation of being particularly meant for “sophisticated” individuals.,description,RecipeDef/RecipeDef.xml,def
-VBE_BrewLatteCoffee.jobString,Brewing latte coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_BrewMochaCoffee.label,brew mocha coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_BrewMochaCoffee.description,Brew a coffee mixed with sweet and luxurious chocolate. Those of snobbish persuasion would argue mocha is more of a dessert than an actual coffee drink.,description,RecipeDef/RecipeDef.xml,def
-VBE_BrewMochaCoffee.jobString,Brewing mocha coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_BrewIrishCoffee.label,brew irish coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_BrewIrishCoffee.description,Brew a drink made with whiskey and coffee blended thoroughly before forming a head and being topped with a spoonful of whipped cream. Perfect for those who just got out of bed and are already wanting to go back to it.,description,RecipeDef/RecipeDef.xml,def
-VBE_BrewIrishCoffee.jobString,Brewing irish coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_BrewCannibalCoffee.label,brew cannibal coffee,label,RecipeDef/RecipeDef.xml,def
-VBE_BrewCannibalCoffee.description,Brew a drink... for a very particular... refined coffee drinker.,description,RecipeDef/RecipeDef.xml,def
-VBE_BrewCannibalCoffee.jobString,Brewing cannibal coffee.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeTeaFast.label,make fast tea,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeTeaFast.description,"Make a pleasing, aromatic beverage prepared by steeping a bag of tea leaves in boiling water. Brewing tea in this specially prepared espresso machine is generally much faster.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeTeaFast.jobString,Making fast tea.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeBlackTea.label,make black tea,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeBlackTea.description,"Make a particularly bitter tea cut with creamy milk, wakes one up a bit and relaxes one's mind.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeBlackTea.jobString,Making black tea.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeYuenYeung.label,make yuenyeung,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeYuenYeung.description,Make a mixture of coffee and tea. Tea and coffee drinkers respectively set their differences aside while concocting this unholy amalgamation. Whether it’s served hot or cold it’s equally confusing to the imbiber.,description,RecipeDef/RecipeDef.xml,def
-VBE_MakeYuenYeung.jobString,Making yuenyeung.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_MakeKombucha.label,make kombucha tea,label,RecipeDef/RecipeDef.xml,def
-VBE_MakeKombucha.description,"Make a sugary tea left out to ferment, after fermenting the end product is a sweet and sour, sometimes even naturally fizzy drink known as kombucha. Praised for health benefits, though some remain skeptical.",description,RecipeDef/RecipeDef.xml,def
-VBE_MakeKombucha.jobString,Making kombucha tea.,jobString,RecipeDef/RecipeDef.xml,def
-VBE_EspressoMachine.label,espresso machine,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_EspressoMachine.description,A more sophisticated method of brewing coffees and teas by using pressurized water.,description,ResearchProjectDef/ResearchProjectDef.xml,def
-VBE_EspressoMachineBuilding.label,espresso machine,label,ThingDef/ThingDef.xml,def
-VBE_EspressoMachineBuilding.description,"An espresso machine brews coffee by forcing pressurized water near boiling point through a ""puck"" of ground coffee and a filter in order to produce a thick, concentrated coffee called espresso. This particular machine also has the possibility of brewing tea using a separate system.",description,ThingDef/ThingDef.xml,def
-VBE_BlackTea.label,black tea,label,ThingDef/ThingDef.xml,def
-VBE_BlackTea.description,"A particularly bitter tea cut with creamy milk, wakes one up and helps cure ailments.",description,ThingDef/ThingDef.xml,def
-VBE_BlackTea.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_BlackTea.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_DrankBlackTea.stages.0.label,An inspiring Cup,label,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankBlackTea.stages.0.description,A delightfully intense cup of black tea really brightens the day.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankBlackTea.label,drank black tea,label,HediffDef/HediffDef.xml,def
-VBE_DrankBlackTea.description,"Tannins naturally found in tea once metabolised increases the stimuli in ones nervous system, suppressing ones urge to sleep, as well as boosting ones immune system. Increases immunity gain speed by 20% and provides 15% reduction in rest fall rate for 5 hours.",description,HediffDef/HediffDef.xml,def
-VBE_CannibalCoffee.label,cannibal coffee,label,ThingDef/ThingDef.xml,def
-VBE_CannibalCoffee.description,For a very particular… refined coffee drinker.,description,ThingDef/ThingDef.xml,def
-VBE_CannibalCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_CannibalCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_IrishCoffee.label,irish coffee,label,ThingDef/ThingDef.xml,def
-VBE_IrishCoffee.description,Whiskey and coffee blended thoroughly before forming a head and being topped with a spoonful of whipped cream. Perfect for those who just got out of bed and are already wanting to go back to it.,description,ThingDef/ThingDef.xml,def
-VBE_IrishCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_IrishCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_IrishCoffeeHigh.label,irish coffee high,label,HediffDef/HediffDef.xml,def
-VBE_IrishCoffeeHigh.labelNoun,an irish coffee high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_IrishCoffeeHigh.description,"Caffeine naturally found in coffee once metabolised increases the stimuli in one's nervous system, suppressing ones urge to sleep, as well as clearing ones mind. Increases learning speed by a 16% amount and 16% reduction in rest fall rate. Increases global work speed by 16%. Hot coffee reduces hypothermia.",description,HediffDef/HediffDef.xml,def
-VBE_IrishCoffeeHigh.stages.0.label,"Live now, sleep later",label,ThoughtDef/ThoughtDef.xml,def
-VBE_IrishCoffeeHigh.stages.0.description,"That coffee hit the spot, now let’s get some work done.",description,ThoughtDef/ThoughtDef.xml,def
-VBE_Kombucha.label,kombucha tea,label,ThingDef/ThingDef.xml,def
-VBE_Kombucha.description,"A sugary tea left out to ferment, after fermenting the end product is a sweet and sour, sometimes even naturally fizzy drink known as kombucha. Praised for health benefits, though some remain skeptical. Kombucha acts as a home remedy against the flu, reducing its severity by 5%.",description,ThingDef/ThingDef.xml,def
-VBE_Kombucha.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Kombucha.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_DrankKombuchaTea.stages.0.label,A Healthy sip!,label,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankKombuchaTea.stages.0.description,A tasty cup of kombucha tea a day keeps the doctor away.,description,ThoughtDef/ThoughtDef.xml,def
-VBE_DrankKombuchaTea.label,drank kombucha tea,label,HediffDef/HediffDef.xml,def
-VBE_DrankKombuchaTea.description,"Tannins naturally found in tea once metabolised increases the stimuli in ones nervous system, suppressing ones urge to sleep, as well as boosting ones immune system. Increases immunity gain speed by 15% and provides 10% reduction in rest fall rate for 5 hours. Kombucha tea reduces the effects of Diabetes if present. Kombucha acts as a home remedy against the flu, reducing its severity by 5%.",description,HediffDef/HediffDef.xml,def
-VBE_LatteCoffee.label,latte coffee,label,ThingDef/ThingDef.xml,def
-VBE_LatteCoffee.description,Potent espresso mixed with fresh milk to help ease bitterness before pouring and serving. Lattes have a reputation of being particularly meant for “sophisticated” individuals.,description,ThingDef/ThingDef.xml,def
-VBE_LatteCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_LatteCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_LatteCoffeeHigh.label,latte coffee high,label,HediffDef/HediffDef.xml,def
-VBE_LatteCoffeeHigh.labelNoun,a latte coffee high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_LatteCoffeeHigh.description,"Caffeine naturally found in coffee once metabolised increases the stimuli in one's nervous system, suppressing ones urge to sleep, as well as clearing ones mind. Increases learning speed by a 18% amount and 18% reduction in rest fall rate. Latte coffee reduces hypothermia.",description,HediffDef/HediffDef.xml,def
-VBE_LatteCoffeeHigh.stages.0.label,"Tall, Dark and Refined",label,ThoughtDef/ThoughtDef.xml,def
-VBE_LatteCoffeeHigh.stages.0.description,"That latte coffee hit the spot, now let’s get some work done.",description,ThoughtDef/ThoughtDef.xml,def
-VBE_MochaCoffee.label,mocha coffee,label,ThingDef/ThingDef.xml,def
-VBE_MochaCoffee.description,"Coffee mixed with sweet and luxurious chocolate, very fun to drink. Those of snobbish persuasion would argue mocha is more of a dessert than an actual coffee drink.",description,ThingDef/ThingDef.xml,def
-VBE_MochaCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_MochaCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_PumpkinCoffee.label,pumpkin spice coffee,label,ThingDef/ThingDef.xml,def
-VBE_PumpkinCoffee.description,"Cheap, mass produced generic coffee seeped in an array of spices, oddly excluding any actual pumpkin. Thousands of years ago, this type of coffee was stereotypically consumed by red-haired hipsters with man buns.",description,ThingDef/ThingDef.xml,def
-VBE_PumpkinCoffee.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_PumpkinCoffee.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_Yuenyeung.label,yuenyeung,label,ThingDef/ThingDef.xml,def
-VBE_Yuenyeung.description,"A mixture of coffee and tea. Tea and coffee drinkers respectively set their differences aside while concocting this unholy amalgamation. It is usually served cold, but whether it’s served hot or cold it’s equally confusing to the imbiber.",description,ThingDef/ThingDef.xml,def
-VBE_Yuenyeung.ingestible.ingestCommandString,Drink {0},ingestCommandString,ThingDef/ThingDef.xml,def
-VBE_Yuenyeung.ingestible.ingestReportString,Drinking {0}.,ingestReportString,ThingDef/ThingDef.xml,def
-VBE_YuenYeungHigh.label,yuenyeung high,label,HediffDef/HediffDef.xml,def
-VBE_YuenYeungHigh.labelNoun,a coffee high,labelNoun,HediffDef/HediffDef.xml,def
-VBE_YuenYeungHigh.description,"Caffeine naturally found in coffee once metabolised increases the stimuli in ones nervous system, suppressing ones urge to sleep, as well as clearing ones mind. Increases learning speed by a 15% amount and 13% reduction in rest fall rate. The tea in it increases immunity gain speed by 15%. Cold coffee reduces heatstroke.",description,HediffDef/HediffDef.xml,def
-VBE_YuenYeungHigh.stages.0.label,A very original taste,label,ThoughtDef/ThoughtDef.xml,def
-VBE_YuenYeungHigh.stages.0.description,"Like coffee... also, like tea.",description,ThoughtDef/ThoughtDef.xml,def
-VBE_DoBillsEspressoMachine.label,brew at espresso machine,label,WorkGiverDef/WorkGiverDef.xml,def
-VBE_DoBillsEspressoMachine.verb,brew,verb,WorkGiverDef/WorkGiverDef.xml,def
-VBE_DoBillsEspressoMachine.gerund,brew at,gerund,WorkGiverDef/WorkGiverDef.xml,def
+VBE_MakeCoffeeFast.label,制作特浓咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_MakeCoffeeFast.description,制作一份浓厚味苦的咖啡饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。用咖啡机制作咖啡速度更快。,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_MakeCoffeeFast.jobString,正在制作咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_ReheatCoffee.label,加热冰咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_ReheatCoffee.description,用咖啡机内置的加热元件重新加热冰咖啡。,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_ReheatCoffee.jobString,正在加热冰咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewLatteCoffee.label,制作拿铁咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewLatteCoffee.description,用一部分特浓咖啡混合鲜奶抹去苦味。拿铁咖啡通常很符合“成熟人士”的人设。,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewLatteCoffee.jobString,正在制作拿铁咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewMochaCoffee.label,制作摩卡咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewMochaCoffee.description,制作一种混合了巧克力的摩卡咖啡。自恃高雅之人可能会说摩卡咖啡更接近一种甜点，而不是咖啡。,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewMochaCoffee.jobString,正在制作摩卡咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewIrishCoffee.label,制作爱尔兰咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewIrishCoffee.description,制作一种充分混合了威士忌和咖啡的雪顶爱尔兰咖啡。适合在大冬天早上暖暖身子。,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewIrishCoffee.jobString,正在制作爱尔兰咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewCannibalCoffee.label,制作人肉咖啡,label,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewCannibalCoffee.description,为特殊嗜好人群制作的一种咖啡,description,RecipeDef/Recipes_Coffee.xml,def
+VBE_BrewCannibalCoffee.jobString,正在制作人肉咖啡,jobString,RecipeDef/Recipes_Coffee.xml,def
+VBE_MakeTeaFast.label,制作速冲茶,label,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeTeaFast.description,将茶叶浸入开水，制作一份茶。用茶制作咖啡速度更快。,description,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeTeaFast.jobString,正在制作速冲茶,jobString,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeBlackTea.label,制作红茶,label,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeBlackTea.description,用发酵茶叶外加一些牛奶泡一份微苦的茶，可以提神醒脑。,description,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeBlackTea.jobString,正在制作红茶,jobString,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeYuenYeung.label,制作鸳鸯,label,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeYuenYeung.description,制作一种混合了咖啡和茶的特色饮品，咖啡爱好者和茶爱好者通常会罕见地联合起来批判这种异端产物。不论冷热，味道都挺奇怪。,description,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeYuenYeung.jobString,正在制作鸳鸯,jobString,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeKombucha.label,制作红茶菌,label,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeKombucha.description,将茶叶和糖泡在一起发酵，最后会变成一种又酸又甜还有点气泡的饮料，也就是红茶菌。据说很养生，只是据说啊。,description,RecipeDef/Recipes_Tea.xml,def
+VBE_MakeKombucha.jobString,正在制作红茶菌,jobString,RecipeDef/Recipes_Tea.xml,def
+VBE_EspressoMachine.label,咖啡机,label,ResearchProjectDef/Research.xml,def
+VBE_EspressoMachine.description,用高压沸水快速冲泡咖啡和茶的机器。,description,ResearchProjectDef/Research.xml,def
+VBE_EspressoMachineBuilding.label,咖啡机,label,ThingDef/Buildings.xml,def
+VBE_EspressoMachineBuilding.description,咖啡机可以将临近沸点的水高压打穿一团磨成粉的咖啡豆和一层滤网，冲泡出浓稠的浓缩咖啡。这种机器还有一套系统可以用来泡茶。,description,ThingDef/Buildings.xml,def
+VBE_BlackTea.label,红茶,label,ThingDef/Drinks_BlackTea.xml,def
+VBE_BlackTea.description,用发酵茶叶外加一些牛奶泡一份微苦的茶，可以提神醒脑。,description,ThingDef/Drinks_BlackTea.xml,def
+VBE_BlackTea.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_BlackTea.xml,def
+VBE_BlackTea.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_BlackTea.xml,def
+VBE_DrankBlackTea.stages.0.label,品茶,label,ThoughtDef/Drinks_BlackTea.xml,def
+VBE_DrankBlackTea.stages.0.description,一小杯红茶让我神清气爽。,description,ThoughtDef/Drinks_BlackTea.xml,def
+VBE_DrankBlackTea.label,喝了红茶,label,HediffDef/Drinks_BlackTea.xml,def
+VBE_DrankBlackTea.description,喝了一杯红茶，其中天然的鞣质能够强化新陈代谢，驱除困意。5小时内增加20%的免疫增加速率并减少15%的疲劳速率。,description,HediffDef/Drinks_BlackTea.xml,def
+VBE_CannibalCoffee.label,人肉咖啡,label,ThingDef/Drinks_CannibalCoffee.xml,def
+VBE_CannibalCoffee.description,为特殊嗜好人群准备的一种咖啡,description,ThingDef/Drinks_CannibalCoffee.xml,def
+VBE_CannibalCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_CannibalCoffee.xml,def
+VBE_CannibalCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_CannibalCoffee.xml,def
+VBE_IrishCoffee.label,爱尔兰咖啡,label,ThingDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffee.description,作一种充分混合了威士忌和咖啡的雪顶咖啡。适合在大冬天早上暖暖身子。,description,ThingDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffeeHigh.label,爱尔兰咖啡亢奋,label,HediffDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffeeHigh.labelNoun,爱尔兰咖啡亢奋,labelNoun,HediffDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffeeHigh.description,喝了一杯爱尔兰咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加16%的学习效率并减少16%的疲劳速率。增加16%全局工作速率。热咖啡能缓和失温症。,description,HediffDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffeeHigh.stages.0.label,我活了！,label,ThoughtDef/Drinks_IrishCoffee.xml,def
+VBE_IrishCoffeeHigh.stages.0.description,恰到好处的一杯爱尔兰咖啡，现在该开始工作了。,description,ThoughtDef/Drinks_IrishCoffee.xml,def
+VBE_Kombucha.label,红茶菌,label,ThingDef/Drinks_KombuchaTea.xml,def
+VBE_Kombucha.description,将茶叶和糖泡在一起发酵，最后会变成的一种又酸又甜还有点气泡的饮料，也就是红茶菌。据说很养生，只是据说啊。,description,ThingDef/Drinks_KombuchaTea.xml,def
+VBE_Kombucha.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_KombuchaTea.xml,def
+VBE_Kombucha.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_KombuchaTea.xml,def
+VBE_DrankKombuchaTea.stages.0.label,健健康康！,label,ThoughtDef/Drinks_KombuchaTea.xml,def
+VBE_DrankKombuchaTea.stages.0.description,一天一口红茶菌，强健体魄益身心。,description,ThoughtDef/Drinks_KombuchaTea.xml,def
+VBE_DrankKombuchaTea.label,喝了红茶菌,label,HediffDef/Drinks_KombuchaTea.xml,def
+VBE_DrankKombuchaTea.description,喝了一杯红茶菌，其中天然的鞣质能够强化新陈代谢，驱除困意。5小时内增加15%的免疫增加速率并减少10%的疲劳速率。红茶菌会减少已有的高血糖,description,HediffDef/Drinks_KombuchaTea.xml,def
+VBE_LatteCoffee.label,拿铁咖啡,label,ThingDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffee.description,特浓咖啡混合鲜奶以抹去苦味。拿铁咖啡通常很符合“成熟人士”的人设。,description,ThingDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffeeHigh.label,拿铁咖啡亢奋,label,HediffDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffeeHigh.labelNoun,拿铁咖啡亢奋,labelNoun,HediffDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffeeHigh.description,喝了一杯拿铁咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加18%的学习效率并减少18%的疲劳速率。拿铁咖啡能缓和失温症。,description,HediffDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffeeHigh.stages.0.label,浓郁芬芳，黑暗深邃,label,ThoughtDef/Drinks_LatteCoffee.xml,def
+VBE_LatteCoffeeHigh.stages.0.description,恰到好处的一杯拿铁咖啡，现在该开始工作了。,description,ThoughtDef/Drinks_LatteCoffee.xml,def
+VBE_MochaCoffee.label,摩卡咖啡,label,ThingDef/Drinks_MochaCoffee.xml,def
+VBE_MochaCoffee.description,一种混合了巧克力的摩卡咖啡。自恃高雅之人可能会说摩卡咖啡更接近一种甜点，而不是咖啡。,description,ThingDef/Drinks_MochaCoffee.xml,def
+VBE_MochaCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_MochaCoffee.xml,def
+VBE_MochaCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_MochaCoffee.xml,def
+VBE_PumpkinCoffee.label,香辣南瓜咖啡,label,ThingDef/Drinks_PumpkinCoffee.xml,def
+VBE_PumpkinCoffee.description,加有香料的量产廉价咖啡，其实并没有加入南瓜。在几千年前的非主流嬉皮士中相当流行。,description,ThingDef/Drinks_PumpkinCoffee.xml,def
+VBE_PumpkinCoffee.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_PumpkinCoffee.xml,def
+VBE_PumpkinCoffee.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_PumpkinCoffee.xml,def
+VBE_Yuenyeung.label,鸳鸯,label,ThingDef/Drinks_Yuenyeung.xml,def
+VBE_Yuenyeung.description,一种混合了咖啡和茶的特色饮品，咖啡爱好者和茶爱好者通常会罕见地联合起来批判这种异端产物。不论冷热，味道都挺奇怪。,description,ThingDef/Drinks_Yuenyeung.xml,def
+VBE_Yuenyeung.ingestible.ingestCommandString,喝{0},ingestCommandString,ThingDef/Drinks_Yuenyeung.xml,def
+VBE_Yuenyeung.ingestible.ingestReportString,正在喝{0},ingestReportString,ThingDef/Drinks_Yuenyeung.xml,def
+VBE_YuenYeungHigh.label,鸳鸯亢奋,label,HediffDef/Drinks_Yuenyeung.xml,def
+VBE_YuenYeungHigh.labelNoun,咖啡亢奋,labelNoun,HediffDef/Drinks_Yuenyeung.xml,def
+VBE_YuenYeungHigh.description,喝了一杯鸳鸯，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加15%的学习效率并减少15%的疲劳速率。冰咖啡能缓和中暑。,description,HediffDef/Drinks_Yuenyeung.xml,def
+VBE_YuenYeungHigh.stages.0.label,独特的味道,label,ThoughtDef/Drinks_Yuenyeung.xml,def
+VBE_YuenYeungHigh.stages.0.description,又像咖啡。。又像茶,description,ThoughtDef/Drinks_Yuenyeung.xml,def
+VBE_DoBillsEspressoMachine.label,在咖啡机煮咖啡,label,WorkGiverDef/WorkGivers.xml,def
+VBE_DoBillsEspressoMachine.verb,煮,verb,WorkGiverDef/WorkGivers.xml,def
+VBE_DoBillsEspressoMachine.gerund,煮于,gerund,WorkGiverDef/WorkGivers.xml,def
+VBE_DrankBlackTea.description,喝了一杯红茶，其中天然的鞣质能够强化新陈代谢，驱除困意。5小时内增加20%的免疫增加速率并减少15%的疲劳速率。,VBE_DrankBlackTea.description,HediffDef/HediffDef.xml,def
+VBE_DrankBlackTea.label,喝了红茶,VBE_DrankBlackTea.label,HediffDef/HediffDef.xml,def
+VBE_DrankKombuchaTea.description,喝了一杯红茶菌，其中天然的鞣质能够强化新陈代谢，驱除困意。5小时内增加15%的免疫增加速率并减少10%的疲劳速率。红茶菌会减少已有的高血糖,VBE_DrankKombuchaTea.description,HediffDef/HediffDef.xml,def
+VBE_DrankKombuchaTea.label,喝了红茶菌,VBE_DrankKombuchaTea.label,HediffDef/HediffDef.xml,def
+VBE_IrishCoffeeHigh.description,喝了一杯爱尔兰咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加16%的学习效率并减少16%的疲劳速率。增加16%全局工作速率。热咖啡能缓和失温症。,VBE_IrishCoffeeHigh.description,HediffDef/HediffDef.xml,def
+VBE_IrishCoffeeHigh.label,爱尔兰咖啡亢奋,VBE_IrishCoffeeHigh.label,HediffDef/HediffDef.xml,def
+VBE_IrishCoffeeHigh.labelNoun,爱尔兰咖啡亢奋,VBE_IrishCoffeeHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_LatteCoffeeHigh.description,喝了一杯拿铁咖啡，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加18%的学习效率并减少18%的疲劳速率。拿铁咖啡能缓和失温症。,VBE_LatteCoffeeHigh.description,HediffDef/HediffDef.xml,def
+VBE_LatteCoffeeHigh.label,拿铁咖啡亢奋,VBE_LatteCoffeeHigh.label,HediffDef/HediffDef.xml,def
+VBE_LatteCoffeeHigh.labelNoun,拿铁咖啡亢奋,VBE_LatteCoffeeHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_YuenYeungHigh.description,喝了一杯鸳鸯，其中天然的咖啡因能刺激新陈代谢和神经系统，驱除困意。增加15%的学习效率并减少15%的疲劳速率。冰咖啡能缓和中暑。,VBE_YuenYeungHigh.description,HediffDef/HediffDef.xml,def
+VBE_YuenYeungHigh.label,鸳鸯亢奋,VBE_YuenYeungHigh.label,HediffDef/HediffDef.xml,def
+VBE_YuenYeungHigh.labelNoun,咖啡亢奋,VBE_YuenYeungHigh.labelNoun,HediffDef/HediffDef.xml,def
+VBE_BrewCannibalCoffee.description,为特殊嗜好人群制作的一种咖啡,VBE_BrewCannibalCoffee.description,RecipeDef/RecipeDef.xml,def
+VBE_BrewCannibalCoffee.jobString,正在制作人肉咖啡,VBE_BrewCannibalCoffee.jobString,RecipeDef/RecipeDef.xml,def
+VBE_BrewCannibalCoffee.label,制作人肉咖啡,VBE_BrewCannibalCoffee.label,RecipeDef/RecipeDef.xml,def
+VBE_BrewIrishCoffee.description,制作一种充分混合了威士忌和咖啡的雪顶爱尔兰咖啡。适合在大冬天早上暖暖身子。,VBE_BrewIrishCoffee.description,RecipeDef/RecipeDef.xml,def
+VBE_BrewIrishCoffee.jobString,正在制作爱尔兰咖啡,VBE_BrewIrishCoffee.jobString,RecipeDef/RecipeDef.xml,def
+VBE_BrewIrishCoffee.label,制作爱尔兰咖啡,VBE_BrewIrishCoffee.label,RecipeDef/RecipeDef.xml,def
+VBE_BrewLatteCoffee.description,用一部分特浓咖啡混合鲜奶抹去苦味。拿铁咖啡通常很符合“成熟人士”的人设。,VBE_BrewLatteCoffee.description,RecipeDef/RecipeDef.xml,def
+VBE_BrewLatteCoffee.jobString,正在制作拿铁咖啡,VBE_BrewLatteCoffee.jobString,RecipeDef/RecipeDef.xml,def
+VBE_BrewLatteCoffee.label,制作拿铁咖啡,VBE_BrewLatteCoffee.label,RecipeDef/RecipeDef.xml,def
+VBE_BrewMochaCoffee.description,制作一种混合了巧克力的摩卡咖啡。自恃高雅之人可能会说摩卡咖啡更接近一种甜点，而不是咖啡。,VBE_BrewMochaCoffee.description,RecipeDef/RecipeDef.xml,def
+VBE_BrewMochaCoffee.jobString,正在制作摩卡咖啡,VBE_BrewMochaCoffee.jobString,RecipeDef/RecipeDef.xml,def
+VBE_BrewMochaCoffee.label,制作摩卡咖啡,VBE_BrewMochaCoffee.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeBlackTea.description,用发酵茶叶外加一些牛奶泡一份微苦的茶，可以提神醒脑。,VBE_MakeBlackTea.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeBlackTea.jobString,正在制作红茶,VBE_MakeBlackTea.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeBlackTea.label,制作红茶,VBE_MakeBlackTea.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeCoffeeFast.description,制作一份浓厚味苦的咖啡饮料。几乎全银河的学生和社畜都在饮用咖啡以获取咖啡因。用咖啡机制作咖啡速度更快。,VBE_MakeCoffeeFast.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeCoffeeFast.jobString,正在制作咖啡,VBE_MakeCoffeeFast.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeCoffeeFast.label,制作特浓咖啡,VBE_MakeCoffeeFast.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeKombucha.description,将茶叶和糖泡在一起发酵，最后会变成一种又酸又甜还有点气泡的饮料，也就是红茶菌。据说很养生，只是据说啊。,VBE_MakeKombucha.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeKombucha.jobString,正在制作红茶菌,VBE_MakeKombucha.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeKombucha.label,制作红茶菌,VBE_MakeKombucha.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeTeaFast.description,将茶叶浸入开水，制作一份茶。用茶制作咖啡速度更快。,VBE_MakeTeaFast.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeTeaFast.jobString,正在制作速冲茶,VBE_MakeTeaFast.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeTeaFast.label,制作速冲茶,VBE_MakeTeaFast.label,RecipeDef/RecipeDef.xml,def
+VBE_MakeYuenYeung.description,制作一种混合了咖啡和茶的特色饮品，咖啡爱好者和茶爱好者通常会罕见地联合起来批判这种异端产物。不论冷热，味道都挺奇怪。,VBE_MakeYuenYeung.description,RecipeDef/RecipeDef.xml,def
+VBE_MakeYuenYeung.jobString,正在制作鸳鸯,VBE_MakeYuenYeung.jobString,RecipeDef/RecipeDef.xml,def
+VBE_MakeYuenYeung.label,制作鸳鸯,VBE_MakeYuenYeung.label,RecipeDef/RecipeDef.xml,def
+VBE_ReheatCoffee.description,用咖啡机内置的加热元件重新加热冰咖啡。,VBE_ReheatCoffee.description,RecipeDef/RecipeDef.xml,def
+VBE_ReheatCoffee.jobString,正在加热冰咖啡,VBE_ReheatCoffee.jobString,RecipeDef/RecipeDef.xml,def
+VBE_ReheatCoffee.label,加热冰咖啡,VBE_ReheatCoffee.label,RecipeDef/RecipeDef.xml,def
+VBE_EspressoMachine.description,用高压沸水快速冲泡咖啡和茶的机器。,VBE_EspressoMachine.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_EspressoMachine.label,咖啡机,VBE_EspressoMachine.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VBE_BlackTea.description,用发酵茶叶外加一些牛奶泡一份微苦的茶，可以提神醒脑。,VBE_BlackTea.description,ThingDef/ThingDef.xml,def
+VBE_BlackTea.ingestible.ingestCommandString,喝{0},VBE_BlackTea.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_BlackTea.ingestible.ingestReportString,正在喝{0},VBE_BlackTea.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_BlackTea.label,红茶,VBE_BlackTea.label,ThingDef/ThingDef.xml,def
+VBE_CannibalCoffee.description,为特殊嗜好人群准备的一种咖啡,VBE_CannibalCoffee.description,ThingDef/ThingDef.xml,def
+VBE_CannibalCoffee.ingestible.ingestCommandString,喝{0},VBE_CannibalCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_CannibalCoffee.ingestible.ingestReportString,正在喝{0},VBE_CannibalCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_CannibalCoffee.label,人肉咖啡,VBE_CannibalCoffee.label,ThingDef/ThingDef.xml,def
+VBE_EspressoMachineBuilding.description,咖啡机可以将临近沸点的水高压打穿一团磨成粉的咖啡豆和一层滤网，冲泡出浓稠的浓缩咖啡。这种机器还有一套系统可以用来泡茶。,VBE_EspressoMachineBuilding.description,ThingDef/ThingDef.xml,def
+VBE_EspressoMachineBuilding.label,咖啡机,VBE_EspressoMachineBuilding.label,ThingDef/ThingDef.xml,def
+VBE_IrishCoffee.description,作一种充分混合了威士忌和咖啡的雪顶咖啡。适合在大冬天早上暖暖身子。,VBE_IrishCoffee.description,ThingDef/ThingDef.xml,def
+VBE_IrishCoffee.ingestible.ingestCommandString,喝{0},VBE_IrishCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_IrishCoffee.ingestible.ingestReportString,正在喝{0},VBE_IrishCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_IrishCoffee.label,爱尔兰咖啡,VBE_IrishCoffee.label,ThingDef/ThingDef.xml,def
+VBE_Kombucha.description,将茶叶和糖泡在一起发酵，最后会变成的一种又酸又甜还有点气泡的饮料，也就是红茶菌。据说很养生，只是据说啊。,VBE_Kombucha.description,ThingDef/ThingDef.xml,def
+VBE_Kombucha.ingestible.ingestCommandString,喝{0},VBE_Kombucha.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Kombucha.ingestible.ingestReportString,正在喝{0},VBE_Kombucha.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Kombucha.label,红茶菌,VBE_Kombucha.label,ThingDef/ThingDef.xml,def
+VBE_LatteCoffee.description,特浓咖啡混合鲜奶以抹去苦味。拿铁咖啡通常很符合“成熟人士”的人设。,VBE_LatteCoffee.description,ThingDef/ThingDef.xml,def
+VBE_LatteCoffee.ingestible.ingestCommandString,喝{0},VBE_LatteCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_LatteCoffee.ingestible.ingestReportString,正在喝{0},VBE_LatteCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_LatteCoffee.label,拿铁咖啡,VBE_LatteCoffee.label,ThingDef/ThingDef.xml,def
+VBE_MochaCoffee.description,一种混合了巧克力的摩卡咖啡。自恃高雅之人可能会说摩卡咖啡更接近一种甜点，而不是咖啡。,VBE_MochaCoffee.description,ThingDef/ThingDef.xml,def
+VBE_MochaCoffee.ingestible.ingestCommandString,喝{0},VBE_MochaCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_MochaCoffee.ingestible.ingestReportString,正在喝{0},VBE_MochaCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_MochaCoffee.label,摩卡咖啡,VBE_MochaCoffee.label,ThingDef/ThingDef.xml,def
+VBE_PumpkinCoffee.description,加有香料的量产廉价咖啡，其实并没有加入南瓜。在几千年前的非主流嬉皮士中相当流行。,VBE_PumpkinCoffee.description,ThingDef/ThingDef.xml,def
+VBE_PumpkinCoffee.ingestible.ingestCommandString,喝{0},VBE_PumpkinCoffee.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_PumpkinCoffee.ingestible.ingestReportString,正在喝{0},VBE_PumpkinCoffee.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_PumpkinCoffee.label,香辣南瓜咖啡,VBE_PumpkinCoffee.label,ThingDef/ThingDef.xml,def
+VBE_Yuenyeung.description,一种混合了咖啡和茶的特色饮品，咖啡爱好者和茶爱好者通常会罕见地联合起来批判这种异端产物。不论冷热，味道都挺奇怪。,VBE_Yuenyeung.description,ThingDef/ThingDef.xml,def
+VBE_Yuenyeung.ingestible.ingestCommandString,喝{0},VBE_Yuenyeung.ingestible.ingestCommandString,ThingDef/ThingDef.xml,def
+VBE_Yuenyeung.ingestible.ingestReportString,正在喝{0},VBE_Yuenyeung.ingestible.ingestReportString,ThingDef/ThingDef.xml,def
+VBE_Yuenyeung.label,鸳鸯,VBE_Yuenyeung.label,ThingDef/ThingDef.xml,def
+VBE_DrankBlackTea.stages.0.description,一小杯红茶让我神清气爽。,VBE_DrankBlackTea.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankBlackTea.stages.0.label,品茶,VBE_DrankBlackTea.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankKombuchaTea.stages.0.description,一天一口红茶菌，强健体魄益身心。,VBE_DrankKombuchaTea.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_DrankKombuchaTea.stages.0.label,健健康康！,VBE_DrankKombuchaTea.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_IrishCoffeeHigh.stages.0.description,恰到好处的一杯爱尔兰咖啡，现在该开始工作了。,VBE_IrishCoffeeHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_IrishCoffeeHigh.stages.0.label,我活了！,VBE_IrishCoffeeHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_LatteCoffeeHigh.stages.0.description,恰到好处的一杯拿铁咖啡，现在该开始工作了。,VBE_LatteCoffeeHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_LatteCoffeeHigh.stages.0.label,浓郁芬芳，黑暗深邃,VBE_LatteCoffeeHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_YuenYeungHigh.stages.0.description,又像咖啡。。又像茶,VBE_YuenYeungHigh.stages.0.description,ThoughtDef/ThoughtDef.xml,def
+VBE_YuenYeungHigh.stages.0.label,独特的味道,VBE_YuenYeungHigh.stages.0.label,ThoughtDef/ThoughtDef.xml,def
+VBE_DoBillsEspressoMachine.gerund,煮于,VBE_DoBillsEspressoMachine.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VBE_DoBillsEspressoMachine.label,在咖啡机煮咖啡,VBE_DoBillsEspressoMachine.label,WorkGiverDef/WorkGiverDef.xml,def
+VBE_DoBillsEspressoMachine.verb,煮,VBE_DoBillsEspressoMachine.verb,WorkGiverDef/WorkGiverDef.xml,def

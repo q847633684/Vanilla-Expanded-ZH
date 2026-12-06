@@ -1,8 +1,354 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <loadFolders>
-	<v1.6>
-    <li>/</li>
-  </v1.6>
-
+  <v1.7>
+    <!--Vanilla Achievements Expanded-->
+    <li IfModActive="vanillaexpanded.achievements">1.7/Vanilla Achievements Expanded</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Achievements Expanded/Mods/Royalty</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Vanilla Achievements Expanded/Mods/Anomaly</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Vanilla Achievements Expanded/Mods/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Achievements Expanded/Mods/Ideology</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Achievements Expanded/Mods/Odyssey</li>
+    <!--Vanilla Animals Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaAnimalsExpanded">1.7/Vanilla Animals Expanded</li>
+    <li IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Animals Expanded/1.6NotOdyssey</li>
+    <!--Vanilla Animals Expanded — Endangered-->
+    <li IfModActive="VanillaExpanded.VAEEndAndExt">1.7/Vanilla Animals Expanded — Endangered</li>
+    <li IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Animals Expanded — Endangered/Mods/NotOdyssey</li>
+    <!--Vanilla Animals Expanded — Royal Animals-->
+    <li IfModActive="VanillaExpanded.VAERoy">1.7/Vanilla Animals Expanded — Royal Animals</li>
+    <li IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Animals Expanded — Royal Animals/1.6NotOdyssey</li>
+    <!--Vanilla Animals Expanded — Waste Animals-->
+    <li IfModActive="VanillaExpanded.VAEWaste">1.7/Vanilla Animals Expanded — Waste Animals</li>
+    <!--Vanilla Anomaly Expanded - Insanity-->
+    <li IfModActive="VanillaExpanded.VAnomalyEInsanity">1.7/Vanilla Anomaly Expanded - Insanity</li>
+    <!--Vanilla Apparel Expanded-->
+    <li IfModActive="VanillaExpanded.VAPPE">1.7/Vanilla Apparel Expanded</li>
+    <!--Vanilla Apparel Expanded — Accessories-->
+    <li IfModActive="VanillaExpanded.VAEAccessories">1.7/Vanilla Apparel Expanded — Accessories</li>
+    <!--Vanilla Armour Expanded-->
+    <li IfModActive="VanillaExpanded.VARME">1.7/Vanilla Armour Expanded</li>
+    <li IfModActive="ludeon.rimworld.royalty">1.7/Vanilla Armour Expanded/Mods/Royalty</li>
+    <li IfModActive="vanillaexpanded.achievements">1.7/Vanilla Armour Expanded/Mods/Achievements</li>
+    <!--Vanilla Aspirations Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaAspirationsExpanded">1.7/Vanilla Aspirations Expanded</li>
+    <li IfModActive="vanillaracesexpanded.archon">1.7/Vanilla Aspirations Expanded/Mods/VREArchon</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">1.7/Vanilla Aspirations Expanded/Mods/VVETier3</li>
+    <li IfModActive="vanillaracesexpanded.fungoid">1.7/Vanilla Aspirations Expanded/Mods/VREFungoid</li>
+    <li IfModActive="vanillaracesexpanded.android">1.7/Vanilla Aspirations Expanded/Mods/VREAndroid</li>
+    <li IfModActive="OskarPotocki.VFE.Empire">1.7/Vanilla Aspirations Expanded/Mods/VFEEmpire</li>
+    <li IfModActive="VanillaExpanded.VAERoy">1.7/Vanilla Aspirations Expanded/Mods/VAERoyal</li>
+    <li IfModActive="OskarPotocki.VFE.Classical">1.7/Vanilla Aspirations Expanded/Mods/VFEClassical</li>
+    <li IfModActive="OskarPotocki.VFE.Pirates">1.7/Vanilla Aspirations Expanded/Mods/VFEPirates</li>
+    <li IfModActive="OskarPotocki.VFE.Tribals">1.7/Vanilla Aspirations Expanded/Mods/VFETribals</li>
+    <li IfModActive="VanillaExpanded.VGeneticsE">1.7/Vanilla Aspirations Expanded/Mods/VEGenetics</li>
+    <li IfModActive="OskarPotocki.VFE.Deserters">1.7/Vanilla Aspirations Expanded/Mods/VFEDeserters</li>
+    <li IfModActive="sarg.alphagenes">1.7/Vanilla Aspirations Expanded/Mods/AlphaGenes</li>
+    <!--Vanilla Backgrounds Expanded-->
+    <li IfModActive="vanillaexpanded.backgrounds">1.7/Vanilla Backgrounds Expanded</li>
+    <!--Vanilla Backstories Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaBackstoriesExpanded">1.7/Vanilla Backstories Expanded</li>
+    <!--Vanilla Books Expanded-->
+    <li IfModActive="VanillaExpanded.VBooksE">1.7/Vanilla Books Expanded</li>
+    <!--Vanilla Brewing Expanded-->
+    <li IfModActive="VanillaExpanded.VBrewE">1.7/Vanilla Brewing Expanded</li>
+    <li IfModActive="VanillaExpanded.VCookE_copy">1.7/Vanilla Brewing Expanded/Mods/VanillaCookingExpanded</li>
+    <li IfModActive="VanillaExpanded.VPlantsE_copy">1.7/Vanilla Brewing Expanded/Mods/VanillaPlantsExpanded</li>
+    <li IfModActive="vanillaexpanded.achievements">1.7/Vanilla Brewing Expanded/Mods/Achievements</li>
+    <!--Vanilla Brewing Expanded - Coffees and Teas-->
+    <li IfModActive="VanillaExpanded.VBrewECandT">1.7/Vanilla Brewing Expanded - Coffees and Teas</li>
+    <li IfModActive="VanillaExpanded.VPlantsE">1.7/Vanilla Brewing Expanded - Coffees and Teas/Mods/VanillaPlantsExpanded</li>
+    <li IfModActive="VanillaExpanded.VCookE">1.7/Vanilla Brewing Expanded - Coffees and Teas/Mods/VanillaCookingExpanded</li>
+    <!--Vanilla Chemfuel Expanded-->
+    <li IfModActive="VanillaExpanded.VChemfuelE">1.7/Vanilla Chemfuel Expanded</li>
+    <!--Vanilla Christmas Expanded-->
+    <li IfModActive="VE.VanillaChristmasExpanded">1.7/Vanilla Christmas Expanded</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Christmas Expanded/Mods/Ideology</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Christmas Expanded/Mods/Royalty</li>
+    <!--Vanilla Cooking Expanded-->
+    <li IfModActive="VanillaExpanded.VCookE">1.7/Vanilla Cooking Expanded</li>
+    <li IfModActive="vanillaexpanded.achievements">1.7/Vanilla Cooking Expanded/Mods/Achievements</li>
+    <li IfModActive="vanillaexpanded.skills">1.7/Vanilla Cooking Expanded/Mods/VanillaSkillsExpanded</li>
+    <li IfModActive="VanillaExpanded.VPlantsE">1.7/Vanilla Cooking Expanded/Mods/VanillaPlantsExpanded</li>
+    <li IfModActive="sarg.alphaanimals">1.7/Vanilla Cooking Expanded/Mods/AlphaAnimals</li>
+    <li IfModActive="sarg.alphabiomes" IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Cooking Expanded/Mods/AlphaBiomes</li>
+    <li IfModActive="sarg.rimbees">1.7/Vanilla Cooking Expanded/Mods/AlphaBees</li>
+    <li IfModActive="VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Cooking Expanded/Mods/VanillaFishingExpandedNoOdyssey</li>
+    <li IfModActive="VanillaExpanded.VCookE">1.7/Vanilla Cooking Expanded/Mods/VanillaFishingExpanded</li>
+    <li IfModActive="VanillaExpanded.VGeneticsE">1.7/Vanilla Cooking Expanded/Mods/VanillaGeneticsExpanded</li>
+    <!--Vanilla Cooking Expanded - Haute-->
+    <li IfModActive="VanillaExpanded.VCookEHaute">1.7/Vanilla Cooking Expanded - Haute</li>
+    <!--Vanilla Cooking Expanded - Stews-->
+    <li IfModActive="VanillaExpanded.VCookEStews">1.7/Vanilla Cooking Expanded - Stews</li>
+    <!--Vanilla Cooking Expanded - Sushi-->
+    <li IfModActive="VanillaExpanded.VCookESushi">1.7/Vanilla Cooking Expanded - Sushi</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Cooking Expanded - Sushi/1.6Odyssey</li>
+    <li IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Cooking Expanded - Sushi/1.6NotOdyssey</li>
+    <li IfModNotActive="VanillaExpanded.VPlantsEMore">1.7/Vanilla Cooking Expanded - Sushi/1.6NotVPlantsEMore</li>
+    <!--Vanilla Events Expanded-->
+    <li IfModActive="VanillaExpanded.VEE">1.7/Vanilla Events Expanded</li>
+    <!--Vanilla Expanded Framework-->
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">1.7/Vanilla Expanded Framework</li>
+    <!--Vanilla Factions Expanded - Classical-->
+    <li IfModActive="OskarPotocki.VFE.Classical">1.7/Vanilla Factions Expanded - Classical</li>
+    <!--Vanilla Factions Expanded - Deserters-->
+    <li IfModActive="OskarPotocki.VFE.Deserters">1.7/Vanilla Factions Expanded - Deserters</li>
+    <!--Vanilla Factions Expanded - Empire-->
+    <li IfModActive="OskarPotocki.VFE.Empire">1.7/Vanilla Factions Expanded - Empire</li>
+    <!--Vanilla Factions Expanded - Insectoids 2-->
+    <li IfModActive="OskarPotocki.VFE.Insectoid2">1.7/Vanilla Factions Expanded - Insectoids 2</li>
+    <li IfModActive="vanillaexpanded.achievements">1.7/Vanilla Factions Expanded - Insectoids 2/Mods/Achievements</li>
+    <!--Vanilla Factions Expanded - Medieval 2-->
+    <li IfModActive="OskarPotocki.VFE.Medieval2">1.7/Vanilla Factions Expanded - Medieval 2</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Factions Expanded - Medieval 2/Mods/Royalty</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Factions Expanded - Medieval 2/Mods/Ideology</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Vanilla Factions Expanded - Medieval 2/Mods/Biotech</li>
+    <li IfModActive="OskarPotocki.VFE.Insectoid2">1.7/Vanilla Factions Expanded - Medieval 2/Mods/VFEInsectoids2</li>
+    <!--Vanilla Factions Expanded - Pirates-->
+    <li IfModActive="OskarPotocki.VFE.Pirates">1.7/Vanilla Factions Expanded - Pirates</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Factions Expanded - Pirates/Mods/Ideology</li>
+    <li IfModActive="OskarPotocki.VFE.Vikings">1.7/Vanilla Factions Expanded - Pirates/Mods/VFEV</li>
+    <li IfModActive="VanillaExpanded.VWEC">1.7/Vanilla Factions Expanded - Pirates/Mods/VWEC</li>
+    <li IfModActive="VanillaExpanded.VWEL">1.7/Vanilla Factions Expanded - Pirates/Mods/VWEL</li>
+    <li IfModActive="VanillaExpanded.VWENL">1.7/Vanilla Factions Expanded - Pirates/Mods/VWENL</li>
+    <li IfModActive="VanillaExpanded.VWEQ">1.7/Vanilla Factions Expanded - Pirates/Mods/VWEQ</li>
+    <li IfModActive="VanillaExpanded.VWEBF">1.7/Vanilla Factions Expanded - Pirates/Mods/VWEBF</li>
+    <!--Vanilla Factions Expanded - Settlers-->
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">1.7/Vanilla Factions Expanded - Settlers</li>
+    <!--Vanilla Factions Expanded - Tribals-->
+    <li IfModActive="OskarPotocki.VFE.Tribals">1.7/Vanilla Factions Expanded - Tribals</li>
+    <!--Vanilla Fishing Expanded-->
+    <li IfModActive="VanillaExpanded.VCEF">1.7/Vanilla Fishing Expanded</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Fishing Expanded/1.6Odyssey</li>
+    <li IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Fishing Expanded/1.6NotOdyssey</li>
+    <!--Vanilla Food Variety Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaFoodVarietyExpanded">1.7/Vanilla Food Variety Expanded</li>
+    <!--Vanilla Furniture Expanded-->
+    <li IfModActive="VanillaExpanded.VFECore">1.7/Vanilla Furniture Expanded</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Furniture Expanded/Mods/Ideology</li>
+    <!--Vanilla Furniture Expanded - Architect-->
+    <li IfModActive="VanillaExpanded.VFEArchitect">1.7/Vanilla Furniture Expanded - Architect</li>
+    <!--Vanilla Furniture Expanded - Art-->
+    <li IfModActive="VanillaExpanded.VFEArt">1.7/Vanilla Furniture Expanded - Art</li>
+    <!--Vanilla Furniture Expanded - Factory-->
+    <li IfModActive="VanillaExpanded.VFEFactory">1.7/Vanilla Furniture Expanded - Factory</li>
+    <li IfModActive="VanillaExpanded.VCookE">1.7/Vanilla Furniture Expanded - Factory/Mods/VanillaCookingExpanded</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Furniture Expanded - Factory/Mods/Odyssey</li>
+    <!--Vanilla Furniture Expanded - Farming-->
+    <li IfModActive="VanillaExpanded.VFEFarming">1.7/Vanilla Furniture Expanded - Farming</li>
+    <!--Vanilla Furniture Expanded - Medical Module-->
+    <li IfModActive="VanillaExpanded.VFEMedical">1.7/Vanilla Furniture Expanded - Medical Module</li>
+    <!--Vanilla Furniture Expanded - Power-->
+    <li IfModActive="VanillaExpanded.VFEPower">1.7/Vanilla Furniture Expanded - Power</li>
+    <!--Vanilla Furniture Expanded - Production-->
+    <li IfModActive="VanillaExpanded.VFEProduction">1.7/Vanilla Furniture Expanded - Production</li>
+    <!--Vanilla Furniture Expanded - Props and Decor-->
+    <li IfModActive="VanillaExpanded.VFEPropsandDecor">1.7/Vanilla Furniture Expanded - Props and Decor</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Ideology</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Royalty</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Anomaly</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Odyssey</li>
+    <li IfModActive="vanillaquestsexpanded.ancients">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Ancients</li>
+    <li IfModActive="VanillaExpanded.VGeneticsE">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Genetics</li>
+    <li IfModActive="OskarPotocki.VFE.Empire">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Empire</li>
+    <li IfModActive="OskarPotocki.VFE.Deserters">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Deserters</li>
+    <li IfModActive="OskarPotocki.VFE.Classical">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Classical</li>
+    <li IfModActive="sarg.alphagenes">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AlphaGenes</li>
+    <li IfModActive="VanillaExpanded.VBrewE">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewECandT">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaBrewingExpandedCoffee</li>
+    <li IfModActive="VanillaExpanded.VCookE">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaCookingExpanded</li>
+    <li IfModActive="VanillaExpanded.VCookEStews">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaCookingExpandedStews</li>
+    <li IfModActive="VanillaExpanded.VCookESushi">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaCookingExpandedSushi</li>
+    <li IfModActive="VanillaExpanded.VChemfuelE">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaChemfuelExpanded</li>
+    <li IfModActive="VanillaExpanded.VPlantsE">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaPlantsExpanded</li>
+    <li IfModActive="VanillaExpanded.VPEFlowers">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaPlantsExpandedFlowers</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaVehiclesExpanded</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaVehiclesExpandedTier3</li>
+    <li IfModActive="sarg.alphavehiclesneolithic">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AlphaVehiclesNeolithic</li>
+    <li IfModActive="sarg.alphavehiclesageofsail">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AlphaVehiclesAgeOfSail</li>
+    <li IfModActive="sarg.alphavehiclesearlycars">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AlphaVehiclesEarlyCars</li>
+    <li IfModActive="Sarg.AlphaMemes">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AlphaMemes</li>
+    <li IfModActive="sarg.alphabiomes">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AlphaBiomes</li>
+    <li IfModActive="VanillaExpanded.VMemesE">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaMemesExpanded</li>
+    <li IfModActive="XMB.AncientMiningIndustry.MO">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AncientMiningIndustry</li>
+    <li IfModActive="XMB.AncientUrbanrUins.MO">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/AncientUrbanRuins</li>
+    <li IfModActive="OskarPotocki.VFE.Insectoid2">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Insectoids</li>
+    <li IfModActive="VanillaExpanded.Temperature">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/Temperature</li>
+    <li IfModActive="vanillaexpanded.gravship">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaGravshipExpanded</li>
+    <li IfModActive="VanillaExpanded.VCookEBakery">1.7/Vanilla Furniture Expanded - Props and Decor/Mods/VanillaExpandedBakery</li>
+    <!--Vanilla Furniture Expanded - Security-->
+    <li IfModActive="VanillaExpanded.VFESecurity">1.7/Vanilla Furniture Expanded - Security</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Vanilla Furniture Expanded - Security/Mods/Anomaly</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Vanilla Furniture Expanded - Security/Mods/Biotech</li>
+    <li IfModActive="VanillaExpanded.VWENL">1.7/Vanilla Furniture Expanded - Security/Mods/VWE_NonLethal</li>
+    <!--Vanilla Genetics Expanded-->
+    <li IfModActive="VanillaExpanded.VGeneticsE">1.7/Vanilla Genetics Expanded</li>
+    <li IfModActive="sarg.alphaanimals_copy">1.7/Vanilla Genetics Expanded/Mods/AlphaAnimals</li>
+    <li IfModActive="Spino.Megafauna_copy">1.7/Vanilla Genetics Expanded/Mods/Megafauna</li>
+    <li IfModActive="BiomesTeam.BiomesPrehistoric_copy">1.7/Vanilla Genetics Expanded/Mods/Dinosauria</li>
+    <li IfModActive="sarg.rimbees_copy">1.7/Vanilla Genetics Expanded/Mods/RimBees</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Genetics Expanded/Mods/Ideology</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Vanilla Genetics Expanded/Mods/CosmicHorrors</li>
+    <!--Vanilla Genetics Expanded - More Lab Stuff-->
+    <li IfModActive="VanillaExpanded.VGeneticsEMoreLabStuff">1.7/Vanilla Genetics Expanded - More Lab Stuff</li>
+    <!--Vanilla Gravship Expanded - Chapter 1-->
+    <li IfModActive="vanillaexpanded.gravship">1.7/Vanilla Gravship Expanded - Chapter 1</li>
+    <li IfModActive="vanillaexpanded.skills">1.7/Vanilla Gravship Expanded - Chapter 1/Mods/VanillaSkillsExpanded</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Vanilla Gravship Expanded - Chapter 1/Mods/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Gravship Expanded - Chapter 1/Mods/Royalty</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Gravship Expanded - Chapter 1/Mods/Ideology</li>
+    <!--Vanilla Gravship Expanded - Chapter 2-->
+    <li IfModActive="vanillaexpanded.gravship2">1.7/Vanilla Gravship Expanded - Chapter 2</li>
+    <li IfModActive="OskarPotocki.VFE.Insectoid2">1.7/Vanilla Gravship Expanded - Chapter 2/Mods/VFEInsectoids2</li>
+    <!--Vanilla Hair Expanded-->
+    <li IfModActive="VanillaExpanded.VHE">1.7/Vanilla Hair Expanded</li>
+    <!--Vanilla Ideology Expanded - Anima Theme-->
+    <li IfModActive="VanillaExpanded.VIEAT">1.7/Vanilla Ideology Expanded - Anima Theme</li>
+    <!--Vanilla Ideology Expanded - Dryads-->
+    <li IfModActive="VanillaExpanded.Ideo.Dryads">1.7/Vanilla Ideology Expanded - Dryads</li>
+    <!--Vanilla Ideology Expanded - Hats and Rags-->
+    <li IfModActive="VanillaExpanded.VIEHAR">1.7/Vanilla Ideology Expanded - Hats and Rags</li>
+    <!--Vanilla Ideology Expanded - Memes and Structures-->
+    <li IfModActive="VanillaExpanded.VMemesE">1.7/Vanilla Ideology Expanded - Memes and Structures</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Ideology Expanded - Memes and Structures/Mods/Royalty</li>
+    <li IfModActive="Sarg.AlphaMemes">1.7/Vanilla Ideology Expanded - Memes and Structures/Mods/AlphaMemes</li>
+    <li IfModActive="VanillaExpanded.VCookE_copy">1.7/Vanilla Ideology Expanded - Memes and Structures/Mods/VanillaCookingExpanded</li>
+    <li IfModActive="VanillaExpanded.VCEF_copy">1.7/Vanilla Ideology Expanded - Memes and Structures/Mods/VanillaFishingExpanded</li>
+    <li IfModActive="VanillaExpanded.VBooksE_copy">1.7/Vanilla Ideology Expanded - Memes and Structures/Mods/VanillaBooksExpanded</li>
+    <!--Vanilla Ideology Expanded - Relics and Artifacts-->
+    <li IfModActive="VanillaExpanded.Ideo.RelicsAndArtifacts">1.7/Vanilla Ideology Expanded - Relics and Artifacts</li>
+    <!--Vanilla Ideology Expanded - Sophian Style-->
+    <li IfModActive="VanillaExpanded.Ideo.SophianStyle">1.7/Vanilla Ideology Expanded - Sophian Style</li>
+    <!--Vanilla Ideology Expanded - Splits and Schisms-->
+    <li IfModActive="VanillaExpanded.VIESAS">1.7/Vanilla Ideology Expanded - Splits and Schisms</li>
+    <!--Vanilla Landmarks Expanded-->
+    <li IfModActive="VanillaExpanded.VExplorationE">1.7/Vanilla Landmarks Expanded</li>
+    <!--Vanilla Outposts Expanded-->
+    <li IfModActive="vanillaexpanded.outposts">1.7/Vanilla Outposts Expanded</li>
+    <!--Vanilla Persona Weapons Expanded-->
+    <li IfModActive="VanillaExpanded.VPersonaWeaponsE">1.7/Vanilla Persona Weapons Expanded</li>
+    <!--Vanilla Plants Expanded-->
+    <li IfModActive="VanillaExpanded.VPlantsE">1.7/Vanilla Plants Expanded</li>
+    <!--Vanilla Plants Expanded - Flowers-->
+    <li IfModActive="VanillaExpanded.VPEFlowers">1.7/Vanilla Plants Expanded - Flowers</li>
+    <!--Vanilla Plants Expanded - More Plants-->
+    <li IfModActive="VanillaExpanded.VPlantsEMore">1.7/Vanilla Plants Expanded - More Plants</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Plants Expanded - More Plants/Mods/Ideology</li>
+    <li IfModActive="VanillaExpanded.VCookE">1.7/Vanilla Plants Expanded - More Plants/Mods/VanillaCookingExpanded</li>
+    <li IfModActive="OskarPotocki.VFE.Medieval2">1.7/Vanilla Plants Expanded - More Plants/Mods/VanillaFactionsExpandedMedieval</li>
+    <!--Vanilla Plants Expanded - Mushrooms-->
+    <li IfModActive="VanillaExpanded.VPlantsEMushrooms">1.7/Vanilla Plants Expanded - Mushrooms</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Vanilla Plants Expanded - Mushrooms/Mods/Biotech</li>
+    <!--Vanilla Plants Expanded - Succulents-->
+    <li IfModActive="VanillaExpanded.VPlantsESucculents">1.7/Vanilla Plants Expanded - Succulents</li>
+    <!--Vanilla Psycasts Expanded-->
+    <li IfModActive="VanillaExpanded.VPsycastsE">1.7/Vanilla Psycasts Expanded</li>
+    <!--Vanilla Psycasts Expanded - Hemosage-->
+    <li IfModActive="VanillaExpanded.VPE.Hemosage">1.7/Vanilla Psycasts Expanded - Hemosage</li>
+    <!--Vanilla Psycasts Expanded - Puppeteer-->
+    <li IfModActive="VanillaExpanded.VPE.Puppeteer">1.7/Vanilla Psycasts Expanded - Puppeteer</li>
+    <!--Vanilla Quests Expanded - Ancients-->
+    <li IfModActive="vanillaquestsexpanded.ancients">1.7/Vanilla Quests Expanded - Ancients</li>
+    <!--Vanilla Quests Expanded - Cryptoforge-->
+    <li IfModActive="vanillaquestsexpanded.cryptoforge">1.7/Vanilla Quests Expanded - Cryptoforge</li>
+    <!--Vanilla Quests Expanded - Deadlife-->
+    <li IfModActive="vanillaquestsexpanded.deadlife">1.7/Vanilla Quests Expanded - Deadlife</li>
+    <!--Vanilla Quests Expanded - Drone Factory-->
+    <li IfModActive="vanillaquestsexpanded.dronefactory">1.7/Vanilla Quests Expanded - Drone Factory</li>
+    <li IfModActive="VanillaExpanded.VFEFactory">1.7/Vanilla Quests Expanded - Drone Factory/Mods/VFEFactory</li>
+    <!--Vanilla Quests Expanded - The Generator-->
+    <li IfModActive="vanillaquestsexpanded.generator">1.7/Vanilla Quests Expanded - The Generator</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Quests Expanded - The Generator/Mods/Ideology</li>
+    <!--Vanilla Races Expanded - Android-->
+    <li IfModActive="vanillaracesexpanded.android">1.7/Vanilla Races Expanded - Android</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Races Expanded - Android/Mods/Ideology</li>
+    <!--Vanilla Races Expanded - Archon-->
+    <li IfModActive="vanillaracesexpanded.archon">1.7/Vanilla Races Expanded - Archon</li>
+    <li IfModActive="VanillaExpanded.VPsycastsE">1.7/Vanilla Races Expanded - Archon/VPsycastsE</li>
+    <!--Vanilla Races Expanded - Fungoid-->
+    <li IfModActive="vanillaracesexpanded.fungoid">1.7/Vanilla Races Expanded - Fungoid</li>
+    <!--Vanilla Races Expanded - Genie-->
+    <li IfModActive="vanillaracesexpanded.genie">1.7/Vanilla Races Expanded - Genie</li>
+    <!--Vanilla Races Expanded - Highmate-->
+    <li IfModActive="vanillaracesexpanded.highmate">1.7/Vanilla Races Expanded - Highmate</li>
+    <!--Vanilla Races Expanded - Hussar-->
+    <li IfModActive="vanillaracesexpanded.hussar">1.7/Vanilla Races Expanded - Hussar</li>
+    <!--Vanilla Races Expanded - Insector-->
+    <li IfModActive="vanillaracesexpanded.insector">1.7/Vanilla Races Expanded - Insector</li>
+    <li IfModActive="OskarPotocki.VFE.Insectoid2">1.7/Vanilla Races Expanded - Insector/Mods/VFEInsectoids</li>
+    <!--Vanilla Races Expanded - Lycanthrope-->
+    <li IfModActive="vanillaracesexpanded.lycanthrope">1.7/Vanilla Races Expanded - Lycanthrope</li>
+    <!--Vanilla Races Expanded - Phytokin-->
+    <li IfModActive="vanillaracesexpanded.phytokin">1.7/Vanilla Races Expanded - Phytokin</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Races Expanded - Phytokin/Mods/Royalty</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Races Expanded - Phytokin/Mods/Ideology</li>
+    <!--Vanilla Races Expanded - Pigskin-->
+    <li IfModActive="vanillaracesexpanded.pigskin">1.7/Vanilla Races Expanded - Pigskin</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Races Expanded - Pigskin/Mods/Ideology</li>
+    <!--Vanilla Races Expanded - Sanguophage-->
+    <li IfModActive="vanillaracesexpanded.sanguophage">1.7/Vanilla Races Expanded - Sanguophage</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Vanilla Races Expanded - Sanguophage/Mods/Royalty</li>
+    <!--Vanilla Races Expanded - Saurid-->
+    <li IfModActive="vanillaracesexpanded.saurid">1.7/Vanilla Races Expanded - Saurid</li>
+    <!--Vanilla Races Expanded - Starjack-->
+    <li IfModActive="vanillaracesexpanded.starjack">1.7/Vanilla Races Expanded - Starjack</li>
+    <!--Vanilla Races Expanded - Waster-->
+    <li IfModActive="vanillaracesexpanded.waster">1.7/Vanilla Races Expanded - Waster</li>
+    <!--Vanilla Recycling Expanded-->
+    <li IfModActive="VanillaExpanded.Recycling">1.7/Vanilla Recycling Expanded</li>
+    <!--Vanilla Skills Expanded-->
+    <li IfModActive="vanillaexpanded.skills">1.7/Vanilla Skills Expanded</li>
+    <!--Vanilla Social Interactions Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaSocialInteractionsExpanded">1.7/Vanilla Social Interactions Expanded</li>
+    <!--Vanilla Storytellers Expanded - Perry Persistent-->
+    <li IfModActive="VSE.PerryPersistent">1.7/Vanilla Storytellers Expanded - Perry Persistent</li>
+    <!--Vanilla Storytellers Expanded - Winston Waves-->
+    <li IfModActive="VanillaStorytellersExpanded.WinstonWave">1.7/Vanilla Storytellers Expanded - Winston Waves</li>
+    <!--Vanilla Temperature Expanded-->
+    <li IfModActive="VanillaExpanded.Temperature">1.7/Vanilla Temperature Expanded</li>
+    <!--Vanilla Textures Expanded-->
+    <li IfModActive="VanillaExpanded.VTEXE">1.7/Vanilla Textures Expanded</li>
+    <!--Vanilla Trading Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaTradingExpanded">1.7/Vanilla Trading Expanded</li>
+    <!--Vanilla Traits Expanded-->
+    <li IfModActive="VanillaExpanded.VanillaTraitsExpanded">1.7/Vanilla Traits Expanded</li>
+    <!--Vanilla Vehicles Expanded-->
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">1.7/Vanilla Vehicles Expanded</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">1.7/Vanilla Vehicles Expanded/Mods/Ideology</li>
+    <!--Vanilla Vehicles Expanded - Tier 3-->
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">1.7/Vanilla Vehicles Expanded - Tier 3</li>
+    <!--Vanilla Vehicles Expanded - Upgrades-->
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedUpgrades">1.7/Vanilla Vehicles Expanded - Upgrades</li>
+    <!--Vanilla Weapons Expanded-->
+    <li IfModActive="VanillaExpanded.VWE">1.7/Vanilla Weapons Expanded</li>
+    <li IfModActive="vanillaexpanded.achievements">1.7/Vanilla Weapons Expanded/Mods/Achievements</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Weapons Expanded/Mods/Odyssey</li>
+    <!--Vanilla Weapons Expanded - Bioferrite-->
+    <li IfModActive="VanillaExpanded.VWEBF">1.7/Vanilla Weapons Expanded - Bioferrite</li>
+    <li IfModActive="VanillaExpanded.VWEHW">1.7/Vanilla Weapons Expanded - Bioferrite/Mods/VWEHW</li>
+    <!--Vanilla Weapons Expanded - Coilguns-->
+    <li IfModActive="VanillaExpanded.VWEC">1.7/Vanilla Weapons Expanded - Coilguns</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Weapons Expanded - Coilguns/Mods/Odyssey</li>
+    <!--Vanilla Weapons Expanded - Frontier-->
+    <li IfModActive="VanillaExpanded.VWEFT">1.7/Vanilla Weapons Expanded - Frontier</li>
+    <li IfModActive="VanillaExpanded.VWEC">1.7/Vanilla Weapons Expanded - Frontier/Mods/VWEC</li>
+    <li IfModActive="VanillaExpanded.VWEHW">1.7/Vanilla Weapons Expanded - Frontier/Mods/VWEHW</li>
+    <li IfModActive="VanillaExpanded.VWEL">1.7/Vanilla Weapons Expanded - Frontier/Mods/VWEL</li>
+    <li IfModActive="VanillaExpanded.VWEQ">1.7/Vanilla Weapons Expanded - Frontier/Mods/VWEQ</li>
+    <!--Vanilla Weapons Expanded - Grenades-->
+    <li IfModActive="VanillaExpanded.VWEG">1.7/Vanilla Weapons Expanded - Grenades</li>
+    <!--Vanilla Weapons Expanded - Heavy Weapons-->
+    <li IfModActive="VanillaExpanded.VWEHW">1.7/Vanilla Weapons Expanded - Heavy Weapons</li>
+    <!--Vanilla Weapons Expanded - Laser-->
+    <li IfModActive="VanillaExpanded.VWEL">1.7/Vanilla Weapons Expanded - Laser</li>
+    <!--Vanilla Weapons Expanded - Makeshift-->
+    <li IfModActive="VanillaExpanded.VWEMS">1.7/Vanilla Weapons Expanded - Makeshift</li>
+    <!--Vanilla Weapons Expanded - Non-Lethal-->
+    <li IfModActive="VanillaExpanded.VWENL">1.7/Vanilla Weapons Expanded - Non-Lethal</li>
+    <!--Vanilla Weapons Expanded - Quickdraw-->
+    <li IfModActive="VanillaExpanded.VWEQ">1.7/Vanilla Weapons Expanded - Quickdraw</li>
+    <li IfModActive="Ludeon.RimWorld.Odyssey">1.7/Vanilla Weapons Expanded - Quickdraw/Mods/Odyssey</li>
+    <!--Vanilla Weapons Expanded - Tribal-->
+    <li IfModActive="VanillaExpanded.VWETB">1.7/Vanilla Weapons Expanded - Tribal</li>
+  </v1.7>
 </loadFolders>

@@ -1,252 +1,241 @@
 key,text,tag,file,type
-VPE_PipesNotConnected,Pipes not connected to generator or tanks,VPE_PipesNotConnected,Misc_Gameplay.xml,keyed
-VPE_PipeConnectedRateStored,Pipe grid excess/stored: {0} ml / {1} ml-d,VPE_PipeConnectedRateStored,Misc_Gameplay.xml,keyed
-VPE_LiquidTankStored,Gas stored,VPE_LiquidTankStored,Misc_Gameplay.xml,keyed
-VPE_LiquidTankEfficiency,Tank efficiency,VPE_LiquidTankEfficiency,Misc_Gameplay.xml,keyed
-VPE_TankLeakage,Minimum sealant leakage,VPE_TankLeakage,Misc_Gameplay.xml,keyed
-VPE_NutrientNeeded,Gas needed,VPE_NutrientNeeded,Misc_Gameplay.xml,keyed
-VPE_LiquidOutput,Gas output,VPE_LiquidOutput,Misc_Gameplay.xml,keyed
-VPE_MustPlaceOnGasGeyser,This building must be placed on top of a helixien gas geyser,VPE_MustPlaceOnGasGeyser,Misc_Gameplay.xml,keyed
-VPE_PlugHole,Fill hole,VPE_PlugHole,Misc_Gameplay.xml,keyed
-VPE_PlugHoleDesc,Fill hole with dirt. WARNING: this will destroy the geyser or pond. Only do this if it is no longer useable or if you need the space.,VPE_PlugHoleDesc,Misc_Gameplay.xml,keyed
-VPE_CancelPlugHole,Cancel fill hole,VPE_CancelPlugHole,Misc_Gameplay.xml,keyed
-VPE_CancelPlugHoleDesc,Cancels the hole filling job.,VPE_CancelPlugHoleDesc,Misc_Gameplay.xml,keyed
-VPE_MustPlaceAdjacentToPipe,"Gas powered buildings must be placed adjacent to gas pipes, not on top",VPE_MustPlaceAdjacentToPipe,Misc_Gameplay.xml,keyed
-VPE_DeconstructGasPipes,Deconstruct Gas Network,VPE_DeconstructGasPipes,Misc_Gameplay.xml,keyed
-VPE_DeconstructGasPipesDesc,Deconstruct only gas pipes and subterranean gas pipes,VPE_DeconstructGasPipesDesc,Misc_Gameplay.xml,keyed
-VPE_DisableGasPathCalculations,Disable Helixien gas path calculations (use to reduce lag),VPE_DisableGasPathCalculations,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.GasNetworkInspectString,Gas excess (stored) in network: {0} ({1}),Fluffy.GasNetwork.GasNetworkInspectString,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.Stored,Gas stored: {0}/{1},Fluffy.GasNetwork.Stored,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.Production,Gas produced: {0},Fluffy.GasNetwork.Production,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.Consumption,Gas consumed: {0},Fluffy.GasNetwork.Consumption,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.GasOff,Gas turned off.,Fluffy.GasNetwork.GasOff,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.NoNetwork,Not connected to gas network.,Fluffy.GasNetwork.NoNetwork,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.ValveOpen,Valve is open.,Fluffy.GasNetwork.ValveOpen,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.ValveClosed,Valve is closed.,Fluffy.GasNetwork.ValveClosed,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.CommandToggleGas.Label,Toggle gas flow,Fluffy.GasNetwork.CommandToggleGas.Label,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.CommandToggleGas.Desc,Designate gas flow to be toggle on or off. A colonist will come soon to flick the switch.,Fluffy.GasNetwork.CommandToggleGas.Desc,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.DesiredBuffer,Target gas storage: {0}/{1},Fluffy.GasNetwork.DesiredBuffer,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.BufferOff,Gas storage turned off.,Fluffy.GasNetwork.BufferOff,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.Settings.Wind.WindSpeedUnit,Preferred unit of wind speed,Fluffy.GasNetwork.Settings.Wind.WindSpeedUnit,Misc_Gameplay.xml,keyed
-Fluffy.GasNetwork.Settings.Wind.Category,Wind Simulation,Fluffy.GasNetwork.Settings.Wind.Category,Misc_Gameplay.xml,keyed
-VPE_RadiationProduced,Warning: Reactor producing radiation in a {0} meters radius,VPE_RadiationProduced,Misc_Gameplay.xml,keyed
-VPE_TempInReactorRoom,Temperature in reactor room: {0}ºC,VPE_TempInReactorRoom,Misc_Gameplay.xml,keyed
-VPE_TempInReactorRoomCritical,Warning: Temperature in reactor room: {0}ºC,VPE_TempInReactorRoomCritical,Misc_Gameplay.xml,keyed
-VPE_Meltdown,"Warning: Meltdown due to high temperature. Until repaired, reactor will kill all life in a radius of",VPE_Meltdown,Misc_Gameplay.xml,keyed
-VPE_MeltdownLetterLabel,Reactor Meltdown,VPE_MeltdownLetterLabel,Misc_Gameplay.xml,keyed
-VPE_MeltdownLetter,"A partial reactor meltdown has occured due to high temperature in the reactor room! Until repaired, this reactor will be extremely harmful to life in an extended radius.\n\nIgnoring this may very well be the end of your colony in a few hours.",VPE_MeltdownLetter,Misc_Gameplay.xml,keyed
-VPE_NoReactorRoom,"Reactor room must be a roofed, enclosed space",VPE_NoReactorRoom,Misc_Gameplay.xml,keyed
-VPE_MustPlaceRoofed,"This building needs to be placed in an indoors, roofed area",VPE_MustPlaceRoofed,Misc_Gameplay.xml,keyed
-VPE_SoulsTime,Souls stored for:,VPE_SoulsTime,Misc_Gameplay.xml,keyed
-VPE_Producing,Producing {0} W of electricity,VPE_Producing,Misc_Gameplay.xml,keyed
-VPE_NotProducing,No souls absorbed. The Machine Gods are hungry for human souls.,VPE_NotProducing,Misc_Gameplay.xml,keyed
-VPE_ToggleViolenceGenerator,Switch Generator,VPE_ToggleViolenceGenerator,Misc_Gameplay.xml,keyed
-VPE_ToggleViolenceGeneratorDesc,Switch Generator between a working and an inactive state,VPE_ToggleViolenceGeneratorDesc,Misc_Gameplay.xml,keyed
-VPE_GeneratorIsOff,Violence generator is toggled off and inactive right now,VPE_GeneratorIsOff,Misc_Gameplay.xml,keyed
-VPE_LightningTime,Lightning energy stored for:,VPE_LightningTime,Misc_Gameplay.xml,keyed
-VPE_NotLightningProducing,Lightning electricity depleted. Looks like you'll have to wait for the next thunderstorm.,VPE_NotLightningProducing,Misc_Gameplay.xml,keyed
-VPE_AGasPipe,a gas pipe,VPE_AGasPipe,Misc_Gameplay.xml,keyed
-VPE_GasExplosion,A fault in {0} has caused a gas explosion.,VPE_GasExplosion,Misc_Gameplay.xml,keyed
-VPE_GasExplosionStartedFire,A fault in {0} has caused a gas explosion which started a fire.,VPE_GasExplosionStartedFire,Misc_Gameplay.xml,keyed
-VPE_GasExplosionLostGas,All {0} l-d of gas in the connected gas tanks has been discharged in a violent explosion.,VPE_GasExplosionLostGas,Misc_Gameplay.xml,keyed
-VPE_GasExplosionLWasLarge,This large amount of gas has created an explosion of considerable size.,VPE_GasExplosionLWasLarge,Misc_Gameplay.xml,keyed
-VPE_GasExplosionLWasHuge,That really is a huge explosion. Wow.,VPE_GasExplosionLWasHuge,Misc_Gameplay.xml,keyed
-VPE_LetterLabelGasExplosion,Kaboom!,VPE_LetterLabelGasExplosion,Misc_Gameplay.xml,keyed
-VPE_PondHasFuel,This chemfuel pond has {0} units of chemfuel left,VPE_PondHasFuel,Misc_Gameplay.xml,keyed
-VPE_PondNoFuel,This chemfuel pond is depleted,VPE_PondNoFuel,Misc_Gameplay.xml,keyed
-VPE_MustPlaceOnChemfuelPond,The chemfuel pump needs to be built on top of a chemfuel pond,VPE_MustPlaceOnChemfuelPond,Misc_Gameplay.xml,keyed
-VPE_PumpProducing,The pump will produce {0} units of chemfuel in {1},VPE_PumpProducing,Misc_Gameplay.xml,keyed
-VPE_NeedsWater,This power plant must be built on water,VPE_NeedsWater,Misc_Gameplay.xml,keyed
-VPE_NeedsDistance,Tidal power plants must be built with at least 40 tiles of separation of each other,VPE_NeedsDistance,Misc_Gameplay.xml,keyed
-VPE_GasUpdateNoticeLetterLabel,Power Mod Update,VPE_GasUpdateNoticeLetterLabel,Misc_Gameplay.xml,keyed
-VPE_GasUpdateNoticeLetterText,"The Vanilla Furniture Expanded: Power mod has been updated with a very important update regarding the Helixien Gas Network.\n\nThe original code was made by me (Sarg Bjornson) and it was quite sloppy, causing a lot of bugs and inconsistent behaviour. Thanks to the amazing Fluffy, the whole gas network code has been rewritten, and it should work perfectly now.\n\nNOTE: since most of the classes controlling the Gas Network have changed, you should re-make any gas network components you have on an existing save. You can replace buildings without cost by accessing dev mode and turning on God mode. Then simply deconstruct your current gas network (with all gas-based objects), and replace it, for free.",VPE_GasUpdateNoticeLetterText,Misc_Gameplay.xml,keyed
-VPE_Reset,Reset,VPE_Reset,Misc_Gameplay.xml,keyed
-VPE_NuclearPlantHeader,Nuclear Plant,VPE_NuclearPlantHeader,Misc_Gameplay.xml,keyed
-VPE_NuclearPlantMultiplier,Nuclear plant output multiplier,VPE_NuclearPlantMultiplier,Misc_Gameplay.xml,keyed
-VPE_NuclearPlantMultiplierTooltip,The amount of power produced by a nuclear plant will be multiplied by this amount.,VPE_NuclearPlantMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_NuclearPlantRadiationMultiplier,Radiation radius multiplier,VPE_NuclearPlantRadiationMultiplier,Misc_Gameplay.xml,keyed
-VPE_NuclearPlantRadiationMultiplierTooltip,The radius of the radiation produced by the nuclear plant if fuel is over 50% or if in meltdown will be multiplied by this amount.,VPE_NuclearPlantRadiationMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_DisableNuclearMeltdowns,Disable Nuclear Meltdowns,VPE_DisableNuclearMeltdowns,Misc_Gameplay.xml,keyed
-VPE_DisableNuclearMeltdownsDesc,"If activated, nuclear plants won't ever meltdown, even if reaching critical temperature.",VPE_DisableNuclearMeltdownsDesc,Misc_Gameplay.xml,keyed
-VPE_SolarHeader,Advanced Solar,VPE_SolarHeader,Misc_Gameplay.xml,keyed
-VPE_AdvSolarOutputMultiplier,Adv. Solar output multiplier,VPE_AdvSolarOutputMultiplier,Misc_Gameplay.xml,keyed
-VPE_AdvSolarOutputMultiplierTooltip,The amount of power produced by an advanced solar generator will be multiplied by this amount.,VPE_AdvSolarOutputMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_SoulHeader,Archotech violence generator,VPE_SoulHeader,Misc_Gameplay.xml,keyed
-VPE_SoulMultiplier,Hours of power per corpse consumed,VPE_SoulMultiplier,Misc_Gameplay.xml,keyed
-VPE_SoulMultiplierTooltip,"By default, every corpse consumed by the reactor produces 2 hours of power. This will be multiplied by this factor.",VPE_SoulMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_TidalHeader,Tidal generator,VPE_TidalHeader,Misc_Gameplay.xml,keyed
-VPE_TidalMultiplier,Tidal generator output multiplier,VPE_TidalMultiplier,Misc_Gameplay.xml,keyed
-VPE_TidalMultiplierTooltip,The amount of power produced by a tidal generator will be multiplied by this amount.,VPE_TidalMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_TidalSeparation,Tidal generator separation,VPE_TidalSeparation,Misc_Gameplay.xml,keyed
-VPE_TidalSeparationTooltip,"By default tidal generators need 40 tiles between them, but this can be changed with this setting.",VPE_TidalSeparationTooltip,Misc_Gameplay.xml,keyed
-VPE_WindmillHeader,Advanced wind turbine,VPE_WindmillHeader,Misc_Gameplay.xml,keyed
-VPE_AdvWindmillOutputMultiplier,Advanced wind turbine output multiplier,VPE_AdvWindmillOutputMultiplier,Misc_Gameplay.xml,keyed
-VPE_AdvWindmillOutputMultiplierTooltip,The amount of power produced by an advanced wind turbine will be multiplied by this amount.,VPE_AdvWindmillOutputMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_WatermillHeader,Advanced watermill generator,VPE_WatermillHeader,Misc_Gameplay.xml,keyed
-VPE_AdvWatermillOutputMultiplier,Advanced watermill generator output multiplier,VPE_AdvWatermillOutputMultiplier,Misc_Gameplay.xml,keyed
-VPE_AdvWatermillOutputMultiplierTooltip,The amount of power produced by an advanced watermill generator will be multiplied by this amount.,VPE_AdvWatermillOutputMultiplierTooltip,Misc_Gameplay.xml,keyed
-VPE_AdvGeoHeader,Advanced geothermal generator,VPE_AdvGeoHeader,Misc_Gameplay.xml,keyed
-VPE_AdvGeoOutputMultiplier,Advanced geothermal generator output multiplier,VPE_AdvGeoOutputMultiplier,Misc_Gameplay.xml,keyed
-VPE_AdvGeoOutputMultiplierTooltip,The amount of power produced by an advanced geothermal generator will be multiplied by this amount.,VPE_AdvGeoOutputMultiplierTooltip,Misc_Gameplay.xml,keyed
-VFE_IndustrialGenerators.label,industrial generators,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_IndustrialGenerators.description,"Build industrial-grade generators, capable of storing significantly more fuel and producing higher power.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.label,advanced battery,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.description,"Build spacertech batteries, capable of efficiently storing large amounts of energy.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.label,advanced power sources,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.description,"Construct spacertech green power generators, including advanced solar panels and wind turbines.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.label,nuclear power,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.description,"The ultimate power generation method, nuclear power is as sufficient as it is deadly.",description,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.label,tidal power,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.description,Build tidal generators on water to produce a large volume of sustainable green energy.,description,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_GasExtraction.label,gas extraction,label,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_GasExtraction.description,Research the helixien gas and it's ability to act as a combustible fuel.,description,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedWindTurbine.label,advanced wind turbine,label,ThingDef/ThingDef.xml,def
-VFE_AdvancedWindTurbine.description,"A spacertech, advanced wind-powered electrical generator. Requires a large clear space in front and behind for optimal air flow.",description,ThingDef/ThingDef.xml,def
-VFE_AdvancedSolarGenerator.label,advanced solar generator,label,ThingDef/ThingDef.xml,def
-VFE_AdvancedSolarGenerator.description,This spacertech solar generator is capable of extracting significantly more energy from sunlight. Does not work in the dark or under artificial light.,description,ThingDef/ThingDef.xml,def
-VFE_AdvancedWatermillGenerator.label,advanced watermill generator,label,ThingDef/ThingDef.xml,def
-VFE_AdvancedWatermillGenerator.description,"A spacertech building that produces electricity from a river. Must be placed with its wheel in moving water. If watermills are placed too close together, the turbulence they generate will interfere and reduce power generation.",description,ThingDef/ThingDef.xml,def
-VFE_LargeBattery.label,large battery,label,ThingDef/ThingDef.xml,def
-VFE_LargeBattery.description,Stores large amounts of electricity for later use. Charged large batteries explode when exposed to rain or fire.,description,ThingDef/ThingDef.xml,def
-VFE_SmallBattery.label,small battery,label,ThingDef/ThingDef.xml,def
-VFE_SmallBattery.description,Stores small amount of electricity for later use. Charged batteries explode when exposed to rain or fire.,description,ThingDef/ThingDef.xml,def
-VFE_AdvancedBattery.label,advanced battery,label,ThingDef/ThingDef.xml,def
-VFE_AdvancedBattery.description,"Stores electricity for later use. Due to technological advancements, this battery unit is significantly more efficient. Charged advanced batteries are waterproof and don't explode when exposed to rain.",description,ThingDef/ThingDef.xml,def
-VFE_LargeAdvancedBattery.label,large advanced battery,label,ThingDef/ThingDef.xml,def
-VFE_LargeAdvancedBattery.description,"Stores large amounts of electricity for later use. Due to technological advancements, this battery unit is significantly more efficient. Charged large advanced batteries are waterproof and don't explode when exposed to rain.",description,ThingDef/ThingDef.xml,def
-VFE_PortableWoodFiredGenerator.label,portable wood-fired generator,label,ThingDef/ThingDef.xml,def
-VFE_PortableWoodFiredGenerator.description,Produces a small amount of power by consuming wood. Must be periodically loaded with wood fuel by hand. This generator is light enough to be carried around.,description,ThingDef/ThingDef.xml,def
-VFE_PortableChemfuelPoweredGenerator.label,portable chemfuel powered generator,label,ThingDef/ThingDef.xml,def
-VFE_PortableChemfuelPoweredGenerator.description,Produces a small amount of power by consuming chemfuel. Must be periodically refueled by hand. This generator is light enough to be carried around.,description,ThingDef/ThingDef.xml,def
-VFE_IndustrialWoodFiredGenerator.label,industrial wood-fired generator,label,ThingDef/ThingDef.xml,def
-VFE_IndustrialWoodFiredGenerator.description,Produces a large amount of power by consuming wood. Must be periodically loaded with wood fuel by hand.,description,ThingDef/ThingDef.xml,def
-VFE_IndustrialChemfuelPoweredGenerator.label,industrial chemfuel powered generator,label,ThingDef/ThingDef.xml,def
-VFE_IndustrialChemfuelPoweredGenerator.description,Produces a large amount of power by consuming chemfuel. Must be periodically refueled by hand.,description,ThingDef/ThingDef.xml,def
-VFE_TidalGenerator.label,tidal generator,label,ThingDef/ThingDef.xml,def
-VFE_TidalGenerator.description,"Produces electricity from moving masses of water, particularly tides. Must be placed on water.",description,ThingDef/ThingDef.xml,def
-VPE_JobPlugHole.reportString,destroying hole.,reportString,JobDef/JobDef.xml,def
-VanillaExpanded.label,Vanilla Expanded,label,ResearchTabDef/ResearchTabDef.xml,def
-VPE_ReactorRoom.label,Reactor Room,label,RoomRoleDef/RoomRoleDef.xml,def
-VPE_ChemfuelPump.label,chemfuel pump,label,ThingDef/ThingDef.xml,def
-VPE_ChemfuelPump.description,"An industrial style pump capable of extracting chemfuel from underground pockets. After the chemfuel is fully extracted, chemfuel pump can be safely deconstructed.",description,ThingDef/ThingDef.xml,def
-VPE_GasPipe.label,gas pipe,label,ThingDef/ThingDef.xml,def
-VPE_GasPipe.description,A pipe that transmits helixien gas.,description,ThingDef/ThingDef.xml,def
-VPE_GasPipeSub.label,subterranean gas pipe,label,ThingDef/ThingDef.xml,def
-VPE_GasPipeSub.description,A pipe that transmits helixien gas. This pipe is hidden from view and is protected from gas explosions. Much more expensive to build than regular pipes,description,ThingDef/ThingDef.xml,def
-VPE_GasPipeValve.label,gas pipe valve,label,ThingDef/ThingDef.xml,def
-VPE_GasPipeValve.description,Switches gas flow on/off.,description,ThingDef/ThingDef.xml,def
-VPE_GasTank.label,gas tank,label,ThingDef/ThingDef.xml,def
-VPE_GasTank.description,A large steel tank for gas storage. Will explode if damaged.,description,ThingDef/ThingDef.xml,def
-VPE_HelixienPump.label,helixien pump,label,ThingDef/ThingDef.xml,def
-VPE_HelixienPump.description,"An extractor machine mounted on helixien gas geyser. Self-powered, this machine pumps out valuable gas and needs to be connected to other gas-based utilities using the pipe network.",description,ThingDef/ThingDef.xml,def
-VPE_HelixienGenerator.label,helixien gas powered generator,label,ThingDef/ThingDef.xml,def
-VPE_HelixienGenerator.description,Produces power by consuming helixien gas. Must be connected to a gas pipe network.,description,ThingDef/ThingDef.xml,def
-VPE_IndustrialHelixienGenerator.label,industrial helixien gas powered generator,label,ThingDef/ThingDef.xml,def
-VPE_IndustrialHelixienGenerator.description,Produces a large amount of power by consuming helixien gas. Must be connected to a gas pipe network.,description,ThingDef/ThingDef.xml,def
-VPE_GasCrematorium.label,helixien gas crematorium,label,ThingDef/ThingDef.xml,def
-VPE_GasCrematorium.description,A huge stone crematorium which vaporizes corpses with extremely high temperatures. Operates on helixien gas.,description,ThingDef/ThingDef.xml,def
-VPE_GasSmelter.description,Extracts usable metal from slag chunks and other mixed metal items. Operates on helixien gas.,description,ThingDef/ThingDef.xml,def
-VPE_GasSmelter.label,helixien gas smelter,label,ThingDef/ThingDef.xml,def
-VPE_GasStove.label,helixien gas stove,label,ThingDef/ThingDef.xml,def
-VPE_GasStove.description,A gas-powered stove with an attached countertop for preparing meals.,description,ThingDef/ThingDef.xml,def
-VPE_GasDrill.label,gas powered excavator,label,ThingDef/ThingDef.xml,def
-VPE_GasDrill.description,A deep-crust drilling excavator for extracting minerals from deep under the surface. Use a ground-penetrating scanner to detect the resources. This drill will yield stone chunks if no resources are present. Can be repositioned freely.,description,ThingDef/ThingDef.xml,def
-VPE_GasCooler.label,gas cooler,label,ThingDef/ThingDef.xml,def
-VPE_GasCooler.description,An air-cooling machine that releases cooled air around itself. Can be used to create a walk-in freezer. Cannot be adjusted and will automatically lower temperature slightly below zero.,description,ThingDef/ThingDef.xml,def
-VPE_GasHeater.label,gas heater,label,ThingDef/ThingDef.xml,def
-VPE_GasHeater.description,A device that converts helixien gas into radiated heat. It can automatically turn itself on or off to reach a specific target temperature.,description,ThingDef/ThingDef.xml,def
-VPE_GasSunLamp.label,gas sun lamp,label,ThingDef/ThingDef.xml,def
-VPE_GasSunLamp.description,"An industrial lamp which lights an area brightly enough to grow crops, but consumes a medium amount of helixien gas. Automatically turns itself off at night.",description,ThingDef/ThingDef.xml,def
-VPE_LightningRod.label,lightning rod,label,ThingDef/ThingDef.xml,def
-VPE_LightningRod.description,An advanced technology allows this device to harness the power of lightning and place it as a ready-to-use charge in the batteries.,description,ThingDef/ThingDef.xml,def
-VPE_HelixienGeyser.label,helixien gas geyser,label,ThingDef/ThingDef.xml,def
-VPE_HelixienGeyser.description,A natural source of high-pressure gas. Helixien gas pumps can be built on top to extract the gas.,description,ThingDef/ThingDef.xml,def
-VPE_ChemfuelPond.label,chemfuel pond,label,ThingDef/ThingDef.xml,def
-VPE_ChemfuelPond.description,"A natural source of chemfuel, more common in arid biomes. A chemfuel pump can be installed here to extract the chemfuel. The pond will run out eventually.",description,ThingDef/ThingDef.xml,def
-VPE_NuclearGenerator.label,nuclear reactor,label,ThingDef/ThingDef.xml,def
-VPE_NuclearGenerator.description,"A large nuclear reactor repurposed from a ship power core. Consumes uranium to produce large amounts of power. Can be overloaded, resulting in even larger power output at the cost of local radiation.\n\nNuclear reactor will quickly overheat and should be cooled at all times.\n\nCannot be placed outdoors.",description,ThingDef/ThingDef.xml,def
-VFE_SmallVanometricPowerCell.label,small vanometric power cell,label,ThingDef/ThingDef.xml,def
-VFE_SmallVanometricPowerCell.description,"Generates a very small amount of free energy, forever, without using fuel. This technology is developed by archotechs, and is beyond even most glitterworld societies. While nobody knows exactly how it works, scholars believe it somehow extracts energy directly from fluctuations in the quantum foam.",description,ThingDef/ThingDef.xml,def
-VFE_LargeVanometricPowerCell.label,large vanometric power cell,label,ThingDef/ThingDef.xml,def
-VFE_LargeVanometricPowerCell.description,"Generates a large amount of free energy, forever, without using fuel. This technology is developed by archotechs, and is beyond even most glitterworld societies. While nobody knows exactly how it works, scholars believe it somehow extracts energy directly from fluctuations in the quantum foam.",description,ThingDef/ThingDef.xml,def
-VPE_ArchotechViolenceGenerator.label,archotech violence generator,label,ThingDef/ThingDef.xml,def
-VPE_ArchotechViolenceGenerator.description,"This device taps into psychic energy leaving the bodies of surrounding humanoids, changing it directly into usable energy. This technology is developed by archotechs, and is beyond even most glitterworld societies.",description,ThingDef/ThingDef.xml,def
-VPE_RadioactiveFog.label,radioactive fog,label,WeatherDef/WeatherDef.xml,def
-VPE_RadioactiveFog.description,A Nuclear reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.,description,WeatherDef/WeatherDef.xml,def
-VPE_DoBillsGasCrematorium.label,works at gas powered crematorium,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasCrematorium.verb,work at gas powered crematorium,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasCrematorium.gerund,working at gas powered crematorium,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasSmelter.label,works at gas smelter,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasSmelter.verb,work at gas smelter,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasSmelter.gerund,working at gas smelter,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasStove.label,cook meals at stove,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasStove.verb,cook,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasStove.gerund,cooking at,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkAtGasExcavator.label,drill at gas excavator,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkAtGasExcavator.verb,excavate with gas excavator,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkAtGasExcavator.gerund,excavating with gas excavator,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkGiverPluggingHole.label,plug hole,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkGiverPluggingHole.verb,fill,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkGiverPluggingHole.gerund,filling,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkGiverPluggingPond.label,plug pond,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkGiverPluggingPond.verb,fill,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_WorkGiverPluggingPond.gerund,filling,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_AdvancedGeothermalGenerator.label,advanced geothermal generator,label,ThingDef/ThingDef.xml,def
-VPE_AdvancedGeothermalGenerator.description,"This advanced, spacertech generator produces electricity from geothermal steam geysers. Must be placed on a steam geyser.",description,ThingDef/ThingDef.xml,def
-VPE_GasSmithy.label,helixien gas smithy,label,ThingDef/ThingDef.xml,def
-VPE_GasSmithy.description,A gas-powered station for smithing non-mechanical weapons and tools.,description,ThingDef/ThingDef.xml,def
-VPE_GasLamp.label,standing gas lamp,label,ThingDef/ThingDef.xml,def
-VPE_GasLamp.description,A gas-powered standing lamp that lights an area. People need light to move and work at full speed. Needs to be connected to the helixien gas network. Can be safely placed outdoors.,description,ThingDef/ThingDef.xml,def
-VPE_GasWallLight.label,gas wall light,label,ThingDef/ThingDef.xml,def
-VPE_GasWallLight.description,A gas-powered wall light that lights an area. People need light to move and work at full speed. Needs to be connected to the helixien gas network. Can be safely placed outdoors.,description,ThingDef/ThingDef.xml,def
-VPE_GasFloodlight.label,gas floodlight,label,ThingDef/ThingDef.xml,def
-VPE_GasFloodlight.description,A gas-powered tall floodlight that lights a massive area. People need light to move and work at full speed. It doesn’t shine bright enough to grow crops. Needs to be connected to the helixien gas network. Can be safely placed outdoors.,description,ThingDef/ThingDef.xml,def
-VPE_GasBiofuelRefinery.label,gas-powered refinery,label,ThingDef/ThingDef.xml,def
-VPE_GasBiofuelRefinery.description,Refines biological matter like wood or plant matter into chemfuel. Needs to be connected to the helixien gas network.,description,ThingDef/ThingDef.xml,def
-VPE_GasVent.label,helixien gas vent,label,ThingDef/ThingDef.xml,def
-VPE_GasVent.description,"A wall-mounted vent capable of releasing toxic compounds of helixien gas into the targeted area. It drains helixien gas supply rapidly, and dissipates quickly. It needs a gas valve installed in the same network to limit the flow of gas. Helixien gas is very volatile and will travel with wind.",description,ThingDef/ThingDef.xml,def
-VPE_GasPodLauncher.label,gas-operated pod launcher,label,ThingDef/ThingDef.xml,def
-VPE_GasPodLauncher.description,A fueling port for launching one transport pod. Pod launchers can launch as a group - but the launchers must be placed adjacent to each other. Requires connection to a helixien gas system.,description,ThingDef/ThingDef.xml,def
-Gas_Helixien.label,helixien gas,label,ThingDef/ThingDef.xml,def
-Gas_Helixien.description,"highly flammable, and highly toxic.",description,ThingDef/ThingDef.xml,def
-VPE_BurnGasCrematorium.label,burn at gas powered crematorium,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_BurnGasCrematorium.verb,burn at,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_BurnGasCrematorium.gerund,burning at,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasSmithy.label,make weapons,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasSmithy.verb,smith,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasSmithy.gerund,smithing at,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasRefinery.label,work at refinery,label,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasRefinery.verb,refine chemicals,verb,WorkGiverDef/WorkGiverDef.xml,def
-VPE_DoBillsGasRefinery.gerund,refining chemicals at,gerund,WorkGiverDef/WorkGiverDef.xml,def
-VPE_GasWallDarkLight.label,gas wall darklight,label,ThingDef/ThingDef.xml,def
-VPE_GasWallDarkLight.description,A gas-powered wall light that emits a dim light over a large area. People who prefer to work in darklight are happy with this light source. Needs to be connected to the helixien gas network. Can be safely placed outdoors.,description,ThingDef/ThingDef.xml,def
-VFE_IndustrialGenerators.generalRules.rulesStrings.0,subject->the era of industrial power,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_IndustrialGenerators.generalRules.rulesStrings.1,subject_story->ushered in robust solutions to meet the growing energy demands of burgeoning industries,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_IndustrialGenerators.generalRules.rulesStrings.2,"subject_story->developed generators with unparalleled fuel efficiency and output, powering the machinery of progress",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_IndustrialGenerators.generalRules.rulesStrings.3,"subject_story->overcame the limitations of earlier power sources, setting the stage for an era of expansion and invention",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_IndustrialGenerators.generalRules.rulesStrings.4,"subject_story->engineered durability and reliability into every unit, ensuring the wheels of industry never slow",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_IndustrialGenerators.generalRules.rulesStrings.5,subject_gerund->fueling the industrial revolution with advanced power generation,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.generalRules.rulesStrings.0,subject->the capacitors of tomorrow,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.generalRules.rulesStrings.1,"subject_story->broke new ground in energy storage, with batteries that hold the promise of tomorrow",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.generalRules.rulesStrings.2,"subject_story->crafted compact yet powerful storage solutions, harnessing spacertech to leap forward in efficiency",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.generalRules.rulesStrings.3,"subject_story->pioneered systems that safeguard against power fluctuations, securing energy for critical moments",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.generalRules.rulesStrings.4,"subject_story->transformed the way civilizations store and manage their power, making energy scarcity a tale of the past",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedBatteries.generalRules.rulesStrings.5,subject_gerund->storing the pulse of progress in advanced batteries,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.generalRules.rulesStrings.0,subject->harvesting the elements,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.generalRules.rulesStrings.1,"subject_story->harnessed the power of the sun and wind with unprecedented efficiency, through advanced solar panels and turbines",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.generalRules.rulesStrings.2,"subject_story->elevated green power technologies to new heights, combining sustainability with high performance",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.generalRules.rulesStrings.3,"subject_story->initiated a green revolution in energy production, reducing reliance on finite resources",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.generalRules.rulesStrings.4,"subject_story->integrated smart technologies to optimize energy capture and utilization, even in the most challenging environments",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_AdvancedPowerSources.generalRules.rulesStrings.5,subject_gerund->leading the charge towards a sustainable future with green power,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.generalRules.rulesStrings.0,subject->the atomic frontier,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.generalRules.rulesStrings.1,"subject_story->unlocked the atom's heart, unleashing a torrent of power sufficient to light cities and drive the engines of industry",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.generalRules.rulesStrings.2,"subject_story->balanced the immense potential with rigorous safety protocols, ensuring the boon of nuclear power wasn't overshadowed by its risks",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.generalRules.rulesStrings.3,"subject_story->catalyzed a shift in power generation, where the atom's quiet hum underpins the bustling life of civilizations",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.generalRules.rulesStrings.4,"subject_story->led a scientific and engineering marvel, making nuclear power the cornerstone of a new era of energy sufficiency",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_NuclearPower.generalRules.rulesStrings.5,subject_gerund->embracing the nucleus of progress with nuclear power,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.generalRules.rulesStrings.0,subject->the rhythm of the seas,li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.generalRules.rulesStrings.1,"subject_story->tapped into the ceaseless motion of the oceans, converting the tides into a vast, unending source of power",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.generalRules.rulesStrings.2,"subject_story->innovated with underwater turbines that dance with the currents, generating clean energy in harmony with nature",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.generalRules.rulesStrings.3,"subject_story->overcame the challenges of marine power generation, protecting ecosystems while harnessing their strength",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.generalRules.rulesStrings.4,"subject_story->showcased the potential of the planet's largest renewable resource, leading by example in the pursuit of sustainability",li,ResearchProjectDef/ResearchProjectDef.xml,def
-VFE_TidalPower.generalRules.rulesStrings.5,subject_gerund->syncing civilization's heartbeat with the tides,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.label,工业级发电机,label,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.description,解锁能够存储更多燃料并产生更高功率的工业级发电机。,description,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.0,subject->工业发电时代,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.1,subject_story->为满足新兴产业与日俱增的能源需求，提出了行之有效的解决方案,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.2,subject_story->研发了能以极高效率驱动发展之机器的发电机,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.3,subject_story->解决了早期能源限制，为扩展与创造的时代布设了舞台,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.4,subject_story->为确保工业的轮轴永不怠工，设计了每个耐用且可靠的单元部件,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.5,subject_gerund->利用高级发电机驱动工业革命,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.label,高级蓄电池,label,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.description,建造能够有效存储大量电能的高级蓄电池。,description,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.0,subject->明日电容,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.1,subject_story->开辟了能源存储的新天地，让蓄电池拥有了未来,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.2,subject_story->利用太空时代科技打造了紧凑且强力的存储方案，使效率有了质的飞跃,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.3,subject_story->开创使用了防止电力波动的系统，确保关键时刻的能源供给,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.4,subject_story->改变了文明存储和管理电力的方式，让能源短缺成为历史,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.5,subject_gerund->将发展的脉冲存储于高级蓄电池中,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.label,高级电力,label,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.description,解锁高级可再生能源发电机。,description,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.0,subject->收获元素,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.1,subject_story->借助高级太阳能板和发电机，以极高的效率利用太阳能和风力,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.2,subject_story->使可持续发展与高性能相结合，将清洁能源技术推向新高度,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.3,subject_story->发动清洁能源革命，降低对不可再生资源的依赖,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.4,subject_story->集成了智能技术以优化能源汲取与利用，甚至是在那些最险恶的环境中,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.5,subject_gerund->使用清洁能源引领朝向可持续发展的未来前进,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.label,核电,label,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.description,终极电力解决方案。,description,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.0,subject->原子开拓者,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.1,subject_story->解密原子内核，使其释放出能够照亮城市和驱动工业引擎的庞大电力,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.2,subject_story->平衡了巨大潜力和严格的安全协议，确保核能之利不会被弊掩盖,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.3,subject_story->推动了发电方式的变化，让原子轻柔的嗡鸣声巩固文明的繁忙生活,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.4,subject_story->引领了科学与工程的奇迹，使核能成为新时代能源富足的基石,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.5,subject_gerund->以核能拥抱进步发展的核心,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.label,潮汐发电,label,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.description,解锁利用潮汐能发电的发电机。,description,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.generalRules.rulesStrings.0,subject->波涛韵律,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.generalRules.rulesStrings.1,subject_story->利用大海永不停息的波涌，将潮汐转化成无穷无尽的能源,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.generalRules.rulesStrings.2,subject_story->革新了与水流起舞的水下发电机，生成与自然和谐共处的清洁能源,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.generalRules.rulesStrings.3,subject_story->解决了海中发电的难题，既可以利用其力量又能保护生态系统,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.generalRules.rulesStrings.4,subject_story->展现了星球上最庞大可再生资源的潜力，引领可持续发展,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VFE_TidalPower.generalRules.rulesStrings.5,subject_gerund->让文明之脉动与潮汐同步,li,ResearchProjectDef/ResearchProjects_2_Electricity.xml,def
+VanillaExpanded.label,原版扩展,label,ResearchTabDef/ResearchTabs.xml,def
+VPE_ReactorRoom.label,反应室,label,RoomRoleDef/RoomRoles.xml,def
+VFE_AdvancedWindTurbine.label,高级风力发电机,label,ThingDef/Buildings_AdvancedPower.xml,def
+VFE_AdvancedWindTurbine.description,采用太空科技建造的风力发电机。前后需要较大的空旷空间，以获得最理想的气流。,description,ThingDef/Buildings_AdvancedPower.xml,def
+VFE_AdvancedSolarGenerator.label,高级太阳能板,label,ThingDef/Buildings_AdvancedPower.xml,def
+VFE_AdvancedSolarGenerator.description,采用太空科技建造的太阳能板。在阳光不足时停止工作，人工光源无法用作发电。,description,ThingDef/Buildings_AdvancedPower.xml,def
+VFE_AdvancedWatermillGenerator.label,高级水轮发电机,label,ThingDef/Buildings_AdvancedPower.xml,def
+VFE_AdvancedWatermillGenerator.description,采用太空科技建造的水力发电机。必须把有轮子的那一侧放置在流动的水里。,description,ThingDef/Buildings_AdvancedPower.xml,def
+VPE_AdvancedGeothermalGenerator.label,高级地热发电机,label,ThingDef/Buildings_AdvancedPower.xml,def
+VPE_AdvancedGeothermalGenerator.description,采用太空科技建造的地热发电机。利用蒸汽间歇喷泉的地热来发电。必须放置在蒸汽间歇喷泉上。,description,ThingDef/Buildings_AdvancedPower.xml,def
+VFE_LargeBattery.label,大型蓄电池,label,ThingDef/Buildings_Batteries.xml,def
+VFE_LargeBattery.description,储存大量多余的电力并在电力供给不足时释放电力。警告：充满的电池在暴露于雨水或火焰中时极易爆炸。,description,ThingDef/Buildings_Batteries.xml,def
+VFE_SmallBattery.label,小型蓄电池,label,ThingDef/Buildings_Batteries.xml,def
+VFE_SmallBattery.description,储存少量多余的电力并在电力供给不足时释放电力。警告：充满的电池在暴露于雨水或火焰中时极易爆炸。,description,ThingDef/Buildings_Batteries.xml,def
+VFE_AdvancedBattery.label,高级蓄电池,label,ThingDef/Buildings_Batteries.xml,def
+VFE_AdvancedBattery.description,储存多余的电力并在电力供给不足时释放电力。得益于先进的技术，这种蓄电池的效率大大提高，并且带有防水功能，即使暴露于雨水中也不会爆炸,description,ThingDef/Buildings_Batteries.xml,def
+VFE_LargeAdvancedBattery.label,大型高级蓄电池,label,ThingDef/Buildings_Batteries.xml,def
+VFE_LargeAdvancedBattery.description,储存大量多余的电力并在电力供给不足时释放电力。得益于先进的技术，这种蓄电池的效率大大提高，并且带有防水功能，即使暴露于雨水中也不会爆炸,description,ThingDef/Buildings_Batteries.xml,def
+VPE_NuclearGenerator.label,核反应堆,label,ThingDef/Buildings_Nuclear.xml,def
+VPE_NuclearGenerator.description,利用舰载核反应堆改造的发电机。消耗铀以产生大量电力。可能会过载，从而以局部辐射为代价带来更大的功率输出。\n\n核反应堆发热量很大，应始保持散热。\n\n不能放置在室外。,description,ThingDef/Buildings_Nuclear.xml,def
+VFE_PortableWoodFiredGenerator.label,便携式木柴发电机,label,ThingDef/Buildings_Power.xml,def
+VFE_PortableWoodFiredGenerator.description,通过燃烧木材发电。必须手动添加燃料。便携式设计。,description,ThingDef/Buildings_Power.xml,def
+VFE_PortableChemfuelPoweredGenerator.label,便携式化合燃料发电机,label,ThingDef/Buildings_Power.xml,def
+VFE_PortableChemfuelPoweredGenerator.description,通过消耗化合燃料发电。必须手动添加燃料。便携式设计。,description,ThingDef/Buildings_Power.xml,def
+VFE_IndustrialWoodFiredGenerator.label,高级木柴发电机,label,ThingDef/Buildings_Power.xml,def
+VFE_IndustrialWoodFiredGenerator.description,通过大规模燃烧木材发电。必须手动添加燃料。,description,ThingDef/Buildings_Power.xml,def
+VFE_IndustrialChemfuelPoweredGenerator.label,高级化合燃料发电机,label,ThingDef/Buildings_Power.xml,def
+VFE_IndustrialChemfuelPoweredGenerator.description,通过大规模消耗化合燃料发电。必须手动添加燃料。,description,ThingDef/Buildings_Power.xml,def
+VFE_TidalGenerator.label,潮汐发电机,label,ThingDef/Buildings_Power.xml,def
+VFE_TidalGenerator.description,通过潮汐的动能的产生电力。必须放置在水上。,description,ThingDef/Buildings_Power.xml,def
+VFE_SmallVanometricPowerCell.label,小型虚空电池,label,ThingDef/Buildings_Special.xml,def
+VFE_SmallVanometricPowerCell.description,不需要燃料，生成永久免费的能源。这种技术由超凡智能开发，甚至超越了绝大多数闪耀世界。虽然没人确切地知道它是如何工作的，但学者们相信它是以某种方式从量子泡沫的波动中直接提取能量的。,description,ThingDef/Buildings_Special.xml,def
+VFE_LargeVanometricPowerCell.label,大型虚空电池,label,ThingDef/Buildings_Special.xml,def
+VFE_LargeVanometricPowerCell.description,不需要燃料，生成永久免费的能源。这种技术由超凡智能开发，甚至超越了绝大多数闪耀世界。虽然没人确切地知道它是如何工作的，但学者们相信它是以某种方式从量子泡沫的波动中直接提取能量的。,description,ThingDef/Buildings_Special.xml,def
+VPE_ArchotechViolenceGenerator.label,心灵电池,label,ThingDef/Buildings_Special.xml,def
+VPE_ArchotechViolenceGenerator.description,该装置利用灵能者散发的心灵能量，生成可用的能源。这种技术由超凡智能开发，甚至超越了绝大多数闪耀世界。,description,ThingDef/Buildings_Special.xml,def
+VPE_RadioactiveFog.label,辐射雾霾,label,WeatherDef/Weathers.xml,def
+VPE_RadioactiveFog.description,核反应堆的熔毁释放的放射性物质形成了云雾。这种雾将阻止远程攻击，直到消散为止。,description,WeatherDef/Weathers.xml,def
+VPE_JobPlugHole.reportString,破坏洞。,VPE_JobPlugHole.reportString,JobDef/JobDef.xml,def
+VFE_AdvancedBatteries.description,建造能够有效存储大量电能的高级蓄电池。,VFE_AdvancedBatteries.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.0,subject->明日电容,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.1,subject_story->开辟了能源存储的新天地，让蓄电池拥有了未来,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.2,subject_story->利用太空时代科技打造了紧凑且强力的存储方案，使效率有了质的飞跃,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.3,subject_story->开创使用了防止电力波动的系统，确保关键时刻的能源供给,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.4,subject_story->改变了文明存储和管理电力的方式，让能源短缺成为历史,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.generalRules.rulesStrings.5,subject_gerund->将发展的脉冲存储于高级蓄电池中,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedBatteries.label,高级蓄电池,VFE_AdvancedBatteries.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.description,解锁高级可再生能源发电机。,VFE_AdvancedPowerSources.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.0,subject->收获元素,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.1,subject_story->借助高级太阳能板和发电机，以极高的效率利用太阳能和风力,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.2,subject_story->使可持续发展与高性能相结合，将清洁能源技术推向新高度,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.3,subject_story->发动清洁能源革命，降低对不可再生资源的依赖,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.4,subject_story->集成了智能技术以优化能源汲取与利用，甚至是在那些最险恶的环境中,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.generalRules.rulesStrings.5,subject_gerund->使用清洁能源引领朝向可持续发展的未来前进,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_AdvancedPowerSources.label,高级电力,VFE_AdvancedPowerSources.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_GasExtraction.description,研究螺旋气体及其作为可燃燃料的能力。,VFE_GasExtraction.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_GasExtraction.label,天然气开采,VFE_GasExtraction.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.description,解锁能够存储更多燃料并产生更高功率的工业级发电机。,VFE_IndustrialGenerators.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.0,subject->工业发电时代,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.1,subject_story->为满足新兴产业与日俱增的能源需求，提出了行之有效的解决方案,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.2,subject_story->研发了能以极高效率驱动发展之机器的发电机,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.3,subject_story->解决了早期能源限制，为扩展与创造的时代布设了舞台,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.4,subject_story->为确保工业的轮轴永不怠工，设计了每个耐用且可靠的单元部件,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.generalRules.rulesStrings.5,subject_gerund->利用高级发电机驱动工业革命,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_IndustrialGenerators.label,工业级发电机,VFE_IndustrialGenerators.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.description,终极电力解决方案。,VFE_NuclearPower.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.0,subject->原子开拓者,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.1,subject_story->解密原子内核，使其释放出能够照亮城市和驱动工业引擎的庞大电力,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.2,subject_story->平衡了巨大潜力和严格的安全协议，确保核能之利不会被弊掩盖,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.3,subject_story->推动了发电方式的变化，让原子轻柔的嗡鸣声巩固文明的繁忙生活,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.4,subject_story->引领了科学与工程的奇迹，使核能成为新时代能源富足的基石,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.generalRules.rulesStrings.5,subject_gerund->以核能拥抱进步发展的核心,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_NuclearPower.label,核电,VFE_NuclearPower.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.description,解锁利用潮汐能发电的发电机。,VFE_TidalPower.description,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.generalRules.rulesStrings.0,subject->波涛韵律,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.generalRules.rulesStrings.1,subject_story->利用大海永不停息的波涌，将潮汐转化成无穷无尽的能源,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.generalRules.rulesStrings.2,subject_story->革新了与水流起舞的水下发电机，生成与自然和谐共处的清洁能源,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.generalRules.rulesStrings.3,subject_story->解决了海中发电的难题，既可以利用其力量又能保护生态系统,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.generalRules.rulesStrings.4,subject_story->展现了星球上最庞大可再生资源的潜力，引领可持续发展,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.generalRules.rulesStrings.5,subject_gerund->让文明之脉动与潮汐同步,li,ResearchProjectDef/ResearchProjectDef.xml,def
+VFE_TidalPower.label,潮汐发电,VFE_TidalPower.label,ResearchProjectDef/ResearchProjectDef.xml,def
+VanillaExpanded.label,原版扩展,VanillaExpanded.label,ResearchTabDef/ResearchTabDef.xml,def
+VPE_ReactorRoom.label,反应室,VPE_ReactorRoom.label,RoomRoleDef/RoomRoleDef.xml,def
+Gas_Helixien.description,高度易燃、剧毒。,Gas_Helixien.description,ThingDef/ThingDef.xml,def
+Gas_Helixien.label,天然气,Gas_Helixien.label,ThingDef/ThingDef.xml,def
+VFE_AdvancedBattery.description,储存多余的电力并在电力供给不足时释放电力。得益于先进的技术，这种蓄电池的效率大大提高，并且带有防水功能，即使暴露于雨水中也不会爆炸,VFE_AdvancedBattery.description,ThingDef/ThingDef.xml,def
+VFE_AdvancedBattery.label,高级蓄电池,VFE_AdvancedBattery.label,ThingDef/ThingDef.xml,def
+VFE_AdvancedSolarGenerator.description,采用太空科技建造的太阳能板。在阳光不足时停止工作，人工光源无法用作发电。,VFE_AdvancedSolarGenerator.description,ThingDef/ThingDef.xml,def
+VFE_AdvancedSolarGenerator.label,高级太阳能板,VFE_AdvancedSolarGenerator.label,ThingDef/ThingDef.xml,def
+VFE_AdvancedWatermillGenerator.description,采用太空科技建造的水力发电机。必须把有轮子的那一侧放置在流动的水里。,VFE_AdvancedWatermillGenerator.description,ThingDef/ThingDef.xml,def
+VFE_AdvancedWatermillGenerator.label,高级水轮发电机,VFE_AdvancedWatermillGenerator.label,ThingDef/ThingDef.xml,def
+VFE_AdvancedWindTurbine.description,采用太空科技建造的风力发电机。前后需要较大的空旷空间，以获得最理想的气流。,VFE_AdvancedWindTurbine.description,ThingDef/ThingDef.xml,def
+VFE_AdvancedWindTurbine.label,高级风力发电机,VFE_AdvancedWindTurbine.label,ThingDef/ThingDef.xml,def
+VFE_IndustrialChemfuelPoweredGenerator.description,通过大规模消耗化合燃料发电。必须手动添加燃料。,VFE_IndustrialChemfuelPoweredGenerator.description,ThingDef/ThingDef.xml,def
+VFE_IndustrialChemfuelPoweredGenerator.label,高级化合燃料发电机,VFE_IndustrialChemfuelPoweredGenerator.label,ThingDef/ThingDef.xml,def
+VFE_IndustrialWoodFiredGenerator.description,通过大规模燃烧木材发电。必须手动添加燃料。,VFE_IndustrialWoodFiredGenerator.description,ThingDef/ThingDef.xml,def
+VFE_IndustrialWoodFiredGenerator.label,高级木柴发电机,VFE_IndustrialWoodFiredGenerator.label,ThingDef/ThingDef.xml,def
+VFE_LargeAdvancedBattery.description,储存大量多余的电力并在电力供给不足时释放电力。得益于先进的技术，这种蓄电池的效率大大提高，并且带有防水功能，即使暴露于雨水中也不会爆炸,VFE_LargeAdvancedBattery.description,ThingDef/ThingDef.xml,def
+VFE_LargeAdvancedBattery.label,大型高级蓄电池,VFE_LargeAdvancedBattery.label,ThingDef/ThingDef.xml,def
+VFE_LargeBattery.description,储存大量多余的电力并在电力供给不足时释放电力。警告：充满的电池在暴露于雨水或火焰中时极易爆炸。,VFE_LargeBattery.description,ThingDef/ThingDef.xml,def
+VFE_LargeBattery.label,大型蓄电池,VFE_LargeBattery.label,ThingDef/ThingDef.xml,def
+VFE_LargeVanometricPowerCell.description,不需要燃料，生成永久免费的能源。这种技术由超凡智能开发，甚至超越了绝大多数闪耀世界。虽然没人确切地知道它是如何工作的，但学者们相信它是以某种方式从量子泡沫的波动中直接提取能量的。,VFE_LargeVanometricPowerCell.description,ThingDef/ThingDef.xml,def
+VFE_LargeVanometricPowerCell.label,大型虚空电池,VFE_LargeVanometricPowerCell.label,ThingDef/ThingDef.xml,def
+VFE_PortableChemfuelPoweredGenerator.description,通过消耗化合燃料发电。必须手动添加燃料。便携式设计。,VFE_PortableChemfuelPoweredGenerator.description,ThingDef/ThingDef.xml,def
+VFE_PortableChemfuelPoweredGenerator.label,便携式化合燃料发电机,VFE_PortableChemfuelPoweredGenerator.label,ThingDef/ThingDef.xml,def
+VFE_PortableWoodFiredGenerator.description,通过燃烧木材发电。必须手动添加燃料。便携式设计。,VFE_PortableWoodFiredGenerator.description,ThingDef/ThingDef.xml,def
+VFE_PortableWoodFiredGenerator.label,便携式木柴发电机,VFE_PortableWoodFiredGenerator.label,ThingDef/ThingDef.xml,def
+VFE_SmallBattery.description,储存少量多余的电力并在电力供给不足时释放电力。警告：充满的电池在暴露于雨水或火焰中时极易爆炸。,VFE_SmallBattery.description,ThingDef/ThingDef.xml,def
+VFE_SmallBattery.label,小型蓄电池,VFE_SmallBattery.label,ThingDef/ThingDef.xml,def
+VFE_SmallVanometricPowerCell.description,不需要燃料，生成永久免费的能源。这种技术由超凡智能开发，甚至超越了绝大多数闪耀世界。虽然没人确切地知道它是如何工作的，但学者们相信它是以某种方式从量子泡沫的波动中直接提取能量的。,VFE_SmallVanometricPowerCell.description,ThingDef/ThingDef.xml,def
+VFE_SmallVanometricPowerCell.label,小型虚空电池,VFE_SmallVanometricPowerCell.label,ThingDef/ThingDef.xml,def
+VFE_TidalGenerator.description,通过潮汐的动能的产生电力。必须放置在水上。,VFE_TidalGenerator.description,ThingDef/ThingDef.xml,def
+VFE_TidalGenerator.label,潮汐发电机,VFE_TidalGenerator.label,ThingDef/ThingDef.xml,def
+VPE_AdvancedGeothermalGenerator.description,采用太空科技建造的地热发电机。利用蒸汽间歇喷泉的地热来发电。必须放置在蒸汽间歇喷泉上。,VPE_AdvancedGeothermalGenerator.description,ThingDef/ThingDef.xml,def
+VPE_AdvancedGeothermalGenerator.label,高级地热发电机,VPE_AdvancedGeothermalGenerator.label,ThingDef/ThingDef.xml,def
+VPE_ArchotechViolenceGenerator.description,该装置利用灵能者散发的心灵能量，生成可用的能源。这种技术由超凡智能开发，甚至超越了绝大多数闪耀世界。,VPE_ArchotechViolenceGenerator.description,ThingDef/ThingDef.xml,def
+VPE_ArchotechViolenceGenerator.label,心灵电池,VPE_ArchotechViolenceGenerator.label,ThingDef/ThingDef.xml,def
+VPE_ChemfuelPond.description,化学燃料的天然来源，在干旱生物群落中更常见。这里可以安装化学燃料泵来提取化学燃料。池塘最终会耗尽。,VPE_ChemfuelPond.description,ThingDef/ThingDef.xml,def
+VPE_ChemfuelPond.label,化学燃料池,VPE_ChemfuelPond.label,ThingDef/ThingDef.xml,def
+VPE_ChemfuelPump.description,一种工业型泵，能够从地下口袋中提取化学燃料。化学燃料完全提取后，化学燃料泵即可安全解构。,VPE_ChemfuelPump.description,ThingDef/ThingDef.xml,def
+VPE_ChemfuelPump.label,化学燃油泵,VPE_ChemfuelPump.label,ThingDef/ThingDef.xml,def
+VPE_GasBiofuelRefinery.description,将木材或植物等生物物质精炼成化学燃料。需要连接到燃气网络。,VPE_GasBiofuelRefinery.description,ThingDef/ThingDef.xml,def
+VPE_GasBiofuelRefinery.label,燃气炼油厂,VPE_GasBiofuelRefinery.label,ThingDef/ThingDef.xml,def
+VPE_GasCooler.description,一种在自身周围释放冷却空气的空气冷却机。可用于创建步入式冰箱。无法调整，会自动将温度降低到略低于零。,VPE_GasCooler.description,ThingDef/ThingDef.xml,def
+VPE_GasCooler.label,气体冷却器,VPE_GasCooler.label,ThingDef/ThingDef.xml,def
+VPE_GasCrematorium.description,巨大的石头火葬场，以极高的温度蒸发尸体。使用燃气进行操作。,VPE_GasCrematorium.description,ThingDef/ThingDef.xml,def
+VPE_GasCrematorium.label,燃气火葬场,VPE_GasCrematorium.label,ThingDef/ThingDef.xml,def
+VPE_GasDrill.description,一种深地壳钻探挖掘机，用于从地表深处提取矿物。使用探地扫描仪来探测资源。如果没有资源，这个钻头会产出石块。可以自由地重新定位。,VPE_GasDrill.description,ThingDef/ThingDef.xml,def
+VPE_GasDrill.label,燃气动力挖掘机,VPE_GasDrill.label,ThingDef/ThingDef.xml,def
+VPE_GasFloodlight.description,燃气驱动的高泛光灯，可以照亮大片区域。人们需要光来全速移动和工作。它的亮度不足以种植农作物。需要连接到燃气网络。可以安全地放置在户外。,VPE_GasFloodlight.description,ThingDef/ThingDef.xml,def
+VPE_GasFloodlight.label,燃气泛光灯,VPE_GasFloodlight.label,ThingDef/ThingDef.xml,def
+VPE_GasHeater.description,一种将燃气转化为辐射热的装置。它可以自动打开或关闭以达到特定的目标温度。,VPE_GasHeater.description,ThingDef/ThingDef.xml,def
+VPE_GasHeater.label,燃气加热器,VPE_GasHeater.label,ThingDef/ThingDef.xml,def
+VPE_GasLamp.description,一种燃气动力立灯，照亮一个区域。人们需要光来全速移动和工作。需要连接到燃气网络。可以安全地放置在户外。,VPE_GasLamp.description,ThingDef/ThingDef.xml,def
+VPE_GasLamp.label,立式燃气灯,VPE_GasLamp.label,ThingDef/ThingDef.xml,def
+VPE_GasPipe.description,输送燃气的管道。,VPE_GasPipe.description,ThingDef/ThingDef.xml,def
+VPE_GasPipe.label,燃气管,VPE_GasPipe.label,ThingDef/ThingDef.xml,def
+VPE_GasPipeSub.description,输送燃气的管道。该管道隐藏在视线之外，并且受到保护，不会发生气体爆炸。建造成本比普通管道贵得多,VPE_GasPipeSub.description,ThingDef/ThingDef.xml,def
+VPE_GasPipeSub.label,地下燃气管道,VPE_GasPipeSub.label,ThingDef/ThingDef.xml,def
+VPE_GasPipeValve.description,打开/关闭燃气。,VPE_GasPipeValve.description,ThingDef/ThingDef.xml,def
+VPE_GasPipeValve.label,燃气管道阀门,VPE_GasPipeValve.label,ThingDef/ThingDef.xml,def
+VPE_GasPodLauncher.description,用于发射一个运输吊舱的加油口。吊舱发射器可以作为一组发射 - 但发射器必须彼此相邻放置。需要连接到燃气系统。,VPE_GasPodLauncher.description,ThingDef/ThingDef.xml,def
+VPE_GasPodLauncher.label,气动吊舱发射器,VPE_GasPodLauncher.label,ThingDef/ThingDef.xml,def
+VPE_GasSmelter.description,从矿渣块和其他混合金属物品中提取可用金属。使用燃气进行操作。,VPE_GasSmelter.description,ThingDef/ThingDef.xml,def
+VPE_GasSmelter.label,燃气冶炼炉,VPE_GasSmelter.label,ThingDef/ThingDef.xml,def
+VPE_GasSmithy.description,用于锻造非机械武器和工具的燃气站。,VPE_GasSmithy.description,ThingDef/ThingDef.xml,def
+VPE_GasSmithy.label,燃气锻造台,VPE_GasSmithy.label,ThingDef/ThingDef.xml,def
+VPE_GasStove.description,带有台面的燃气炉，用于准备饭菜。,VPE_GasStove.description,ThingDef/ThingDef.xml,def
+VPE_GasStove.label,燃气灶,VPE_GasStove.label,ThingDef/ThingDef.xml,def
+VPE_GasSunLamp.description,一种工业灯，照亮一个区域足以种植农作物，但消耗中等量的燃气。晚上会自动关闭。,VPE_GasSunLamp.description,ThingDef/ThingDef.xml,def
+VPE_GasSunLamp.label,燃气太阳灯,VPE_GasSunLamp.label,ThingDef/ThingDef.xml,def
+VPE_GasTank.description,用于储气的大型钢罐。如果损坏会爆炸。,VPE_GasTank.description,ThingDef/ThingDef.xml,def
+VPE_GasTank.label,储气罐,VPE_GasTank.label,ThingDef/ThingDef.xml,def
+VPE_GasVent.description,壁挂式通风口，能够将有毒气体化合物释放到目标区域。它迅速耗尽燃气供应，并迅速消散。它需要在同一网络中安装燃气阀来限制燃气流量。赫利仙气体非常不稳定，会随风传播。,VPE_GasVent.description,ThingDef/ThingDef.xml,def
+VPE_GasVent.label,燃气通风口,VPE_GasVent.label,ThingDef/ThingDef.xml,def
+VPE_GasWallDarkLight.description,一种燃气壁灯，可在大面积范围内发出微弱的光线。喜欢在暗光下工作的人对这种光源很满意。需要连接到燃气网络。可以安全地放置在户外。,VPE_GasWallDarkLight.description,ThingDef/ThingDef.xml,def
+VPE_GasWallDarkLight.label,燃气墙暗光,VPE_GasWallDarkLight.label,ThingDef/ThingDef.xml,def
+VPE_GasWallLight.description,照亮一个区域的燃气壁灯。人们需要光来全速移动和工作。需要连接到燃气网络。可以安全地放置在户外。,VPE_GasWallLight.description,ThingDef/ThingDef.xml,def
+VPE_GasWallLight.label,燃气壁灯,VPE_GasWallLight.label,ThingDef/ThingDef.xml,def
+VPE_HelixienGenerator.description,通过消耗燃气来发电。必须连接至燃气管网。,VPE_HelixienGenerator.description,ThingDef/ThingDef.xml,def
+VPE_HelixienGenerator.label,燃气发电机,VPE_HelixienGenerator.label,ThingDef/ThingDef.xml,def
+VPE_HelixienGeyser.description,高压气体的天然来源。 燃气泵可以建在顶部来提取气体。,VPE_HelixienGeyser.description,ThingDef/ThingDef.xml,def
+VPE_HelixienGeyser.label,燃气体间歇泉,VPE_HelixienGeyser.label,ThingDef/ThingDef.xml,def
+VPE_HelixienPump.description,安装在燃气体间歇泉上的提取机。该机器是自供电的，可泵出宝贵的天然气，需要使用管网连接到其他基于天然气的公用设施。,VPE_HelixienPump.description,ThingDef/ThingDef.xml,def
+VPE_HelixienPump.label,燃气泵,VPE_HelixienPump.label,ThingDef/ThingDef.xml,def
+VPE_IndustrialHelixienGenerator.description,通过消耗燃气来产生大量的电力。必须连接至燃气管网。,VPE_IndustrialHelixienGenerator.description,ThingDef/ThingDef.xml,def
+VPE_IndustrialHelixienGenerator.label,工业燃气发电机,VPE_IndustrialHelixienGenerator.label,ThingDef/ThingDef.xml,def
+VPE_LightningRod.description,先进的技术使该设备能够利用闪电的力量并将其作为电池中的即用型电荷。,VPE_LightningRod.description,ThingDef/ThingDef.xml,def
+VPE_LightningRod.label,避雷针,VPE_LightningRod.label,ThingDef/ThingDef.xml,def
+VPE_NuclearGenerator.description,利用舰载核反应堆改造的发电机。消耗铀以产生大量电力。可能会过载，从而以局部辐射为代价带来更大的功率输出。\n\n核反应堆发热量很大，应始保持散热。\n\n不能放置在室外。,VPE_NuclearGenerator.description,ThingDef/ThingDef.xml,def
+VPE_NuclearGenerator.label,核反应堆,VPE_NuclearGenerator.label,ThingDef/ThingDef.xml,def
+VPE_RadioactiveFog.description,核反应堆的熔毁释放的放射性物质形成了云雾。这种雾将阻止远程攻击，直到消散为止。,VPE_RadioactiveFog.description,WeatherDef/WeatherDef.xml,def
+VPE_RadioactiveFog.label,辐射雾霾,VPE_RadioactiveFog.label,WeatherDef/WeatherDef.xml,def
+VPE_BurnGasCrematorium.gerund,燃烧于,VPE_BurnGasCrematorium.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_BurnGasCrematorium.label,在燃气火葬场燃烧,VPE_BurnGasCrematorium.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_BurnGasCrematorium.verb,燃烧于,VPE_BurnGasCrematorium.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasCrematorium.gerund,在燃气火葬场工作,VPE_DoBillsGasCrematorium.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasCrematorium.label,在燃气火葬场工作,VPE_DoBillsGasCrematorium.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasCrematorium.verb,在燃气火葬场工作,VPE_DoBillsGasCrematorium.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasRefinery.gerund,精炼化学品在,VPE_DoBillsGasRefinery.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasRefinery.label,在炼油厂工作,VPE_DoBillsGasRefinery.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasRefinery.verb,精炼化学品,VPE_DoBillsGasRefinery.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasSmelter.gerund,在燃气冶炼厂工作,VPE_DoBillsGasSmelter.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasSmelter.label,在燃气冶炼厂工作,VPE_DoBillsGasSmelter.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasSmelter.verb,在燃气冶炼厂工作,VPE_DoBillsGasSmelter.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasSmithy.gerund,锻造于,VPE_DoBillsGasSmithy.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasSmithy.label,制造武器,VPE_DoBillsGasSmithy.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasSmithy.verb,史密斯,VPE_DoBillsGasSmithy.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasStove.gerund,做饭,VPE_DoBillsGasStove.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasStove.label,在炉子上做饭,VPE_DoBillsGasStove.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_DoBillsGasStove.verb,厨师,VPE_DoBillsGasStove.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkAtGasExcavator.gerund,用气体挖掘机挖掘,VPE_WorkAtGasExcavator.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkAtGasExcavator.label,在气体挖掘机上钻孔,VPE_WorkAtGasExcavator.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkAtGasExcavator.verb,用气体挖掘机挖掘,VPE_WorkAtGasExcavator.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkGiverPluggingHole.gerund,填充,VPE_WorkGiverPluggingHole.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkGiverPluggingHole.label,插头孔,VPE_WorkGiverPluggingHole.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkGiverPluggingHole.verb,充满,VPE_WorkGiverPluggingHole.verb,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkGiverPluggingPond.gerund,填充,VPE_WorkGiverPluggingPond.gerund,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkGiverPluggingPond.label,插头池塘,VPE_WorkGiverPluggingPond.label,WorkGiverDef/WorkGiverDef.xml,def
+VPE_WorkGiverPluggingPond.verb,充满,VPE_WorkGiverPluggingPond.verb,WorkGiverDef/WorkGiverDef.xml,def

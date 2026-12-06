@@ -1,0 +1,339 @@
+key,text,tag,file,type
+VFEFactory_FactoryNotWorking,This factory is not working at the moment.,VFEFactory_FactoryNotWorking,Keys.xml,keyed
+VFEFactory_Overclock,Overclock: {0},VFEFactory_Overclock,Keys.xml,keyed
+VFEFactory_OverclockWindowLabel,Overclock production,VFEFactory_OverclockWindowLabel,Keys.xml,keyed
+VFEFactory_OverclockDesc,Increase energy usage to operate at a faster rate. {0},VFEFactory_OverclockDesc,Keys.xml,keyed
+VFEFactory_VariableOutput,Variable output,VFEFactory_VariableOutput,Keys.xml,keyed
+VFEFactory_SteelPerBodySize,10 steel per body size,VFEFactory_SteelPerBodySize,Keys.xml,keyed
+VFEFactory_ChemfuelPerNutrition,1 chemfuel per 0.1 nutrition,VFEFactory_ChemfuelPerNutrition,Keys.xml,keyed
+VFEFactory_MasonryBlocks,20 blocks of the same stone as the chunk used,VFEFactory_MasonryBlocks,Keys.xml,keyed
+VFEFactory_Butchery,Meat of the corpse in the form of processed mince,VFEFactory_Butchery,Keys.xml,keyed
+VFEFactory_ButcheryHuman,Meat of the corpse in the form of human meat,VFEFactory_ButcheryHuman,Keys.xml,keyed
+VFEFactory_ButcheryInsect,Meat of the corpse in the form of insect meat,VFEFactory_ButcheryInsect,Keys.xml,keyed
+VFEFactory_ButcheryEntity,Meat of the corpse in the form of twisted meat,VFEFactory_ButcheryEntity,Keys.xml,keyed
+VFEFactory_KibbleOutput,24 kibble per 1 nutrition,VFEFactory_KibbleOutput,Keys.xml,keyed
+VFEFactory_PemmicanOutput,32 pemmican per 1 nutrition,VFEFactory_PemmicanOutput,Keys.xml,keyed
+VFEFactory_Cans,20 cans per 1 nutrition,VFEFactory_Cans,Keys.xml,keyed
+VFEFactory_SurvivalMealOutput,4 meals per 2.4 nutrition,VFEFactory_SurvivalMealOutput,Keys.xml,keyed
+VFEFactory_MassProducedMealOutput,4 meals per 2 nutrition,VFEFactory_MassProducedMealOutput,Keys.xml,keyed
+VFEFactory_BabyFoodOutput,10 baby food per 0.25 nutrition,VFEFactory_BabyFoodOutput,Keys.xml,keyed
+VFEFactory_RandomFishAmount,1 to 3 fish,VFEFactory_RandomFishAmount,Keys.xml,keyed
+VFEFactory_Metals,Random metals,VFEFactory_Metals,Keys.xml,keyed
+VFEFactory_ChangeDirection,Change direction,VFEFactory_ChangeDirection,Keys.xml,keyed
+VFEFactory_ChangeDirectionDesc,Change the direction of this conveyor belt.,VFEFactory_ChangeDirectionDesc,Keys.xml,keyed
+VFEFactory_DirectionNorth,North,VFEFactory_DirectionNorth,Keys.xml,keyed
+VFEFactory_DirectionEast,East,VFEFactory_DirectionEast,Keys.xml,keyed
+VFEFactory_DirectionSouth,South,VFEFactory_DirectionSouth,Keys.xml,keyed
+VFEFactory_DirectionWest,West,VFEFactory_DirectionWest,Keys.xml,keyed
+VFEFactory_TabSplitterFilter,Filter,VFEFactory_TabSplitterFilter,Keys.xml,keyed
+VFEFactory_CommandCreateLink,Create link,VFEFactory_CommandCreateLink,Keys.xml,keyed
+VFEFactory_CommandCreateLinkDesc,Link an underground conveyor entrance and exit together to allow items to pass.,VFEFactory_CommandCreateLinkDesc,Keys.xml,keyed
+VFEFactory_CommandBreakLink,Break link,VFEFactory_CommandBreakLink,Keys.xml,keyed
+VFEFactory_CommandBreakLinkDesc,"Unlink an underground conveyor entrance and exit, allowing for new links to be established.",VFEFactory_CommandBreakLinkDesc,Keys.xml,keyed
+VFEFactory_CommandSelectLinked,Select linked,VFEFactory_CommandSelectLinked,Keys.xml,keyed
+VFEFactory_CommandSelectLinkedDesc,Show and select the linked structure.,VFEFactory_CommandSelectLinkedDesc,Keys.xml,keyed
+VFEFactory_ConnectionMissing,Doesn't work due to missing link to an underground conveyor exit.,VFEFactory_ConnectionMissing,Keys.xml,keyed
+VFEFactory_AlreadyLinked,Can't link: Already linked.,VFEFactory_AlreadyLinked,Keys.xml,keyed
+VFEFactory_CantLinkSelf,Can't link: Cannot link to self.,VFEFactory_CantLinkSelf,Keys.xml,keyed
+VFEFactory_NotValidTarget,Can't link: {0} is not a valid link target.,VFEFactory_NotValidTarget,Keys.xml,keyed
+VFEFactory_ItemsUnderground,Items underground: {0},VFEFactory_ItemsUnderground,Keys.xml,keyed
+VFEFactory_IncreaseZone,Increase zone,VFEFactory_IncreaseZone,Keys.xml,keyed
+VFEFactory_IncreaseZoneDesc,Extend the zone in which autofarmer will harvest and sow crops.,VFEFactory_IncreaseZoneDesc,Keys.xml,keyed
+VFEFactory_DecreaseZone,Decrease zone,VFEFactory_DecreaseZone,Keys.xml,keyed
+VFEFactory_DecreaseZoneDesc,Contract the zone in which autofarmer will harvest and sow crops.,VFEFactory_DecreaseZoneDesc,Keys.xml,keyed
+VFEFactory_StartAutofarmer,Start,VFEFactory_StartAutofarmer,Keys.xml,keyed
+VFEFactory_StartAutofarmerDesc,"Initiate the autofarmer now. It will move through the designated zone, harvesting and sowing crops. It will return back to the autofarmer platform when done.",VFEFactory_StartAutofarmerDesc,Keys.xml,keyed
+VFEFactory_CancelAutofarmer,Cancel,VFEFactory_CancelAutofarmer,Keys.xml,keyed
+VFEFactory_CancelAutofarmerDesc,Cancel the process and have the autofarmer return to the platform.,VFEFactory_CancelAutofarmerDesc,Keys.xml,keyed
+VFEFactory_Autoharvesting,Autoharvesting,VFEFactory_Autoharvesting,Keys.xml,keyed
+VFEFactory_AutoharvestingDesc,Enable or disable automatic harvesting and plant cutting in the designated zone.,VFEFactory_AutoharvestingDesc,Keys.xml,keyed
+VFEFactory_Autosowing,Autosowing,VFEFactory_Autosowing,Keys.xml,keyed
+VFEFactory_AutosowingDesc,Enable or disable automatic sowing of the selected crop.,VFEFactory_AutosowingDesc,Keys.xml,keyed
+VFEFactory_AutocycleWhenGrown,Autocycle when grown,VFEFactory_AutocycleWhenGrown,Keys.xml,keyed
+VFEFactory_AutocycleWhenGrownDesc,Enable or disable an automatic harvesting/sowing cycle when crops in the zone reach 100% maturity.,VFEFactory_AutocycleWhenGrownDesc,Keys.xml,keyed
+VFEFactory_AutofarmerObstructed,Autofarmer cannot initiate due to a large object obstructing its path.,VFEFactory_AutofarmerObstructed,Keys.xml,keyed
+VFEFactory_HaulFromConveyor,Haul from conveyor,VFEFactory_HaulFromConveyor,Keys.xml,keyed
+VFEFactory_CannotHaulFromConveyor,Cannot haul from conveyor,VFEFactory_CannotHaulFromConveyor,Keys.xml,keyed
+VFEFactory_NeedsWater,Needs to be built on water,VFEFactory_NeedsWater,Keys.xml,keyed
+VFEFactory_NeedsFish,Needs to be built on water that supports fish,VFEFactory_NeedsFish,Keys.xml,keyed
+VFEFactory_OutputOnLand,Fish farm output needs to be on land,VFEFactory_OutputOnLand,Keys.xml,keyed
+VFEFactory_AllowTaking,Allow taking,VFEFactory_AllowTaking,Keys.xml,keyed
+VFEFactory_AllowTakingDesc,Allow colonists to take items from this factory hopper.,VFEFactory_AllowTakingDesc,Keys.xml,keyed
+VFEFactory_AllowInserting,Allow inserting,VFEFactory_AllowInserting,Keys.xml,keyed
+VFEFactory_AllowInsertingDesc,Allow colonists to manually insert items into this factory hopper.,VFEFactory_AllowInsertingDesc,Keys.xml,keyed
+VFEFactory_ForceHaul,Force haul,VFEFactory_ForceHaul,Keys.xml,keyed
+VFEFactory_InvalidConveyorConfiguration,Invalid conveyor configuration: A conveyor cannot have 2 or more inputs and 2 or more outputs.,VFEFactory_InvalidConveyorConfiguration,Keys.xml,keyed
+VFEFactory_FilterBelt,filter belt,VFEFactory_FilterBelt,Keys.xml,keyed
+VFEFactory_SplitterBelt,splitter belt,VFEFactory_SplitterBelt,Keys.xml,keyed
+VFEFactory_MergerBelt,merger belt,VFEFactory_MergerBelt,Keys.xml,keyed
+VFEFactory_RefuelingPort,refueling port,VFEFactory_RefuelingPort,Keys.xml,keyed
+VFEFactory_Factories.label,Factory,label,DesignationCategoryDef/DesignationCategories.xml,def
+VFEFactory_Factories.description,Factories that automate crafting tasks.,description,DesignationCategoryDef/DesignationCategories.xml,def
+VFEFactory_DrillableMetals.label,Drillable metals,label,VanillaFurnitureExpandedFactory.DrillableMetalsDef/DrillableMetalsDefs.xml,def
+VFEFactory_HaulFromConveyor.reportString,hauling.,reportString,JobDef/JobDefs.xml,def
+VFEFactory_AlloyPlasteel.label,"Alloy plasteel from steel, chemfuel and gold",label,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyPlasteel.description,"Use high heat and pressure to alloy steel, chemfuel, and gold into pure plasteel.",description,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyGravlite.label,Alloy gravlite from vacstone and plasteel,label,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyGravlite.description,"Use intense heat to combine plasteel and vacstone, forging the ultra-light gravlite alloy.",description,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_CreateObsidian.label,Create obsidian from stone chunks,label,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_CreateObsidian.description,Use extreme heat and rapid cooling processes to transform unrefined stone chunks into obsidian.,description,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyBronze.label,Alloy bronze from steel and stone chunks,label,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyBronze.description,Use intense heat to smelt and combine steel with minerals from a stone chunk to forge bronze alloy.,description,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloySkySteel.label,Alloy sky steel,label,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloySkySteel.description,Use intense heat to smelt and combine steel with blue gel to forge sky steel.,description,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyStainlessSteel.label,Alloy stainless steel,label,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_AlloyStainlessSteel.description,Use intense heat to smelt and combine steel with uranium impurities to forge stainless steel.,description,PipeSystem.ProcessDef/ProcessDefs_AlloyForge.xml,def
+VFEFactory_MakePatchleather.label,Make patchleather,label,PipeSystem.ProcessDef/ProcessDefs_Autoloom.xml,def
+VFEFactory_MakePatchleather.description,Make patchleather out of leather inserted.,description,PipeSystem.ProcessDef/ProcessDefs_Autoloom.xml,def
+VFEFactory_MakeSynthread.label,Make synthread,label,PipeSystem.ProcessDef/ProcessDefs_Autoloom.xml,def
+VFEFactory_MakeSynthread.description,Weave synthread from cloth and synthetic fibers.,description,PipeSystem.ProcessDef/ProcessDefs_Autoloom.xml,def
+VFEFactory_MakeHighExplosiveShells.label,Make high-explosive shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeHighExplosiveShells.description,Combine steel and chemfuel to create high-explosive shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeIncendiaryShells.label,Make incendiary shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeIncendiaryShells.description,Combine steel and chemfuel to create incendiary shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeEMPShells.label,Make EMP shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeEMPShells.description,Combine steel and components to create EMP shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeFirefoamShells.label,Make firefoam shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeFirefoamShells.description,Use steel to create firefoam shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeSmokeShells.label,Make smoke shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeSmokeShells.description,Use steel to create smoke shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeToxShells.label,Make tox shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeToxShells.description,Combine steel and chemfuel to create tox shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeTarShells.label,Make tar shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeTarShells.description,Combine steel and asphalt to create tar shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeShrapnelShells.label,Make shrapnel shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeShrapnelShells.description,Use steel to create shrapnel shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeArmorPiercingShells.label,Make armor-piercing shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeArmorPiercingShells.description,Combine steel and chemfuel to create armor-piercing shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeClusterShells.label,Make cluster shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeClusterShells.description,Combine steel and chemfuel to create cluster shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeDeadlifeShells.label,Make deadlife shells,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_MakeDeadlifeShells.description,Use bioferrite to create deadlife shells.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAmmunitionPress.xml,def
+VFEFactory_AssembleComponent.label,Make a component,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_AssembleComponent.description,Assemble a component.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_AssembleAdvancedComponent.label,Make an advanced component,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_AssembleAdvancedComponent.description,Assemble an advanced component.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_RefineUraniumCrystals.label,Refine uranium crystals,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_RefineUraniumCrystals.description,Extract useful materials from unrefined uranium crystals.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_BlueGel_To_Hexagel.label,Compress blue gel into hexagel,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_BlueGel_To_Hexagel.description,Make a crystallized cube of hexagel by compressing blue gel under high pressure.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_Make_HexagelCore.label,Make hexagel cores,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_Make_HexagelCore.description,Craft hexagel cores using hexagel and uranium as a stabilizer.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedAssembler.xml,def
+VFEFactory_MakeChemfuelFromWood.label,Make chemfuel from wood,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromWood.description,Make a batch of chemfuel by extracting and condensing wood gas from logs.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromOrganics.label,Make chemfuel from organics,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromOrganics.description,"Make a batch of chemfuel by extracting biofuel from organic feedstocks. Process will consume 30 food items and output 1 chemfuel per each 0.1 nutrition consumed. For example, 30 potatoes will produce 15 chemfuel, while 30 simple meals (0.9 nutrition) will produce 270 chemfuel.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromRedWood.label,Make 25 chemfuel from 50 red wood logs,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromRedWood.description,Make a batch of chemfuel by extracting and condensing wood gas from red wood logs.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromMushroomWood.label,Make 25 chemfuel from 50 mushroom stalks,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromMushroomWood.description,Make a batch of chemfuel by extracting and condensing gas from mushroom stalks.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromCanola.label,Make chemfuel from canola,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_MakeChemfuelFromCanola.description,Make a batch of chemfuel by extracting biofuel from canola flowers.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_AstrofuelFromChemfuel.label,Make astrofuel from chemfuel,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_AstrofuelFromChemfuel.description,Make a batch of high-grade astrofuel by refining chemfuel.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedBiofuelRefinery.xml,def
+VFEFactory_CremateAnimal.label,Cremate animal,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateAnimal.description,Cremate an animal corpse to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateHumanlike.label,Cremate human,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateHumanlike.description,Cremate a human corpse to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateEntities.label,Cremate entity,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateEntities.description,Cremate an entity's corpse to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateHybrids.label,Cremate paragon or hybrid,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateHybrids.description,Cremate a paragon or hybrid's corpse to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateHumanoidHybrids.label,Cremate humanoid hybrid,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_CremateHumanoidHybrids.description,Cremate a humanoid hybrid's corpse to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_BurnApparel.label,Burn apparel,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_BurnApparel.description,Burn unwanted apparel to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_BurnWeapon.label,Burn weapon,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_BurnWeapon.description,Burn unwanted weapon to completely destroy it.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_BurnDrug.label,Burn drugs,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_BurnDrug.description,Burn unwanted drugs to completely destroy them.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedCrematorium.xml,def
+VFEFactory_MakeBeerFromHops.label,Make batch of beer from hops,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeBeerFromHops.description,"Rapidly mash hops into wort, and then ferment into beer using automated processes.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeWhiskeyFromCorn.label,Make batch of whisky from corn,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeWhiskeyFromCorn.description,"Rapidly ferment corn into whisky mash, and then ferment into whisky using automated processes.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeTequilaFromAgave.label,Make batch of tequila from agave,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeTequilaFromAgave.description,"Rapidly mash agave into tequila must, and then ferment into tequila using automated processes.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeVodkaFromPotatoes.label,Make batch of vodka from potatoes,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeVodkaFromPotatoes.description,"Rapidly mash potatoes into vodka mash, and then ferment into vodka using automated processes.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeGinFromBerries.label,Make batch of gin from raw berries,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeGinFromBerries.description,"Rapidly mash raw berries into gin mush, and then ferment into gin using automated processes.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeSoda.label,Make batch of soda from juice,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeSoda.description,Make soda syrup by diluting concentrated fruit juice and infusing it with carbonation.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeSakeFromRice.label,Make batch of sake from raw rice,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeSakeFromRice.description,Rapidly mash raw rice and then ferment into sake using automated processes.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeChocoLiquor.label,Make batch of chocolate liquor,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeChocoLiquor.description,Ferment chocolate into chocolate liquor using automated processes.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeCoffeeLiquor.label,Make batch of coffee liquor,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_MakeCoffeeLiquor.description,Ferment coffee into coffee liquor using automated processes.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDistillery.xml,def
+VFEFactory_DigForSandstoneChunk.label,Dig to harvest a sandstone chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForSandstoneChunk.description,Dig to harvest a sandstone chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForGraniteChunk.label,Dig to harvest a granite chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForGraniteChunk.description,Dig to harvest a granite chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForLimestoneChunk.label,Dig to harvest a limestone chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForLimestoneChunk.description,Dig to harvest a limestone chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForSlateChunk.label,Dig to harvest a slate chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForSlateChunk.description,Dig to harvest a slate chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForMarbleChunk.label,Dig to harvest a marble chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForMarbleChunk.description,Dig to harvest a marble chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForRoseQuartzChunk.label,Dig to harvest a rose quartz chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForRoseQuartzChunk.description,Dig to harvest a rose quartz chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForCragstoneChunk.label,Dig to harvest a cragstone chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForCragstoneChunk.description,Dig to harvest a cragstone chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForOnyxglassChunk.label,Dig to harvest an onyxglass chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForOnyxglassChunk.description,Dig to harvest an onyxglass chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForMudstoneChunk.label,Dig to harvest a mudstone chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForMudstoneChunk.description,Dig to harvest a mudstone chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForSlimeStoneChunk.label,Dig to harvest a hardened slime chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForSlimeStoneChunk.description,Dig to harvest a hardened slime chunk.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForMetals.label,Dig for metals,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_DigForMetals.description,Dig for random metals. Type of metal extracted depends on the deep commonality of the resource. The amount depends on the usual yield of such a deposit.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedDrill.xml,def
+VFEFactory_ShredMechanoid.label,Shred mechanoid,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMachiningBay.xml,def
+VFEFactory_ShredMechanoid.description,Use various built-in tools and grinders to shred a mechanoid into steel. 10 steel will be extracted per 1 body size of the mechanoid.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMachiningBay.xml,def
+VFEFactory_ShredDrone.label,Shred drone,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMachiningBay.xml,def
+VFEFactory_ShredDrone.description,Use various built-in tools and grinders to shred a drone into steel. 10 steel will be extracted per 1 body size of the drone.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMachiningBay.xml,def
+VFEFactory_MakeStoneBlocks.label,Cut 20 blocks from a stone chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMasonrySaw.xml,def
+VFEFactory_MakeStoneBlocks.description,Cut rock chunks into usable stone blocks.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMasonrySaw.xml,def
+VFEFactory_MinceCorpses.label,Mince corpses,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceCorpses.description,"Chop corpses into raw, edible minced meat suitable for cooking or further processing.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceHybridCorpses.label,Mince hybrid corpses,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceHybridCorpses.description,"Chop hybrid corpses into raw, edible minced meat suitable for cooking or further processing.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceHumanCorpses.label,Mince human corpses,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceHumanCorpses.description,"Chop human corpses into raw human meat. This may anger colonists, depending on their ideological beliefs. Equipment will all be discarded.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceHumanoidHybridCorpses.label,Mince humanoid hybrid corpses,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceHumanoidHybridCorpses.description,"Chop humanoid hybrid corpses into raw human meat. This may anger colonists, depending on their ideological beliefs.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceInsectoidCorpses.label,Mince insectoid corpses,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceInsectoidCorpses.description,Chop insectoid corpses into raw insect meat.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceEntityCorpses.label,Mince entity corpses,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_MinceEntityCorpses.description,Chop entity corpses into twisted meat.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedMincer.xml,def
+VFEFactory_SmeltMetalFromSlag.label,Smelt metal from slag,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMetalFromSlag.description,Use heat and strong electromagnets to extract useful metal from slag chunks.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMetalFromMechSlag.label,Smelt metal from mechanoid slag,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMetalFromMechSlag.description,Use heat and strong electromagnets to extract useful metal from mechanoid slag chunks.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltWeapon.label,Smelt weapons,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltWeapon.description,"Use heat and strong electromagnets to break down weapons into useful resources. This operation will output 25% of the materials used to craft the weapon, excluding any components or advanced components.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltApparel.label,Smelt apparel,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltApparel.description,"Use heat and strong electromagnets to break down apparel into useful resources. This operation will output 25% of the materials used to craft the apparel, excluding any components or advanced components.",description,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMetalFromChunk.label,Extract metal from stone chunk,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMetalFromChunk.description,Use heat and strong electromagnets to extract useful metal from stone chunks.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMechanoid.label,Smelt steel from mechanoid,label,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_SmeltMechanoid.description,Use extreme heat to extract steel from mechanoid corpses. 10 steel will be extracted per 1 body size of the mechanoid.,description,PipeSystem.ProcessDef/ProcessDefs_AutomatedSmelter.xml,def
+VFEFactory_MakeKibble.label,Make kibble,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeKibble.description,"Make animal kibble by combining raw meat and plants. 24 kibble will be produced per every nutrition consumed, so 15 vegetable and 15 meat will output 36 kibble.",description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeKibbleFromHay.label,Make kibble from hay,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeKibbleFromHay.description,Make animal kibble by combining raw meat and hay. Will always output 36 kibble.,description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakePemmican.label,Make pemmican,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakePemmican.description,"Make pemmican, a preserved combination of meat and plant food. It doesn't taste amazing, but lasts a long time without refrigeration. 32 pemmican will be produced per every nutrition consumed, so 5 vegetable and 5 meat will output 16 pemmican.",description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeSurvivalMeal.label,Make survival meal,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeSurvivalMeal.description,Prepare packaged survival meals from a combination of meat and plant ingredients. Much of the ingredients are wasted in the preservation process. A total of 2.4 nutrition will make 4 survival meals.,description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeMassProducedMeal.label,Make mass-produced meals,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeMassProducedMeal.description,"Cook straightforward, mass-produced meals from a combination of meat and plant ingredients. A total of 2 nutrition will make 4 mass-produced meals.",description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeBabyFood.label,Make baby food,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeBabyFood.description,"Make baby food, a nutritionally balanced vegetarian mash for babies. While easy to make in large quantities, only babies appreciate its bland taste and mushy texture.",description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakePumpkinCoffee.label,Make pumpkin spice coffee,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakePumpkinCoffee.description,"Make pumpkin spice coffee, a cheap, mass produced generic coffee seeped in an array of spices, oddly excluding any actual pumpkin..",description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeSimpleSoup.label,Prepare simple soup,label,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeSimpleSoup.description,Prepare a simple uncooked soup quickly made from a few ingredients.,description,PipeSystem.ProcessDef/ProcessDefs_ConveyorOven.xml,def
+VFEFactory_MakeMedicine.label,Make batch of medicine,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_MakeMedicine.description,"Make a batch of medicine from cloth, herbal medicine and neutroamine.",description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_RollJoint.label,Roll smokeleaf joints,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_RollJoint.description,Roll smokeleaf into a joint,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeFlake.label,Synthesize a batch of flake,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeFlake.description,Synthesize a batch of flake from psychoid leaves.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeYayo.label,Synthesize a batch of yayo,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeYayo.description,Synthesize a batch of yayo from psychoid leaves.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_BrewPsychiteTea.label,Brew a batch of psychite tea,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_BrewPsychiteTea.description,Brew a batch of psychite tea from psychoid leaves.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeGoJuice.label,Synthesize a batch of go-juice,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeGoJuice.description,Synthesize a batch of go-juice from neutroamine and yayo.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizePenoxycyline.label,Synthesize penoxycyline,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizePenoxycyline.description,Synthesize penoxycyline from neutroamine.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeWakeUp.label,Synthesize a batch of wake-up,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeWakeUp.description,Synthesize a batch of wake-up from neutroamine.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeAntibiotics.label,Synthesize a batch of antibiotics,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeAntibiotics.description,Synthesize a batch of antibiotics from psychoid leaves and herbal medicine.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeAgePills.label,Synthesize age pills,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeAgePills.description,Synthesize a batch of antibiotics from psychoid leaves and herbal medicine.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_RollCigarettes.label,Roll cigarettes,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_RollCigarettes.description,Roll tobacco into cigarettes.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_RollCigar.label,Roll cigar,label,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_RollCigar.description,Roll tobacco and gold into a cigar.,description,PipeSystem.ProcessDef/ProcessDefs_MedicineGranulator.xml,def
+VFEFactory_SynthesizeNeutroamine.label,Synthesize neutroamine,label,PipeSystem.ProcessDef/ProcessDefs_NeutroamineSynthetiser.xml,def
+VFEFactory_SynthesizeNeutroamine.description,Synthesize neutroamine from chemfuel and rendered animal fat.,description,PipeSystem.ProcessDef/ProcessDefs_NeutroamineSynthetiser.xml,def
+VFEFactory_Autoloom_.label,Make {0},label,VanillaFurnitureExpandedFactory.AutoloomProcessTemplateDef/AutoloomProcessTemplateDefs.xml,def
+VFEFactory_Autoloom_.description,Make {0} out of the materials inserted.,description,VanillaFurnitureExpandedFactory.AutoloomProcessTemplateDef/AutoloomProcessTemplateDefs.xml,def
+VFEFactory_FishingProcess_.label,Breed {0},label,VanillaFurnitureExpandedFactory.FishProcessTemplateDef/FishProcessTemplateDefs.xml,def
+VFEFactory_FishingProcess_.description,Breed {0} in the fishfarm.,description,VanillaFurnitureExpandedFactory.FishProcessTemplateDef/FishProcessTemplateDefs.xml,def
+VFEFactory_MachiningBay_.label,Make {0},label,VanillaFurnitureExpandedFactory.MachiningProcessTemplateDef/MachiningProcessTemplateDefs.xml,def
+VFEFactory_MachiningBay_.description,Make {0} out of the materials inserted.,description,VanillaFurnitureExpandedFactory.MachiningProcessTemplateDef/MachiningProcessTemplateDefs.xml,def
+VFE_BasicFactories.label,basic factories,label,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_BasicFactories.description,"Construct basic factories, conveyor belts with splitters, mergers, filters and underground conveyors, as well as factory hoppers to automate certain tasks around the colony.",description,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_BasicFactories.generalRules.rulesStrings.0,subject->industrial efficiency,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_BasicFactories.generalRules.rulesStrings.1,subject_story->pioneered the first integrated production lines,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_BasicFactories.generalRules.rulesStrings.2,subject_story->transformed a small workshop into a cornerstone of the industrial revolution,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_BasicFactories.generalRules.rulesStrings.3,subject_story->saw beyond the chaos of factory floors to the beauty of synchronized machinery,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_BasicFactories.generalRules.rulesStrings.4,subject_gerund->laying the groundwork for modern manufacturing,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.label,complex factories,label,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.description,"Construct complex, specific factories capable of manufacturing components, creating plasteel alloy and much more.",description,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.generalRules.rulesStrings.0,subject->automated fabrication,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.generalRules.rulesStrings.1,subject_story->unveiled the potential of autonomous machines in electronics production,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.generalRules.rulesStrings.2,subject_story->bridged the gap between raw materials and advanced technology,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.generalRules.rulesStrings.3,"subject_story->revolutionized the production of high-tech components and alloys, making them accessible to all",li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VFE_ComplexFactories.generalRules.rulesStrings.4,subject_gerund->streamlining the creation of electronics and alloys,li,ResearchProjectDef/ResearchProjects_Various.xml,def
+VanillaExpanded.label,Vanilla Expanded,label,ResearchTabDef/ResearchTabs.xml,def
+VFEFactory_FactoryRoom.label,factory,label,RoomRoleDef/RoomRoles.xml,def
+FactoryFloor.label,factory floor,label,TerrainAffordanceDef/TerrainAffordances.xml,def
+VFEF_FactoryFloor.label,factory floor,label,TerrainDef/Terrain_Floors.xml,def
+VFEF_FactoryFloor.description,Reinforced steel flooring capable of supporting factory buildings. Slow to traverse and ugly to look at.,description,TerrainDef/Terrain_Floors.xml,def
+VFEFactory_FactoryCategory.label,factories,label,ThingCategoryDef/ThingCategories.xml,def
+VFEFactory_Conveyor.label,conveyor,label,ThingDef/Buildings_Conveyors.xml,def
+VFEFactory_Conveyor.description,"A simple conveyor belt capable of moving an item from one place to the other. Due to safety reasons, items on the conveyor belt cannot be interacted with.",description,ThingDef/Buildings_Conveyors.xml,def
+VFEFactory_UndergroundConveyorEntrance.label,underground conveyor entrance,label,ThingDef/Buildings_Conveyors.xml,def
+VFEFactory_UndergroundConveyorEntrance.description,"A simple entrance tunnel for the conveyor belt, allowing it to travel a short distance underground. Needs to be linked to a nearby underground conveyor exit to work.",description,ThingDef/Buildings_Conveyors.xml,def
+VFEFactory_UndergroundConveyorExit.label,underground conveyor exit,label,ThingDef/Buildings_Conveyors.xml,def
+VFEFactory_UndergroundConveyorExit.description,"A simple exit tunnel for the conveyor belt, allowing it to travel a short distance underground. Needs to be linked to a nearby underground conveyor entrance to work.",description,ThingDef/Buildings_Conveyors.xml,def
+VFEFactory_Autofarmer.label,autofarmer,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_Autofarmer.description,"A large, automated machine that combines the functions of a sower and harvester, moving back and forth across a designated outdoor zone to harvest mature plants and sow new crops. It deposits harvested goods into attached factory hoppers or drops them on the ground if hoppers are not present, and its operation can be set to automatically cycle once the majority of plants in the zone are fully grown.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedDrillPlatform.label,automated drill platform,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedDrillPlatform.description,"An automated deep-crust drilling rig for extracting minerals from deep under the surface. Capable of extracting stone chunks, but also any metal it finds.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedSmelter.label,automated smelter,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedSmelter.description,"Extracts usable metal from slag chunks, broken-down weapons, apparel, stone chunks, and mechanoid corpses using strong electromagnets and heat.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedBiofuelRefinery.label,automated biofuel refinery,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedBiofuelRefinery.description,"Automatically refines biological matter like wood or plant matter into chemfuel.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedMasonrySaw.label,automated masonry saw,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedMasonrySaw.description,"An industrial machine capable of cutting stone chunks into usable blocks.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedMincer.label,automated mincer,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedMincer.description,"A series of automated saws and mincers capable of processing corpses into processed mince.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_ConveyorOven.label,conveyor oven,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_ConveyorOven.description,"An industrial oven for the automated mass-production of simple, shelf-stable, and packaged meals.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedAssembler.label,automated assembler,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedAssembler.description,"An automated industrial machine for assembling complex items like components and advanced components.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_NeutroamineSynthesizer.label,neutroamine synthesizer,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_NeutroamineSynthesizer.description,"An advanced chemical facility designed for the automated synthesis of neutroamine from organic feedstocks. It operates by converting rendered animal fat and chemfuel into neutroamine.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedAmmunitionPress.label,automated ammunition press,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedAmmunitionPress.description,"An industrial-grade press capable of automatically manufacturing various artillery shells from raw materials.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_Autoloom.label,autoloom,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_Autoloom.description,"An industrial-grade loom designed for the automatic production of textiles and apparel, it efficiently weaves materials like cloth and leather into various finished goods. It can only output goods of normal quality.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedAlloyForge.label,automated alloy forge,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedAlloyForge.description,"A colossal industrial furnace built to contain the immense heat and pressure needed to bond base materials into exotic alloys like plasteel.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedDistillery.label,automated distillery,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedDistillery.description,"An automated industrial distilling system for the mass production of beer and spirits from raw crops, requiring no manual labor.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_MedicineGranulator.label,medicine granulator,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_MedicineGranulator.description,"An advanced pharmaceutical processor for the mass-production of basic medical supplies and drug batches from raw materials. It efficiently grinds, synthesizes, and packages items like medicine, psychite drugs, and smokeleaf joints.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedMachiningBay.label,automated machining bay,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedMachiningBay.description,"An automated industrial facility designed for the precision manufacturing of various weapons, armor, and complex equipment. It can only output goods of normal quality.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedCrematorium.label,conveyor crematorium,label,ThingDef/Buildings_Factories.xml,def
+VFEFactory_AutomatedCrematorium.description,"An industrial-grade furnace designed for the automated destruction of unwanted items, especially corpses and tainted apparel, using extreme heat.\n\nFactory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption. Needs to be constructed on factory floor.",description,ThingDef/Buildings_Factories.xml,def
+VFEFactory_FactoryHopper.label,Factory hopper,label,ThingDef/Buildings_Hoppers.xml,def
+VFEFactory_FactoryHopper.description,Holds resources for use by factory machines.,description,ThingDef/Buildings_Hoppers.xml,def
+VFEFactory_Booster.label,factory booster,label,ThingDef/Buildings_Linkables.xml,def
+VFEFactory_Booster.description,"A sensitive micro-processor array designed to enhance the speed and efficiency of industrial factory buildings. It links with nearby factory machines to extend their maximum overclocking limit by an additional 100 percent, allowing for drastically increased production speeds. One factory can use up to three factory boosters.",description,ThingDef/Buildings_Linkables.xml,def
+VFEFactory_Heatsink.label,factory heatsink,label,ThingDef/Buildings_Linkables.xml,def
+VFEFactory_Heatsink.description,"A cooling system designed to draw excess heat away from industrial factory buildings. It links with nearby factory machines to reduce their total heat output by 25%, mitigating the risk of overheating and fire. One factory can use up to four factory heatsinks.",description,ThingDef/Buildings_Linkables.xml,def
+VFEFactory_MassProducedMeal.label,mass-produced meal,label,ThingDef/Items_Food.xml,def
+VFEFactory_MassProducedMeal.description,A mass-produced meal assembled by machine from processed ingredients.,description,ThingDef/Items_Food.xml,def
+VFEFactory_ProcessedMince.label,processed mince,label,ThingDef/Items_Resource_Meats.xml,def
+VFEFactory_ProcessedMince.description,"A block of heavily processed minced meat, safe to eat but with an unappetizing taste.",description,ThingDef/Items_Resource_Meats.xml,def
+VFEFactory_AteProcessedMince.stages.0.label,ate raw mince,label,ThoughtDef/Thoughts_Memory_Eating.xml,def
+VFEFactory_AteProcessedMince.stages.0.description,"I ate raw processed meat. It was cold, slimy, and deeply unpleasant.",description,ThoughtDef/Thoughts_Memory_Eating.xml,def
+VFEFactory_AteProcessedMinceIngredient.stages.0.label,ate cooked mince,label,ThoughtDef/Thoughts_Memory_Eating.xml,def
+VFEFactory_AteProcessedMinceIngredient.stages.0.description,"I ate cooked processed meat. It was edible, but the taste left much to be desired.",description,ThoughtDef/Thoughts_Memory_Eating.xml,def
