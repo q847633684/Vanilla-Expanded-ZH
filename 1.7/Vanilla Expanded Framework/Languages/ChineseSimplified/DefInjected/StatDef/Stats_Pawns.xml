@@ -2,16 +2,16 @@
 <LanguageData>
   <!--翻译内容: 'A multiplier on the interval of time needed for this animal to produce special animal products.',新增于2026-12-06-->
   <!--EN: A multiplier on the interval of time needed for this animal to produce special animal products.-->
-  <VEF_AnimalProductIntervalFactor.description>A multiplier on the interval of time needed for this animal to produce special animal products.</VEF_AnimalProductIntervalFactor.description>
+  <VEF_AnimalProductIntervalFactor.description>影响该动物产出特殊动物产品所需时间间隔的乘数。</VEF_AnimalProductIntervalFactor.description>
   <!--翻译内容: 'animal product interval factor',新增于2026-12-06-->
   <!--EN: animal product interval factor-->
-  <VEF_AnimalProductIntervalFactor.label>animal product interval factor</VEF_AnimalProductIntervalFactor.label>
+  <VEF_AnimalProductIntervalFactor.label>动物产品产出间隔倍率</VEF_AnimalProductIntervalFactor.label>
   <!--翻译内容: 'A multiplier on the amount of special animal products produced by this animal.',新增于2026-12-06-->
   <!--EN: A multiplier on the amount of special animal products produced by this animal.-->
-  <VEF_AnimalProductYieldFactor.description>A multiplier on the amount of special animal products produced by this animal.</VEF_AnimalProductYieldFactor.description>
+  <VEF_AnimalProductYieldFactor.description>影响该动物产出特殊动物产品数量的乘数。</VEF_AnimalProductYieldFactor.description>
   <!--翻译内容: 'animal product yield factor',新增于2026-12-06-->
   <!--EN: animal product yield factor-->
-  <VEF_AnimalProductYieldFactor.label>animal product yield factor</VEF_AnimalProductYieldFactor.label>
+  <VEF_AnimalProductYieldFactor.label>动物产品产量倍率</VEF_AnimalProductYieldFactor.label>
   <!--文件路径变更，已迁入原译文；原路径: 'StatDef/StatDef.xml' -> 'StatDef/Stats_Pawns.xml', 更新于2026-12-06-->
   <!--EN: Increases the size of the pawn by a multiple of their current size-->
   <VEF_BodySize_Multiplier.description>单位的体型会乘以此项的值。</VEF_BodySize_Multiplier.description>
@@ -65,10 +65,10 @@
   <VEF_HeadSize_Cosmetic.label>头型乘数</VEF_HeadSize_Cosmetic.label>
   <!--翻译内容: 'A factor on how fast heatstroke will be gained.',新增于2026-12-06-->
   <!--EN: A factor on how fast heatstroke will be gained.-->
-  <VEF_HeatstrokeBuildupMultiplier.description>A factor on how fast heatstroke will be gained.</VEF_HeatstrokeBuildupMultiplier.description>
+  <VEF_HeatstrokeBuildupMultiplier.description>影响中暑累积速度的乘数。</VEF_HeatstrokeBuildupMultiplier.description>
   <!--翻译内容: 'Heatstroke buildup multiplier',新增于2026-12-06-->
   <!--EN: Heatstroke buildup multiplier-->
-  <VEF_HeatstrokeBuildupMultiplier.label>Heatstroke buildup multiplier</VEF_HeatstrokeBuildupMultiplier.label>
+  <VEF_HeatstrokeBuildupMultiplier.label>中暑累积倍率</VEF_HeatstrokeBuildupMultiplier.label>
   <!--文件路径变更，已迁入原译文；原路径: 'StatDef/StatDef.xml' -> 'StatDef/Stats_Pawns.xml', 更新于2026-12-06-->
   <!--EN: A factor of the mean time between (MTB) this person looking for some lovin'.-->
   <VEF_MTBLovinFactor.description>这是这个人寻找爱情的平均时间（MTB）的一个因素。</VEF_MTBLovinFactor.description>
@@ -101,10 +101,10 @@
   <VEF_NeutralThoughtDurationFactor.label>思考持续时间因素 - 中性</VEF_NeutralThoughtDurationFactor.label>
   <!--翻译内容: 'A multiplier on the interval of time between this animal's nuzzling attempts.',新增于2026-12-06-->
   <!--EN: A multiplier on the interval of time between this animal's nuzzling attempts.-->
-  <VEF_NuzzleIntervalFactor.description>A multiplier on the interval of time between this animal's nuzzling attempts.</VEF_NuzzleIntervalFactor.description>
+  <VEF_NuzzleIntervalFactor.description>影响该动物尝试亲昵的时间间隔的乘数。</VEF_NuzzleIntervalFactor.description>
   <!--翻译内容: 'nuzzle interval factor',新增于2026-12-06-->
   <!--EN: nuzzle interval factor-->
-  <VEF_NuzzleIntervalFactor.label>nuzzle interval factor</VEF_NuzzleIntervalFactor.label>
+  <VEF_NuzzleIntervalFactor.label>亲昵间隔倍率</VEF_NuzzleIntervalFactor.label>
   <!--文件路径变更，已迁入原译文；原路径: 'StatDef/StatDef.xml' -> 'StatDef/Stats_Pawns.xml', 更新于2026-12-06-->
   <!--EN: Modifies the pawn's rendered position in y-axis.-->
   <VEF_PawnRenderPosOffset.description>单位的渲染位置会根据此项的值偏移（Y轴）。</VEF_PawnRenderPosOffset.description>
@@ -137,8 +137,8 @@
   <VEF_VerbRangeFactor.label>动态射程系数</VEF_VerbRangeFactor.label>
   <!--翻译内容: 'Base health multiplier of this animal due to its genes and attributes.',新增于2026-12-06-->
   <!--EN: Base health multiplier of this animal due to its genes and attributes.-->
-  <VRE_HealthFromGenesScale.description>Base health multiplier of this animal due to its genes and attributes.</VRE_HealthFromGenesScale.description>
+  <VRE_HealthFromGenesScale.description>该动物因基因和属性获得的基础生命值倍率。</VRE_HealthFromGenesScale.description>
   <!--翻译内容: 'base health multiplier',新增于2026-12-06-->
   <!--EN: base health multiplier-->
-  <VRE_HealthFromGenesScale.label>base health multiplier</VRE_HealthFromGenesScale.label>
+  <VRE_HealthFromGenesScale.label>基础生命值倍率</VRE_HealthFromGenesScale.label>
 </LanguageData>

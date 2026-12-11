@@ -5,9 +5,7 @@
   <VQE_PrototypeARC.questContentRules.rulesStrings.0>terminalStudiedMessage-&gt;终端已研究。您已经收集了信息，现在可以离开了。</VQE_PrototypeARC.questContentRules.rulesStrings.0>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
   <!--EN: questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has informed us of an ancient construction site where [inventor_nameFull] once worked on a massive prototype generator. The site appears abandoned and isolated, surrounded by the remnants of a long-forgotten project.\n\n[terminalDetails] Visiting this site may provide [potentialRewards]. [journeyDetails] [finalDetails]-->
-  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.0>[asker_faction_name] 的 questDescription(asker_factionLeader==True)-&gt;[asker_nameDef]、[asker_faction_leaderTitle] 告诉我们一个古老的建筑工地，[inventor_nameFull] 曾经在那里建造大型原型发电机。该站点显得废弃而孤立，周围环绕着一个长期被遗忘的项目的遗迹。
-
-[terminalDetails]访问此站点可能会提供[potentialRewards]。 [journeyDetails] [finalDetails]</VQE_PrototypeARC.questDescriptionRules.rulesStrings.0>
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.0>questDescription(asker_factionLeader==True)-&gt;[asker_faction_name]的[asker_faction_leaderTitle][asker_nameDef]告知我们一处远古建筑工地的下落，[inventor_nameFull]曾在此建造过一台巨型原型发电机。该站点显得荒废而孤立，四周散落着早已被遗忘的工程遗迹。\n\n[terminalDetails] 探索此处可能会获得[potentialRewards]。[journeyDetails] [finalDetails]</VQE_PrototypeARC.questDescriptionRules.rulesStrings.0>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
   <!--EN: questDescription(askerIsNull==True)->We have discovered an ancient construction site where [inventor_nameFull] was working on a large prototype generator. The site lies in a remote location, surrounded by the ruins of an unfinished project.\n\n[terminalDetails] Exploring the site may yield [potentialRewards]. [journeyDetails] [finalDetails]-->
   <VQE_PrototypeARC.questDescriptionRules.rulesStrings.1>questDescription(askerIsNull==True)-&gt;我们发现了一个古老的建筑工地，[inventor_nameFull] 正在那里建造一台大型原型发电机。该地点位于偏远地区，周围环绕着未完成项目的废墟。
@@ -75,7 +73,7 @@
   <VQE_PrototypeARC.questDescriptionRules.rulesStrings.9>potentialRewards-&gt;宝贵的知识、独特的建筑材料和稀有的文物</VQE_PrototypeARC.questDescriptionRules.rulesStrings.9>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
   <!--EN: questName->The [adj] [prototypeName]-->
-  <VQE_PrototypeARC.questNameRules.rulesStrings.0>questName-&gt;[adj] [prototypeName]</VQE_PrototypeARC.questNameRules.rulesStrings.0>
+  <VQE_PrototypeARC.questNameRules.rulesStrings.0>questName-&gt;[adj][prototypeName]</VQE_PrototypeARC.questNameRules.rulesStrings.0>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
   <!--EN: adj->unfinished-->
   <VQE_PrototypeARC.questNameRules.rulesStrings.1>adj-&gt;未完成</VQE_PrototypeARC.questNameRules.rulesStrings.1>

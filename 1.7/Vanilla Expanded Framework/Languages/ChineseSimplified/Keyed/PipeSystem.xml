@@ -69,7 +69,7 @@
   <!--EN: The following networks are not connected to any storage building, but need one:-->
   <PipeSystem_NoStorageInNetDesc>以下管道网络未与任何存储建筑相连接，至少需要一个才能正常运作：</PipeSystem_NoStorageInNetDesc>
   <!--EN: Not connected to {0}.-->
-  <PipeSystem_NotConnected>未连接至{}。</PipeSystem_NotConnected>
+  <PipeSystem_NotConnected>未连接至{0}。</PipeSystem_NotConnected>
   <!--EN: This processor is not situated in a room that counts as a {0}, and will receive a {1} penalty to its work speed. This will be recalculated once a process has started.-->
   <PipeSystem_NotInRoomExplanation>该处理器不位于算作 {0} 的房间中，并且其工作速度将受到 {1} 惩罚。一旦流程开始，这将被重新计算。</PipeSystem_NotInRoomExplanation>
   <!--EN: Nothing to pick-up-->
@@ -138,10 +138,10 @@
   <PipeSystem_XFromNet>{0}的管道网络储量</PipeSystem_XFromNet>
   <!--翻译内容: 'Can’t breed fish due to gill rot',新增于2026-12-06-->
   <!--EN: Can’t breed fish due to gill rot-->
-  <PipeSystem_InterruptedByGillRot>Can’t breed fish due to gill rot</PipeSystem_InterruptedByGillRot>
+  <PipeSystem_InterruptedByGillRot>因烂鳃病无法繁殖鱼类</PipeSystem_InterruptedByGillRot>
   <!--翻译内容: 'Output factory hopper too full (max {0} units)',新增于2026-12-06-->
   <!--EN: Output factory hopper too full (max {0} units)-->
-  <PipeSystem_OutputFactoryHopperFull>Output factory hopper too full (max {0} units)</PipeSystem_OutputFactoryHopperFull>
+  <PipeSystem_OutputFactoryHopperFull>工厂输出料斗已满（上限 {0} 单位）</PipeSystem_OutputFactoryHopperFull>
   <!--翻译内容: 'no {RESOURCENAME}',新增于2026-12-06-->
   <!--EN: no {RESOURCENAME}-->
   <PipeSystem_TurretResourceOff>no {RESOURCENAME}</PipeSystem_TurretResourceOff>

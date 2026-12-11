@@ -67,7 +67,7 @@
   <!--EN: Winston Wave-->
   <!--英文源已更新，待重新翻译；原译文: '温斯顿波', 原英文: 'Winston Wave' -> 新英文: 'Winston Waves', 更新于2026-12-06-->
   <!--EN: Winston Waves-->
-  <VESWW.ModName>Winston Waves</VESWW.ModName>
+  <VESWW.ModName>温斯顿·波次</VESWW.ModName>
   <!--EN: Exclude modifier(s) from waves:-->
   <VESWW.Modifiers>从波形中排除 modifier(s)：</VESWW.Modifiers>
   <!--EN: {0} chance of getting a fourth reward choice if summoning the wave now-->
@@ -113,9 +113,9 @@
   <!--EN: Random reward of the {0} category-->
   <VESWW.RandomRewardOf>{0} 类别的随机奖励</VESWW.RandomRewardOf>
   <!--EN: {0} random thing(s) of {1} quality within the {3} category-->
-  <VESWW.RandomThing>{0} 类别中 {1} 质量的随机 thing(s)</VESWW.RandomThing>
+  <VESWW.RandomThing>{3}类别中{0}件{1}品质的随机物品</VESWW.RandomThing>
   <!--EN: {0} random thing(s) of {1} quality within the {3} categories-->
-  <VESWW.RandomThingMC>{0} 类别中 {1} 质量的随机 thing(s)</VESWW.RandomThingMC>
+  <VESWW.RandomThingMC>{3}类别中{0}件{1}品质的随机物品</VESWW.RandomThingMC>
   <!--EN: {0} random weapon(s) of {1} quality with the {3} tag-->
   <VESWW.RandomWeapons>{0} 随机 weapon(s)，质量为 {1}，具有 {3} 标签</VESWW.RandomWeapons>
   <!--EN: Reinforcement!-->
@@ -183,44 +183,44 @@
   <VESWW.Allied>allied</VESWW.Allied>
   <!--翻译内容: '[Odyssey] Allow raids on space maps:',新增于2026-12-06-->
   <!--EN: [Odyssey] Allow raids on space maps:-->
-  <VESWW.AllowSpaceRaids>[Odyssey] Allow raids on space maps:</VESWW.AllowSpaceRaids>
+  <VESWW.AllowSpaceRaids>[Odyssey] 允许太空地图发生袭击：</VESWW.AllowSpaceRaids>
   <!--翻译内容: 'Allows raids to occur in Odyssey space biomes. Requires map reload to take effect.',新增于2026-12-06-->
   <!--EN: Allows raids to occur in Odyssey space biomes. Requires map reload to take effect.-->
-  <VESWW.AllowSpaceRaidsTip>Allows raids to occur in Odyssey space biomes. Requires map reload to take effect.</VESWW.AllowSpaceRaidsTip>
+  <VESWW.AllowSpaceRaidsTip>允许在奥德赛太空生态群系中发生袭击。需要重新加载地图以生效。</VESWW.AllowSpaceRaidsTip>
   <!--翻译内容: 'Faction weight and strength multipliers',新增于2026-12-06-->
   <!--EN: Faction weight and strength multipliers-->
-  <VESWW.FactionMultipliers>Faction weight and strength multipliers</VESWW.FactionMultipliers>
+  <VESWW.FactionMultipliers>派系权重与强度倍率</VESWW.FactionMultipliers>
   <!--翻译内容: 'hostile',新增于2026-12-06-->
   <!--EN: hostile-->
   <VESWW.Hostile>hostile</VESWW.Hostile>
   <!--翻译内容: 'Ignore base raid commonality curve',新增于2026-12-06-->
   <!--EN: Ignore base raid commonality curve-->
-  <VESWW.IgnoreBaseCommonality>Ignore base raid commonality curve</VESWW.IgnoreBaseCommonality>
+  <VESWW.IgnoreBaseCommonality>忽略基础袭击常见度曲线</VESWW.IgnoreBaseCommonality>
   <!--翻译内容: 'When enabled, the faction's built-in RaidCommonalityFromPoints curve is ignored entirely, and only your weight multiplier decides the chance of that faction raiding.',新增于2026-12-06-->
   <!--EN: When enabled, the faction's built-in RaidCommonalityFromPoints curve is ignored entirely, and only your weight multiplier decides the chance of that faction raiding.-->
-  <VESWW.IgnoreBaseCommonalityTip>When enabled, the faction's built-in RaidCommonalityFromPoints curve is ignored entirely, and only your weight multiplier decides the chance of that faction raiding.</VESWW.IgnoreBaseCommonalityTip>
+  <VESWW.IgnoreBaseCommonalityTip>启用后，将完全忽略该派系内置的 RaidCommonalityFromPoints 曲线，仅由你的权重倍率决定该派系发动袭击的概率。</VESWW.IgnoreBaseCommonalityTip>
   <!--翻译内容: 'neutral',新增于2026-12-06-->
   <!--EN: neutral-->
   <VESWW.Neutral>neutral</VESWW.Neutral>
   <!--翻译内容: 'Configure faction weight and strength multipliers',新增于2026-12-06-->
   <!--EN: Configure faction weight and strength multipliers-->
-  <VESWW.OpenFactionMultipliers>Configure faction weight and strength multipliers</VESWW.OpenFactionMultipliers>
+  <VESWW.OpenFactionMultipliers>配置派系权重与强度倍率</VESWW.OpenFactionMultipliers>
   <!--翻译内容: 'Strength multiplier',新增于2026-12-06-->
   <!--EN: Strength multiplier-->
-  <VESWW.StrengthMultiplier>Strength multiplier</VESWW.StrengthMultiplier>
+  <VESWW.StrengthMultiplier>强度倍率</VESWW.StrengthMultiplier>
   <!--翻译内容: 'Multiplier (0 to 10) applied to raid points if this faction is picked.',新增于2026-12-06-->
   <!--EN: Multiplier (0 to 10) applied to raid points if this faction is picked.-->
-  <VESWW.StrengthMultiplierTip>Multiplier (0 to 10) applied to raid points if this faction is picked.</VESWW.StrengthMultiplierTip>
+  <VESWW.StrengthMultiplierTip>当选中该派系时，应用于袭击点数的倍率（0到10）。</VESWW.StrengthMultiplierTip>
   <!--翻译内容: 'unknown',新增于2026-12-06-->
   <!--EN: unknown-->
   <VESWW.Unknown>unknown</VESWW.Unknown>
   <!--翻译内容: 'Weight multiplier',新增于2026-12-06-->
   <!--EN: Weight multiplier-->
-  <VESWW.WeightMultiplier>Weight multiplier</VESWW.WeightMultiplier>
+  <VESWW.WeightMultiplier>权重倍率</VESWW.WeightMultiplier>
   <!--翻译内容: 'Multiplier (0 to 10) applied to the chance of this faction being picked for a raid.',新增于2026-12-06-->
   <!--EN: Multiplier (0 to 10) applied to the chance of this faction being picked for a raid.-->
-  <VESWW.WeightMultiplierTip>Multiplier (0 to 10) applied to the chance of this faction being picked for a raid.</VESWW.WeightMultiplierTip>
+  <VESWW.WeightMultiplierTip>应用于该派系被选为袭击者的概率倍率（0到10）。</VESWW.WeightMultiplierTip>
   <!--翻译内容: 'Invalid modifier (this was a modded item from a removed mod)',新增于2026-12-06-->
   <!--EN: Invalid modifier (this was a modded item from a removed mod)-->
-  <VSEWW_Removed>Invalid modifier (this was a modded item from a removed mod)</VSEWW_Removed>
+  <VSEWW_Removed>无效词条（此为已移除模组的模组物品）</VSEWW_Removed>
 </LanguageData>

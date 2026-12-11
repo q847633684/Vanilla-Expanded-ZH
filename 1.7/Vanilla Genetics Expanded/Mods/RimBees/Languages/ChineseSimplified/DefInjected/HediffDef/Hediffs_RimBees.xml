@@ -2,10 +2,10 @@
 <LanguageData>
   <!--翻译内容: 'Blinding venom in the bloodstream. This venom is not lethal, but it will last for a while before it stops affecting sight.',新增于2026-12-06-->
   <!--EN: Blinding venom in the bloodstream. This venom is not lethal, but it will last for a while before it stops affecting sight.-->
-  <RB_BlindingBuildup.description>Blinding venom in the bloodstream. This venom is not lethal, but it will last for a while before it stops affecting sight.</RB_BlindingBuildup.description>
+  <RB_BlindingBuildup.description>血液中残留着致盲毒液。这种毒液并不致命，但在停止影响视力前会持续一段时间。</RB_BlindingBuildup.description>
   <!--翻译内容: 'blinding venom',新增于2026-12-06-->
   <!--EN: blinding venom-->
-  <RB_BlindingBuildup.label>blinding venom</RB_BlindingBuildup.label>
+  <RB_BlindingBuildup.label>致盲毒液</RB_BlindingBuildup.label>
   <!--翻译内容: 'initial-hidden',新增于2026-12-06-->
   <!--EN: initial-hidden-->
   <RB_BlindingBuildup.stages.0.label>initial-hidden</RB_BlindingBuildup.stages.0.label>
@@ -33,12 +33,12 @@
   <!--EN: Chemfuel in the bloodstream.
 \nAt high doses, this is lethal. Even at low doses, it can generate cancers.
 \nContrary to base game toxic buildup, creatures who die with injected chemfuel can be eaten.-->
-  <RB_ChemfuelBuildup.description>Chemfuel in the bloodstream.
-\nAt high doses, this is lethal. Even at low doses, it can generate cancers.
-\nContrary to base game toxic buildup, creatures who die with injected chemfuel can be eaten.</RB_ChemfuelBuildup.description>
+  <RB_ChemfuelBuildup.description>血液中混入了化合燃料。
+\n高剂量下会致命，即使低剂量也可能诱发癌症。
+\n与原版的毒素积累不同，因注入化合燃料而死亡的生物仍可食用。</RB_ChemfuelBuildup.description>
   <!--翻译内容: 'injected chemfuel',新增于2026-12-06-->
   <!--EN: injected chemfuel-->
-  <RB_ChemfuelBuildup.label>injected chemfuel</RB_ChemfuelBuildup.label>
+  <RB_ChemfuelBuildup.label>注入化合燃料</RB_ChemfuelBuildup.label>
   <!--翻译内容: 'initial',新增于2026-12-06-->
   <!--EN: initial-->
   <RB_ChemfuelBuildup.stages.0.label>initial</RB_ChemfuelBuildup.stages.0.label>
@@ -59,7 +59,7 @@
   <RB_ChemfuelBuildup.stages.5.label>extreme</RB_ChemfuelBuildup.stages.5.label>
   <!--翻译内容: 'A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.',新增于2026-12-06-->
   <!--EN: A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.-->
-  <RB_ParalysisBuildup.description>A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.</RB_ParalysisBuildup.description>
+  <RB_ParalysisBuildup.description>一种速效毒素正在该生物的血管中流淌，麻痹了它的肌肉。一段时间后药效会逐渐消退。</RB_ParalysisBuildup.description>
   <!--翻译内容: 'paralysis',新增于2026-12-06-->
   <!--EN: paralysis-->
   <RB_ParalysisBuildup.label>paralysis</RB_ParalysisBuildup.label>
@@ -71,28 +71,30 @@
   <RB_ParalysisBuildup.stages.1.label>stunned</RB_ParalysisBuildup.stages.1.label>
   <!--翻译内容: 'very stunned',新增于2026-12-06-->
   <!--EN: very stunned-->
-  <RB_ParalysisBuildup.stages.2.label>very stunned</RB_ParalysisBuildup.stages.2.label>
+  <RB_ParalysisBuildup.stages.2.label>极度眩晕</RB_ParalysisBuildup.stages.2.label>
   <!--翻译内容: 'paralysed',新增于2026-12-06-->
   <!--EN: paralysed-->
   <RB_ParalysisBuildup.stages.3.label>paralysed</RB_ParalysisBuildup.stages.3.label>
   <!--翻译内容: 'Genetic honey is strengthening this creature's stamina.',新增于2026-12-06-->
   <!--EN: Genetic honey is strengthening this creature's stamina.-->
-  <RB_Stamina.description>Genetic honey is strengthening this creature's stamina.</RB_Stamina.description>
+  <RB_Stamina.description>基因蜂蜜正在增强该生物的耐力。</RB_Stamina.description>
   <!--翻译内容: 'increased stamina (from honey)',新增于2026-12-06-->
   <!--EN: increased stamina (from honey)-->
-  <RB_Stamina.label>increased stamina (from honey)</RB_Stamina.label>
+  <RB_Stamina.label>耐力增强（来自蜂蜜）</RB_Stamina.label>
   <!--翻译内容: 'Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
 \nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
 \nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.',新增于2026-12-06-->
   <!--EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
 \nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
 \nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.-->
-  <RB_ToxicBuildup.description>Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
-\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
-\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.</RB_ToxicBuildup.description>
+  <RB_ToxicBuildup.description>血液中的毒素。这可能来自多种来源，包括环境毒素、毒液叮咬或有毒武器。
+
+高剂量时，毒性累积是致命的。即使剂量很低，它也会产生癌症。
+
+与基础游戏中的毒性累积相反，死于这种毒性伤害的生物可以被吃掉。</RB_ToxicBuildup.description>
   <!--翻译内容: 'poisoned blood',新增于2026-12-06-->
   <!--EN: poisoned blood-->
-  <RB_ToxicBuildup.label>poisoned blood</RB_ToxicBuildup.label>
+  <RB_ToxicBuildup.label>血液中毒</RB_ToxicBuildup.label>
   <!--翻译内容: 'initial',新增于2026-12-06-->
   <!--EN: initial-->
   <RB_ToxicBuildup.stages.0.label>initial</RB_ToxicBuildup.stages.0.label>

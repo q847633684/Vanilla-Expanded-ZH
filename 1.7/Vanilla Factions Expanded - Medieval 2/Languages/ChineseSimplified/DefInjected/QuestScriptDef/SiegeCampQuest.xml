@@ -2,12 +2,7 @@
 <LanguageData>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/SiegeCampQuest.xml', 更新于2026-12-06-->
   <!--EN: questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has informed us about a siege camp belonging to [siteFaction_name], set up near your location. They seem to be gathering numbers and will imminently attack your colony at [map_definite].\nIf you choose to attack preemptively, you will only need to face:\n[ListOfEnemies]\n\nIf you wait, they are bound to increase their numbers and will eventually attack you with a much larger force:\n[ListOfPotentialEnemies]-->
-  <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0>[asker_faction_name] 的 questDescription(asker_factionLeader==True)-&gt;[asker_nameFull]、[asker_faction_leaderTitle] 已通知我们，在您所在位置附近设立了一个属于 [siteFaction_name] 的攻城营。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。
-如果您选择先发制人，您只需要面对：
-[ListOfEnemies]
-
-如果您等待，它们会 绑住的 增加数量，最终会以更大的数量攻击您力：
-[ListOfPotentialEnemies]</VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0>
+  <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0>questDescription(asker_factionLeader==True)-&gt;[asker_faction_name]的[asker_faction_leaderTitle][asker_nameFull]通知我们，属于[siteFaction_name]的攻城营地已在你附近建立。他们正在集结兵力，即将进攻你位于[map_definite]的殖民地。\n如果你选择先发制人，只需面对：\n[ListOfEnemies]\n\n如果你选择等待，他们必将扩充兵力，最终以更庞大的部队向你发动进攻：\n[ListOfPotentialEnemies]</VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.0>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/SiegeCampQuest.xml', 更新于2026-12-06-->
   <!--EN: questDescription(askerIsNull==true)->You have found out that there is a siege camp belonging to [siteFaction_name], set up near your location. They seem to be gathering numbers and will imminently attack your colony at [map_definite].\nIf you choose to attack preemptively, you will only need to face:\n[ListOfEnemies]\n\nIf you wait, they are bound to increase their numbers and will eventually attack you with a much larger force:\n[ListOfPotentialEnemies]-->
   <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings.1>questDescription(askerIsNull==true)-&gt;你发现有一个属于[siteFaction_name]的攻城营，设立在你的位置附近。它们似乎正在聚集人数，即将攻击您位于 [map_definite] 的殖民地。

@@ -257,11 +257,11 @@
   <!--EN: "Roaming monstrosities" raids multiplier (lower means getting the event more often)-->
   <!--英文源已更新，待重新翻译；原译文: '“彷徨畸兽”袭击几率乘数', 原英文: '"Roaming monstrosities" raids multiplier (lower means getting the event more often)' -> 新英文: '"Roaming monstrosities" raids multiplier', 更新于2026-12-06-->
   <!--EN: "Roaming monstrosities" raids multiplier-->
-  <GR_RaidsRate>"Roaming monstrosities" raids multiplier</GR_RaidsRate>
+  <GR_RaidsRate>“游荡畸变体”袭击倍率</GR_RaidsRate>
   <!--EN: The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 10 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.-->
   <!--英文源已更新，待重新翻译；原译文: '“彷徨畸兽”袭击事件的出现几率会乘以此项的数值（乘数为1时，将会在每10~30天内随机出现一次）。值小于1时会减少出现时间，大于1时会增加出现时间。注意：此袭击并不会覆盖或挤掉其他袭击的出现几率。', 原英文: 'The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 10 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.' -> 新英文: 'The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 30 and 40 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.', 更新于2026-12-06-->
   <!--EN: The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 30 and 40 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.-->
-  <GR_RaidsRateTooltip>The frequency of the roaming, manhunting hybrids attacking your colony event is multiplied by this number (with a multiplier of 1, it is offered every between 30 and 40 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal raids, it works independently.</GR_RaidsRateTooltip>
+  <GR_RaidsRateTooltip>游荡发狂杂交生物袭击殖民地事件的频率将乘以此数值（倍率为1时，每隔30至40天随机触发一次）。低于1的数值会缩短间隔，高于1的数值会延长间隔。请注意，此事件不会“替代”常规袭击，而是独立触发。</GR_RaidsRateTooltip>
   <!--EN: Randomize all-->
   <GR_RandomizeAll>完全随机</GR_RandomizeAll>
   <!--EN: Release Insect Clouds-->
@@ -420,8 +420,8 @@
   <VanillaJellyGrowth>虫胶产出进度</VanillaJellyGrowth>
   <!--翻译内容: 'A growth cell without two genomes or without genoframe was created and therefore failed. You should report this as a bug!',新增于2026-12-06-->
   <!--EN: A growth cell without two genomes or without genoframe was created and therefore failed. You should report this as a bug!-->
-  <GR_Malformed_GrowthCell>A growth cell without two genomes or without genoframe was created and therefore failed. You should report this as a bug!</GR_Malformed_GrowthCell>
+  <GR_Malformed_GrowthCell>生成了一个缺少双基因组或缺少基因框架的生长细胞，因此培育失败。请将此情况作为漏洞反馈！</GR_Malformed_GrowthCell>
   <!--翻译内容: '(every {0} to {1} days)',新增于2026-12-06-->
   <!--EN: (every {0} to {1} days)-->
-  <GR_RaidsRateDetails>(every {0} to {1} days)</GR_RaidsRateDetails>
+  <GR_RaidsRateDetails>（每{0}至{1}天）</GR_RaidsRateDetails>
 </LanguageData>

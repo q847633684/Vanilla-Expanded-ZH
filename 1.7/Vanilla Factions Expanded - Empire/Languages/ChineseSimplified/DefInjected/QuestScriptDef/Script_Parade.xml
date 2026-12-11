@@ -11,118 +11,118 @@
   <VFEE_Parade.questContentRules.rulesStrings.10>CeremonyTimeoutLetterText-&gt;[asker_nameFull] 已经厌倦了等待您开始游行。 [asker_pronoun] 将与 [asker_possessive] 位客人一起离开。</VFEE_Parade.questContentRules.rulesStrings.10>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'letterIntroArrested->你逮捕了{SUBJECT_definite}，[oneOfThe]。', 原英文: 'letterIntroArrested->You arrested {SUBJECT_definite}, [oneOfThe].' -> 新英文: 'NoblesArriveLetterLabel->Parade nobles arriving', 更新于2026-12-06-->
   <!--EN: NoblesArriveLetterLabel->Parade nobles arriving-->
-  <VFEE_Parade.questContentRules.rulesStrings.11>letterIntroArrested-&gt;你逮捕了{SUBJECT_definite}，[oneOfThe]。</VFEE_Parade.questContentRules.rulesStrings.11>
+  <VFEE_Parade.questContentRules.rulesStrings.11>NoblesArriveLetterLabel-&gt;游行贵族抵达</VFEE_Parade.questContentRules.rulesStrings.11>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] 被捕', 原英文: 'lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] arrested' -> 新英文: 'NoblesArriveLetterText->[asker_nameFull] and the nobility for [stellarch_nameDef]'s ascension parade are landing. Once they have gathered, select [asker_nameDef] to start the parade. They will not wait long.', 更新于2026-12-06-->
   <!--EN: NoblesArriveLetterText->[asker_nameFull] and the nobility for [stellarch_nameDef]'s ascension parade are landing. Once they have gathered, select [asker_nameDef] to start the parade. They will not wait long.-->
-  <VFEE_Parade.questContentRules.rulesStrings.12>lodgerArrestedLeaveMapLetterLabel-&gt;[lodgersLabel] 被捕</VFEE_Parade.questContentRules.rulesStrings.12>
+  <VFEE_Parade.questContentRules.rulesStrings.12>NoblesArriveLetterText-&gt;[asker_nameFull]及参加[stellarch_nameDef]登基游行的贵族们正在着陆。待他们集合完毕后，选中[asker_nameDef]以开始游行。他们不会等待太久。</VFEE_Parade.questContentRules.rulesStrings.12>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: CountdownHostileLetterLabel->Parade called off-->
-  <VFEE_Parade.questContentRules.rulesStrings.13>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.13>
+  <VFEE_Parade.questContentRules.rulesStrings.13>CountdownHostileLetterLabel-&gt;游行取消</VFEE_Parade.questContentRules.rulesStrings.13>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'letterIntroDeath->{SUBJECT_definite}，[oneOfThe] 已死亡。', 原英文: 'letterIntroDeath->{SUBJECT_definite}, [oneOfThe] has died.' -> 新英文: 'CountdownHostileLetterText->The Empire will not send its nobility to a colony it is at war with. [stellarch_nameDef]'s ascension parade is called off.', 更新于2026-12-06-->
   <!--EN: CountdownHostileLetterText->The Empire will not send its nobility to a colony it is at war with. [stellarch_nameDef]'s ascension parade is called off.-->
-  <VFEE_Parade.questContentRules.rulesStrings.14>letterIntroDeath-&gt;{SUBJECT_definite}，[oneOfThe] 已死亡。</VFEE_Parade.questContentRules.rulesStrings.14>
+  <VFEE_Parade.questContentRules.rulesStrings.14>CountdownHostileLetterText-&gt;帝国不会将贵族派往处于交战状态的殖民地。[stellarch_nameDef]的登基游行已取消。</VFEE_Parade.questContentRules.rulesStrings.14>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgerDiedLeaveMapLetterLabel->[lodgersLabel] 死亡：出发', 原英文: 'lodgerDiedLeaveMapLetterLabel->[lodgersLabel] died: Departure' -> 新英文: 'CountdownAwayLetterLabel->Parade called off', 更新于2026-12-06-->
   <!--EN: CountdownAwayLetterLabel->Parade called off-->
-  <VFEE_Parade.questContentRules.rulesStrings.15>lodgerDiedLeaveMapLetterLabel-&gt;[lodgersLabel] 死亡：出发</VFEE_Parade.questContentRules.rulesStrings.15>
+  <VFEE_Parade.questContentRules.rulesStrings.15>CountdownAwayLetterLabel-&gt;游行取消</VFEE_Parade.questContentRules.rulesStrings.15>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: CountdownAwayLetterText->[asker_nameFull] waited a day for [stellarch_nameDef] to be at the colony to receive the nobility. The ascension parade is called off.-->
-  <VFEE_Parade.questContentRules.rulesStrings.16>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.16>
+  <VFEE_Parade.questContentRules.rulesStrings.16>CountdownAwayLetterText-&gt;[asker_nameFull]等待了一整天，但[stellarch_nameDef]未在殖民地迎接贵族。登基游行已取消。</VFEE_Parade.questContentRules.rulesStrings.16>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'letterIntroViolated->{SUBJECT_definite}，[oneOfThe]，因手术违规。', 原英文: 'letterIntroViolated->{SUBJECT_definite}, [oneOfThe], was violated by surgery.' -> 新英文: 'CountdownPadLetterLabel->Parade called off', 更新于2026-12-06-->
   <!--EN: CountdownPadLetterLabel->Parade called off-->
-  <VFEE_Parade.questContentRules.rulesStrings.17>letterIntroViolated-&gt;{SUBJECT_definite}，[oneOfThe]，因手术违规。</VFEE_Parade.questContentRules.rulesStrings.17>
+  <VFEE_Parade.questContentRules.rulesStrings.17>CountdownPadLetterLabel-&gt;游行取消</VFEE_Parade.questContentRules.rulesStrings.17>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] 手术：出发', 原英文: 'lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] Surgery: Departure' -> 新英文: 'CountdownPadLetterText->[asker_nameFull] waited a day for the colony's landing pad to be fit for the nobility's shuttle, and will not land it anywhere else. [stellarch_nameDef]'s ascension parade is called off.', 更新于2026-12-06-->
   <!--EN: CountdownPadLetterText->[asker_nameFull] waited a day for the colony's landing pad to be fit for the nobility's shuttle, and will not land it anywhere else. [stellarch_nameDef]'s ascension parade is called off.-->
-  <VFEE_Parade.questContentRules.rulesStrings.18>lodgerSurgeryVioLeaveMapLetterLabel-&gt;[lodgersLabel] 手术：出发</VFEE_Parade.questContentRules.rulesStrings.18>
+  <VFEE_Parade.questContentRules.rulesStrings.18>CountdownPadLetterText-&gt;[asker_nameFull]等待了一整天，殖民地的停机坪仍无法满足贵族穿梭机的着陆条件，且不会在其他地方着陆。[stellarch_nameDef]的登基游行已取消。</VFEE_Parade.questContentRules.rulesStrings.18>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: CountdownThreatLetterLabel->Parade called off-->
-  <VFEE_Parade.questContentRules.rulesStrings.19>lodgerSurgeryVioLeaveMapLetterText-&gt;[letterIntroViolated]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.19>
+  <VFEE_Parade.questContentRules.rulesStrings.19>CountdownThreatLetterLabel-&gt;游行取消</VFEE_Parade.questContentRules.rulesStrings.19>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: lodgersLabelSingularOrPlural(nobleCount==1)->[lodgersLabel]-->
   <VFEE_Parade.questContentRules.rulesStrings.2>lodgersLabelSingularOrPlural(nobleCount==1)-&gt;[lodgersLabel]</VFEE_Parade.questContentRules.rulesStrings.2>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'letterIntroKidnapped->{SUBJECT_definite}，[oneOfThe]，被绑架了。', 原英文: 'letterIntroKidnapped->{SUBJECT_definite}, [oneOfThe], was kidnapped.' -> 新英文: 'CountdownThreatLetterText->[asker_nameFull] waited a day for the danger at the colony to pass, and will not land the nobility into it. [stellarch_nameDef]'s ascension parade is called off.', 更新于2026-12-06-->
   <!--EN: CountdownThreatLetterText->[asker_nameFull] waited a day for the danger at the colony to pass, and will not land the nobility into it. [stellarch_nameDef]'s ascension parade is called off.-->
-  <VFEE_Parade.questContentRules.rulesStrings.20>letterIntroKidnapped-&gt;{SUBJECT_definite}，[oneOfThe]，被绑架了。</VFEE_Parade.questContentRules.rulesStrings.20>
+  <VFEE_Parade.questContentRules.rulesStrings.20>CountdownThreatLetterText-&gt;[asker_nameFull]等待了一整天等待殖民地的威胁解除，绝不会让贵族冒险着陆。[stellarch_nameDef]的登基游行已取消。</VFEE_Parade.questContentRules.rulesStrings.20>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] 绑架：出发', 原英文: 'lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] Kidnapped: Departure' -> 新英文: 'letterIntroArrested->You arrested {SUBJECT_definite}, [oneOfThe].', 更新于2026-12-06-->
   <!--EN: letterIntroArrested->You arrested {SUBJECT_definite}, [oneOfThe].-->
-  <VFEE_Parade.questContentRules.rulesStrings.21>lodgerKidnappedLeaveMapLetterLabel-&gt;[lodgersLabel] 绑架：出发</VFEE_Parade.questContentRules.rulesStrings.21>
+  <VFEE_Parade.questContentRules.rulesStrings.21>letterIntroArrested-&gt;你逮捕了{SUBJECT_definite}（[oneOfThe]）。</VFEE_Parade.questContentRules.rulesStrings.21>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] arrested: Departure-->
-  <VFEE_Parade.questContentRules.rulesStrings.22>lodgerKidnappedLeaveMapLetterText-&gt;[letterIntroKidnapped]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.22>
+  <VFEE_Parade.questContentRules.rulesStrings.22>lodgerArrestedLeaveMapLetterLabel-&gt;[lodgersLabel]被捕：启程离开</VFEE_Parade.questContentRules.rulesStrings.22>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'letterIntroBanished->{SUBJECT_definite}，[oneOfThe]，已被驱逐。', 原英文: 'letterIntroBanished->{SUBJECT_definite}, [oneOfThe], was banished.' -> 新英文: 'lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave]', 更新于2026-12-06-->
   <!--EN: lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave]-->
-  <VFEE_Parade.questContentRules.rulesStrings.23>letterIntroBanished-&gt;{SUBJECT_definite}，[oneOfThe]，已被驱逐。</VFEE_Parade.questContentRules.rulesStrings.23>
+  <VFEE_Parade.questContentRules.rulesStrings.23>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.23>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] 驱逐：出发', 原英文: 'lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] Banished: Departure' -> 新英文: 'letterIntroDeath->{SUBJECT_definite}, [oneOfThe], has died.', 更新于2026-12-06-->
   <!--EN: letterIntroDeath->{SUBJECT_definite}, [oneOfThe], has died.-->
-  <VFEE_Parade.questContentRules.rulesStrings.24>lodgerBanishedLeaveMapLetterLabel-&gt;[lodgersLabel] 驱逐：出发</VFEE_Parade.questContentRules.rulesStrings.24>
+  <VFEE_Parade.questContentRules.rulesStrings.24>letterIntroDeath-&gt;{SUBJECT_definite}（[oneOfThe]）已经死亡。</VFEE_Parade.questContentRules.rulesStrings.24>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: lodgerDiedLeaveMapLetterLabel->[lodgersLabel] died: Departure-->
-  <VFEE_Parade.questContentRules.rulesStrings.25>lodgerBanishedLeaveMapLetterText-&gt;[letterIntroBanished]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.25>
+  <VFEE_Parade.questContentRules.rulesStrings.25>lodgerDiedLeaveMapLetterLabel-&gt;[lodgersLabel]死亡：启程离开</VFEE_Parade.questContentRules.rulesStrings.25>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'ShuttleDestroyedIntro->{SUBJECT_definite}，已被销毁', 原英文: 'ShuttleDestroyedIntro->{SUBJECT_definite}, has been destroyed' -> 新英文: 'lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave]', 更新于2026-12-06-->
   <!--EN: lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave]-->
-  <VFEE_Parade.questContentRules.rulesStrings.26>ShuttleDestroyedIntro-&gt;{SUBJECT_definite}，已被销毁</VFEE_Parade.questContentRules.rulesStrings.26>
+  <VFEE_Parade.questContentRules.rulesStrings.26>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.26>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'ShuttleDestroyedLabel->航天飞机被毁：游行失败', 原英文: 'ShuttleDestroyedLabel->Shuttle destroyed: Parade Failed' -> 新英文: 'letterIntroViolated->{SUBJECT_definite}, [oneOfThe], was violated by surgery.', 更新于2026-12-06-->
   <!--EN: letterIntroViolated->{SUBJECT_definite}, [oneOfThe], was violated by surgery.-->
-  <VFEE_Parade.questContentRules.rulesStrings.27>ShuttleDestroyedLabel-&gt;航天飞机被毁：游行失败</VFEE_Parade.questContentRules.rulesStrings.27>
+  <VFEE_Parade.questContentRules.rulesStrings.27>letterIntroViolated-&gt;{SUBJECT_definite}（[oneOfThe]）因手术遭到侵害。</VFEE_Parade.questContentRules.rulesStrings.27>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] violated: Departure-->
-  <VFEE_Parade.questContentRules.rulesStrings.28>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.28>
+  <VFEE_Parade.questContentRules.rulesStrings.28>lodgerSurgeryVioLeaveMapLetterLabel-&gt;[lodgersLabel]遭到侵害：启程离开</VFEE_Parade.questContentRules.rulesStrings.28>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'raidArrivedLetterLabel->逃兵暗杀企图', 原英文: 'raidArrivedLetterLabel->Deserter assasination attempt' -> 新英文: 'lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave]', 更新于2026-12-06-->
   <!--EN: lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave]-->
-  <VFEE_Parade.questContentRules.rulesStrings.29>raidArrivedLetterLabel-&gt;逃兵暗杀企图</VFEE_Parade.questContentRules.rulesStrings.29>
+  <VFEE_Parade.questContentRules.rulesStrings.29>lodgerSurgeryVioLeaveMapLetterText-&gt;[letterIntroViolated]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.29>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: lodgersLabelSingularOrPlural(nobleCount>=2)->[lodgersLabelPlural]-->
   <VFEE_Parade.questContentRules.rulesStrings.3>lodgersLabelSingularOrPlural(nobleCount&gt;=2)-&gt;[lodgersLabelPlural]</VFEE_Parade.questContentRules.rulesStrings.3>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'raidArrivedLetterText->一群逃兵已抵达，试图扰乱游行并刺杀[stellarch_nameFull]\n\n游行不得以任何理由中断！', 原英文: 'raidArrivedLetterText->A group of deserters have arrived to attempt to disrupt the parade and assasinate the [stellarch_nameFull]\n\nThe parade must not be interrupted for any reason!' -> 新英文: 'letterIntroKidnapped->{SUBJECT_definite}, [oneOfThe], was kidnapped.', 更新于2026-12-06-->
   <!--EN: letterIntroKidnapped->{SUBJECT_definite}, [oneOfThe], was kidnapped.-->
-  <VFEE_Parade.questContentRules.rulesStrings.30>raidArrivedLetterText-&gt;一群逃兵已抵达，试图扰乱游行并刺杀[stellarch_nameFull]\n\n游行不得以任何理由中断！</VFEE_Parade.questContentRules.rulesStrings.30>
+  <VFEE_Parade.questContentRules.rulesStrings.30>letterIntroKidnapped-&gt;{SUBJECT_definite}（[oneOfThe]）遭到绑架。</VFEE_Parade.questContentRules.rulesStrings.30>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'ParadeSuccessLetterLetterLabel->游行成功', 原英文: 'ParadeSuccessLetterLetterLabel->Parade Success' -> 新英文: 'lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] kidnapped: Departure', 更新于2026-12-06-->
   <!--EN: lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] kidnapped: Departure-->
-  <VFEE_Parade.questContentRules.rulesStrings.31>ParadeSuccessLetterLetterLabel-&gt;游行成功</VFEE_Parade.questContentRules.rulesStrings.31>
+  <VFEE_Parade.questContentRules.rulesStrings.31>lodgerKidnappedLeaveMapLetterLabel-&gt;[lodgersLabel]被绑架：启程离开</VFEE_Parade.questContentRules.rulesStrings.31>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'ParadeSuccessLetterText->航天飞机已准备好与所有以 [stellarch_nameFull] 上升的乘客一起出发。它将按照您的命令出发！', 原英文: 'ParadeSuccessLetterText->The shuttle is ready to depart with all those ascending with [stellarch_nameFull]. It will depart upon your command!' -> 新英文: 'lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave]', 更新于2026-12-06-->
   <!--EN: lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave]-->
-  <VFEE_Parade.questContentRules.rulesStrings.32>ParadeSuccessLetterText-&gt;航天飞机已准备好与所有以 [stellarch_nameFull] 上升的乘客一起出发。它将按照您的命令出发！</VFEE_Parade.questContentRules.rulesStrings.32>
+  <VFEE_Parade.questContentRules.rulesStrings.32>lodgerKidnappedLeaveMapLetterText-&gt;[letterIntroKidnapped]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.32>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgersLeavingLetterLabel->[lodgersLabelSingularOrPlural] 保持健康', 原英文: 'raidArrivedLetterText->A group of deserters have arrived to attempt to disrupt the parade and assasinate the [stellarch_nameFull]\n\nThe parade must not be interrupted for any reason!' -> 新英文: 'letterIntroBanished->{SUBJECT_definite}, [oneOfThe], was banished.', 更新于2026-12-06-->
   <!--EN: letterIntroBanished->{SUBJECT_definite}, [oneOfThe], was banished.-->
-  <VFEE_Parade.questContentRules.rulesStrings.33>lodgersLeavingLetterLabel-&gt;[lodgersLabelSingularOrPlural] 保持健康</VFEE_Parade.questContentRules.rulesStrings.33>
+  <VFEE_Parade.questContentRules.rulesStrings.33>letterIntroBanished-&gt;{SUBJECT_definite}（[oneOfThe]）已被放逐。</VFEE_Parade.questContentRules.rulesStrings.33>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'lodgersLeavingLetterText->[asker_nameFull] 感谢您邀请他们在 [map_definite] 住宿 [questDurationTicks_duration]。', 原英文: 'ParadeSuccessLetterLetterLabel->Parade Success' -> 新英文: 'lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] banished: Departure', 更新于2026-12-06-->
   <!--EN: lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] banished: Departure-->
-  <VFEE_Parade.questContentRules.rulesStrings.34>lodgersLeavingLetterText-&gt;[asker_nameFull] 感谢您邀请他们在 [map_definite] 住宿 [questDurationTicks_duration]。</VFEE_Parade.questContentRules.rulesStrings.34>
+  <VFEE_Parade.questContentRules.rulesStrings.34>lodgerBanishedLeaveMapLetterLabel-&gt;[lodgersLabel]被放逐：启程离开</VFEE_Parade.questContentRules.rulesStrings.34>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'ParadeSuccessLetterText->航天飞机已准备好与所有乘坐 [stellarch_nameFull] 上升的乘客一起出发。它将按照您的命令出发！', 原英文: 'ParadeSuccessLetterText->The shuttle is ready to depart with all those ascending with [stellarch_nameFull]. It will depart upon your command!' -> 新英文: 'lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave]', 更新于2026-12-06-->
   <!--EN: lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave]-->
-  <VFEE_Parade.questContentRules.rulesStrings.35>ParadeSuccessLetterText-&gt;航天飞机已准备好与所有乘坐 [stellarch_nameFull] 上升的乘客一起出发。它将按照您的命令出发！</VFEE_Parade.questContentRules.rulesStrings.35>
+  <VFEE_Parade.questContentRules.rulesStrings.35>lodgerBanishedLeaveMapLetterText-&gt;[letterIntroBanished]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.35>
   <!--翻译内容: 'letterIntroPsychicRitualTarget->{SUBJECT_definite}, [oneOfThe], was the target of a psychic ritual.',新增于2026-12-06-->
   <!--EN: letterIntroPsychicRitualTarget->{SUBJECT_definite}, [oneOfThe], was the target of a psychic ritual.-->
-  <VFEE_Parade.questContentRules.rulesStrings.36>letterIntroPsychicRitualTarget-&gt;{SUBJECT_definite}, [oneOfThe], was the target of a psychic ritual.</VFEE_Parade.questContentRules.rulesStrings.36>
+  <VFEE_Parade.questContentRules.rulesStrings.36>letterIntroPsychicRitualTarget-&gt;{SUBJECT_definite}（[oneOfThe]）成为了一场心灵仪式的目标。</VFEE_Parade.questContentRules.rulesStrings.36>
   <!--翻译内容: 'lodgerPsychicRitualTargetLabel->[lodgersLabel] violated: Departure',新增于2026-12-06-->
   <!--EN: lodgerPsychicRitualTargetLabel->[lodgersLabel] violated: Departure-->
-  <VFEE_Parade.questContentRules.rulesStrings.37>lodgerPsychicRitualTargetLabel-&gt;[lodgersLabel] violated: Departure</VFEE_Parade.questContentRules.rulesStrings.37>
+  <VFEE_Parade.questContentRules.rulesStrings.37>lodgerPsychicRitualTargetLabel-&gt;[lodgersLabel]遭到冒犯：启程离开</VFEE_Parade.questContentRules.rulesStrings.37>
   <!--翻译内容: 'lodgerPsychicRitualTargetText->[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]',新增于2026-12-06-->
   <!--EN: lodgerPsychicRitualTargetText->[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]-->
   <VFEE_Parade.questContentRules.rulesStrings.38>lodgerPsychicRitualTargetText-&gt;[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.38>
   <!--翻译内容: 'ShuttleDestroyedIntro->The shuttle has been destroyed.',新增于2026-12-06-->
   <!--EN: ShuttleDestroyedIntro->The shuttle has been destroyed.-->
-  <VFEE_Parade.questContentRules.rulesStrings.39>ShuttleDestroyedIntro-&gt;The shuttle has been destroyed.</VFEE_Parade.questContentRules.rulesStrings.39>
+  <VFEE_Parade.questContentRules.rulesStrings.39>ShuttleDestroyedIntro-&gt;穿梭机已被摧毁。</VFEE_Parade.questContentRules.rulesStrings.39>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'decidedToLeave->立即离开，不会深切地记住这一事件！', 原英文: 'decidedToLeave->Are leaving immediately, and will not remember this event fondly!' -> 新英文: 'decidedToLeave->Your guests are leaving immediately, and will not remember this event fondly!', 更新于2026-12-06-->
   <!--EN: decidedToLeave->Your guests are leaving immediately, and will not remember this event fondly!-->
   <VFEE_Parade.questContentRules.rulesStrings.4>decidedToLeave-&gt;立即离开，不会深切地记住这一事件！</VFEE_Parade.questContentRules.rulesStrings.4>
   <!--翻译内容: 'ShuttleDestroyedLabel->Shuttle destroyed: Parade failed',新增于2026-12-06-->
   <!--EN: ShuttleDestroyedLabel->Shuttle destroyed: Parade failed-->
-  <VFEE_Parade.questContentRules.rulesStrings.40>ShuttleDestroyedLabel-&gt;Shuttle destroyed: Parade failed</VFEE_Parade.questContentRules.rulesStrings.40>
+  <VFEE_Parade.questContentRules.rulesStrings.40>ShuttleDestroyedLabel-&gt;穿梭机被毁：游行失败</VFEE_Parade.questContentRules.rulesStrings.40>
   <!--翻译内容: 'ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave]',新增于2026-12-06-->
   <!--EN: ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave]-->
   <VFEE_Parade.questContentRules.rulesStrings.41>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</VFEE_Parade.questContentRules.rulesStrings.41>
   <!--翻译内容: 'raidArrivedLetterLabel->Deserter assassination attempt',新增于2026-12-06-->
   <!--EN: raidArrivedLetterLabel->Deserter assassination attempt-->
-  <VFEE_Parade.questContentRules.rulesStrings.42>raidArrivedLetterLabel-&gt;Deserter assassination attempt</VFEE_Parade.questContentRules.rulesStrings.42>
+  <VFEE_Parade.questContentRules.rulesStrings.42>raidArrivedLetterLabel-&gt;叛逃者刺杀企图</VFEE_Parade.questContentRules.rulesStrings.42>
   <!--翻译内容: 'raidArrivedLetterText->A group of deserters have arrived to attempt to disrupt the parade and assassinate [stellarch_nameDef].\n\nThe parade must not be interrupted for any reason!',新增于2026-12-06-->
   <!--EN: raidArrivedLetterText->A group of deserters have arrived to attempt to disrupt the parade and assassinate [stellarch_nameDef].\n\nThe parade must not be interrupted for any reason!-->
-  <VFEE_Parade.questContentRules.rulesStrings.43>raidArrivedLetterText-&gt;A group of deserters have arrived to attempt to disrupt the parade and assassinate [stellarch_nameDef].\n\nThe parade must not be interrupted for any reason!</VFEE_Parade.questContentRules.rulesStrings.43>
+  <VFEE_Parade.questContentRules.rulesStrings.43>raidArrivedLetterText-&gt;一群叛逃者抵达了现场，企图破坏游行并刺杀[stellarch_nameDef]。\n\n无论如何都不能让游行中断！</VFEE_Parade.questContentRules.rulesStrings.43>
   <!--翻译内容: 'ParadeSuccessLetterLetterLabel->Parade success',新增于2026-12-06-->
   <!--EN: ParadeSuccessLetterLetterLabel->Parade success-->
-  <VFEE_Parade.questContentRules.rulesStrings.44>ParadeSuccessLetterLetterLabel-&gt;Parade success</VFEE_Parade.questContentRules.rulesStrings.44>
+  <VFEE_Parade.questContentRules.rulesStrings.44>ParadeSuccessLetterLetterLabel-&gt;游行成功</VFEE_Parade.questContentRules.rulesStrings.44>
   <!--翻译内容: 'ParadeSuccessLetterText->The shuttle is ready to depart with all those ascending with [stellarch_nameDef]. It will depart upon your command!',新增于2026-12-06-->
   <!--EN: ParadeSuccessLetterText->The shuttle is ready to depart with all those ascending with [stellarch_nameDef]. It will depart upon your command!-->
-  <VFEE_Parade.questContentRules.rulesStrings.45>ParadeSuccessLetterText-&gt;The shuttle is ready to depart with all those ascending with [stellarch_nameDef]. It will depart upon your command!</VFEE_Parade.questContentRules.rulesStrings.45>
+  <VFEE_Parade.questContentRules.rulesStrings.45>ParadeSuccessLetterText-&gt;穿梭机已准备就绪，将搭载所有随[stellarch_nameDef]一同飞升的人启程。只需你下达指令即可起飞！</VFEE_Parade.questContentRules.rulesStrings.45>
   <!--文件路径变更，已迁入原译文；英文源已更新，待重新翻译；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 原译文: 'oneOfThe->参加游行的贵族之一', 原英文: 'oneOfThe->one of the nobles visting for the parade' -> 新英文: 'oneOfThe->one of the nobles visiting for the parade', 更新于2026-12-06-->
   <!--EN: oneOfThe->one of the nobles visiting for the parade-->
   <VFEE_Parade.questContentRules.rulesStrings.5>oneOfThe-&gt;参加游行的贵族之一</VFEE_Parade.questContentRules.rulesStrings.5>
@@ -164,7 +164,7 @@
   <VFEE_Parade.questDescriptionAndNameRules.rulesStrings.4>theirHisHer(nobleCount==1)-&gt;[lodgers0_possessive]</VFEE_Parade.questDescriptionAndNameRules.rulesStrings.4>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: theirHisHer(nobleCount>=2)->their-->
-  <VFEE_Parade.questDescriptionAndNameRules.rulesStrings.5>他们的他她(nobleCount&gt;=2)-&gt;他们的</VFEE_Parade.questDescriptionAndNameRules.rulesStrings.5>
+  <VFEE_Parade.questDescriptionAndNameRules.rulesStrings.5>theirHisHer(nobleCount&gt;=2)-&gt;他们的</VFEE_Parade.questDescriptionAndNameRules.rulesStrings.5>
   <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_Parade.xml', 更新于2026-12-06-->
   <!--EN: lodgersPronoun(nobleCount==1)->[lodgers0_pronoun]-->
   <VFEE_Parade.questDescriptionAndNameRules.rulesStrings.6>lodgersPronoun(nobleCount==1)-&gt;[lodgers0_pronoun]</VFEE_Parade.questDescriptionAndNameRules.rulesStrings.6>
