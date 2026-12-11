@@ -1,0 +1,534 @@
+key,text,tag,file,type
+VRE_Alpha,alpha,VRE_Alpha,Keys.xml,keyed
+VRE_AlphaFighting,{0} and {1} are fighting for the alpha title.,VRE_AlphaFighting,Keys.xml,keyed
+VRE_ToolGene,"Animal gene in this gene tool: ""{0}""",VRE_ToolGene,Keys.xml,keyed
+VRE_CantApply,"Can't apply animal gene ""{0}"" to {1}",VRE_CantApply,Keys.xml,keyed
+VRE_AnimalDisease,Animal disease: {0},VRE_AnimalDisease,Keys.xml,keyed
+VRE_AnimalDiseaseDesc,"{0} has acquired an animal disease, {1}. They should be treated as soon as possible.",VRE_AnimalDiseaseDesc,Keys.xml,keyed
+VRE_AnimalDiseases,Animal illnesses,VRE_AnimalDiseases,Keys.xml,keyed
+VRE_AnimalDiseasesDesc,Animals affected: {0}. They should be treated as soon as possible.,VRE_AnimalDiseasesDesc,Keys.xml,keyed
+VRE_OldAge,Old age: {0},VRE_OldAge,Keys.xml,keyed
+VRE_OldAgeDesc,{0} is showing signs of old age. Their time may be growing short.,VRE_OldAgeDesc,Keys.xml,keyed
+VRE_ReassignAnimalPen,Reassign animal pen,VRE_ReassignAnimalPen,Keys.xml,keyed
+VRE_SurgeryDisableReasonGameteExtracted,gamete extracted recently,VRE_SurgeryDisableReasonGameteExtracted,Keys.xml,keyed
+VRE_NotACompatibleAnimal,This animal doesn't use the Animal Genes system,VRE_NotACompatibleAnimal,Keys.xml,keyed
+VRE_OnlyFemale,Only female animals can be selected for gamete implantation,VRE_OnlyFemale,Keys.xml,keyed
+VRE_DifferentFeratype,Only animals of the same family as the sire of the gamete can be selected,VRE_DifferentFeratype,Keys.xml,keyed
+VRE_AlreadyPregnant,Pregnant animals can’t be selected for gamete implantation,VRE_AlreadyPregnant,Keys.xml,keyed
+VRE_YouNeedHelp,You need help,VRE_YouNeedHelp,Keys.xml,keyed
+VRE_NotEggLayers,Can't extract gametes from egg laying animals,VRE_NotEggLayers,Keys.xml,keyed
+VRE_NutritionToStore,Nutrition to store,VRE_NutritionToStore,Keys.xml,keyed
+VRE_TargetNutrition,Target nutrition for this trough. Set to 0 to disable automatic refilling.,VRE_TargetNutrition,Keys.xml,keyed
+VRE_TroughNutrition,Nutrition: {0} / {1},VRE_TroughNutrition,Keys.xml,keyed
+VRE_TroughDisabled,Automatic refilling disabled.,VRE_TroughDisabled,Keys.xml,keyed
+VRE_TroughRefilling,Refill batch remaining: {0} nutrition.,VRE_TroughRefilling,Keys.xml,keyed
+VRE_MilkYieldFactorDetails,Base milk production for this animal is {0} milk. Adjusted by its milk yield factor this will result in {1} milk instead.,VRE_MilkYieldFactorDetails,Keys.xml,keyed
+VRE_MilkIntervalOffsetDetails,Base milking interval for this animal is {0} days. Adjusted by its milk interval offset this will result in {1} days instead. This value is capped at a minimum of 1 day.,VRE_MilkIntervalOffsetDetails,Keys.xml,keyed
+VRE_WoolYieldFactorDetails,Base wool production for this animal is {0} {1}. Adjusted by its wool yield factor this will result in {2} {1} instead.,VRE_WoolYieldFactorDetails,Keys.xml,keyed
+VRE_WoolIntervalFactorDetails,Base shearing interval for this animal is {0} days. Adjusted by its wool interval factor this will result in {1} days instead. This value is capped at a minimum of 1 day.,VRE_WoolIntervalFactorDetails,Keys.xml,keyed
+VRE_EggIntervalFactorDetails,Egg laying interval for this animal is {0} days. Adjusted by its egg interval factor this will result in {1} days instead.,VRE_EggIntervalFactorDetails,Keys.xml,keyed
+VRE_EggYieldOffsetDetails,Base egg yield for this animal is {0}-{1} eggs. Adjusted by its egg yield offset this will result in {2}-{3} eggs instead. This value is capped at a minimum of 1 eggs.,VRE_EggYieldOffsetDetails,Keys.xml,keyed
+VRE_PerfectVitality.description,"Carrier of this gene gains unparalleled physical resilience, allowing for rapid recovery from wounds and infections. They possess a robust constitution that renders them impervious to environmental hazards and toxins, while significantly bolstering their overall durability.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_PerfectVitality.label,perfect vitality,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_GoodVitality.description,"Carrier of this gene gains physical resilience, which accelerates wound recovery and immunity gain speed, while also improving the animal's overall durability.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_GoodVitality.label,good vitality,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageVitality.description,Carrier of this gene represents a baseline state of vitality and provides no bonuses or penalties.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageVitality.label,average vitality,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_PoorVitality.description,"Carrier of this gene exhibits reduced physical constitution, resulting in slower wound recovery and a weakened immune system.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_PoorVitality.label,poor vitality,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_HorribleVitality.description,"Carrier of this gene possesses a fragile constitution, making them highly susceptible to injury and infection, with significantly diminished physical resilience.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_HorribleVitality.label,horrible vitality,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VeryFast.description,"Carrier of this gene moves with incredible speed, allowing them to traverse local area rapidly and keep fast pace with caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VeryFast.label,very fast,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Fast.description,"Carrier of this gene moves with above-average speed, allowing them to traverse the local area more efficiently and keep pace with caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Fast.label,fast,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageSpeed.description,"Carrier of this gene exhibits a standard movement pace, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageSpeed.label,average speed,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Slow.description,"Carrier of this gene exhibits a sluggish movement pace, resulting in slower travel across the local area and caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Slow.label,slow,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VerySlow.description,"Carrier of this gene moves with extreme lethargy, significantly hindering their ability to travel and keep up with caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VerySlow.label,very slow,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Huge.description,"Carrier of this gene possesses a massive frame, significantly increasing their physical presence and body mass.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Huge.label,huge,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Large.description,"Carrier of this gene possesses an above-average frame, increasing their physical stature and presence.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Large.label,large,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageSize.description,Carrier of this gene represents a baseline physical size and provides no bonuses or penalties.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageSize.label,average size,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Small.description,"Carrier of this gene is noticeably smaller than average, resulting in a reduced physical stature.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Small.label,small,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Tiny.description,"Carrier of this gene possesses a diminutive frame, significantly decreasing their physical size and presence.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Tiny.label,tiny,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Clean.description,"Carrier of this gene is exceptionally hygienic, generating almost no filth and exhibiting a high resistance to common animal illnesses.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Clean.label,clean,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Tidy.description,"Carrier of this gene is well-groomed and clean, resulting in reduced filth generation and improved resistance to illness.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Tidy.label,tidy,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageCleanliness.description,"Carrier of this gene maintains a baseline level of hygiene, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageCleanliness.label,average cleanliness,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Filthy.description,"Carrier of this gene is prone to creating messes, increasing the rate of filth generation and slightly increasing susceptibility to disease.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Filthy.label,filthy,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VeryFilthy.description,"Carrier of this gene produces excessive amounts of filth, significantly increasing the mess in their environment and making them highly prone to illness.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VeryFilthy.label,very filthy,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Docile.description,"Carrier of this gene is remarkably calm and obedient, reducing wildness significantly and virtually eliminating the chance of manhunting behavior.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Docile.label,docile,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Compliant.description,"Carrier of this gene is easy to manage, lowering wildness levels and significantly reducing the likelihood of aggressive outbursts.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Compliant.label,compliant,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageWildness.description,"Carrier of this gene exhibits standard behavioral tendencies, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageWildness.label,average wildness,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Unruly.description,"Carrier of this gene is difficult to handle, showing increased wildness and a higher susceptibility to aggressive behavior.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Unruly.label,unruly,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Wild.description,"Carrier of this gene is feral and untamable, exhibiting high wildness and a strong tendency to turn manhunter when stressed.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Wild.label,wild,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VerySlowMetabolism.description,"Carrier of this gene has a highly efficient metabolism, drastically reducing the frequency of hunger while optimizing nutrient intake.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VerySlowMetabolism.label,very slow metabolism,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SlowMetabolism.description,"Carrier of this gene has an efficient metabolism, reducing the amount of food required and allowing for slower, more deliberate eating.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SlowMetabolism.label,slow metabolism,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageMetabolism.description,"Carrier of this gene has a standard metabolic rate, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageMetabolism.label,average metabolism,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_FastMetabolism.description,"Carrier of this gene has an accelerated metabolism, requiring more frequent feeding to maintain energy levels.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_FastMetabolism.label,fast metabolism,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VeryFastMetabolism.description,"Carrier of this gene has a ravenous metabolism, needing near-constant food intake to survive, though they process nutrition less efficiently.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_VeryFastMetabolism.label,very fast metabolism,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Hulking.description,"Carrier of this gene possesses a massive amount of muscle mass, significantly increasing the total meat yield upon butchering.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Hulking.label,hulking,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Bulky.description,"Carrier of this gene has increased muscle density, resulting in a higher meat yield.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Bulky.label,bulky,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageBuild.description,"Carrier of this gene represents a standard build, providing no bonuses or penalties to meat yield.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageBuild.label,average build,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Lean.description,"Carrier of this gene has a slender build, resulting in a reduced meat yield.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Lean.label,lean,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Skeletal.description,"Carrier of this gene has minimal muscle and body mass, resulting in very low meat yields upon butchering.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Skeletal.label,skeletal,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AdvancedIntelligence.description,"Carrier of this gene possesses an advanced intellect, enabling the learning of complex tasks and advanced trainability.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AdvancedIntelligence.label,advanced intelligence,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_IntermediateIntelligence.description,"Carrier of this gene possesses a basic level of intellect, allowing for intermediate training and command recognition.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_IntermediateIntelligence.label,intermediate intelligence,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageIntelligence.description,"Carrier of this gene exhibits standard animal intelligence, offering no special trainability.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageIntelligence.label,average intelligence,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ObliviousIntelligence.description,"Carrier of this gene is somewhat slower to process their surroundings, resulting in increased idle wandering.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ObliviousIntelligence.label,oblivious intelligence,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MindlessIntelligence.description,"Carrier of this gene is almost entirely driven by instinct, showing little awareness of their environment and frequently wandering aimlessly.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MindlessIntelligence.label,mindless intelligence,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_BountifulMilk.description,"Carrier of this gene produces vast quantities of milk, significantly increasing the resource yield per milking session while optimizing production intervals.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_BountifulMilk.label,bountiful milk,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AbundantMilk.description,"Carrier of this gene produces a high amount of milk, improving the yield per milking session.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AbundantMilk.label,abundant milk,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageMilk.description,"Carrier of this gene produces a standard amount of milk, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageMilk.label,average milk yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MeagerMilk.description,Carrier of this gene produces a reduced amount of milk per milking session.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MeagerMilk.label,meager milk,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_DryMilk.description,"Carrier of this gene produces very little milk, with significantly diminished yields per milking session.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_DryMilk.label,dry milk,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_LuxuriantWool.description,"Carrier of this gene grows an incredibly thick and dense coat, dramatically increasing wool yield while allowing for more frequent shearing sessions.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_LuxuriantWool.label,luxuriant wool,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ThickWool.description,"Carrier of this gene grows a dense coat, improving the total wool yield per shearing session.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ThickWool.label,thick wool,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageWool.description,"Carrier of this gene produces a standard amount of wool, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageWool.label,average wool yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SparseWool.description,Carrier of this gene produces a reduced amount of wool per shearing session.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SparseWool.label,sparse wool,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_BareWool.description,"Carrier of this gene produces very little wool, with significantly diminished yields per shearing session.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_BareWool.label,bare wool,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_VeryHigh.description,"Carrier of this gene produces exceptionally abundant animal products, dramatically increasing the amount produced while allowing for more frequent collection.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_VeryHigh.label,abundant animal products,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_High.description,"Carrier of this gene produces a high amount of animal products, improving the total yield from each collection.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_High.label,high animal product yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_Average.description,"Carrier of this gene produces a standard amount of animal products, providing no bonuses or penalties.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_Average.label,average animal product yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_Low.description,"Carrier of this gene produces a reduced amount of animal products, lowering the total yield from each collection.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_Low.label,low animal product yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_VeryLow.description,"Carrier of this gene produces very few animal products, with significantly diminished yields from each collection.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalProductsYield_VeryLow.label,scarce animal products,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_TeemingLitters.description,"Carrier of this gene produces vast numbers of offspring, significantly increasing the litter size per pregnancy.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_TeemingLitters.label,teeming litters,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_CopiousLitters.description,"Carrier of this gene produces a high number of offspring, improving the litter size per pregnancy.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_CopiousLitters.label,copious litters,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageLitters.description,Carrier of this gene has an average litter size and produces the standard amount of babies.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageLitters.label,average litters,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ScantLitters.description,Carrier of this gene is unlikely to produce more than one offspring.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ScantLitters.label,scant litters,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_StuntedLitters.description,"Carrier of this gene cannot produce more than one offspring at a time, and has a notable chance for stillbirths.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_StuntedLitters.label,stunted litters,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MaximumBaconYield.description,"Carrier of this gene develops massive layers of fat, producing a significantly increased amount of bacon when butchered.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MaximumBaconYield.label,maximum bacon yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_HighBaconYield.description,"Carrier of this gene develops thicker layers of fat, producing more bacon than average when butchered.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_HighBaconYield.label,high bacon yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageBaconYield.description,"Carrier of this gene has an average, healthy layer of fat that provides an expected bacon yield upon butchering.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageBaconYield.label,average bacon yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_LowBaconYield.description,"Carrier of this gene has below-average fat reserves, producing slightly less bacon when butchered.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_LowBaconYield.label,low bacon yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MinimalBaconYield.description,"Carrier of this gene has extremely low fat reserves, producing almost no bacon when butchered.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_MinimalBaconYield.label,minimal bacon yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SuperPackAnimal.description,"Carrier of this gene possesses an extraordinary capacity for heavy transport, allowing them to carry immense loads during long caravan journeys.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SuperPackAnimal.label,super pack animal,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_HighPackCapacity.description,"Carrier of this gene is optimized for transport, allowing them to carry significantly more weight than their peers.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_HighPackCapacity.label,high pack capacity,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AveragePackCapacity.description,Carrier of this gene represents a baseline capacity for transport and provides no bonuses or penalties.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AveragePackCapacity.label,average pack capacity,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_LowPackCapacity.description,"Carrier of this gene has a reduced capacity for carrying heavy loads, limiting their utility in caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_LowPackCapacity.label,low pack capacity,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_PoorPackCapacity.description,"Carrier of this gene is physically unsuited for heavy loads, significantly hindering their ability to assist in caravan transport.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_PoorPackCapacity.label,poor pack capacity,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AbundantEggYield.description,"Carrier of this gene produces an exceptional number of eggs, rapidly expanding its population when allowed to breed.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AbundantEggYield.label,abundant egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ProlificEggYield.description,"Carrier of this gene lays eggs more frequently than normal, producing clutches in shorter intervals.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_ProlificEggYield.label,prolific egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageEggYield.description,Carrier of this gene lays an average amount of eggs.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AverageEggYield.label,average egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SparseEggYield.description,Carrier of this gene lays eggs less frequently than normal.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_SparseEggYield.label,sparse egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_BarrenEggYield.description,"Carrier of this gene produces eggs only rarely, making it poorly suited for breeding.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_BarrenEggYield.label,barren egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Infertile.description,Carrier of this gene cannot produce offspring and will never fight for alpha status.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_Infertile.label,infertile,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs.xml,def
+VRE_AnimalVitality.label,animal vitality,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalSpeed.label,animal speed,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalSize.label,animal size,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalFilth.label,animal filth,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalWildness.label,animal wildness,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalHungerRate.label,animal hunger rate,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalMeatYield.label,animal meat yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalIntelligence.label,animal intelligence,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalMilkYield.label,animal milk yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalWoolYield.label,animal wool yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalProductsYield.label,animal products yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalLitterSize.label,animal litter size,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_AnimalBaconYield.label,bacon yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_EggYield.label,egg yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_PackCapacity.label,pack capacity,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_Fertility.label,fertility,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs.xml,def
+VRE_Cow.description,"The baseliner cow is a large domesticated ungulate that has been selectively bred over millennia to serve as a versatile source of milk, meat, and leather.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Cow.label,cow,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowAngus.description,"A specialized beef breed prized for its superior meat quality and hardy nature, Angus is an efficient choice for ranchers seeking to maximize beef production.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowAngus.label,angus,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowDairy.description,A highly specialized breed optimized for consistent and high-volume milk production.,description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowDairy.label,dairy cow,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowWooly.description,"A specialized breed optimized for consistent wool production, perfect for textile-focused ranches.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowWooly.label,wooly cow,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowJersey.description,"A compact dairy breed optimized for efficient, high-quality milk production.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowJersey.label,jersey cow,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowZebu.description,"A hardy, spirited breed adapted to hot climates, known for their wild temperament and heat tolerance.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_CowZebu.label,zebu cow,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Bison.description,"A massive and resilient bovine breed, naturally adapted to harsh environments and valued for its sheer size and resource yield.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Bison.label,bison,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Yak.description,"A robust, cold-adapted breed known for its hardiness, useful as both a pack animal and a source of dairy in harsh environments.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Yak.label,yak,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Muffalo.description,"A large, hardy, blue-furred herd animal optimized for cold environments and heavy transport.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Muffalo.label,muffalo,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows.xml,def
+VRE_Horse.description,"The baseliner horse is a large herbivore with a long mane and short coat. It’s an excellent pack animal, but requires some upkeep.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_Horse.label,horse,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_HorseArabian.description,"A desert-adapted equine breed prized for swiftness, intelligence, and unmatched endurance. Its high speed requires a faster metabolism to fuel.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_HorseArabian.label,arabian horse,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_HorseDraft.description,"A powerful, heavy-set equine feratype engineered for heavy transport and work. It features the largest physical frame and highest pack capacity of all horse breeds, offset by slow movement and high feed consumption.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_HorseDraft.label,draft horse,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_HorseKonik.description,"A compact, remarkably hardy horse breed known for its primitive resilience, exceptional disease resistance, and ability to thrive on minimal forage in harsh conditions.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_HorseKonik.label,konik horse,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_Donkey.description,"The baseliner donkey which is a working beast built for rough terrain and arid climates. Though slower and smaller than a horse, its low metabolism, calm temperament, and natural resilience make it an efficient, low-maintenance beast of burden.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_Donkey.label,donkey,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_Mule.description,"An infertile hybrid between an equine and an ass. It possesses remarkable stamina, high disease resistance, and hybrid vigor, making it an exceptionally reliable pack beast.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_Mule.label,mule,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Horses.xml,def
+VRE_Alpaca.description,"A medium-sized ungulate closely related to the llama, the alpaca is usually raised for its remarkably soft and insulating wool.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Alpaca.label,alpaca,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Cassowary.description,A large flightless bird with brightly-colored feathers.,description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Cassowary.label,cassowary,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Chicken.description,"The most traditional farm bird, the chicken is raised for its eggs and meat.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Chicken.label,chicken,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Dromedary.description,"A large land mammal adapted to arid environments. Domesticated since ancient times, its leather is exceptionally good at insulating against the desert heat, and its milk is quite nourishing.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Dromedary.label,dromedary,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Duck.description,"A very common type of farm bird, also appearing in the wild, the duck is raised for its delicious meat.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Duck.label,duck,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Emu.description,"A large, flightless bird with long legs and a curious, adaptable nature, but a notorious bad attitude.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Emu.label,emu,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Goat.description,"Naturally curious about the world, goats are among the friendliest domesticated creature bred by mankind.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Goat.label,goat,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Ostrich.description,"The largest unmodified bird species, ostriches are known for their fast run, huge eggs, and powerful kick.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Ostrich.label,ostrich,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Goose.description,A domesticated bird kept by humans as poultry for their eggs and meat.,description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Goose.label,goose,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Turkey.description,"A short, fat, flightless bird known for its hilarious 'gobbling' call. It has been long domesticated, but also lives in the wild.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Turkey.label,turkey,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Boomalope.description,"Engineered for chemicals production, the boomalope grows a large sac of volatile chemicals on its back.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Boomalope.label,boomalope,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Misc.xml,def
+VRE_Pig.description,"The baseliner pig is a sturdy, omnivorous farm animal known for its adaptability and efficiency as a meat source.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_Pig.label,pig,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_WildPig.description,"The wild boar is a fast, highly feral ancestor of the domestic pig. Adapted for survival with a highly efficient metabolism and perfect vitality, it is an incredibly tough animal.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_WildPig.label,wild pig,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_IberianPig.description,"The Iberian pig is an excellent forager with a slightly untamed streak, requiring minimal upkeep at the cost of smaller litters.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_IberianPig.label,iberian pig,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_DurocPig.description,"The Duroc is an agricultural heavyweight. Bred for resilience and rapid muscle growth, this pig eats voraciously to support its large frame and excellent meat yield, though it generates more filth than average.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_DurocPig.label,duroc pig,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_BerkshirePig.description,"The Berkshire is a luxury animal. It features a ravenous metabolism needed to build its signature fat marbling, resulting in an unmatched bacon yield. Kept as a prized heritage breed, it is remarkably clean and compliant, though it moves slowly and produces scant litters.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_BerkshirePig.label,berkshire pig,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Pigs.xml,def
+VRE_Sheep.description,"The baseliner sheep is a relatively small domesticated herbivore, usually with yellowish wool and medium sized horns.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_Sheep.label,sheep,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_MerinoSheep.description,"The merino sheep is a highly specialized breed of domesticated herbivore. Bred selectively over generations for maximum fleece production, it sacrifices muscle mass, speed, and vitality to support its luxuriant wool growth, becoming completely docile in the process.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_MerinoSheep.label,merino sheep,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_DorperSheep.description,"The dorper sheep is a heavy-set hair sheep specialized for maximum meat yield. Its dense muscle mass requires a rapid metabolism to sustain, and its bulky frame makes it slightly slower than a baseline sheep. It does not produce wool.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_DorperSheep.label,dorper sheep,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_DairySheep.description,"The dairy sheep is a large domestic herbivore optimized for milk production. While it provides an abundant supply of milk and a standard yield of wool, its specialized breeding has compromised its vitality, leaving it somewhat frail and requiring a steady diet to fuel its fast metabolism.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_DairySheep.label,dairy sheep,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_ShaggySheep.description,"A large, bulky species of sheep with a dirt-gathering dreadlocked fleece. It sacrifices speed and cleanliness to yield a sparse but highly durable rough wool and abundant meat.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_ShaggySheep.label,shaggy sheep,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep.xml,def
+VRE_Bovines.label,cows,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Bovines.description,"Descended from the great bovines of Old Earth, this family encompasses hardy grazing animals bred for meat, milk, labor, and other useful traits.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Suines.label,pigs,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Suines.description,"Versatile omnivores prized for their rapid growth and efficient conversion of food into meat, with numerous breeds adapted to different forms of husbandry.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Ovines.label,sheep,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Ovines.description,"Herding animals traditionally valued for their fiber and meat, selectively bred into breeds ranging from hardy pasture grazers to specialized producers.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Boomalope.label,boomalopes,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Boomalope.description,"Strange, fire-prone livestock descended from engineered animals, selectively bred for their volatile biology and unusual adaptations.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Goats.label,goats,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Goats.description,"Hardy, domesticated mammals valued for their milk, their ability to digest tough foliage and a remarkable climbing ability.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Horses.label,horses,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Horses.description,"A family of hardy, hoofed animals valued for their strength, speed, and endurance, serving as reliable mounts and beasts of burden.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Alpaca.label,alpacas,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Alpaca.description,"A domesticated species of camelid with dense, luxurious wool and a surprisingly stubborn temperament.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Camels.label,camels,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Camels.description,"Hardy pack animals adapted to harsh, arid environments, capable of carrying heavy loads over long distances.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Cassowary.label,cassowaries,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Cassowary.description,"Large, flightless birds with powerful legs and a dangerous, dagger-like claw.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Chickens.label,chickens,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Chickens.description,"Common domesticated birds prized for their eggs, meat, and easygoing nature.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Ducks.label,ducks,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Ducks.description,"Domesticated waterfowl valued for their eggs, meat, and hardy nature.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Emus.label,emus,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Emus.description,"Large, flightless birds with long legs and a curious, adaptable nature, but a notorious bad attitude.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_MegaChickens.label,megachickens,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_MegaChickens.description,Unusual royal farm birds raised by spoiled royalty as a pet project. These birds simply never stop growing.,description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Ostriches.label,ostriches,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Ostriches.description,"Large, flightless birds prized for their speed, hardiness, and enormous eggs.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Peacocks.label,peacocks,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Peacocks.description,Striking birds prized for their colorful plumage and magnificent tail feathers.,description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Quail.label,quails,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Quail.description,"Small, hardy birds valued for their eggs, meat, and prolific breeding.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Swan.label,swans,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Swan.description,"Graceful waterfowl known for their striking plumage, long necks, and strong pair bonds.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Goose.label,geese,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Goose.description,"Hardy, territorial birds known for their loud honking and aggressive defense of their flock.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Turkey.label,turkeys,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_Turkey.description,"Large, hardy birds that forage in groups and use their imposing size to intimidate potential threats.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs.xml,def
+VRE_VerySlowMetabolism.label,very slow metabolism,label,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_VerySlowMetabolism.description,This is a hidden hediff that modifies the animal's hunger depending on animal genes.,description,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_SlowMetabolism.label,slow metabolism,label,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_SlowMetabolism.description,This is a hidden hediff that modifies the animal's hunger depending on animal genes.,description,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_FastMetabolism.label,fast metabolism,label,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_FastMetabolism.description,This is a hidden hediff that modifies the animal's hunger depending on animal genes.,description,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_VeryFastMetabolism.label,very fast metabolism,label,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_VeryFastMetabolism.description,This is a hidden hediff that modifies the animal's hunger depending on animal genes.,description,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_Wild.label,wild,label,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_Wild.description,This is a hidden hediff that makes the animal get tantrum mental breaks due to high wildness.,description,HediffDef/Hediffs_AnimalGenes.xml,def
+VRE_GameteExtracted.label,gamete extracted,label,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_GameteExtracted.description,This male recently underwent a gamete extraction procedure. No more gametes can be extracted until some time has passed.,description,HediffDef/Hediffs_Global_Misc.xml,def
+VRE_Parasites.label,parasites,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_Parasites.description,"Parasitic worms in the gut. They cause vomiting. They also consume the animal’s food, which greatly increases hunger.",description,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.label,scaria infection,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.labelNoun,a scaria infection,labelNoun,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.description,"An infection caused by scaria bacterium. If not treated, the infection will eventually drive the host into a berserk rage. Animal with scaria infection needs to be put down.",description,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.comps.0.letterLabel,Scaria: {PAWN_nameDef},letterLabel,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.comps.0.letterText,{PAWN_nameDef} has developed scaria and has been driven into a manhunting rage.,letterText,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.stages.0.label,minor,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.stages.1.label,major,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_ScariaInfection.stages.2.label,extreme,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_OldAge.label,old age,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_OldAge.description,"A degenerative, age-related condition that slowly weakens an animal's constitution as their lifespan draws to a close.",description,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_OldAge.stages.0.label,early,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_OldAge.stages.1.label,advanced,label,HediffDef/Hediffs_Local_Infections.xml,def
+VRE_UseGeneTool.reportString,using gene tool.,reportString,JobDef/Jobs_Work.xml,def
+VRE_ImplantGamete.reportString,implanting gamete.,reportString,JobDef/Jobs_Work.xml,def
+VRE_HerdAnimal.reportString,herding TargetA.,reportString,JobDef/Jobs_Work.xml,def
+VRE_FleeToPen.reportString,fleeing to pen.,reportString,JobDef/Jobs_Work.xml,def
+VRE_RefillAnimalTrough.reportString,refilling an animal trough.,reportString,JobDef/Jobs_Work.xml,def
+VRE_AnimalTantrum.label,animal tantrum,label,MentalStateDef/MentalStates_Mood.xml,def
+VRE_AnimalTantrum.recoveryMessage,{0} is no longer having an animal tantrum.,recoveryMessage,MentalStateDef/MentalStates_Mood.xml,def
+VRE_AnimalTantrum.beginLetter,"{0} is having an animal tantrum.\n\n[PAWN_pronoun] will smash up random furniture, items and structures.",beginLetter,MentalStateDef/MentalStates_Mood.xml,def
+VRE_AnimalTantrum.baseInspectLine,Mental state: Animal Tantrum,baseInspectLine,MentalStateDef/MentalStates_Mood.xml,def
+VRE_AlphaFighting.label,alpha fighting,label,MentalStateDef/MentalStates_Mood.xml,def
+VRE_AlphaFighting.baseInspectLine,Mental state: Alpha fighting,baseInspectLine,MentalStateDef/MentalStates_Mood.xml,def
+VRE_OptionalFeatures_Ranching.label,Vanilla Ranching Expanded,label,VEF.OptionalFeatures.ModDef/OptionalFeatures.xml,def
+VRE_OptionalFeatures_Ranching.description,VE Framework optional features for Vanilla Ranching Expanded,description,VEF.OptionalFeatures.ModDef/OptionalFeatures.xml,def
+VRE_ExtractGamete.label,extract gamete,label,RecipeDef/Recipes_Surgery_Misc.xml,def
+VRE_ExtractGamete.description,Extract animal’s gamete into a storage capsule. It can then be injected into a female animal of the same animal family to start a pregnancy.,description,RecipeDef/Recipes_Surgery_Misc.xml,def
+VRE_ExtractGamete.jobString,extracting gamete from TargetA.,jobString,RecipeDef/Recipes_Surgery_Misc.xml,def
+VRE_ManhunterOnDamageFactor.label,manhunter on damage factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnDamageFactor.description,A multiplier on the chance this animal has of going manhunter after being damaged.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnTameFailFactor.label,manhunter on tame fail factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnTameFailFactor.description,A multiplier on the chance this animal has of going manhunter after a failed tame attempt.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnDamageOffset.label,manhunter on damage offset,label,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnDamageOffset.description,An offset on the chance this animal has of going manhunter after being damaged.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnTameFailOffset.label,manhunter on tame fail offset,label,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnTameFailOffset.description,An offset on the chance this animal has of going manhunter after a failed tame attempt.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnRopingChance.label,manhunter on roping chance,label,StatDef/Stats_Pawns_General.xml,def
+VRE_ManhunterOnRopingChance.description,The chance this animal has of going manhunter after being roped.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_HungerRateFactor.label,hunger rate factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_HungerRateFactor.description,A multiplier on the hunger rate of this animal.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_RoamMTBFactor.label,roam interval factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_RoamMTBFactor.description,A multiplier on the roam interval of this animal.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_MilkYieldFactor.label,milk yield factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_MilkYieldFactor.description,A multiplier on the amount of milk produced by this animal.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_MilkIntervalOffset.label,milk interval offset,label,StatDef/Stats_Pawns_General.xml,def
+VRE_MilkIntervalOffset.description,An offset in days to the interval of time needed for this animal to produce milk.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_WoolYieldFactor.label,wool yield factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_WoolYieldFactor.description,A multiplier on the amount of wool produced by this animal.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_WoolIntervalFactor.label,wool interval factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_WoolIntervalFactor.description,A multiplier on the interval of time needed for this animal to produce wool.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_AdditionalButcherProductsFactor.label,additional butcher products yield factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_AdditionalButcherProductsFactor.description,A multiplier on the amount of additional butcher products produced by this animal.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_EggIntervalFactor.label,egg interval factor,label,StatDef/Stats_Pawns_General.xml,def
+VRE_EggIntervalFactor.description,A multiplier on the interval of time needed for this animal to lay an egg.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_EggYieldOffset.label,egg yield offset,label,StatDef/Stats_Pawns_General.xml,def
+VRE_EggYieldOffset.description,An offset to the amount of eggs produced by this animal.,description,StatDef/Stats_Pawns_General.xml,def
+VRE_AnimalTrough.label,animal trough,label,ThingDef/Items_Buildings.xml,def
+VRE_AnimalTrough.description,"An animal trough for storing hay, kibble and other animal feed. Items stored in this will not affect room beauty and they won't deteriorate, even if outside. Colonists will bring set amount of nutrition into the animal trough.",description,ThingDef/Items_Buildings.xml,def
+VRE_AnimalGamete.label,gamete,label,ThingDef/Items_GeneTools.xml,def
+VRE_AnimalGamete.description,"An extracted male animal gamete stored in a protective capsule. Once implanted into a non-pregnant female animal, it initiates a pregnancy and passes on the sire's feragerm.",description,ThingDef/Items_GeneTools.xml,def
+VRE_AnimalGamete.comps.2.useLabel,implant gamete,useLabel,ThingDef/Items_GeneTools.xml,def
+VRE_Bacon.label,bacon,label,ThingDef/Items_Resource_Meats.xml,def
+VRE_Bacon.description,Raw cured pork belly. Can be cooked until crisp or eaten warm.,description,ThingDef/Items_Resource_Meats.xml,def
+VRE_WoolCow.label,cow wool,label,ThingDef/Items_Resource_Stuff.xml,def
+VRE_WoolCow.description,Cow's wool from a wooly cow. It provides good insulation.,description,ThingDef/Items_Resource_Stuff.xml,def
+VRE_RoughWool.label,rough wool,label,ThingDef/Items_Resource_Stuff.xml,def
+VRE_RoughWool.description,"A coarse, highly durable textile sheared from hardy livestock. It provides excellent insulation and resists physical wear.",description,ThingDef/Items_Resource_Stuff.xml,def
+VRE_Collie.label,collie,label,ThingDef/Border_Collie.xml,def
+VRE_Collie.description,"A medium-sized, highly intelligent dog with boundless energy for herding roaming livestock back to their pastures.",description,ThingDef/Border_Collie.xml,def
+VRE_Collie.tools.0.label,left claw,label,ThingDef/Border_Collie.xml,def
+VRE_Collie.tools.1.label,right claw,label,ThingDef/Border_Collie.xml,def
+VRE_Collie.tools.3.label,head,label,ThingDef/Border_Collie.xml,def
+VRE_Collie.label,collie,label,PawnKindDef/Border_Collie.xml,def
+VRE_Collie.lifeStages.0.label,collie puppy,label,PawnKindDef/Border_Collie.xml,def
+VRE_Collie.lifeStages.0.labelPlural,collie puppies,labelPlural,PawnKindDef/Border_Collie.xml,def
+VRE_Rancher_CaravanTrader.label,ranching trader,label,TraderKindDef/TraderKinds_Caravan_Neolithic.xml,def
+Caravan_Outlander_BulkGoods.label,bulk goods trader,label,TraderKindDef/TraderKinds_Caravan_Outlander.xml,def
+Caravan_Outlander_CombatSupplier.label,combat supplier,label,TraderKindDef/TraderKinds_Caravan_Outlander.xml,def
+Caravan_Outlander_PirateMerchant.label,slaver,label,TraderKindDef/TraderKinds_Caravan_Outlander.xml,def
+Caravan_Outlander_Exotic.label,exotic goods trader,label,TraderKindDef/TraderKinds_Caravan_Outlander.xml,def
+VRE_Herd.label,herd,label,TrainableDef/Trainables.xml,def
+VRE_Herd.description,"Herd roaming animals back toward their pens, keeping livestock where they belong.",description,TrainableDef/Trainables.xml,def
+VRE_RefillAnimalTrough.verb,refill,verb,WorkGiverDef/WorkGivers.xml,def
+VRE_RefillAnimalTrough.gerund,refilling,gerund,WorkGiverDef/WorkGivers.xml,def
+VRE_CowAngus.label,angus,label,ThingDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.description,"A specialized beef cattle breed known for its hardiness and superior meat quality. Angus cattle are stockier than standard dairy cows and are prized by ranchers for their efficient conversion of forage into high-quality beef. While they do not provide milk, their docile nature and robust health make them a staple of any efficient ranch.",description,ThingDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.tools.1.label,head,label,ThingDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.tools.2.label,left hoof,label,ThingDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.tools.3.label,right hoof,label,ThingDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.label,angus cow,label,PawnKindDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.lifeStages.0.label,angus calf,label,PawnKindDef/Races_Bovines_Angus.xml,def
+VRE_CowAngus.lifeStages.0.labelPlural,angus calves,labelPlural,PawnKindDef/Races_Bovines_Angus.xml,def
+VRE_CowDairy.label,dairy cow,label,ThingDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.description,"A highly specialized breed optimized for consistent and high-volume milk production, the dairy cow is the cornerstone of any efficient farm. Bred for a docile temperament and high metabolic efficiency, they require frequent milking but provide a steady supply of resources.",description,ThingDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.tools.1.label,head,label,ThingDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.tools.2.label,left hoof,label,ThingDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.tools.3.label,right hoof,label,ThingDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.label,dairy cow,label,PawnKindDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.lifeStages.0.label,dairy calf,label,PawnKindDef/Races_Bovines_DairyCow.xml,def
+VRE_CowDairy.lifeStages.0.labelPlural,dairy calves,labelPlural,PawnKindDef/Races_Bovines_DairyCow.xml,def
+VRE_CowJersey.label,jersey cow,label,ThingDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.description,"A compact, elegant breed renowned for the superior quality of its milk. Jersey cows are smaller and more efficient than their larger cousins, making them excellent for sustainable, high-yield dairy production.",description,ThingDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.tools.1.label,head,label,ThingDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.tools.2.label,left hoof,label,ThingDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.tools.3.label,right hoof,label,ThingDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.label,jersey cow,label,PawnKindDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.lifeStages.0.label,jersey calf,label,PawnKindDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowJersey.lifeStages.0.labelPlural,jersey calves,labelPlural,PawnKindDef/Races_Bovines_JerseyCow.xml,def
+VRE_CowWooly.label,wooly cow,label,ThingDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.description,"A fluffy, specialized cow breed known for its thick, warm coat. While its milk production is minimal, it is highly valued by ranchers for its consistent wool yield, making it an essential addition to any farm focusing on textiles.",description,ThingDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.tools.1.label,head,label,ThingDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.tools.2.label,left hoof,label,ThingDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.tools.3.label,right hoof,label,ThingDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.label,wooly cow,label,PawnKindDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.lifeStages.0.label,wooly calf,label,PawnKindDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowWooly.lifeStages.0.labelPlural,wooly calves,labelPlural,PawnKindDef/Races_Bovines_WoolyCow.xml,def
+VRE_CowZebu.label,zebu cow,label,ThingDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.description,"A resilient, humped cattle breed native to hot climates. Known for their distinct appearance and spirited nature, zebus are highly adaptable to arid environments but require a firm hand due to their wilder instincts.",description,ThingDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.tools.1.label,head,label,ThingDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.tools.2.label,left hoof,label,ThingDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.tools.3.label,right hoof,label,ThingDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.label,zebu cow,label,PawnKindDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.lifeStages.0.label,zebu calf,label,PawnKindDef/Races_Bovines_Zebu.xml,def
+VRE_CowZebu.lifeStages.0.labelPlural,zebu calves,labelPlural,PawnKindDef/Races_Bovines_Zebu.xml,def
+VRE_HorseArabian.label,arabian horse,label,ThingDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.description,"A refined, hot-blooded horse breed originative of desert climates. Renowned for its distinctive head shape, high tail carriage, and exceptional endurance, the Arabian is exceptionally fast and well-suited for fast caravan sprints, though its highly active metabolism requires consistent feeding.",description,ThingDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.tools.0.label,head,label,ThingDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.tools.1.label,left hoof,label,ThingDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.tools.2.label,right hoof,label,ThingDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.label,arabian horse,label,PawnKindDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.labelFemale,arabian mare,labelFemale,PawnKindDef/Races_Horses_Arabian.xml,def
+VRE_HorseArabian.lifeStages.0.label,arabian foal,label,PawnKindDef/Races_Horses_Arabian.xml,def
+VRE_HorseDraft.label,draft horse,label,ThingDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.description,"A massive, muscular horse breed specifically bred for heavy labor, plowing, and hauling enormous loads. What the draft horse lacks in speed, it more than makes up for with its immense body size, impressive muscularity, and unmatched carrying capacity.",description,ThingDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.tools.0.label,head,label,ThingDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.tools.1.label,left hoof,label,ThingDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.tools.2.label,right hoof,label,ThingDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.label,draft horse,label,PawnKindDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.labelFemale,draft mare,labelFemale,PawnKindDef/Races_Horses_Draft.xml,def
+VRE_HorseDraft.lifeStages.0.label,draft foal,label,PawnKindDef/Races_Horses_Draft.xml,def
+VRE_HorseKonik.label,konik horse,label,ThingDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.description,"A compact, tough horse directly descended from ancient wild horse breeds. Renowned for its extreme hardiness, thriftiness, and self-sufficiency, it thrives in harsh environments where other breeds would struggle. While smaller in stature and slower than domesticated riding horses, its primitive constitution grants it disease resistance and minimal food requirements.",description,ThingDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.tools.0.label,head,label,ThingDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.tools.1.label,left hoof,label,ThingDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.tools.2.label,right hoof,label,ThingDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.label,konik horse,label,PawnKindDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.labelFemale,konik mare,labelFemale,PawnKindDef/Races_Horses_Konik.xml,def
+VRE_HorseKonik.lifeStages.0.label,konik foal,label,PawnKindDef/Races_Horses_Konik.xml,def
+VRE_Mule.label,mule,label,ThingDef/Races_Horses_Mule.xml,def
+VRE_Mule.description,"A sturdy hybrid created by crossing a donkey with a horse. Known for its endurance, quiet demeanor, and stubborn resilience, the mule inherits the carrying capacity and strength of a horse paired with the low maintenance, hardiness, and docile temperament of a donkey.\n\nWhen in a caravan, people can ride mules to increase caravan speed. Due to being an interspecies hybrid, mules are naturally sterile.",description,ThingDef/Races_Horses_Mule.xml,def
+VRE_Mule.tools.0.label,head,label,ThingDef/Races_Horses_Mule.xml,def
+VRE_Mule.tools.1.label,left hoof,label,ThingDef/Races_Horses_Mule.xml,def
+VRE_Mule.tools.2.label,right hoof,label,ThingDef/Races_Horses_Mule.xml,def
+VRE_Mule.label,mule,label,PawnKindDef/Races_Horses_Mule.xml,def
+VRE_BerkshirePig.label,berkshire pig,label,ThingDef/Races_Suidae_Berkshire.xml,def
+VRE_BerkshirePig.description,"A premium heritage breed famous for producing excellent pork. While they require immense amounts of food to build their prized fat reserves and produce smaller litters, they are exceptionally docile, surprisingly clean, and yield the absolute maximum amount of bacon possible.",description,ThingDef/Races_Suidae_Berkshire.xml,def
+VRE_BerkshirePig.tools.1.label,head,label,ThingDef/Races_Suidae_Berkshire.xml,def
+VRE_BerkshirePig.label,berkshire pig,label,PawnKindDef/Races_Suidae_Berkshire.xml,def
+VRE_BerkshirePig.labelFemale,berkshire sow,labelFemale,PawnKindDef/Races_Suidae_Berkshire.xml,def
+VRE_BerkshirePig.lifeStages.0.label,berkshire piglet,label,PawnKindDef/Races_Suidae_Berkshire.xml,def
+VRE_DurocPig.label,duroc pig,label,ThingDef/Races_Suidae_Duroc.xml,def
+VRE_DurocPig.description,"A large, reddish-brown breed heavily favored by ranchers for its rapid muscle growth and hardiness. While they require a significant amount of food to maintain their massive frames and generate a bit more mess in their pens, they yield exceptional amounts of meat and are highly resistant to disease.",description,ThingDef/Races_Suidae_Duroc.xml,def
+VRE_DurocPig.tools.1.label,head,label,ThingDef/Races_Suidae_Duroc.xml,def
+VRE_DurocPig.label,duroc pig,label,PawnKindDef/Races_Suidae_Duroc.xml,def
+VRE_DurocPig.labelFemale,duroc sow,labelFemale,PawnKindDef/Races_Suidae_Duroc.xml,def
+VRE_DurocPig.lifeStages.0.label,duroc piglet,label,PawnKindDef/Races_Suidae_Duroc.xml,def
+VRE_IberianPig.label,iberian pig,label,ThingDef/Races_Suidae_Iberian.xml,def
+VRE_IberianPig.description,"A dark-skinned heritage breed known for its hardiness and ability to forage for its own food in wild environments. While they possess a slightly wilder temperament and produce smaller litters than commercial pigs, their highly efficient metabolism makes them a prized animal for hands-off ranching.",description,ThingDef/Races_Suidae_Iberian.xml,def
+VRE_IberianPig.tools.1.label,head,label,ThingDef/Races_Suidae_Iberian.xml,def
+VRE_IberianPig.label,iberian pig,label,PawnKindDef/Races_Suidae_Iberian.xml,def
+VRE_IberianPig.labelFemale,iberian sow,labelFemale,PawnKindDef/Races_Suidae_Iberian.xml,def
+VRE_IberianPig.lifeStages.0.label,iberian piglet,label,PawnKindDef/Races_Suidae_Iberian.xml,def
+VRE_DairySheep.label,dairy sheep,label,ThingDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.description,"A specialized breed of domestic sheep known for its high milk production. They are larger than baseline sheep and produce a respectable amount of wool, but their specialized breeding has left them somewhat delicate and sensitive to the harsh environments.",description,ThingDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.tools.0.label,head,label,ThingDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.tools.1.label,left hoof,label,ThingDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.tools.2.label,right hoof,label,ThingDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.label,dairy sheep,label,PawnKindDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.labelPlural,dairy sheep,labelPlural,PawnKindDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.labelFemale,dairy ewe,labelFemale,PawnKindDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.lifeStages.0.label,dairy lamb,label,PawnKindDef/Races_Ovis_Dairy.xml,def
+VRE_DairySheep.lifeStages.0.labelPlural,dairy lambs,labelPlural,PawnKindDef/Races_Ovis_Dairy.xml,def
+VRE_DorperSheep.label,dorper sheep,label,ThingDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.description,"A hardy breed of domestic hair sheep bred specifically for meat production. Unlike traditional sheep, they possess a very short, coarse coat that never grows long enough to require shearing. They grow rapidly and possess a heavy, muscular build, making them an excellent source of meat.",description,ThingDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.tools.0.label,head,label,ThingDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.tools.1.label,left hoof,label,ThingDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.tools.2.label,right hoof,label,ThingDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.label,dorper sheep,label,PawnKindDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.labelPlural,dorper sheep,labelPlural,PawnKindDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.labelFemale,dorper ewe,labelFemale,PawnKindDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.lifeStages.0.label,dorper lamb,label,PawnKindDef/Races_Ovis_Dorper.xml,def
+VRE_DorperSheep.lifeStages.0.labelPlural,dorper lambs,labelPlural,PawnKindDef/Races_Ovis_Dorper.xml,def
+VRE_MerinoSheep.label,merino sheep,label,ThingDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.description,"A breed of domestic sheep highly prized for its incredibly soft and rapidly growing fleece. Centuries of selective breeding have focused almost entirely on wool production, resulting in an extremely docile animal that is relatively lean, slow, and somewhat fragile, but capable of providing copious amounts of wool.",description,ThingDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.tools.0.label,head,label,ThingDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.tools.1.label,left hoof,label,ThingDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.tools.2.label,right hoof,label,ThingDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.label,merino sheep,label,PawnKindDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.labelPlural,merino sheep,labelPlural,PawnKindDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.labelFemale,merino ewe,labelFemale,PawnKindDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.lifeStages.0.label,merino lamb,label,PawnKindDef/Races_Ovis_Merino.xml,def
+VRE_MerinoSheep.lifeStages.0.labelPlural,merino lambs,labelPlural,PawnKindDef/Races_Ovis_Merino.xml,def
+VRE_ShaggySheep.label,shaggy sheep,label,ThingDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.description,"A large, heavily built domestic sheep recognized by its long, dreadlock-like fleece. The coarse, shaggy coat yields a unique, highly durable rough wool that is prized for its exceptional resistance to wear and the harsh elements of the rim.",description,ThingDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.tools.0.label,head,label,ThingDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.tools.1.label,left hoof,label,ThingDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.tools.2.label,right hoof,label,ThingDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.label,shaggy sheep,label,PawnKindDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.labelPlural,shaggy sheep,labelPlural,PawnKindDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.labelFemale,shaggy ewe,labelFemale,PawnKindDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.lifeStages.0.label,shaggy lamb,label,PawnKindDef/Races_Ovis_Shaggy.xml,def
+VRE_ShaggySheep.lifeStages.0.labelPlural,shaggy lambs,labelPlural,PawnKindDef/Races_Ovis_Shaggy.xml,def
