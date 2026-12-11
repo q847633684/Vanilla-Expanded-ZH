@@ -19,11 +19,11 @@
   <!--EN: Some gravship components have low maintenance. This can result in negative launch outcomes and eventual break downs. Consider assigning a colonist to maintain them. Gravship components with low maintenance:\n\n {0}-->
   <VGE_Alert_LowMaintenance_Desc>部分重力舰部件的维护度过低。这可能导致不利的发射结果，并最终引发故障损坏。请考虑指派殖民者对其进行维护。维护度低的重力舰部件：\n\n {0}</VGE_Alert_LowMaintenance_Desc>
   <!--EN: Low oxygen-->
-  <VGE_Alert_LowOxygen>Low oxygen</VGE_Alert_LowOxygen>
+  <VGE_Alert_LowOxygen>氧气不足</VGE_Alert_LowOxygen>
   <!--EN: You are dangerously low on oxygen.\n\n    Oxygen in storage: {0}u³\n    Colonists and prisoners breathing oxygen: {1}\n\nWhen oxygen runs out, the gravship will start filling with vacuum.-->
   <VGE_Alert_LowOxygenExplanation>你的氧气储备已严重不足。\n\n    储备氧气：{0}u³\n    正在消耗氧气的殖民者与囚犯：{1}\n\n一旦氧气耗尽，重力舰内部将开始陷入真空。</VGE_Alert_LowOxygenExplanation>
   <!--EN: Astrofire!-->
-  <VGE_AstrofireInHomeArea>Astrofire!</VGE_AstrofireInHomeArea>
+  <VGE_AstrofireInHomeArea>星火！</VGE_AstrofireInHomeArea>
   <!--EN: There is an astrofire in the home area.-->
   <VGE_AstrofireInHomeAreaDesc>居住区内出现了星际火焰。</VGE_AstrofireInHomeAreaDesc>
   <!--EN: You can't build {0} if you already have another grav engine under construction.-->
@@ -43,7 +43,7 @@
   <!--EN: Select any color using a color picker menu.-->
   <VGE_ColorPickerMenu>使用调色板菜单选择任意颜色。</VGE_ColorPickerMenu>
   <!--EN: brightness-->
-  <VGE_ColorPickerValue>brightness</VGE_ColorPickerValue>
+  <VGE_ColorPickerValue>亮度</VGE_ColorPickerValue>
   <!--EN: Choose a color by setting the color brightness.\n\nBrightness refers to "value" from HSV color model - hue, saturation, and value/brightness.-->
   <VGE_ColorPickerValueTooltip>通过调整颜色明度来选择颜色。\n\n明度即 HSV 色彩模型（色相、饱和度、明度）中的“明度（Value）”。</VGE_ColorPickerValueTooltip>
   <!--EN: Landing on this location will be considered a crash. Any highlighted structures underneath the gravship will damage any structures on the gravship in corresponding locations.\n\nThe substructure may also become damaged and will need replacing before the next launch.\n\nSome indestructible objects underneath may completely destroy the substructure and any objects on it.\n\nConsider picking a different landing zone.-->
@@ -77,9 +77,9 @@
   <!--EN: Remove substructure from the gravship.-->
   <VGE_DesignatorRemoveSubstructureDesc>拆除重力舰的下层结构。</VGE_DesignatorRemoveSubstructureDesc>
   <!--EN: Discard the map-->
-  <VGE_DiscardMap>Discard the map</VGE_DiscardMap>
+  <VGE_DiscardMap>丢弃地图</VGE_DiscardMap>
   <!--EN: Don't settle-->
-  <VGE_DontSettle>Don't settle</VGE_DontSettle>
+  <VGE_DontSettle>不要定居</VGE_DontSettle>
   <!--EN: {PAWN} is equipping an oxygen pack without wearing vacuum resistant gear. {APPAREL_labelNoParenthesis} will not work.-->
   <VGE_EquippingIneffectiveOxygenPack>{PAWN}在未穿戴抗真空装备的情况下装备了氧气背包。{APPAREL_labelNoParenthesis}将无法发挥作用。</VGE_EquippingIneffectiveOxygenPack>
   <!--EN: {PAWN} is equipping an oxygen pack on {TARGET} without wearing vacuum resistant gear. {APPAREL_labelNoParenthesis} will not work.-->
@@ -89,11 +89,11 @@
   <!--EN: A damaged escape pod has crashed on the map. It can be hacked open to reveal what's inside.-->
   <VGE_EscapePodCrashDesc>一艘受损的逃生舱坠毁在了地图上。可以将其骇入打开以查看里面的东西。</VGE_EscapePodCrashDesc>
   <!--EN: fuel-->
-  <VGE_FuelTab_OtherFuel>fuel</VGE_FuelTab_OtherFuel>
+  <VGE_FuelTab_OtherFuel>燃料</VGE_FuelTab_OtherFuel>
   <!--EN: other fuel-->
   <VGE_FuelTab_OtherFuelTitle>其他燃料</VGE_FuelTab_OtherFuelTitle>
   <!--EN: range-->
-  <VGE_FuelTab_Range>range</VGE_FuelTab_Range>
+  <VGE_FuelTab_Range>范围</VGE_FuelTab_Range>
   <!--EN: connected thrusters-->
   <VGE_FuelTab_Thrusters>已连接的推进器</VGE_FuelTab_Thrusters>
   <!--EN: {RESOURCE} thrusters-->
@@ -109,7 +109,7 @@
   <!--EN: Grav engine disabled:-->
   <VGE_GravEngineDisabled>重力引擎已停用：</VGE_GravEngineDisabled>
   <!--EN: gravcore tax-->
-  <VGE_GravcoreTax>gravcore tax</VGE_GravcoreTax>
+  <VGE_GravcoreTax>重力核心税</VGE_GravcoreTax>
   <!--EN: Gravdata stored: {0}-->
   <VGE_GravdataStored>已储存重力数据：{0}</VGE_GravdataStored>
   <!--EN: Stored gravdata will automatically be applied to the selected gravtech research project on next landing.-->
@@ -119,11 +119,11 @@
   <!--EN: Gravheat absorber is cooling down. Available in: {0}-->
   <VGE_GravheatAbsorberCoolingDown>重力热吸收器正在冷却中。剩余可用时间：{0}</VGE_GravheatAbsorberCoolingDown>
   <!--EN: gravhulk-->
-  <VGE_Gravhulk>gravhulk</VGE_Gravhulk>
+  <VGE_Gravhulk>重力巨兽</VGE_Gravhulk>
   <!--EN: gravjumper-->
-  <VGE_Gravjumper>gravjumper</VGE_Gravjumper>
+  <VGE_Gravjumper>重力跃迁者</VGE_Gravjumper>
   <!--EN: gravship-->
-  <VGE_Gravship>gravship</VGE_Gravship>
+  <VGE_Gravship>重力舰</VGE_Gravship>
   <!--EN: Artillery cannot fire in this direction.-->
   <VGE_GravshipArtilleryInvalidFiringMode>火炮不能朝这个方向射击。</VGE_GravshipArtilleryInvalidFiringMode>
   <!--EN: Artillery cannot fire from ground to ground-->
@@ -139,7 +139,7 @@
   <!--EN: another gravship is currently active-->
   <VGE_GravshipCurrentlyActive>另一艘重力舰当前处于活动状态</VGE_GravshipCurrentlyActive>
   <!--EN: Fuel-->
-  <VGE_GravshipFuelTab>Fuel</VGE_GravshipFuelTab>
+  <VGE_GravshipFuelTab>燃料</VGE_GravshipFuelTab>
   <!--EN: another gravship is currently preparing to launch-->
   <VGE_GravshipLaunchCurrentlyActive>另一艘重力舰当前正在准备发射</VGE_GravshipLaunchCurrentlyActive>
   <!--EN: gravship range ({0})-->
@@ -161,7 +161,7 @@
   <!--EN: {1_labelShort} is incapable of intellectual work-->
   <VGE_IsIncapableOfIntellectualLower>{1_labelShort}无法从事智识工作</VGE_IsIncapableOfIntellectualLower>
   <!--EN: Keep the map-->
-  <VGE_KeepMap>Keep the map</VGE_KeepMap>
+  <VGE_KeepMap>保留地图</VGE_KeepMap>
   <!--EN: With the current predictions, there is a {0}% chance for a positive boon to happen.-->
   <VGE_LaunchBoonChanceInfo>根据当前预测，有 {0}% 的几率触发正面增益事件。</VGE_LaunchBoonChanceInfo>
   <!--EN: Based on the gravship's launch, there was a {0_percentage} chance of a positive outcome.-->
@@ -225,7 +225,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Remaining mechanoid pods to complete: {0}.-->
   <VGE_MechanoidPodsLeft>剩余待完成的机械族孵化舱：{0}。</VGE_MechanoidPodsLeft>
   <!--EN: More-->
-  <VGE_More>More</VGE_More>
+  <VGE_More>更多</VGE_More>
   <!--EN: multiple grav engines present-->
   <VGE_MultipleGravEnginesPresent>存在多台重力引擎</VGE_MultipleGravEnginesPresent>
   <!--EN: Must be aimed using an equipped targeting device.-->
@@ -257,7 +257,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Oxygen drain per day (if active): {0} u³-->
   <VGE_OxygenDrainIfActive>每日氧气消耗（激活时）：{0} u³</VGE_OxygenDrainIfActive>
   <!--EN: inactive-->
-  <VGE_OxygenPackInactive>inactive</VGE_OxygenPackInactive>
+  <VGE_OxygenPackInactive>未激活</VGE_OxygenPackInactive>
   <!--EN: Replenish oxygen at: {0} u³-->
   <VGE_OxygenReplenishAt>氧气补充阈值：{0} u³</VGE_OxygenReplenishAt>
   <!--EN: Automatic replenishment of oxygen disabled.-->
@@ -267,7 +267,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: This determines whether the wearer will automatically replenish oxygen canisters when oxygen in their equipment is below {MIN} u³.\n\nAutomatic oxygen replenishment is currently {ONOFF}.-->
   <VGE_OxygenReplenishOnOffNoWearerDesc>决定当穿戴者装备中的氧气低于 {MIN} u³ 时，是否自动补充氧气罐。\n\n自动补充氧气当前状态：{ONOFF}。</VGE_OxygenReplenishOnOffNoWearerDesc>
   <!--EN: oxygen u³-->
-  <VGE_OxygenUnits>oxygen u³</VGE_OxygenUnits>
+  <VGE_OxygenUnits>氧气单位</VGE_OxygenUnits>
   <!--EN: Permanently disabled (warcomputer destroyed)-->
   <VGE_PermanentlyDisabled>永久停用（战争计算机已摧毁）</VGE_PermanentlyDisabled>
   <!--EN: Launch gravhulk-->
@@ -287,7 +287,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Remaining shield time: {0}-->
   <VGE_RemainingShieldTime>剩余护盾时间：{0}</VGE_RemainingShieldTime>
   <!--EN: A new discovery!-->
-  <VGE_RenameAsteroid>A new discovery!</VGE_RenameAsteroid>
+  <VGE_RenameAsteroid>新发现！</VGE_RenameAsteroid>
   <!--EN: Since {0} was the first to discover the {1} nearby, they get to name it.-->
   <VGE_RenameAsteroidDesc>由于{0}是第一个发现附近这颗{1}的人，因此由其为其命名。</VGE_RenameAsteroidDesc>
   <!--EN: beating astrofire out.-->
@@ -297,7 +297,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Requires substructure or scaffold to be build on.-->
   <VGE_RequiresSubstructureOrScaffolding>必须建造在下层结构或脚手架上。</VGE_RequiresSubstructureOrScaffolding>
   <!--EN: Reset-->
-  <VGE_Reset>Reset</VGE_Reset>
+  <VGE_Reset>重置</VGE_Reset>
   <!--EN: resistant to vacuum-->
   <VGE_ResistantToVacuumExposure>具备抗真空能力</VGE_ResistantToVacuumExposure>
   <!--EN: {0} {1} production completes in: {2}\nRemaining production processes to complete: {3}-->
@@ -309,7 +309,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Random deep resource-->
   <VGE_ScannerCluster_RandomResource>随机深层资源</VGE_ScannerCluster_RandomResource>
   <!--EN: Nothing-->
-  <VGE_ScannerCluster_TunedToNothing>Nothing</VGE_ScannerCluster_TunedToNothing>
+  <VGE_ScannerCluster_TunedToNothing>无</VGE_ScannerCluster_TunedToNothing>
   <!--EN: Passive orbital scanning-->
   <VGE_ScannerCluster_TunedToOrbitalScanning>被动轨道扫描</VGE_ScannerCluster_TunedToOrbitalScanning>
   <!--EN: Deep {RESOURCE}-->
@@ -333,11 +333,11 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Set the target on the world map for the gravship artillery to fire at. Shots fired over the world map are less accurate. Can only fire at revealed locations.-->
   <VGE_SetWorldTargetDesc>在世界地图上为重力舰火炮设定开火目标。跨世界地图射击的精准度较低，且只能向已探索的地点开火。</VGE_SetWorldTargetDesc>
   <!--EN: Settle map-->
-  <VGE_SettleMap>Settle map</VGE_SettleMap>
+  <VGE_SettleMap>定居地图</VGE_SettleMap>
   <!--EN: Solid ice with traces of {RESOURCE_label}-->
   <VGE_SoildIceAsteroid>含微量{RESOURCE_label}的坚冰</VGE_SoildIceAsteroid>
   <!--EN: Source: {0}-->
-  <VGE_SourceMod>Source: {0}</VGE_SourceMod>
+  <VGE_SourceMod>来源：{0}</VGE_SourceMod>
   <!--EN: Global maintenance sensitivity-->
   <VGE_StatsReport_GravEngineGlobalMaintenanceSensitivity>全局维护敏感度</VGE_StatsReport_GravEngineGlobalMaintenanceSensitivity>
   <!--EN: Target is out of range.-->
@@ -355,7 +355,7 @@ Please note that keeping several maps open may affect your performance.-->
   <!--EN: Break the current link to a targeting terminal, allowing you to link with a different one.-->
   <VGE_UnlinkWithTerminalDesc>断开当前与瞄准终端的连接，以便连接至其他终端。</VGE_UnlinkWithTerminalDesc>
   <!--EN: Unlink {0}-->
-  <VGE_UnlinkWithTurret>Unlink {0}</VGE_UnlinkWithTurret>
+  <VGE_UnlinkWithTurret>解除{0}链接</VGE_UnlinkWithTurret>
   <!--EN: Break the current link to a turret, allowing you to link with a different turret.-->
   <VGE_UnlinkWithTurretDesc>断开当前与炮塔的连接，以便连接至其他炮塔。</VGE_UnlinkWithTurretDesc>
   <!--EN: Drafted colonists always allowed passage-->

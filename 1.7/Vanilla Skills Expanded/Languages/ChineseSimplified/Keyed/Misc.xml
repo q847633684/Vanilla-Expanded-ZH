@@ -9,7 +9,7 @@
   <!--EN: Allow multiple critical passions-->
   <VSE.AllowMultiCritical>允许多种批判热情</VSE.AllowMultiCritical>
   <!--EN: If false, will ensure that only one Critical passion will generate per pawn, to avoid them overlapping and causing them both to be useless.-->
-  <VSE.AllowMultiCritical.Desc>如果为 false，将确保每个棋子只会产生一种批判热情，以避免它们重叠并导致它们都无用。</VSE.AllowMultiCritical.Desc>
+  <VSE.AllowMultiCritical.Desc>关闭时，确保每名角色只会生成一项“狂热”兴趣，避免多项重叠导致彼此失效。</VSE.AllowMultiCritical.Desc>
   <!--EN: At max expertise-->
   <VSE.AtMaxExpertise>最大专业知识</VSE.AtMaxExpertise>
   <!--EN: Bad:-->
@@ -85,8 +85,7 @@
   <!--EN: Colonists can gain expertise-->
   <VSE.ExpertiseAvailableMultiple>殖民者可以获得专业知识</VSE.ExpertiseAvailableMultiple>
   <!--EN: Selecting an expertise will unlock a new skill that your pawn will level up, granting them powerful, but very specific bonuses.\nYou can only select {0} expertise, and only in skills your pawns is passionate about.-->
-  <VSE.ExpertiseDesc>选择一项专长将解锁一项新技能，您的 pawn 将升级该技能，从而赋予他们强大但非常具体的奖励。
-您只能选择 {0} 专长，并且只有您的棋子的技能与 热情 相关。</VSE.ExpertiseDesc>
+  <VSE.ExpertiseDesc>选择一项专精将解锁一项可供该角色升级的新技能，赋予其强大而专注的加成。\n你最多只能选择{0}项专精，且仅限于该角色拥有兴趣的技能。</VSE.ExpertiseDesc>
   <!--EN: Expertise overlap-->
   <VSE.ExpertiseOverlap>专业知识重叠</VSE.ExpertiseOverlap>
   <!--EN: Forgetting Speed-->

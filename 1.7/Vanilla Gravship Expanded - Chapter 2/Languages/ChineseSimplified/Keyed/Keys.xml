@@ -17,7 +17,7 @@
   <!--EN: If this is on, {BUILDING_definite} will automatically be replaced after it's used.-->
   <VGE_CommandAutoRebuild_EscapePod>若开启此选项，{BUILDING_definite}在使用后将自动重建。</VGE_CommandAutoRebuild_EscapePod>
   <!--EN: Destabilizes in: {0}-->
-  <VGE_DestabilizesIn>Destabilizes in: {0}</VGE_DestabilizesIn>
+  <VGE_DestabilizesIn>失稳倒计时：{0}</VGE_DestabilizesIn>
   <!--EN: Cannot land here: destination is being jammed by an enemy signal jammer.-->
   <VGE_DestinationJammed>无法在此着陆：目的地正受到敌方信号干扰器的干扰。</VGE_DestinationJammed>
   <!--EN: Unable to launch drop pods as the destination is protected by a signal jammer.-->
@@ -27,7 +27,7 @@
   <!--EN: another generator is active-->
   <VGE_EmergencyGenerator_AnotherActive>另一台发电机正在运行</VGE_EmergencyGenerator_AnotherActive>
   <!--EN: inactive-->
-  <VGE_EmergencyGenerator_Inactive>inactive</VGE_EmergencyGenerator_Inactive>
+  <VGE_EmergencyGenerator_Inactive>未激活</VGE_EmergencyGenerator_Inactive>
   <!--EN: must be connected to a grav engine-->
   <VGE_EmergencyGenerator_MustBeConnectedToGravEngine>必须连接到重力引擎</VGE_EmergencyGenerator_MustBeConnectedToGravEngine>
   <!--EN: must be fully maintained-->
@@ -55,7 +55,7 @@
   <!--EN: Escape pod is already occupied-->
   <VGE_EscapePod_Occupied>逃生舱已被占用</VGE_EscapePod_Occupied>
   <!--EN: Fire {0}-->
-  <VGE_FireBombardmentTargeter>Fire {0}</VGE_FireBombardmentTargeter>
+  <VGE_FireBombardmentTargeter>发射{0}</VGE_FireBombardmentTargeter>
   <!--EN: Fire {0} at target location. The gravship bombardment targeter will enter a brief cooldown period before it can be used to fire again.-->
   <VGE_FireBombardmentTargeterDesc>向目标位置发射{0}。重力舰轰击瞄准仪随后将进入短暂冷却，之后才能再次开火。</VGE_FireBombardmentTargeterDesc>
   <!--EN: charged thrusters-->
@@ -137,7 +137,7 @@
   <!--EN: Mechanoid orbital cluster has relayed your coordinates to another cluster in radius. It’s moving in to engage.-->
   <VGE_OrbitalClusterRelayed>机械族轨道集群已将你的坐标转发给范围内的另一个集群。它正在逼近并准备接战。</VGE_OrbitalClusterRelayed>
   <!--EN: Pay {0} silver-->
-  <VGE_PaySilver>Pay {0} silver</VGE_PaySilver>
+  <VGE_PaySilver>支付{0}银</VGE_PaySilver>
   <!--EN: Pay tribute to {0}: {1} silver-->
   <VGE_PayTribute>向{0}缴纳贡金：{1} 白银</VGE_PayTribute>
   <!--EN: {0} accepts your request for more time and will contact you again in {1} days.-->
@@ -153,7 +153,7 @@
   <!--EN: {0} is more than happy about the current state of affairs. {1} has locked in on your gravship and begins the attack.-->
   <VGE_RefuseReply>{0}对目前的局势非常满意。{1}已锁定你的重力舰并开始发动攻击。</VGE_RefuseReply>
   <!--EN: Refuse to pay the fee-->
-  <VGE_RefuseTribute>Refuse to pay the fee</VGE_RefuseTribute>
+  <VGE_RefuseTribute>拒绝支付费用</VGE_RefuseTribute>
   <!--EN: Salvager dropship-->
   <VGE_SalvagerDropshipRaid>拾荒者运输艇</VGE_SalvagerDropshipRaid>
   <!--EN: A salvager dropship has arrived! The salvagers have sent a boarding party to collect the tribute by force.-->
@@ -171,7 +171,7 @@
   <!--EN: Gravship shield generator has overheated due to lack of empty heatsinks. Consider building more heatsinks.-->
   <VGE_ShieldOverheated>由于缺少空闲散热器，重力舰护盾发生器已过热。建议建造更多散热器。</VGE_ShieldOverheated>
   <!--EN: Overheated-->
-  <VGE_ShieldOverheatedGizmo>Overheated</VGE_ShieldOverheatedGizmo>
+  <VGE_ShieldOverheatedGizmo>过热</VGE_ShieldOverheatedGizmo>
   <!--EN: Signal jammer is on cooldown for: {0}-->
   <VGE_SignalJammerCooldown>信号干扰器冷却中：{0}</VGE_SignalJammerCooldown>
   <!--EN: Signal jammer activated: Enemy gravship artillery stunned for 12 hours.-->
@@ -179,7 +179,7 @@
   <!--EN: Can't fire: No ammo.-->
   <VGE_TargeterNoAmmo>无法开火：没有弹药。</VGE_TargeterNoAmmo>
   <!--EN: Cooldown: {0}-->
-  <VGE_TargeterOnCooldown>Cooldown: {0}</VGE_TargeterOnCooldown>
+  <VGE_TargeterOnCooldown>冷却：{0}</VGE_TargeterOnCooldown>
   <!--EN: Can't fire: Out of range.-->
   <VGE_TargeterOutOfRange>无法开火：超出射程。</VGE_TargeterOutOfRange>
   <!--EN: Targeting console can only link with gravship artillery.-->
@@ -205,7 +205,7 @@
   <!--EN: Break the current link to a turret, allowing you to link with a different turret.-->
   <VGE_UnlinkWithTurretTargeterDesc>断开当前与炮塔的连接，以便连接至其他炮塔。</VGE_UnlinkWithTurretTargeterDesc>
   <!--EN: charge-->
-  <VGE_UsedCharge>charge</VGE_UsedCharge>
+  <VGE_UsedCharge>充能</VGE_UsedCharge>
   <!--EN: Evacuate area when unsafe vacuum level reached-->
   <VGE_VacuumEmergencyLight_EvacuatePawns>达到危险真空度时撤离区域</VGE_VacuumEmergencyLight_EvacuatePawns>
   <!--EN: Select dangerous vacuum level-->
@@ -227,5 +227,5 @@
   <!--EN: Can't launch warpods here: location needs to be revealed.-->
   <VGE_WarpodLocationNeedRevealed>无法向此处发射战舱：必须先探索揭示该地点。</VGE_WarpodLocationNeedRevealed>
   <!--EN: warpods-->
-  <VGE_Warpods>warpods</VGE_Warpods>
+  <VGE_Warpods>战舱</VGE_Warpods>
 </LanguageData>
