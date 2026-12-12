@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questDescription->A festive aerodrone has been detected in orbit, carrying a shipment of presents. You've acquired the means to redirect it, causing it to crash at [map_definite].\n\nWhen it crashes, the aerodrone will eject numerous presents into the air, scattering them across the area. Quickly collect them before they are lost or destroyed. [raidsDescription]\n\nThe aerodrone's remains will self-destruct in [destroyDelayTicks_duration], leaving nothing behind.-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.0>questDescription-&gt;在轨道上探测到一架满载礼物的节日飞行无人机。你已掌握将其重定向的手段，可以令它坠毁在[map_definite]。\n\n坠毁时，无人机会向空中抛射出大量礼物并散落在这片区域。请在它们丢失或被毁之前尽快收集。[raidsDescription]\n\n无人机的残骸将在[destroyDelayTicks_duration]后自毁，不留任何痕迹。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questDescription->A jolly aerodrone laden with presents has been detected in orbit. With the right codes, you can redirect it to crash at [map_definite].\n\nUpon impact, the drone will scatter its precious cargo of presents across the area. Gather them quickly before they are claimed by others or destroyed. [raidsDescription]\n\nBe aware that the aerodrone’s wreckage will self-destruct in [destroyDelayTicks_duration].-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.1>questDescription-&gt;一架满载礼物的快乐无人机已在轨道上被发现。使用正确的代码，您可以将其重定向到 [map_definite] 处坠毁。
+
+撞击后，无人机会将珍贵的礼物散布到整个区域。在它们被其他人占领或摧毁之前迅速收集它们。 [raidsDescription]
+
+请注意，无人机的残骸将在 [destroyDelayTicks_duration] 中自毁。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: droneDetectionMethod(enemyFactionNeolithic==false)->detect the festive aerodrone's unique energy signature-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.10>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;检测节日无人机的独特能量特征</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: raidsDescription(allowViolence==true)->\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] will [droneDetectionMethod]. They'll attempt to seize the presents, sending attackers approximately every [raidIntervalAvg_duration]. Use the time before their arrival to fortify your defenses and secure the gifts.-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.11>raidsDescription(allowViolence==true)-&gt;
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 将 [droneDetectionMethod]。他们会尝试夺取礼物，大约每隔 [raidIntervalAvg_duration] 就会派出攻击者。利用他们到来之前的时间来加强你的防御并获得礼物。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: raidsDescription(allowViolence==true)->\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] are sure to [droneDetectionMethod]. They’ll launch attacks roughly every [raidIntervalAvg_duration] in an attempt to claim the loot. Be ready to defend your spoils.-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.12>raidsDescription(allowViolence==true)-&gt;
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 肯定会 [droneDetectionMethod]。他们大约每隔 [raidIntervalAvg_duration] 就会发起一次攻击，试图夺取战利品。准备好保卫你的战利品。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: raidsDescription(allowViolence==true)->\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] will [droneDetectionMethod]. Convinced of the aerodrone’s value, they’ll attack approximately every [raidIntervalAvg_duration]. Prepare to protect the presents from their grasp.-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.13>raidsDescription(allowViolence==true)-&gt;
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 将 [droneDetectionMethod]。由于确信无人机的价值，他们大约会每隔 [raidIntervalAvg_duration] 发起攻击。准备好保护礼物不被他们抓到。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: raidsDescription(allowViolence==false)->-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.14>raidsDescription(allowViolence==false)-&gt;</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questDescription->A festive delivery drone carrying a shipment of gifts has been located. You can use a special code to force it to crash at [map_definite].\n\nWhen it crashes, a burst of presents will rain down over the area, ripe for collection. Secure as many as you can before danger arrives. [raidsDescription]\n\nThe drone wreckage will obliterate itself in [destroyDelayTicks_duration].-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.2>questDescription-&gt;一架载有一批礼物的节日送货无人机已被发现。您可以使用特殊代码强制它在 [map_definite] 处崩溃。
+
+当它崩溃时，大量礼物会如雨点般落到该区域，等待收集。在危险到来之前尽可能保护更多人。 [raidsDescription]
+
+无人机残骸将在 [destroyDelayTicks_duration] 中自行消失。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questDescription->You've intercepted a signal from a holiday aerodrone packed with presents. Redirect it to crash at [map_definite] and claim the bounty of scattered gifts it will eject upon impact. [raidsDescription]\n\nHurry, as the drone’s remains will self-destruct in [destroyDelayTicks_duration], leaving nothing behind.-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.3>questDescription-&gt;您截获了一架装满礼物的假日无人机发出的信号。将其重定向到 [map_definite] 处坠毁，并领取碰撞时弹出的分散礼物的赏金。 [raidsDescription]
+
+快点，因为无人机的残骸将在 [destroyDelayTicks_duration] 中自毁，不会留下任何痕迹。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questDescription->An orbiting aerodrone brimming with festive presents has been detected. Using your codes, you can cause it to crash at [map_definite], releasing a cascade of gifts into the air. Collect them quickly and prepare for potential trouble. [raidsDescription]\n\nThe drone wreckage will destroy itself in [destroyDelayTicks_duration].-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.4>questDescription-&gt;一架载满节日礼物的轨道飞行器已被发现。使用您的代码，您可以使其在 [map_definite] 处坠毁，向空中释放大量礼物。快速收集它们并为潜在的麻烦做好准备。 [raidsDescription]
+
+无人机残骸将在 [destroyDelayTicks_duration] 中自我毁灭。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: raidsDescription(allowViolence==true)->\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] will [droneDetectionMethod]. They’ll attempt to seize the presents, sending attackers approximately every [raidIntervalAvg_duration]. You’ll have a brief window to secure the area and defend your haul before they arrive.-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.5>raidsDescription(allowViolence==true)-&gt;
+
+[enemyFaction_pawnsPlural] 来自 [enemyFaction_name] 将 [droneDetectionMethod]。他们会尝试夺取礼物，大约每隔 [raidIntervalAvg_duration] 就会派出攻击者。在他们到达之前，您将有一个短暂的时间来保护该地区并保卫您的货物。</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: raidsDescription(allowViolence==false)->-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.6>raidsDescription(allowViolence==false)-&gt;</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: droneDetectionMethod(enemyFactionNeolithic==true)->spot the aerodrone during its descent-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.7>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;在无人机下降过程中发现它</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: droneDetectionMethod(enemyFactionNeolithic==false)->detect the aerodrone's energy signature-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.8>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;检测无人机的能量特征</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: droneDetectionMethod(enemyFactionNeolithic==true)->spot the festive aerodrone during its descent-->
+  <VCE_SantaAerodrone.questDescriptionRules.rulesStrings.9>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;在下降过程中发现节日无人机</VCE_SantaAerodrone.questDescriptionRules.rulesStrings.9>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questName->[santaAdj] [aerodrone] redirect-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.0>questName-&gt;[santaAdj] [aerodrone] 重定向</VCE_SantaAerodrone.questNameRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questName->[aerodrone] [cargo] interception-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.1>questName-&gt;[aerodrone] [cargo] 拦截</VCE_SantaAerodrone.questNameRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone->sleighdrone-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.10>aerodrone-&gt;雪橇车</VCE_SantaAerodrone.questNameRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: cargo->cargo-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.11>cargo-&gt;货物</VCE_SantaAerodrone.questNameRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: cargo->presents-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.12>cargo-&gt;呈现</VCE_SantaAerodrone.questNameRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: cargo->gifts-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.13>cargo-&gt;礼物</VCE_SantaAerodrone.questNameRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: cargo->treasures-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.14>cargo-&gt;宝藏</VCE_SantaAerodrone.questNameRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: questName->[santaAdj] [cargo] crash-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.2>questName-&gt;[santaAdj] [cargo] 崩溃</VCE_SantaAerodrone.questNameRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: santaAdj->festive-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.3>santaAdj-&gt;节日</VCE_SantaAerodrone.questNameRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: santaAdj->jolly-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.4>santaAdj-&gt;快乐</VCE_SantaAerodrone.questNameRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: santaAdj->holiday-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.5>santaAdj-&gt;假期</VCE_SantaAerodrone.questNameRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: santaAdj->gift-laden-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.6>santaAdj-&gt;充满礼物</VCE_SantaAerodrone.questNameRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone->aerodrone-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.7>aerodrone-&gt;无人机</VCE_SantaAerodrone.questNameRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone->delivery drone-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.8>aerodrone-&gt;送货无人机</VCE_SantaAerodrone.questNameRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Script_SantaAerodrone.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone->giftship-->
+  <VCE_SantaAerodrone.questNameRules.rulesStrings.9>aerodrone-&gt;礼品船</VCE_SantaAerodrone.questNameRules.rulesStrings.9>
+</LanguageData>

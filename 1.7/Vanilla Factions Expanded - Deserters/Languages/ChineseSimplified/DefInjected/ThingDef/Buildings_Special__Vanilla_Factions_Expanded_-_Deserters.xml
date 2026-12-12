@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: Aerodrone is a spacer-tech, unmanned aerial vehicle equipped with advanced sensors and a missile payload. Designed for autonomous long-range operations, it's commonly used by the Empire for reconnaissance and bombardment. Its ability to release powerful missile salvos makes it effective against various targets. This aerodrone is temporarily disabled due to the recharge cycle.-->
+  <VFED_Aerodrone.description>Aerodrone 是一种太空技术无人机，配备先进的传感器和导弹有效载荷。它专为自主远程作战而设计，通常被帝国用于侦察和轰炸。它能够发射强大的导弹齐射，使其能够有效打击各种目标。由于充电周期，该无人机暂时禁用。</VFED_Aerodrone.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone-->
+  <VFED_Aerodrone.label>飞机</VFED_Aerodrone.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A large, overcharged aerodrone battery. Will release a strong electromagnetic pulse when damaged, potentially disabling nearby defenses.-->
+  <VFED_AerodroneBatteryPack.description>大型、过度充电的航空无人机电池。受损时会释放出强烈的电磁脉冲，可能会使附近的防御系统失效。</VFED_AerodroneBatteryPack.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone battery pack-->
+  <VFED_AerodroneBatteryPack.label>航空无人机电池组</VFED_AerodroneBatteryPack.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A large military crate of aerodrone munitions. Will explode when damaged, sending armed shells flying in random directions.-->
+  <VFED_AerodroneMunitionsCrate.description>大型军用无人机弹药箱。受损时会爆炸，使武装炮弹向随机方向飞行。</VFED_AerodroneMunitionsCrate.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: aerodrone munitions crate-->
+  <VFED_AerodroneMunitionsCrate.label>无人机弹药箱</VFED_AerodroneMunitionsCrate.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A small-sized box containing autocannon ammunition. Used by Palintone turrets to reload. May explode when damaged.-->
+  <VFED_AmmoBox_Autocannon.description>一个装有自动加农炮弹药的小型盒子。帕林托炮塔用来重新装弹。损坏时可能爆炸。</VFED_AmmoBox_Autocannon.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: autocannon ammo box-->
+  <VFED_AmmoBox_Autocannon.label>自动炮弹药箱</VFED_AmmoBox_Autocannon.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A small-sized box containing missiles. Used by Onager turrets to reload. May explode when damaged.-->
+  <VFED_AmmoBox_Missile.description>一个装有导弹的小型盒子。投石机炮塔用于重新装填。损坏时可能爆炸。</VFED_AmmoBox_Missile.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: missile ammo box-->
+  <VFED_AmmoBox_Missile.label>导弹弹药箱</VFED_AmmoBox_Missile.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A small-sized box containing uranium slug ammunition. Used by Kontarion turrets to reload. May explode when damaged.-->
+  <VFED_AmmoBox_UraniumSlug.description>一个装有铀弹头弹药的小型盒子。 Kontarion 炮塔用来重新装弹。损坏时可能爆炸。</VFED_AmmoBox_UraniumSlug.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: uranium slug ammo box-->
+  <VFED_AmmoBox_UraniumSlug.label>铀弹头弹药箱</VFED_AmmoBox_UraniumSlug.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A small imperial crate containing extremely valuable items. May contain critical intel. Due to the special restrictions, only imperial nobles are capable of opening it.\n\nAny attempt to destroy it will destroy the items as well.-->
+  <VFED_BiosecuredCrate.description>一个小型皇家板条箱，里面装有极其有价值的物品。可能包含关键情报。由于特殊限制，只有帝国贵族才能打开它。\n\n任何破坏它的尝试也会破坏其中的物品。</VFED_BiosecuredCrate.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: biosecured crate-->
+  <VFED_BiosecuredCrate.label>生物安全箱</VFED_BiosecuredCrate.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A deserter device capable of intercepting imperial communication. When activated, it will begin intel scraping, emitting a pulse in regular intervals. Each pulse has a chance of generating a small amount of intel, but it may also increase your visibility and even alert an imperial strike force. After 10 pulses, the machine burns out and triggers a fiery explosion.-->
+  <VFED_BurnoutIntelScraper.description>能够拦截帝国通讯的逃兵装置。激活后，它将开始情报抓取，定期发出脉冲。每个脉冲都有机会产生少量情报，但也可能增加你的可见度，甚至警告帝国打击部队。 10 个脉冲后，机器烧毁并引发剧烈爆炸。</VFED_BurnoutIntelScraper.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: burnout intel scraper-->
+  <VFED_BurnoutIntelScraper.label>倦怠英特尔刮刀</VFED_BurnoutIntelScraper.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A crashed imperial aerodrone.-->
+  <VFED_CrashedAerodrone.description>一架坠毁的帝国飞机。</VFED_CrashedAerodrone.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: crashed aerodrone-->
+  <VFED_CrashedAerodrone.label>坠毁的飞机</VFED_CrashedAerodrone.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A large fuel tank used to refuel Imperial shuttles. Will detonate if damaged beyond a certain point, potentially triggering a chain reaction.-->
+  <VFED_FuelTank.description>用于为帝国穿梭机加油的大型油箱。如果损坏超过一定程度就会爆炸，可能引发连锁反应。</VFED_FuelTank.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: fuel tank-->
+  <VFED_FuelTank.label>油箱</VFED_FuelTank.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: The Imperial maxpack is a formidable armored transport truck, known for its impressive cargo capacity. Its armor is impenetrable, ensuring the safety of its contents throughout transit. Once in motion, the Maxpack’s doors remain sealed until it reaches its predetermined destination. While attempting to loot its cargo is futile due to built-in self-destruct protocols, its robust exterior makes it an ideal shield on the battlefield.-->
+  <VFED_ImperialMaxpack.description>帝国 maxpack 是一款强大的装甲运输卡车，以其令人印象深刻的货运能力而闻名。它的装甲是坚不可摧的，可确保其内容物在整个运输过程中的安全。一旦启动，Maxpack 的门就会保持密封，直到到达预定目的地。虽然由于内置的自毁协议，试图抢劫其货物是徒劳的，但其坚固的外观使其成为战场上的理想盾牌。</VFED_ImperialMaxpack.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: imperial maxpack-->
+  <VFED_ImperialMaxpack.label>英制最大包装</VFED_ImperialMaxpack.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: An advanced shielding apparatus, the Imperial mega high-shield projects a vast momentum repulsor field, allowing shots to exit but preventing any from entering. Specifically calibrated for high angles, it's adept at deflecting incoming mortar rounds, aerodrone strikes and even orbital slicer beams. The unit can be temporarily disabled by EMP attacks, either by shocking the projector unit itself, or using EMP munitions on the shield. Draws huge amounts of power.-->
+  <VFED_ImperialMegaHighShield.description>帝国巨型高盾是一种先进的防护装置，可投射出巨大的动量斥力场，允许子弹射出，但阻止任何子弹进入。它专门针对高角度进行了校准，擅长偏转来袭的迫击炮弹、无人机攻击甚至轨道切片光束。该装置可以通过 EMP 攻击暂时瘫痪，可以通过电击投影仪装置本身，或在护盾上使用 EMP 弹药。消耗巨大的能量。</VFED_ImperialMegaHighShield.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: imperial mega high-shield-->
+  <VFED_ImperialMegaHighShield.label>帝国巨型高盾</VFED_ImperialMegaHighShield.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: An underground hydroponics basic used by the empire to feed their subjects. Fully automated and connected to water mains, these farms require no labor to operate.-->
+  <VFED_ImperialUnderfarm.description>帝国用来养活臣民的地下水培基础。这些农场完全自动化并与水管相连，无需劳动力即可运营。</VFED_ImperialUnderfarm.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: imperial underfarm-->
+  <VFED_ImperialUnderfarm.label>帝国农场</VFED_ImperialUnderfarm.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A small surveillance buoy usually deployed around temporary convoy stops. Linked directly with a patrolling aerodrone, once triggered, it will send down a small missile salvo on its location.-->
+  <VFED_StrikeBuoy.description>小型监视浮标，通常部署在临时车队停靠站周围。与巡逻无人机直接相连，一旦触发，它将向其所在位置发射小型导弹齐射。</VFED_StrikeBuoy.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: strike buoy-->
+  <VFED_StrikeBuoy.label>监视浮标</VFED_StrikeBuoy.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A small imperial crate containing valuables. May contain intel. Opening it requires bypassing several security protocols and takes a short while.\n\nAny attempt to destroy it will destroy the items as well.-->
+  <VFED_SupplyCrate.description>一个装有贵重物品的小型皇家板条箱。可能包含英特尔。打开它需要绕过多个安全协议，并且需要一段时间。\n\n任何破坏它的尝试也会破坏其中的物品。</VFED_SupplyCrate.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: supply crate-->
+  <VFED_SupplyCrate.label>供应箱</VFED_SupplyCrate.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: An imperial computer interface. Linked to the surveillance console, the display bank shows live footage from all surveillance pillars in the sector.-->
+  <VFED_SurveillanceDisplayBank.description>英制计算机界面。显示库与监控控制台相连，显示该区域所有监控支柱的实时镜头。</VFED_SurveillanceDisplayBank.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: surveillance display bank-->
+  <VFED_SurveillanceDisplayBank.label>监控显示库</VFED_SurveillanceDisplayBank.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A large pillar with a series of sensors, cameras and motion detectors. Thanks to the sophisticated face recognition system, surveillance pillar can detect the presence of deserters in radius and will increase the visibility of whichever faction has sent them. Can be disabled via electromagnetic pulse, or by simply cutting off the power grid.-->
+  <VFED_SurveillancePillar.description>带有一系列传感器、摄像头和运动探测器的大柱子。凭借先进的人脸识别系统，监视柱可以检测半径范围内逃兵的存在，并增加派出逃兵的派系的可见度。可以通过电磁脉冲或简单地切断电网来禁用。</VFED_SurveillancePillar.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: surveillance pillar-->
+  <VFED_SurveillancePillar.label>监控支柱</VFED_SurveillancePillar.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A large console designed to link to surrounding surveillance pillars. Provides users with all the necessary data related to enemy movements in a given sector.-->
+  <VFED_SurveillanceStation.description>一个大型控制台，旨在连接到周围的监视柱。为用户提供与给定区域内敌人动向相关的所有必要数据。</VFED_SurveillanceStation.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: surveillance console-->
+  <VFED_SurveillanceStation.label>监控控制台</VFED_SurveillanceStation.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A compact stack of discs crafted from the enigmatic element known as techite, produced exclusively by the Empire for knowledge transcribing. Primarily designed for preserving information. When ignited, they release a dense cloud of blinding smoke and sparks, capable of engulfing a vast area in flames.-->
+  <VFED_TechiteDiscStack.description>一叠紧凑的光盘，由被称为“techite”的神秘元素制成，由帝国专门为知识转录而生产。主要是为了保存信息而设计的。点燃时，它们会释放出浓密的致盲烟雾和火花，能够吞噬大片区域。</VFED_TechiteDiscStack.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: techite disc stack-->
+  <VFED_TechiteDiscStack.label>techite 光盘堆栈</VFED_TechiteDiscStack.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: The Techprinter is a marvel of technological innovation, designed to capture and preserve the intricate knowledge residing within a techfriar’s mind. These advanced machines imprint this invaluable information directly onto techite discs. Techprints provide foundational knowledge for researchers, shedding light on innovations from more advanced societies.-->
+  <VFED_Techprinter.description>技术打印机 是技术创新的奇迹，旨在捕捉和保存技术修士头脑中的复杂知识。这些先进的机器将这些宝贵的信息直接印在 techite 光盘上。 技术印刷品 为研究人员提供基础知识，揭示更先进社会的创新。</VFED_Techprinter.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: techprinter-->
+  <VFED_Techprinter.label>技术打印机</VFED_Techprinter.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A large node connecting all the nearby water mains. Required for the underfarms to operate.-->
+  <VFED_WaterMain.description>连接所有附近水管的大型节点。农场运行所需。</VFED_WaterMain.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: water main-->
+  <VFED_WaterMain.label>总水管</VFED_WaterMain.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A relic of ancient Sophiamundan technology, the Zeus Cannon is a closely guarded secret of the Empire. This formidable artillery piece has the unique ability to convert vast quantities of electricity into potent energy blasts. With unmatched range, it can pierce the atmosphere to target and obliterate objects in orbit. A testament to lost engineering brilliance, it stands as both a weapon and a symbol of the Empire's might.\n\nIt has a long charging cycle, after which it will aim at the target and release a devastating energy blast.-->
+  <VFED_ZeusCannon.description>宙斯大炮是古代索菲亚蒙丹技术的遗物，是帝国严密保守的秘密。这种强大的火炮具有将大量电力转化为强大能量爆炸的独特能力。它具有无与伦比的射程，可以穿透大气层瞄准并摧毁轨道上的物体。它是失去工程才华的证明，它既是武器，也是帝国力量的象征。\n\n它有很长的充电周期，之后它将瞄准目标并释放毁灭性的能量爆炸。</VFED_ZeusCannon.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: zeus cannon-->
+  <VFED_ZeusCannon.label>宙斯大炮</VFED_ZeusCannon.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: A capacitor bank that transforms electricity into raw energy for the Zeus cannon. Will release a large EMP shockwave when destroyed, potentially disabling the Zeus cannon itself.-->
+  <VFED_ZeusCannonCapacitorBank.description>将电能转化为宙斯大炮原始能源的电容器组。被摧毁时会释放出巨大的电磁脉冲冲击波，可能会导致宙斯大炮本身失效。</VFED_ZeusCannonCapacitorBank.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: zeus cannon capacitor bank-->
+  <VFED_ZeusCannonCapacitorBank.label>宙斯大炮电容器组</VFED_ZeusCannonCapacitorBank.label>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: This terminal serves as the primary interface for operating the Zeus Cannon batteries. Equipped with sophisticated controls and targeting systems, the Zeus Cannon Control Station ensures precision and coordination when deploying the formidable firepower of the Zeus Cannons. Operators need to be within its radius to control it.-->
+  <VFED_ZeusCannonControlStation.description>此终端用作操作 Zeus Cannon 电池的主要接口。宙斯大炮控制站配备了先进的控制和瞄准系统，可确保部署宙斯大炮的强大火力时的精确性和协调性。操作员需要在其半径内才能控制它。</VFED_ZeusCannonControlStation.description>
+  <!--文件路径变更，已迁入原译文；原路径: 'ThingDef/ThingDef.xml' -> 'ThingDef/Buildings_Special.xml', 更新于2026-12-06-->
+  <!--EN: zeus cannon control station-->
+  <VFED_ZeusCannonControlStation.label>宙斯大炮控制站</VFED_ZeusCannonControlStation.label>
+</LanguageData>

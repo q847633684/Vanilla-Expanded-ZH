@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: alpha-->
+  <VRE_Alpha>首领</VRE_Alpha>
+  <!--EN: {0} and {1} are fighting for the alpha title.-->
+  <VRE_AlphaFighting>{0}和{1}正在争夺首领头衔。</VRE_AlphaFighting>
+  <!--EN: Pregnant animals can’t be selected for gamete implantation-->
+  <VRE_AlreadyPregnant>怀孕的动物无法被选为植入配子的对象</VRE_AlreadyPregnant>
+  <!--EN: Animal disease: {0}-->
+  <VRE_AnimalDisease>动物疾病：{0}</VRE_AnimalDisease>
+  <!--EN: {0} has acquired an animal disease, {1}. They should be treated as soon as possible.-->
+  <VRE_AnimalDiseaseDesc>{0}患上了动物疾病{1}。应尽快治疗。</VRE_AnimalDiseaseDesc>
+  <!--EN: Animal illnesses-->
+  <VRE_AnimalDiseases>动物疾病</VRE_AnimalDiseases>
+  <!--EN: Animals affected: {0}. They should be treated as soon as possible.-->
+  <VRE_AnimalDiseasesDesc>受影响的动物：{0}。应尽快治疗。</VRE_AnimalDiseasesDesc>
+  <!--EN: Can't apply animal gene "{0}" to {1}-->
+  <VRE_CantApply>无法将动物基因“{0}”应用于{1}</VRE_CantApply>
+  <!--EN: Only animals of the same family as the sire of the gamete can be selected-->
+  <VRE_DifferentFeratype>只能选择与配子父本同一族系的动物</VRE_DifferentFeratype>
+  <!--EN: Egg laying interval for this animal is {0} days. Adjusted by its egg interval factor this will result in {1} days instead.-->
+  <VRE_EggIntervalFactorDetails>该动物的产卵间隔为{0}天。经产卵间隔系数调整后，将变为{1}天。</VRE_EggIntervalFactorDetails>
+  <!--EN: Base egg yield for this animal is {0}-{1} eggs. Adjusted by its egg yield offset this will result in {2}-{3} eggs instead. This value is capped at a minimum of 1 eggs.-->
+  <VRE_EggYieldOffsetDetails>该动物的基础产卵量为{0}-{1}枚。经产卵量偏移调整后，将变为{2}-{3}枚。该数值的最低值上限为1枚。</VRE_EggYieldOffsetDetails>
+  <!--EN: Base milking interval for this animal is {0} days. Adjusted by its milk interval offset this will result in {1} days instead. This value is capped at a minimum of 1 day.-->
+  <VRE_MilkIntervalOffsetDetails>该动物的基础挤奶间隔为{0}天。经产奶间隔偏移调整后，将变为{1}天。该数值的最低值上限为1天。</VRE_MilkIntervalOffsetDetails>
+  <!--EN: Base milk production for this animal is {0} milk. Adjusted by its milk yield factor this will result in {1} milk instead.-->
+  <VRE_MilkYieldFactorDetails>该动物的基础产奶量为{0}奶。经产奶量系数调整后，将变为{1}奶。</VRE_MilkYieldFactorDetails>
+  <!--EN: This animal doesn't use the Animal Genes system-->
+  <VRE_NotACompatibleAnimal>该动物不使用动物基因系统</VRE_NotACompatibleAnimal>
+  <!--EN: Can't extract gametes from egg laying animals-->
+  <VRE_NotEggLayers>无法从产卵动物身上提取配子</VRE_NotEggLayers>
+  <!--EN: Nutrition to store-->
+  <VRE_NutritionToStore>要储存的营养</VRE_NutritionToStore>
+  <!--EN: Old age: {0}-->
+  <VRE_OldAge>衰老：{0}</VRE_OldAge>
+  <!--EN: {0} is showing signs of old age. Their time may be growing short.-->
+  <VRE_OldAgeDesc>{0}正在显现衰老的迹象。他们的时间可能所剩不多了。</VRE_OldAgeDesc>
+  <!--EN: Only female animals can be selected for gamete implantation-->
+  <VRE_OnlyFemale>只能选择雌性动物进行配子植入</VRE_OnlyFemale>
+  <!--EN: Reassign animal pen-->
+  <VRE_ReassignAnimalPen>重新分配动物圈栏</VRE_ReassignAnimalPen>
+  <!--EN: gamete extracted recently-->
+  <VRE_SurgeryDisableReasonGameteExtracted>最近已提取配子</VRE_SurgeryDisableReasonGameteExtracted>
+  <!--EN: Target nutrition for this trough. Set to 0 to disable automatic refilling.-->
+  <VRE_TargetNutrition>此饲料槽的目标营养值。设为0可禁用自动补充。</VRE_TargetNutrition>
+  <!--EN: Animal gene in this gene tool: "{0}"-->
+  <VRE_ToolGene>此基因工具中的动物基因：“{0}”</VRE_ToolGene>
+  <!--EN: Automatic refilling disabled.-->
+  <VRE_TroughDisabled>已禁用自动补充。</VRE_TroughDisabled>
+  <!--EN: Nutrition: {0} / {1}-->
+  <VRE_TroughNutrition>营养：{0}/{1}</VRE_TroughNutrition>
+  <!--EN: Refill batch remaining: {0} nutrition.-->
+  <VRE_TroughRefilling>剩余补充批次：{0}营养。</VRE_TroughRefilling>
+  <!--EN: Base shearing interval for this animal is {0} days. Adjusted by its wool interval factor this will result in {1} days instead. This value is capped at a minimum of 1 day.-->
+  <VRE_WoolIntervalFactorDetails>该动物的基础剪毛间隔为{0}天。经产毛间隔系数调整后，将变为{1}天。该数值的最低值上限为1天。</VRE_WoolIntervalFactorDetails>
+  <!--EN: Base wool production for this animal is {0} {1}. Adjusted by its wool yield factor this will result in {2} {1} instead.-->
+  <VRE_WoolYieldFactorDetails>该动物的基础产毛量为{0}{1}。经产毛量系数调整后，将变为{2}{1}。</VRE_WoolYieldFactorDetails>
+  <!--EN: You need help-->
+  <VRE_YouNeedHelp>你需要帮助</VRE_YouNeedHelp>
+</LanguageData>

@@ -1,0 +1,337 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has informed us of the location of a sealed entrance to one of the [ancientSilos] left behind during Operation: Deadlife, a planet-spanning initiative launched by a [longDeadGovernment] in preparation for global catastrophe.\n\nThese silos were designed to remain sealed for generations, [intention]. Inside, it's believed they contain [containedReward]. The deeper chambers are rumored to hold equipment and supplies capable of restarting civilization itself.\n\n[threat]. [importantLight]. Without the light, you’ll be navigating blind and vulnerable to attack.\n\n[commandMap]. Studying these might reveal the locations of other silos, and more importantly, bring us closer to discovering the Command Headquarters, the nerve center of Operation: Deadlife, where the truth behind this apocalyptic plan may still lie buried.\n\n[questObjective].-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.0>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef]、[asker_faction_name] 的 [asker_faction_leaderTitle] 已告知我们在“死亡生命”行动期间留下的 [ancientSilos] 之一的密封入口的位置，这是一项由 [longDeadGovernment] 发起的跨行星倡议，为全球行动做准备灾难。
+
+这些筒仓被设计为世代保持密封，[intention]。据信它们的内部含有[containedReward]。据传，更深的密室里藏着能够重启文明的设备和补给品。
+
+[threat]。 [importantLight]。如果没有灯光，您将在盲目中航行并且容易受到攻击。
+
+[commandMap]。研究这些可能会揭示其他孤岛的位置，更重要的是，让我们更接近发现指挥总部，即死亡行动的神经中枢，这个世界末日计划背后的真相可能仍然埋藏在那里。
+
+[questObjective]。</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questDescription(askerIsNull==True)->The ancient battle maps have revealed to us the location of a sealed entrance to one of the [ancientSilos] left behind during Operation: Deadlife, a planet-spanning initiative launched by a [longDeadGovernment] in preparation for global catastrophe.\n\nThese silos were designed to remain sealed for generations, [intention]. Inside, it's believed they contain [containedReward]. The deeper chambers are rumored to hold equipment and supplies capable of restarting civilization itself.\n\n[threat]. [importantLight]. Without the light, you’ll be navigating blind and vulnerable to attack.\n\n[commandMap]. Studying these might reveal the locations of other silos, and more importantly, bring us closer to discovering the Command Headquarters, the nerve center of Operation: Deadlife, where the truth behind this apocalyptic plan may still lie buried.\n\n[questObjective].-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.1>questDescription(askerIsNull==True)-&gt;古代战斗地图向我们揭示了在“死亡生命行动”期间留下的[ancientSilos]之一的密封入口的位置，这是一项由[longDeadGovernment]发起的跨行星倡议，为全球灾难做准备。
+
+这些筒仓被设计为在几代人中保持密封， [intention]。据信它们的内部含有[containedReward]。据传，更深的密室里藏着能够重启文明的设备和补给品。
+
+[threat]。 [importantLight]。如果没有灯光，您将在盲目中航行并且容易受到攻击。
+
+[commandMap]。研究这些可能会揭示其他孤岛的位置，更重要的是，让我们更接近发现指挥总部，即死亡行动的神经中枢，这个世界末日计划背后的真相可能仍然埋藏在那里。
+
+[questObjective]。</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->deadlife supply silos-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.10>ancientSilos-&gt;死亡供应筒仓</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->long-dead government-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.11>longDeadGovernment-&gt;早已消亡的政府</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->ancient planetary alliance-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.12>longDeadGovernment-&gt;古代行星联盟</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->collapsed technocratic regime-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.13>longDeadGovernment-&gt;崩溃的技术官僚政权</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->extinct militarized government-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.14>longDeadGovernment-&gt;军事化政府已不复存在</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->forgotten emergency council-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.15>longDeadGovernment-&gt;被遗忘的紧急委员会</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.15>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->defunct crisis-state authority-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.16>longDeadGovernment-&gt;已不复存在的危机国家当局</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.16>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->long-vanished defense network-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.17>longDeadGovernment-&gt;消失已久的防御网络</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.17>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: longDeadGovernment->fallen civil defense command-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.18>longDeadGovernment-&gt;倒下的民防司令部</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.18>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: intention->intended to be opened only when humanity faced collapse-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.19>intention-&gt;仅在人类面临崩溃时才打开</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.19>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->ancient military silos-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.2>ancientSilos-&gt;古代军事筒仓</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: intention->built to withstand centuries and reopen in humanity’s darkest hour-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.20>intention-&gt;能够承受几个世纪的考验，并在人类最黑暗的时刻重新开放</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.20>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: intention->designed as failsafe supply nodes for rebuilding civilization-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.21>intention-&gt;设计为重建文明的故障安全供应节点</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.21>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: intention->meant to be activated only during a planetary extinction event-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.22>intention-&gt;仅在行星灭绝事件期间激活</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.22>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: intention->set to unlock once the collapse protocols were confirmed-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.23>intention-&gt;设置为在崩溃协议确认后解锁</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.23>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: intention->intended to serve as last-resort caches for surviving factions-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.24>intention-&gt;旨在作为幸存派系的最后手段缓存</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.24>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: containedReward->vast stockpiles of resources: steel, plasteel, medicine, weaponry, and even preserved cultural relics-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.25>containedReward-&gt;大量资源库存：钢铁、塑料、药品、武器，甚至保存完好的文物</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.25>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: containedReward->a wealth of resources: hardened rations, components, medical supplies, and munitions-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.26>containedReward-&gt;丰富的资源：硬化口粮、零部件、医疗用品和弹药</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.26>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: containedReward->critical survival materials: building materials, medicines, weapons, and schematics-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.27>containedReward-&gt;关键生存材料：建筑材料、药品、武器和原理图</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.27>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: containedReward->tools to rebuild: fuel, tools, seeds, weapons, and encrypted blueprints-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.28>containedReward-&gt;重建工具：燃料、工具、种子、武器和加密蓝图</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.28>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: containedReward->enough equipment to sustain or restart a new colony-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.29>containedReward-&gt;足够的设备来维持或重新启动新的殖民地</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.29>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->sealed war-era bunkers-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.3>ancientSilos-&gt;密封的战争时期掩体</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: containedReward->a treasure trove of essential gear, preserved through time-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.30>containedReward-&gt;历久弥新的基本装备宝库</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.30>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: threat->Yet the silos are not empty. The corridors within are completely lightless, and something hostile is said to lurk in the dark-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.31>threat-&gt;然而，筒仓并非空的。里面的走廊完全没有光，据说黑暗中潜伏着一些敌对的东西</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.31>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: threat->But time has not left them untouched. The interior is pitch black, and something stirs in the shadows-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.32>threat-&gt;但时间并没有让他们毫发无伤。屋内一片漆黑，阴影里有东西在搅动</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.32>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: threat->Explorers report movement inside: faint noises, heavy footsteps, shapes in the dark-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.33>threat-&gt;探险者报告内部有动静：微弱的噪音、沉重的脚步声、黑暗中的形状</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.33>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: threat->Survivors speak of hostile entities lurking in the corridors, unseen until it’s too late-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.34>threat-&gt;幸存者谈到走廊里潜伏着敌对实体，直到为时已晚才被发现</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.34>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: threat->Whatever remains inside is not dormant, something guards these forgotten halls-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.35>threat-&gt;里面剩下的东西都没有休眠，有东西守护着这些被遗忘的大厅</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.35>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: threat->The halls are quiet, but not empty. Something waits inside, cloaked in shadow-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.36>threat-&gt;大厅很安静，但并不空。有东西在里面等待着，隐藏在阴影中</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.36>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: importantLight->Activating the power and lighting systems inside is critical-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.37>importantLight-&gt;启动内部电源和照明系统至关重要</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.37>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: importantLight->Restoring power and activating lights will be vital to survival-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.38>importantLight-&gt;恢复电力和点亮灯光对于生存至关重要</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.38>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: importantLight->Without illumination, any movement inside the silo is suicide-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.39>importantLight-&gt;没有照明，筒仓内的任何移动都是自杀</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.39>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->abandoned military silos-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.4>ancientSilos-&gt;废弃的军事筒仓</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: importantLight->Light systems must be activated first, or you’ll be helpless in the dark-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.40>importantLight-&gt;必须先激活灯光系统，否则你将在黑暗中无助</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.40>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: importantLight->Sight is your only defense. Find a way to power the lights quickly-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.41>importantLight-&gt;视力是你唯一的防御手段。找到一种快速为灯供电的方法</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.41>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: importantLight->Unless you activate the lights, the silo will be a deathtrap-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.42>importantLight-&gt;除非您激活灯光，否则筒仓将成为死亡陷阱</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.42>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: commandMap->Each silo is also known to contain at least one ancient command desk or map table used to coordinate military movements-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.43>commandMap-&gt;每个发射井还包含至少一个古代指挥台或地图桌，用于协调军事行动</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.43>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: commandMap->Most silos house ancient desks or battle maps once used by field commanders-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.44>commandMap-&gt;大多数筒仓里都藏有战地指挥官曾经使用过的古老办公桌或战斗地图</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.44>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: commandMap->Tactical tables scattered inside may contain encrypted maps to other installations-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.45>commandMap-&gt;分散在内部的战术表可能包含其他设施的加密地图</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.45>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: commandMap->Buried among the supplies are command desks filled with strategic data-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.46>commandMap-&gt;掩埋在物资之中的是装满战略数据的指挥台</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.46>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: commandMap->Decoding the maps on-site could reveal new locations tied to Operation: Deadlife-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.47>commandMap-&gt;现场解码地图可以揭示与“死亡行动”相关的新地点</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.47>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: commandMap->Intact terminals and war tables could lead us to the central command-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.48>commandMap-&gt;完好无损的终端和战争表可以引导我们到达中央指挥部</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.48>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questObjective->The quest will complete once you loot at least a quarter of resources from the silo-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.49>questObjective-&gt;一旦您从筒仓中掠夺了至少四分之一的资源，任务就会完成</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.49>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->pre-collapse resource vaults-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.5>ancientSilos-&gt;崩溃前的资源库</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questObjective->Loot at least 25% of the total resources stored in the silo to complete the quest-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.50>questObjective-&gt;掠夺筒仓中至少 25% 的总资源才能完成任务</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.50>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questObjective->The mission ends once a significant portion of the stored goods have been secured-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.51>questObjective-&gt;一旦大部分储存货物得到保护，任务就会结束</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.51>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questObjective->Successfully extracting a quarter of the silo’s contents will fulfill the objective-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.52>questObjective-&gt;成功提取筒仓内容物的四分之一即可实现目标</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.52>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questObjective->You’ll need to claim at least a fourth of the silo’s supplies to mark this operation complete-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.53>questObjective-&gt;您需要领取至少四分之一的筒仓补给才能标记此操作完成</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.53>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questObjective->Once enough materials have been secured and hauled out, the quest will be marked complete-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.54>questObjective-&gt;一旦获得足够的材料并运出，任务将被标记为完成</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.54>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->forgotten subterranean complexes-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.6>ancientSilos-&gt;被遗忘的地下建筑群</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->deep-storage logistics sites-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.7>ancientSilos-&gt;深储物流站点</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->decaying military storage facilities-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.8>ancientSilos-&gt;腐烂的军事储存设施</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancientSilos->bunkered infrastructure sites-->
+  <VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.9>ancientSilos-&gt;掩体基础设施站点</VQE_Deadlife_AncientSilo.questDescriptionRules.rulesStrings.9>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questName->[ancient] [silo] [letter][digit][digit]-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.0>questName-&gt;[ancient][silo] [letter][digit][digit]</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: questName->[ancient] Designation: [siloPrefix]-[letter][digit]-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.1>questName-&gt;[ancient] 指定：[siloPrefix]-[letter][digit]</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Silo-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.10>silo-&gt;筒仓</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Vault-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.11>silo-&gt;保险库</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Depot-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.12>silo-&gt;仓库</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Bunker-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.13>silo-&gt;碉堡</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Complex-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.14>silo-&gt;复杂</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Installation-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.15>silo-&gt;安装</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.15>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Sector-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.16>silo-&gt;部门</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.16>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: silo->Storage Unit-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.17>silo-&gt;存储单元</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.17>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Alpha-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.18>letter-&gt;阿尔法</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.18>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Echo-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.19>letter-&gt;回声</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.19>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Ancient-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.2>ancient-&gt;古代</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Sigma-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.20>letter-&gt;西格玛</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.20>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Kilo-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.21>letter-&gt;公斤</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.21>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Delta-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.22>letter-&gt;达美</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.22>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Theta-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.23>letter-&gt;西塔</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.23>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Gamma-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.24>letter-&gt;伽玛</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.24>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Zeta-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.25>letter-&gt;泽塔</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.25>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->1-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.26>digit-&gt;1</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.26>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->2-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.27>digit-&gt;2</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.27>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->3-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.28>digit-&gt;3</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.28>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->4-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.29>digit-&gt;4</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.29>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Forgotten-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.3>ancient-&gt;被遗忘</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->5-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.30>digit-&gt;5</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.30>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->6-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.31>digit-&gt;6</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.31>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->7-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.32>digit-&gt;7</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.32>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->8-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.33>digit-&gt;8</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.33>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->9-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.34>digit-&gt;9</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.34>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: digit->0-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.35>digit-&gt;0</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.35>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->A-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.36>letter-&gt;A</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.36>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->B-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.37>letter-&gt;B</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.37>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->D-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.38>letter-&gt;D</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.38>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->E-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.39>letter-&gt;E</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.39>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Old World-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.4>ancient-&gt;旧世界</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->K-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.40>letter-&gt;K</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.40>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->Z-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.41>letter-&gt;Z</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.41>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->X-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.42>letter-&gt;X</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.42>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: letter->R-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.43>letter-&gt;R</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.43>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->SILO-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.44>siloPrefix-&gt;筒仓</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.44>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->NODE-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.45>siloPrefix-&gt;节点</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.45>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->VAULT-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.46>siloPrefix-&gt;金库</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.46>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->UNIT-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.47>siloPrefix-&gt;单位</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.47>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->SITE-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.48>siloPrefix-&gt;网站</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.48>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->BKR-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.49>siloPrefix-&gt;BKR</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.49>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Precursor-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.5>ancient-&gt;前体</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: siloPrefix->ARC-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.50>siloPrefix-&gt;ARC</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.50>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Legacy-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.6>ancient-&gt;旧版</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Obsolete-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.7>ancient-&gt;已过时</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Redacted-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.8>ancient-&gt;已编辑</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/AncientSilo.xml', 更新于2026-12-06-->
+  <!--EN: ancient->Decommissioned-->
+  <VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.9>ancient-&gt;已退役</VQE_Deadlife_AncientSilo.questNameRules.rulesStrings.9>
+</LanguageData>

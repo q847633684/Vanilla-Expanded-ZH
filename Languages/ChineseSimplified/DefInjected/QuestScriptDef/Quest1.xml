@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: terminalStudiedMessage->Terminal studied. You've collected the information and can now leave.-->
+  <VQE_PrototypeARC.questContentRules.rulesStrings.0>terminalStudiedMessage-&gt;终端已研究。您已经收集了信息，现在可以离开了。</VQE_PrototypeARC.questContentRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has informed us of an ancient construction site where [inventor_nameFull] once worked on a massive prototype generator. The site appears abandoned and isolated, surrounded by the remnants of a long-forgotten project.\n\n[terminalDetails] Visiting this site may provide [potentialRewards]. [journeyDetails] [finalDetails]-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.0>questDescription(asker_factionLeader==True)-&gt;[asker_faction_name]的[asker_faction_leaderTitle][asker_nameDef]告知我们一处远古建筑工地的下落，[inventor_nameFull]曾在此建造过一台巨型原型发电机。该站点显得荒废而孤立，四周散落着早已被遗忘的工程遗迹。\n\n[terminalDetails] 探索此处可能会获得[potentialRewards]。[journeyDetails] [finalDetails]</VQE_PrototypeARC.questDescriptionRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: questDescription(askerIsNull==True)->We have discovered an ancient construction site where [inventor_nameFull] was working on a large prototype generator. The site lies in a remote location, surrounded by the ruins of an unfinished project.\n\n[terminalDetails] Exploring the site may yield [potentialRewards]. [journeyDetails] [finalDetails]-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.1>questDescription(askerIsNull==True)-&gt;我们发现了一个古老的建筑工地，[inventor_nameFull] 正在那里建造一台大型原型发电机。该地点位于偏远地区，周围环绕着未完成项目的废墟。
+
+[terminalDetails]探索该地点可能会产生[potentialRewards]。 [journeyDetails] [finalDetails]</VQE_PrototypeARC.questDescriptionRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: potentialRewards->critical research breakthroughs and a bounty of salvageable materials-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.10>potentialRewards-&gt;关键研究突破和大量可回收材料</VQE_PrototypeARC.questDescriptionRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: potentialRewards->rare loot and potentially groundbreaking energy research-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.11>potentialRewards-&gt;稀有战利品和潜在突破性的能源研究</VQE_PrototypeARC.questDescriptionRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: journeyDetails->The location is far away and will require careful preparation for the trip.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.12>journeyDetails-&gt;地点较远，需要仔细做好行程准备。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: journeyDetails->The long distance to the site makes the expedition challenging but potentially rewarding.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.13>journeyDetails-&gt;距现场较远，使得这次探险充满挑战，但可能会有所收获。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: journeyDetails->Traveling to the site will demand significant time and resources.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.14>journeyDetails-&gt;前往该站点需要大量时间和资源。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: journeyDetails->The journey to this remote site may be dangerous but worth the effort.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.15>journeyDetails-&gt;前往这个偏远地点的旅程可能很危险，但值得付出努力。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.15>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: journeyDetails->Its remote location suggests few immediate threats, but supplies will be key.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.16>journeyDetails-&gt;其偏远位置表明几乎没有直接威胁，但补给将是关键。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.16>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: finalDetails->While no dangers are expected, the journey itself poses risks to unprepared colonists.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.17>finalDetails-&gt;虽然预计不会有危险，但旅程本身会给毫无准备的殖民者带来风险。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.17>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: finalDetails->The site seems derelict, but caution is advised—its isolation may hide unexpected challenges.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.18>finalDetails-&gt;该网站似乎被遗弃了，但建议小心谨慎——它的孤立可能隐藏着意想不到的挑战。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.18>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: finalDetails->The area appears uninhabited, but its age may make navigation and survival difficult.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.19>finalDetails-&gt;该地区似乎无人居住，但其年代久远可能导致导航和生存变得困难。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.19>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: terminalDetails->There is a still-operational terminal containing research notes and schematics of [inventor_nameFull]'s work.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.2>terminalDetails-&gt;有一个仍在运行的终端，其中包含[inventor_nameFull]工作的研究笔记和示意图。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: finalDetails->Prepare for the worst while hoping for the best—opportunity often comes with risk.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.20>finalDetails-&gt;做好最坏的打算，同时抱最好的希望——机会往往伴随着风险。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.20>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: finalDetails->The isolation may provide safety, but also leaves little room for error if trouble arises.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.21>finalDetails-&gt;隔离可以提供安全性，但如果出现问题，也几乎没有出错的余地。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.21>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: terminalDetails->An active terminal holds critical data logs and experimental insights into generator construction.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.3>terminalDetails-&gt;活动终端保存关键数据日志和发电机构造的实验见解。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: terminalDetails->The site contains a terminal rumored to have design blueprints and energy research breakthroughs.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.4>terminalDetails-&gt;该网站包含一个据传拥有设计蓝图和能源研究突破的终端。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: terminalDetails->Ancient systems still hum faintly, offering a glimpse into [inventor_nameFull]'s ambitious prototype.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.5>terminalDetails-&gt;古老的系统仍然发出微弱的嗡嗡声，让我们可以一睹[inventor_nameFull]雄心勃勃的原型。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: terminalDetails->A damaged terminal may still hold data on the ARC prototype, but its condition is uncertain.-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.6>terminalDetails-&gt;损坏的终端可能仍保留 ARC 原型上的数据，但其状况不确定。</VQE_PrototypeARC.questDescriptionRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: potentialRewards->rare components, advanced research data, and valuable resources-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.7>potentialRewards-&gt;稀有组件、先进研究数据和宝贵资源</VQE_PrototypeARC.questDescriptionRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: potentialRewards->essential materials, generator schematics, and advanced technology insights-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.8>potentialRewards-&gt;基本材料、发电机原理图和先进技术见解</VQE_PrototypeARC.questDescriptionRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: potentialRewards->valuable knowledge, unique building materials, and rare artifacts-->
+  <VQE_PrototypeARC.questDescriptionRules.rulesStrings.9>potentialRewards-&gt;宝贵的知识、独特的建筑材料和稀有的文物</VQE_PrototypeARC.questDescriptionRules.rulesStrings.9>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: questName->The [adj] [prototypeName]-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.0>questName-&gt;[adj][prototypeName]</VQE_PrototypeARC.questNameRules.rulesStrings.0>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->unfinished-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.1>adj-&gt;未完成</VQE_PrototypeARC.questNameRules.rulesStrings.1>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->partially completed-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.10>adj-&gt;部分完成</VQE_PrototypeARC.questNameRules.rulesStrings.10>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->incomplete-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.11>adj-&gt;不完整</VQE_PrototypeARC.questNameRules.rulesStrings.11>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->early-stage-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.12>adj-&gt;早期阶段</VQE_PrototypeARC.questNameRules.rulesStrings.12>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->hidden-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.13>adj-&gt;隐藏</VQE_PrototypeARC.questNameRules.rulesStrings.13>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->prototype-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.14>prototypeName-&gt;原型</VQE_PrototypeARC.questNameRules.rulesStrings.14>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->experiment-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.15>prototypeName-&gt;实验</VQE_PrototypeARC.questNameRules.rulesStrings.15>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->design-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.16>prototypeName-&gt;设计</VQE_PrototypeARC.questNameRules.rulesStrings.16>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->project-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.17>prototypeName-&gt;项目</VQE_PrototypeARC.questNameRules.rulesStrings.17>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->power core-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.18>prototypeName-&gt;动力核心</VQE_PrototypeARC.questNameRules.rulesStrings.18>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->machine-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.19>prototypeName-&gt;机器</VQE_PrototypeARC.questNameRules.rulesStrings.19>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->abandoned-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.2>adj-&gt;已放弃</VQE_PrototypeARC.questNameRules.rulesStrings.2>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->concept-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.20>prototypeName-&gt;概念</VQE_PrototypeARC.questNameRules.rulesStrings.20>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->generator-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.21>prototypeName-&gt;发电机</VQE_PrototypeARC.questNameRules.rulesStrings.21>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->energy source-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.22>prototypeName-&gt;能源</VQE_PrototypeARC.questNameRules.rulesStrings.22>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->device-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.23>prototypeName-&gt;设备</VQE_PrototypeARC.questNameRules.rulesStrings.23>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->creation-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.24>prototypeName-&gt;创作</VQE_PrototypeARC.questNameRules.rulesStrings.24>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->artifact-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.25>prototypeName-&gt;神器</VQE_PrototypeARC.questNameRules.rulesStrings.25>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->test site-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.26>prototypeName-&gt;测试站点</VQE_PrototypeARC.questNameRules.rulesStrings.26>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: prototypeName->framework-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.27>prototypeName-&gt;框架</VQE_PrototypeARC.questNameRules.rulesStrings.27>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->experimental-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.3>adj-&gt;实验性</VQE_PrototypeARC.questNameRules.rulesStrings.3>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->ancient-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.4>adj-&gt;古代</VQE_PrototypeARC.questNameRules.rulesStrings.4>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->forgotten-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.5>adj-&gt;被遗忘</VQE_PrototypeARC.questNameRules.rulesStrings.5>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->derelict-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.6>adj-&gt;废弃</VQE_PrototypeARC.questNameRules.rulesStrings.6>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->failed-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.7>adj-&gt;失败</VQE_PrototypeARC.questNameRules.rulesStrings.7>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->unproven-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.8>adj-&gt;未经证实</VQE_PrototypeARC.questNameRules.rulesStrings.8>
+  <!--文件路径变更，已迁入原译文；原路径: 'QuestScriptDef/QuestScriptDef.xml' -> 'QuestScriptDef/Quest1.xml', 更新于2026-12-06-->
+  <!--EN: adj->mysterious-->
+  <VQE_PrototypeARC.questNameRules.rulesStrings.9>adj-&gt;神秘</VQE_PrototypeARC.questNameRules.rulesStrings.9>
+</LanguageData>

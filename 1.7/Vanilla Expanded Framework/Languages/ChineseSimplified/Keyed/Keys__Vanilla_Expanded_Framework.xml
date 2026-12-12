@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Teleport to {0}-->
+  <VEF.TeleportTo>传送至{0}</VEF.TeleportTo>
+  <!--EN: Market value range (base)-->
+  <VEF.TotalMarketValueRange>市场价值范围（基数）</VEF.TotalMarketValueRange>
+  <!--EN: Total market value range (minimum and maximum) of the objects that can be found by opening this loot box.-->
+  <VEF.TotalMarketValueRange_Desc>打开此战利品箱可以找到的物品的总市场价值范围（最小值和最大值）。</VEF.TotalMarketValueRange_Desc>
+  <!--EN: Market value range (by quality)-->
+  <VEF.TotalMarketValueRange_Quality>市场价值范围（按质量）</VEF.TotalMarketValueRange_Quality>
+  <!--EN: Total market value range (minimum and maximum) of the objects that can be found by opening this loot box. Box quality has modified the base value by a factor of {0}-->
+  <VEF.TotalMarketValueRange_Quality_Desc>打开此战利品箱可以找到的物品的总市场价值范围（最小值和最大值）。盒子质量已将基础值修改了 {0} 倍</VEF.TotalMarketValueRange_Quality_Desc>
+  <!--EN: Ammo per charge-->
+  <VEF.Weapons.Stat_Thing_MaterialPerCharge>每次充电的弹药量</VEF.Weapons.Stat_Thing_MaterialPerCharge>
+  <!--EN: The amount of {0} per charge this ability needs to be recharged.-->
+  <VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>每次充能此能力需要充能的 {0} 量。</VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>
+  <!--EN: {0} {1} per charge (total {2} charges)-->
+  <VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>每次充电 {0} {1}（总费用 {2}</VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>
+  <!--EN: Deep drill cannot be used with {0}.-->
+  <VFE_DeepDrillNo>{0}无法使用深钻井。</VFE_DeepDrillNo>
+  <!--EN: cost: {0} goodwill-->
+  <VSE.CostGoodwill>花费: {0}友好度</VSE.CostGoodwill>
+  <!--EN: Reinforcements-->
+  <VSE.Reinforcements>增援</VSE.Reinforcements>
+  <!--EN: Seeing that your forces suffered losses, {FACTION_name} has decided to reinforce their raiding force-->
+  <VSE.ReinforcementsDesc>看到你们的部队遭受损失，{FACTION_name}决定增援他们的袭击部队。</VSE.ReinforcementsDesc>
+  <!--EN: Shots fired when standing still warm-up the weapon allowing for increased firing speed. Overheating can lead to detonation.-->
+  <VWEL_ToggleHotshotDesc>站立不动时射击可以给武器预热，从而提高射击速度。 过热会导致爆炸。</VWEL_ToggleHotshotDesc>
+  <!--EN: Weapon warm-up-->
+  <VWEL_ToggleHotshotLabel>武器预热</VWEL_ToggleHotshotLabel>
+  <!--EN: Affect hidden-->
+  <VanillaFactionsExpanded.AffectHiddenFactions>隐藏影响</VanillaFactionsExpanded.AffectHiddenFactions>
+  <!--EN: All factions-->
+  <VanillaFactionsExpanded.AllFactions>所有派系</VanillaFactionsExpanded.AllFactions>
+  <!--EN: All factions including hidden-->
+  <VanillaFactionsExpanded.AllFactionsIncludingHidden>所有派系（包括隐藏派系）</VanillaFactionsExpanded.AllFactionsIncludingHidden>
+  <!--EN: Always hostile-->
+  <VanillaFactionsExpanded.AlwaysHostile>永久敌对</VanillaFactionsExpanded.AlwaysHostile>
+  <!--EN: an unknown mod-->
+  <VanillaFactionsExpanded.AnUnknownMod>一个未知Mod</VanillaFactionsExpanded.AnUnknownMod>
+  <!--EN: Equip {0} as shield-->
+  <VanillaFactionsExpanded.EquipShield>将{0}当作盾牌装备</VanillaFactionsExpanded.EquipShield>
+  <!--EN: (unusable with {0})-->
+  <VanillaFactionsExpanded.EquipWarningShieldUnusable>（{0}将无法与盾牌一同使用）</VanillaFactionsExpanded.EquipWarningShieldUnusable>
+  <!--EN: ({0} will be unusable)-->
+  <VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>（{0}将无法与此武器一同使用）</VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>
+  <!--EN: Add the faction-->
+  <VanillaFactionsExpanded.FactionButtonAdd>生成派系</VanillaFactionsExpanded.FactionButtonAdd>
+  <!--EN: Add the faction with settlements-->
+  <VanillaFactionsExpanded.FactionButtonAddFull>生成具有定居点的派系</VanillaFactionsExpanded.FactionButtonAddFull>
+  <!--EN: Cancel-->
+  <VanillaFactionsExpanded.FactionButtonCancel>撤销</VanillaFactionsExpanded.FactionButtonCancel>
+  <!--EN: Don't ask for this faction again-->
+  <VanillaFactionsExpanded.FactionButtonIgnore>不再生成这个派系</VanillaFactionsExpanded.FactionButtonIgnore>
+  <!--EN: Do nothing-->
+  <VanillaFactionsExpanded.FactionButtonSkip>忽略</VanillaFactionsExpanded.FactionButtonSkip>
+  <!--EN: Spawn-->
+  <VanillaFactionsExpanded.FactionButtonSpawn>生成</VanillaFactionsExpanded.FactionButtonSpawn>
+  <!--EN: It is marked as required, and you must add it to the game.-->
+  <VanillaFactionsExpanded.FactionDiscoveryRequired>它被标记为必需，您必须将其添加到游戏中。</VanillaFactionsExpanded.FactionDiscoveryRequired>
+  <!--EN: Failed to generate this faction. It is recommended to try again, but you can now skip adding this faction. Skipping may cause issues.-->
+  <VanillaFactionsExpanded.FactionFailedMessage>无法生成该派系。建议重试，但您现在可以跳过添加此派系。跳过可能会导致问题。</VanillaFactionsExpanded.FactionFailedMessage>
+  <!--EN: Failed to add the faction.-->
+  <VanillaFactionsExpanded.FactionMessageFailed>无法生成派系。</VanillaFactionsExpanded.FactionMessageFailed>
+  <!--EN: Failed to create a faction with settlements.-->
+  <VanillaFactionsExpanded.FactionMessageFailedFull>无法生成具有定居点的派系。</VanillaFactionsExpanded.FactionMessageFailedFull>
+  <!--EN: Added {FactionName}.-->
+  <VanillaFactionsExpanded.FactionMessageSuccess>已生成{FactionName}。</VanillaFactionsExpanded.FactionMessageSuccess>
+  <!--EN: Added {FactionName} with {Amount} settlements.-->
+  <VanillaFactionsExpanded.FactionMessageSuccessFull>已生成有{Amount}个定居点的{FactionName}。</VanillaFactionsExpanded.FactionMessageSuccessFull>
+  <!--EN: The minimum distance from player bases (recommended are {0}): {1}-->
+  <VanillaFactionsExpanded.FactionMinDistance>与玩家基地的最短距离：{1}（建议值：{0}）</VanillaFactionsExpanded.FactionMinDistance>
+  <!--EN: {REQUIRED_multiple ? It is recommended to have at least {REQUIRED} factions of {FACTION} type, but currently there's only {COUNT}. : It is recommended to enable {FACTION}.}-->
+  <VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? It is recommended to have at least {REQUIRED} 类型的 {FACTION} 派系，但目前只有 {COUNT}。 ：建议启用{FACTION}。}</VanillaFactionsExpanded.FactionRecommended>
+  <!--EN: {FACTION} cannot be disabled{REQUIRED_multiple ? , you need at least {REQUIRED} factions of that type. : .}-->
+  <VanillaFactionsExpanded.FactionRequired>{FACTION} 无法禁用该类型的{REQUIRED_multiple ? , you need at least {REQUIRED} 派系。 : .}</VanillaFactionsExpanded.FactionRequired>
+  <!--EN: Please select how to proceed:-->
+  <VanillaFactionsExpanded.FactionSelectOption>请继续选择：</VanillaFactionsExpanded.FactionSelectOption>
+  <!--EN: Settlements to spawn (recommended are {0}): {1}-->
+  <VanillaFactionsExpanded.FactionSettlementsToSpawn>生成的定居点数：{1}（建议值：{0}）</VanillaFactionsExpanded.FactionSettlementsToSpawn>
+  <!--EN: New faction: {FactionName}-->
+  <VanillaFactionsExpanded.FactionTitle>新派系：{FactionName}</VanillaFactionsExpanded.FactionTitle>
+  <!--EN: This is a hidden faction and won't show up in your faction list.-->
+  <VanillaFactionsExpanded.HiddenFactionInfo>这是一个隐藏的派系，不会出现在你的派系列表中。</VanillaFactionsExpanded.HiddenFactionInfo>
+  <!--EN: This faction is added by {ModName} and not currently present in your game.-->
+  <VanillaFactionsExpanded.ModInfo>此派系由 {ModName} 添加，目前不存在于您的游戏中。</VanillaFactionsExpanded.ModInfo>
+  <!--EN: Natural-->
+  <VanillaFactionsExpanded.NaturalGoodwill>顺其自然</VanillaFactionsExpanded.NaturalGoodwill>
+  <!--EN: This faction is marked as non-spawning and you should probably just ignore it.-->
+  <VanillaFactionsExpanded.NonSpawningFactionInfo>这个派系被标记为不生成，你也许应该忽略它。</VanillaFactionsExpanded.NonSpawningFactionInfo>
+  <!--EN: {0} to {1}-->
+  <VanillaFactionsExpanded.NumberRange>{0}至{1}</VanillaFactionsExpanded.NumberRange>
+  <!--EN: Protects-->
+  <VanillaFactionsExpanded.Protects>防护部位</VanillaFactionsExpanded.Protects>
+  <!--EN: What body parts the shield protects.-->
+  <VanillaFactionsExpanded.Protects_Desc>盾牌能对哪些身体部位起到防护作用。</VanillaFactionsExpanded.Protects_Desc>
+  <!--EN: It is marked as required by {ModName}.-->
+  <VanillaFactionsExpanded.RequiredFactionInfo>其按{ModName}的设定标记。</VanillaFactionsExpanded.RequiredFactionInfo>
+  <!--EN: Faction relation modifiers-->
+  <VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>派系关系修正</VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>
+  <!--EN: Starting-->
+  <VanillaFactionsExpanded.StartingGoodwill>开局好感度</VanillaFactionsExpanded.StartingGoodwill>
+  <!--EN: Usable with shields-->
+  <VanillaFactionsExpanded.UsableWithShield>可与盾牌一同装备</VanillaFactionsExpanded.UsableWithShield>
+  <!--EN: Whether or not this weapon can be used if the character also has a shield equipped.-->
+  <VanillaFactionsExpanded.UsableWithShield_Desc>在角色装备盾牌时，该武器是否可以使用。</VanillaFactionsExpanded.UsableWithShield_Desc>
+  <!--翻译内容: 'Weeds: {PLANTDEF_labelPlural}',新增于2026-12-06-->
+  <!--EN: Weeds: {PLANTDEF_labelPlural}-->
+  <VEF_LetterLabelWeeds>杂草：{PLANTDEF_labelPlural}</VEF_LetterLabelWeeds>
+  <!--翻译内容: 'Weeds have spread across your {PLANTDEF_labelPlural}, as well as other nearby blooming flowers, greatly affecting their beauty.\n\nYou can order your colonists to remove the weeds, though it is a time consuming process.',新增于2026-12-06-->
+  <!--EN: Weeds have spread across your {PLANTDEF_labelPlural}, as well as other nearby blooming flowers, greatly affecting their beauty.\n\nYou can order your colonists to remove the weeds, though it is a time consuming process.-->
+  <VEF_LetterWeeds>杂草已蔓延至你的{PLANTDEF_labelPlural}以及附近其他盛开的花卉上，严重影响了它们的美观度。\n\n你可以指派殖民者清除杂草，不过这会相当耗时。</VEF_LetterWeeds>
+  <!--翻译内容: 'Age beauty modifier',新增于2026-12-06-->
+  <!--EN: Age beauty modifier-->
+  <VPE_AgeBeautyModifier>株龄美观度修正</VPE_AgeBeautyModifier>
+  <!--翻译内容: 'The beauty of this plant will increase by this amount for every year it is kept alive, up to a maximum of +{0}.',新增于2026-12-06-->
+  <!--EN: The beauty of this plant will increase by this amount for every year it is kept alive, up to a maximum of +{0}.-->
+  <VPE_AgeBeautyModifier_Desc>这株植物每存活一年，其美观度就会增加此数值，最高可达 +{0}。</VPE_AgeBeautyModifier_Desc>
+  <!--翻译内容: 'Beauty by age: +{0}',新增于2026-12-06-->
+  <!--EN: Beauty by age: +{0}-->
+  <VPE_BeautyByAge>随年龄增加美观度：+{0}</VPE_BeautyByAge>
+  <!--翻译内容: 'Beauty by blooming: x{0}',新增于2026-12-06-->
+  <!--EN: Beauty by blooming: x{0}-->
+  <VPE_BeautyByBloming>盛开美观度倍率：x{0}</VPE_BeautyByBloming>
+  <!--翻译内容: 'Leafless beauty: {0}',新增于2026-12-06-->
+  <!--EN: Leafless beauty: {0}-->
+  <VPE_BeautyByLeafless>落叶期美观度：{0}</VPE_BeautyByLeafless>
+  <!--翻译内容: 'Beauty because of weeds: {0}',新增于2026-12-06-->
+  <!--EN: Beauty because of weeds: {0}-->
+  <VPE_BeautyByWeeds>杂草导致的美观度：{0}</VPE_BeautyByWeeds>
+  <!--翻译内容: 'Bloom beauty modifier',新增于2026-12-06-->
+  <!--EN: Bloom beauty modifier-->
+  <VPE_BloomBeautyModifier>盛开美观度修正</VPE_BloomBeautyModifier>
+  <!--翻译内容: 'The beauty of this plant will be multiplied by this amount when in its blooming stage.',新增于2026-12-06-->
+  <!--EN: The beauty of this plant will be multiplied by this amount when in its blooming stage.-->
+  <VPE_BloomBeautyModifier_Desc>该植物处于盛开期时，其美观度将乘以此倍率。</VPE_BloomBeautyModifier_Desc>
+  <!--翻译内容: 'Maximum bloom temperature',新增于2026-12-06-->
+  <!--EN: Maximum bloom temperature-->
+  <VPE_BloomTemperatureMax>最高盛开温度</VPE_BloomTemperatureMax>
+  <!--翻译内容: 'The maximum temperature the plant will need to be below to enter a blooming stage.\n\n{0}',新增于2026-12-06-->
+  <!--EN: The maximum temperature the plant will need to be below to enter a blooming stage.\n\n{0}-->
+  <VPE_BloomTemperatureMax_Desc>该植物进入盛开期所需低于的最高温度。\n\n{0}</VPE_BloomTemperatureMax_Desc>
+  <!--翻译内容: 'Minimum bloom temperature',新增于2026-12-06-->
+  <!--EN: Minimum bloom temperature-->
+  <VPE_BloomTemperatureMin>最低盛开温度</VPE_BloomTemperatureMin>
+  <!--翻译内容: 'The minimum temperature the plant will need to enter a blooming stage.\n\n{0}',新增于2026-12-06-->
+  <!--EN: The minimum temperature the plant will need to enter a blooming stage.\n\n{0}-->
+  <VPE_BloomTemperatureMin_Desc>该植物进入盛开期所需高于的最低温度。\n\n{0}</VPE_BloomTemperatureMin_Desc>
+  <!--翻译内容: 'Blooming period',新增于2026-12-06-->
+  <!--EN: Blooming period-->
+  <VPE_BloomingPeriod>盛开期</VPE_BloomingPeriod>
+  <!--翻译内容: 'This flower will enter a blooming stage in this period, or the equivalent in days of the year in permanent summer / winter.',新增于2026-12-06-->
+  <!--EN: This flower will enter a blooming stage in this period, or the equivalent in days of the year in permanent summer / winter.-->
+  <VPE_BloomingPeriod_Desc>该花卉将在此期间进入盛开期；若处于永久夏季或永久冬季，则按一年中的对应天数计算。</VPE_BloomingPeriod_Desc>
+  <!--翻译内容: 'If the blooming stops due to low temperature, this flower can enter a blooming stage again if the conditions improve.',新增于2026-12-06-->
+  <!--EN: If the blooming stops due to low temperature, this flower can enter a blooming stage again if the conditions improve.-->
+  <VPE_CanBloom>如果因低温而停止盛开，待条件改善后，该花卉仍可再次进入盛开期。</VPE_CanBloom>
+  <!--翻译内容: 'Cancel extraction',新增于2026-12-06-->
+  <!--EN: Cancel extraction-->
+  <VPE_CancelExtractFlower>取消采集</VPE_CancelExtractFlower>
+  <!--翻译内容: 'Cancel extracting this flower.',新增于2026-12-06-->
+  <!--EN: Cancel extracting this flower.-->
+  <VPE_CancelExtractFlower_Desc>取消采集这株花卉。</VPE_CancelExtractFlower_Desc>
+  <!--翻译内容: 'Cancel weed removal',新增于2026-12-06-->
+  <!--EN: Cancel weed removal-->
+  <VPE_CancelWeedRemoval>取消除草</VPE_CancelWeedRemoval>
+  <!--翻译内容: 'Cancel removing the weeds from this flower.',新增于2026-12-06-->
+  <!--EN: Cancel removing the weeds from this flower.-->
+  <VPE_CancelWeedRemoval_Desc>取消清除这株花卉上的杂草。</VPE_CancelWeedRemoval_Desc>
+  <!--翻译内容: 'If the blooming stops due to low temperature, this flower won't be able to bloom again until next year!',新增于2026-12-06-->
+  <!--EN: If the blooming stops due to low temperature, this flower won't be able to bloom again until next year!-->
+  <VPE_CantBloom>如果因低温而停止盛开，该花卉直到明年才能再次盛开！</VPE_CantBloom>
+  <!--翻译内容: 'Deadly cold temperature',新增于2026-12-06-->
+  <!--EN: Deadly cold temperature-->
+  <VPE_DeadlyColdTemperature>致死低温</VPE_DeadlyColdTemperature>
+  <!--翻译内容: 'Below this temperature, the plant will start dying.',新增于2026-12-06-->
+  <!--EN: Below this temperature, the plant will start dying.-->
+  <VPE_DeadlyColdTemperature_Desc>低于此温度时，该植物将开始枯死。</VPE_DeadlyColdTemperature_Desc>
+  <!--翻译内容: 'Extract flower',新增于2026-12-06-->
+  <!--EN: Extract flower-->
+  <VPE_ExtractFlower>采集花卉</VPE_ExtractFlower>
+  <!--翻译内容: 'Extract this flower while keeping it alive, so that it can be replanted elsewhere.',新增于2026-12-06-->
+  <!--EN: Extract this flower while keeping it alive, so that it can be replanted elsewhere.-->
+  <VPE_ExtractFlower_Desc>在保持存活的情况下挖取这株花卉，以便移栽到其他地方。</VPE_ExtractFlower_Desc>
+  <!--翻译内容: 'Flower is blooming',新增于2026-12-06-->
+  <!--EN: Flower is blooming-->
+  <VPE_FlowerIsBlooming>花卉正在盛开</VPE_FlowerIsBlooming>
+  <!--翻译内容: 'Leafless beauty',新增于2026-12-06-->
+  <!--EN: Leafless beauty-->
+  <VPE_LeaflessBeauty>落叶期美观度</VPE_LeaflessBeauty>
+  <!--翻译内容: 'Blooming flowers are pretty ugly when leafless due to cold. They won't die just for being leafless, but their beauty will be greatly affected.',新增于2026-12-06-->
+  <!--EN: Blooming flowers are pretty ugly when leafless due to cold. They won't die just for being leafless, but their beauty will be greatly affected.-->
+  <VPE_LeaflessBeauty_Desc>盛开的花卉因寒冷落叶后会变得相当难看。仅是落叶并不会导致它们死亡，但其美观度会受到极大影响。</VPE_LeaflessBeauty_Desc>
+  <!--翻译内容: 'Extracted flower will die in {time} unless replanted.',新增于2026-12-06-->
+  <!--EN: Extracted flower will die in {time} unless replanted.-->
+  <VPE_MinifiedFlowerWillDieIn>如果不重新栽种，挖取的花卉将在 {time} 后枯死。</VPE_MinifiedFlowerWillDieIn>
+  <!--翻译内容: 'Plant must be fully grown before you can add age to it',新增于2026-12-06-->
+  <!--EN: Plant must be fully grown before you can add age to it-->
+  <VPE_MustBeGrown>植物必须完全成熟后才能增加株龄</VPE_MustBeGrown>
+  <!--翻译内容: 'Age: {0}',新增于2026-12-06-->
+  <!--EN: Age: {0}-->
+  <VPE_RealAge>年龄：{0}</VPE_RealAge>
+  <!--翻译内容: 'Remove weeds',新增于2026-12-06-->
+  <!--EN: Remove weeds-->
+  <VPE_RemoveWeeds>清除杂草</VPE_RemoveWeeds>
+  <!--翻译内容: 'Remove the weeds that are negatively impacting this flower's beauty.',新增于2026-12-06-->
+  <!--EN: Remove the weeds that are negatively impacting this flower's beauty.-->
+  <VPE_RemoveWeeds_Desc>清除正在降低这株花卉美观度的杂草。</VPE_RemoveWeeds_Desc>
+  <!--翻译内容: 'Replant',新增于2026-12-06-->
+  <!--EN: Replant-->
+  <VPE_ReplantFlower>重新种植</VPE_ReplantFlower>
+  <!--翻译内容: 'The flower is currently packaged up for storage and transport. Use this command to replant it in the new location.',新增于2026-12-06-->
+  <!--EN: The flower is currently packaged up for storage and transport. Use this command to replant it in the new location.-->
+  <VPE_ReplantFlower_Desc>这株花卉目前已被打包以便储存和运输。使用此指令可将其移栽到新位置。</VPE_ReplantFlower_Desc>
+  <!--翻译内容: 'Temperature too high for blooming',新增于2026-12-06-->
+  <!--EN: Temperature too high for blooming-->
+  <VPE_TempTooHighForBlooming>温度过高，无法盛开</VPE_TempTooHighForBlooming>
+  <!--翻译内容: 'Temperature too low for blooming',新增于2026-12-06-->
+  <!--EN: Temperature too low for blooming-->
+  <VPE_TempTooLowForBlooming>温度过低，无法盛开</VPE_TempTooLowForBlooming>
+</LanguageData>

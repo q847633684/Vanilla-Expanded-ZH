@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A hopper-like storage structure meant to input astrofuel into the network, filling up connected tanks.-->
+  <VGE_AstrofuelDrain.description>一种漏斗状存储结构，用于向管网注入星际燃料，为相连的储罐充能。</VGE_AstrofuelDrain.description>
+  <!--EN: astrofuel drain-->
+  <VGE_AstrofuelDrain.label>星际燃料注入口</VGE_AstrofuelDrain.label>
+  <!--EN: Produces power by consuming astrofuel. Marginally more efficient than chemfuel generators.-->
+  <VGE_AstrofuelGenerator.description>通过消耗星际燃料来发电。效率略高于化合燃料发电机。</VGE_AstrofuelGenerator.description>
+  <!--EN: astrofuel generator-->
+  <VGE_AstrofuelGenerator.label>星际燃料发电机</VGE_AstrofuelGenerator.label>
+  <!--EN: A large pipe for transporting high-grade astrofuel around. Unlike other pipes, it’s big, bulky and acts as cover.-->
+  <VGE_AstrofuelPipe.description>用于输送高级星际燃料的大型管道。与其他管道不同，它体积庞大厚重，可充当掩体。</VGE_AstrofuelPipe.description>
+  <!--EN: astrofuel pipe-->
+  <VGE_AstrofuelPipe.label>星际燃料管道</VGE_AstrofuelPipe.label>
+  <!--EN: A specialized structure that refines chemfuel into high-grade astrofuel. It must be connected to the astrofuel pipe network and linked to at least one astrofuel tank to operate. Once connected, it automatically converts inserted chemfuel into astrofuel for use in engines and systems.-->
+  <VGE_AstrofuelSynthesizer.description>一种将化合燃料精炼为高级星际燃料的专用设施。必须接入星际燃料管网并连接至少一个星际燃料罐才能运作。连接后会自动将放入的化合燃料转化为可供引擎与系统使用的星际燃料。</VGE_AstrofuelSynthesizer.description>
+  <!--EN: astrofuel synthesizer-->
+  <VGE_AstrofuelSynthesizer.label>星际燃料合成器</VGE_AstrofuelSynthesizer.label>
+  <!--EN: A hopper-like storage device meant to hold dispensed astrofuel for use later.-->
+  <VGE_AstrofuelTap.description>一种漏斗状存储装置，用于暂存排出的星际燃料以备后续使用。</VGE_AstrofuelTap.description>
+  <!--EN: astrofuel tap-->
+  <VGE_AstrofuelTap.label>星际燃料阀</VGE_AstrofuelTap.label>
+  <!--EN: Switches astrofuel flow on and off.-->
+  <VGE_AstrofuelValve.description>控制星际燃料流通的开关。</VGE_AstrofuelValve.description>
+  <!--EN: astrofuel valve-->
+  <VGE_AstrofuelValve.label>星际燃料阀门</VGE_AstrofuelValve.label>
+  <!--EN: A gravtech unit that enhances the precision and stability of astrofuel refinement. When placed next to an astrofuel synthesizer, it enables perfect 1:1 conversion from chemfuel to astrofuel, though the process takes twice as long.-->
+  <VGE_Astropurifier.description>一台能提升星际燃料精炼精度与稳定性的逆重科技设备。放置在星际燃料合成器旁时，可实现化合燃料到星际燃料的完美 1:1 转化，但耗时将翻倍。</VGE_Astropurifier.description>
+  <!--EN: astropurifier-->
+  <VGE_Astropurifier.label>星燃净化器</VGE_Astropurifier.label>
+  <!--EN: A monumental astrofuel storage tank that supplies fuel for thrusters on a gravship.-->
+  <VGE_GiantAstrofuelTank.description>一座宏伟的星际燃料储罐，为重力舰上的推进器供应燃料。</VGE_GiantAstrofuelTank.description>
+  <!--EN: giant astrofuel tank-->
+  <VGE_GiantAstrofuelTank.label>巨型星际燃料罐</VGE_GiantAstrofuelTank.label>
+  <!--EN: A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to four giant thrusters.-->
+  <VGE_GiantThruster.description>一台采用先进合金与超高密度真空石装甲打造的巨型加固星际燃料推进器，可大幅提升逆重飞船的航程与最大规模。推进器后方需要无大型建筑和逆重飞船下部结构阻挡的开阔空间。\n\n需要从轨道小行星获取的真空石块。\n\n一艘逆重飞船最多可搭载四台巨型推进器。</VGE_GiantThruster.description>
+  <!--EN: giant thruster-->
+  <VGE_GiantThruster.label>巨型推进器</VGE_GiantThruster.label>
+  <!--EN: A hidden, reinforced tube for transporting high-grade astrofuel around. While it’s not visible, it is much more expensive to construct.-->
+  <VGE_HiddenAstrofuelPipe.description>用于输送高级星际燃料的隐蔽式加固管道。虽然外观不可见，但建造成本高得多。</VGE_HiddenAstrofuelPipe.description>
+  <!--EN: hidden astrofuel pipe-->
+  <VGE_HiddenAstrofuelPipe.label>隐蔽式星际燃料管道</VGE_HiddenAstrofuelPipe.label>
+  <!--EN: Produces a large amount of power by consuming astrofuel. Much more efficient than chemfuel generators.-->
+  <VGE_IndustrialAstrofuelGenerator.description>通过消耗星际燃料产生大量电力，效率远高于化合燃料发电机。</VGE_IndustrialAstrofuelGenerator.description>
+  <!--EN: industrial astrofuel generator-->
+  <VGE_IndustrialAstrofuelGenerator.label>工业星际燃料发电机</VGE_IndustrialAstrofuelGenerator.label>
+</LanguageData>

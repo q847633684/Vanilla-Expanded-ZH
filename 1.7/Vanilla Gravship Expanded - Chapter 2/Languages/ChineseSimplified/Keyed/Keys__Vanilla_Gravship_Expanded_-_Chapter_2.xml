@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the {0}.-->
+  <VGE_AncientSignalJammerBlockedGeneric>无法发射：远古信号干扰器正在阻止发射。找到并摧毁它才能发射{0}。</VGE_AncientSignalJammerBlockedGeneric>
+  <!--EN: Active signal jammer prevents communication.-->
+  <VGE_AncientSignalJammerCommsBlocked>运行中的信号干扰器阻止了通讯。</VGE_AncientSignalJammerCommsBlocked>
+  <!--EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to initiate launching sequence.-->
+  <VGE_AncientSignalJammerLaunchBlocked>无法发射：远古信号干扰器正在阻止发射。找到并摧毁它才能启动发射程序。</VGE_AncientSignalJammerLaunchBlocked>
+  <!--EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the shuttle.-->
+  <VGE_AncientSignalJammerShuttleBlocked>无法发射：远古信号干扰器正在阻止发射。找到并摧毁它才能发射穿梭机。</VGE_AncientSignalJammerShuttleBlocked>
+  <!--EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the warpod.-->
+  <VGE_AncientSignalJammerWarpodBlocked>无法发射：远古信号干扰器正在阻止发射。找到并摧毁它才能发射战舱。</VGE_AncientSignalJammerWarpodBlocked>
+  <!--EN: Call {0} (tribute demand)-->
+  <VGE_CallSalvagerStation>呼叫{0}（索要贡金）</VGE_CallSalvagerStation>
+  <!--EN: {0}, the captain of {1} is ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.-->
+  <VGE_CallSalvagerStationDialog>{1}的船长{0}已准备好接收你缴纳的 {2} 白银贡金。他们承诺只要付钱就饶你一命。</VGE_CallSalvagerStationDialog>
+  <!--EN: If this is on, {BUILDING_definite} will automatically be replaced after it's used.-->
+  <VGE_CommandAutoRebuild_EscapePod>若开启此选项，{BUILDING_definite}在使用后将自动重建。</VGE_CommandAutoRebuild_EscapePod>
+  <!--EN: Destabilizes in: {0}-->
+  <VGE_DestabilizesIn>失稳倒计时：{0}</VGE_DestabilizesIn>
+  <!--EN: Cannot land here: destination is being jammed by an enemy signal jammer.-->
+  <VGE_DestinationJammed>无法在此着陆：目的地正受到敌方信号干扰器的干扰。</VGE_DestinationJammed>
+  <!--EN: Unable to launch drop pods as the destination is protected by a signal jammer.-->
+  <VGE_DestinationJammedDropPod>无法发射空投舱，因为目的地受到信号干扰器的保护。</VGE_DestinationJammedDropPod>
+  <!--EN: Unable to launch war pods as the destination is protected by a signal jammer.-->
+  <VGE_DestinationJammedWarpod>无法发射战舱，因为目的地受到信号干扰器的保护。</VGE_DestinationJammedWarpod>
+  <!--EN: another generator is active-->
+  <VGE_EmergencyGenerator_AnotherActive>另一台发电机正在运行</VGE_EmergencyGenerator_AnotherActive>
+  <!--EN: inactive-->
+  <VGE_EmergencyGenerator_Inactive>未激活</VGE_EmergencyGenerator_Inactive>
+  <!--EN: must be connected to a grav engine-->
+  <VGE_EmergencyGenerator_MustBeConnectedToGravEngine>必须连接到重力引擎</VGE_EmergencyGenerator_MustBeConnectedToGravEngine>
+  <!--EN: must be fully maintained-->
+  <VGE_EmergencyGenerator_MustBeFullyMaintained>必须处于完全维护状态</VGE_EmergencyGenerator_MustBeFullyMaintained>
+  <!--EN: remaining power output: {0} Wd ({1})-->
+  <VGE_EmergencyGenerator_RemainingPowerOutput>剩余电量输出：{0} 瓦日（{1}）</VGE_EmergencyGenerator_RemainingPowerOutput>
+  <!--EN: Can't launch: locked remotely by a salvager station.-->
+  <VGE_EngineLockedRemotely>无法发射：已被拾荒者空间站远程锁定。</VGE_EngineLockedRemotely>
+  <!--EN: Doesn't work: locked remotely-->
+  <VGE_EngineLockedRemotelyInspect>无法运作：已被远程锁定</VGE_EngineLockedRemotelyInspect>
+  <!--EN: Cancel Evacuation-->
+  <VGE_EscapePod_CancelEvacuation>取消撤离</VGE_EscapePod_CancelEvacuation>
+  <!--EN: Enter escape pod-->
+  <VGE_EscapePod_Enter>进入逃生舱</VGE_EscapePod_Enter>
+  <!--EN: Evacuate Gravship-->
+  <VGE_EscapePod_Evacuation>撤离重力舰</VGE_EscapePod_Evacuation>
+  <!--EN: Are you sure you want to issue an evacuation?\n\nEvery colonist who's able to do so will immediately stop doing what they are doing and attempt to find an escape pod to use. If they're unable to immediately find an escape pod, they'll keep trying to find one unless they're drafted or an evacuation is stopped.\n\nIf you decide to cancel the evacuation your colonists will attempt to return to anything they may have been working on at the time (if that's possible).-->
+  <VGE_EscapePod_EvacuationConfirmation>你确定要下达撤离指令吗？\n\n所有能够行动的殖民者都会立即停止手头的工作，并尝试寻找可用的逃生舱。如果暂时找不到逃生舱，他们会持续寻找，直到被征召或撤离指令被取消为止。\n\n如果你决定取消撤离，殖民者会尝试返回之前正在进行的工作（如果条件允许）。</VGE_EscapePod_EvacuationConfirmation>
+  <!--EN: Initiates a gravship-wide evacuation protocol. All colonists will immediately seek out and board the closest available escape pod. The evacuation process plays a ship-wide siren until all pods have launched. If there is not enough escape pods, some colonists may fail to evacuate.-->
+  <VGE_EscapePod_EvacuationDesc>启动全舰撤离协议。所有殖民者将立即寻找并登上最近的可用逃生舱。撤离期间将拉响全舰警报，直至所有逃生舱发射完毕。如果逃生舱数量不足，部分殖民者可能无法成功撤离。</VGE_EscapePod_EvacuationDesc>
+  <!--EN: Place {PAWN} in escape pod-->
+  <VGE_EscapePod_InsertCarriedPawn>将{PAWN}放入逃生舱</VGE_EscapePod_InsertCarriedPawn>
+  <!--EN: Carry to escape pod-->
+  <VGE_EscapePod_InsertPawn>搬运至逃生舱</VGE_EscapePod_InsertPawn>
+  <!--EN: Escape pod is already occupied-->
+  <VGE_EscapePod_Occupied>逃生舱已被占用</VGE_EscapePod_Occupied>
+  <!--EN: Fire {0}-->
+  <VGE_FireBombardmentTargeter>发射{0}</VGE_FireBombardmentTargeter>
+  <!--EN: Fire {0} at target location. The gravship bombardment targeter will enter a brief cooldown period before it can be used to fire again.-->
+  <VGE_FireBombardmentTargeterDesc>向目标位置发射{0}。重力舰轰击瞄准仪随后将进入短暂冷却，之后才能再次开火。</VGE_FireBombardmentTargeterDesc>
+  <!--EN: charged thrusters-->
+  <VGE_FuelTab_ChargedThrusters>充能推进器</VGE_FuelTab_ChargedThrusters>
+  <!--EN: electric thrusters-->
+  <VGE_FuelTab_ElectricThrusters>电动推进器</VGE_FuelTab_ElectricThrusters>
+  <!--EN: Generate empty orbit-->
+  <VGE_GenerateEmptyOrbit>生成空旷轨道</VGE_GenerateEmptyOrbit>
+  <!--EN: Open up an empty orbital map to build prefabs for export on.-->
+  <VGE_GenerateEmptyOrbitDesc>打开一张空旷的轨道地图，用于建造并导出预制件。</VGE_GenerateEmptyOrbitDesc>
+  <!--EN: Gravdata obtained will be lost unless you select a gravtech research project.-->
+  <VGE_GravdataWillBeLostWarning>除非选择一个重力科技研究项目，否则获取的重力数据将会丢失。</VGE_GravdataWillBeLostWarning>
+  <!--EN: Gravjumper attacks-->
+  <VGE_GravjumperAttacks>重力跃迁艇来袭</VGE_GravjumperAttacks>
+  <!--EN: Despite your attempts to shake off the pursuit, the enemy gravjumper {0} has successfully tracked your new landing coordinates. It has arrived in orbit and is immediately engaging your gravship. Prepare for immediate combat.\n\nYour vessel will be under continuous fire from the gravjumper’s weapons. To survive, you must destroy the enemy gravjumper engine, as well as eliminate all of the gravjumper’s artillery turrets.\n\nYou can fight back using your gravship's artillery, shield generators, and point defenses to withstand the bombardment. Alternatively, send a shuttle or drop pods to the enemy location to board the gravjumper and destroy it from the inside. If you cannot defend yourself, you must attempt to escape its range immediately.-->
+  <VGE_GravjumperAttacksDesc>尽管你试图甩掉追兵，敌方重力跃迁艇{0}还是成功追踪到了你的新着陆坐标。它已抵达轨道并立即向你的重力舰开火。准备立即迎战。\n\n你的舰船将持续遭受敌方重力跃迁艇的火力打击。为了生存，你必须摧毁敌方的重力跃迁引擎，并消灭其所有火炮炮塔。\n\n你可以使用己方重力舰的火炮、护盾发生器和近防系统抵御轰击并予以反击；或者派遣穿梭机或空投舱前往敌方位置，登舰从内部将其摧毁。如果无力自卫，你必须尽快撤离其射程。</VGE_GravjumperAttacksDesc>
+  <!--EN: Gravjumper defeated-->
+  <VGE_GravjumperDefeated>已击败重力跃迁艇</VGE_GravjumperDefeated>
+  <!--EN: Enemy gravjumper threat has been defeated, but the area still offers valuable loot. You can salvage the wreck of the gravjumper to gain some valuable resources.-->
+  <VGE_GravjumperDefeatedDesc>敌方重力跃迁艇的威胁已被解除，但该区域仍有丰厚的战利品。你可以拆解搜刮重力跃迁艇的残骸以获取宝贵资源。</VGE_GravjumperDefeatedDesc>
+  <!--EN: {0} has launched and will land in your local area imminently.-->
+  <VGE_GravjumperLaunched>{0}已起飞，即将降落在你所在的区域。</VGE_GravjumperLaunched>
+  <!--EN: Gravship attacks-->
+  <VGE_GravshipAttacks>重力舰来袭</VGE_GravshipAttacks>
+  <!--EN: Despite your attempts to shake off the pursuit, the enemy gravship {0} has successfully tracked your new landing coordinates. It has arrived in orbit and is immediately engaging your gravship. Prepare for immediate combat.\n\nYour vessel will be under continuous fire from the gravship’s weapons. To survive, you must destroy the enemy gravship engine, as well as eliminate all of the gravship’s artillery turrets.\n\nYou can fight back using your gravship's artillery, shield generators, and point defenses to withstand the bombardment. Alternatively, send a shuttle or drop pods to the enemy location to board the gravjumper and destroy it from the inside. If you cannot defend yourself, you must attempt to escape its range immediately.-->
+  <VGE_GravshipAttacksDesc>尽管你试图甩掉追兵，敌方重力舰{0}还是成功追踪到了你的新着陆坐标。它已抵达轨道并立即向你的重力舰开火。准备立即迎战。\n\n你的舰船将持续遭受敌方重力舰的火力打击。为了生存，你必须摧毁敌方的重力舰引擎，并消灭其所有火炮炮塔。\n\n你可以使用己方重力舰的火炮、护盾发生器和近防系统抵御轰击并予以反击；或者派遣穿梭机或空投舱前往敌方位置，登舰从内部将其摧毁。如果无力自卫，你必须尽快撤离其射程。</VGE_GravshipAttacksDesc>
+  <!--EN: Gravship engine ready!-->
+  <VGE_GravshipEngineReady>重力舰引擎已就绪！</VGE_GravshipEngineReady>
+  <!--EN: Your gravship engine is off-cooldown. You can now perform a gravship launch.-->
+  <VGE_GravshipEngineReadyDesc>你的重力舰引擎已完成冷却。现在可以执行重力舰发射了。</VGE_GravshipEngineReadyDesc>
+  <!--EN: your gravship-->
+  <VGE_GravshipGeneric>你的重力舰</VGE_GravshipGeneric>
+  <!--EN: Gravcore detected: Gravship graveyard-->
+  <VGE_GravshipGraveyardLetterLabel>探测到重力核心：重力舰坟场</VGE_GravshipGraveyardLetterLabel>
+  <!--EN: You have detected the distinct energy signature of a gravcore emanating from a massive field of debris: a gravship graveyard. You know that when you arrive, your navigation systems will be locked. An ancient signal jammer is active within the debris field, preventing your gravship from initiating the launch. You must navigate through the field of unstable ancient gravmines, locate the source of the jamming, and neutralize it to escape.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.-->
+  <VGE_GravshipGraveyardLetterText>你从一片庞大的残骸带——重力舰坟场中探测到了独特的重力核心能量信号。你很清楚，一旦抵达那里，你的导航系统就会被锁定。残骸带中有一台远古信号干扰器正在运行，会阻止你的重力舰启动发射程序。你必须穿越布满不稳定远古重力地雷的区域，找到干扰源并将其摧毁，才能顺利脱身。\n\n务必小心，轨道地点极其危险。请为殖民者装备真空服，并提前规划好返程路线，因为在轨道上长期生存非常困难。</VGE_GravshipGraveyardLetterText>
+  <!--EN: Hack enemy warcomputer to retrieve gravdata-->
+  <VGE_HackWarcomputer>骇入敌方战争主机以获取重力数据</VGE_HackWarcomputer>
+  <!--EN: Incoming gravship-->
+  <VGE_IncomingEnemyGravship>重力舰接近中</VGE_IncomingEnemyGravship>
+  <!--EN: An enemy gravship is approaching fast.\n\nTime until arrival: {0}\n\nYou will not be able to escape before it arrives. Prepare for them to fire a volley at you and escape as soon as you can.-->
+  <VGE_IncomingEnemyGravshipDesc>一艘敌方重力舰正在高速逼近。\n\n抵达剩余时间：{0}\n\n你在它抵达前将无法撤离。准备好承受他们的一轮齐射，然后尽快撤离。</VGE_IncomingEnemyGravshipDesc>
+  <!--EN: Gravcore detected: Infested installation-->
+  <VGE_InfestedInstallationLetterLabel>探测到重力核心：虫蚀设施</VGE_InfestedInstallationLetterLabel>
+  <!--EN: You have detected the energy signature of a gravcore. The signal is coming from an abandoned orbital station infested with exoinsectoids. Scans reveal numerous hives on board. You must navigate the infested ruins, defeat the exoinsectoid defenders, and destroy the infested gravlock tether which will continue spawning new exoinsectoids throughout the platform. Once destroyed, you will be able to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.-->
+  <VGE_InfestedInstallationLetterText>你探测到了重力核心的能量信号。该信号来自一座被外空虫族占据的废弃轨道空间站。扫描显示站内存在大量虫巢。你必须深入虫蚀废墟，击败外空虫族守卫，并摧毁不断在平台各处生成新外空虫族的虫蚀重力锚索。将其摧毁后，你便能取得重力核心。\n\n务必小心，轨道地点极其危险。请为殖民者装备真空服，并提前规划好返程路线，因为在轨道上长期生存非常困难。</VGE_InfestedInstallationLetterText>
+  <!--EN: Your signal jammer scrambled the signal lock, giving you an additional {0} days before the warplatform finds you.-->
+  <VGE_JammerScrambledCluster>你的信号干扰器扰乱了信号锁定，在战争平台发现你之前为你额外争取了 {0} 天时间。</VGE_JammerScrambledCluster>
+  <!--EN: Your signal jammer scrambled their scanning process, giving you an additional 24 hours before {0} engages.-->
+  <VGE_JammerScrambledGravjumper>你的信号干扰器扰乱了对方的扫描程序，在{0}发动进攻前为你额外争取了 24 小时。</VGE_JammerScrambledGravjumper>
+  <!--EN: Your signal jammer scrambled their scanning process, giving you an additional 24 hours before {0} engages.-->
+  <VGE_JammerScrambledGravship>你的信号干扰器扰乱了对方的扫描程序，在{0}发动进攻前为你额外争取了 24 小时。</VGE_JammerScrambledGravship>
+  <!--EN: Your signal jammer scrambled salvager’s station targeting systems, giving you additional 6 hours to decide whether to pay the tribute or fight.-->
+  <VGE_JammerScrambledSalvager>你的信号干扰器扰乱了拾荒者空间站的瞄准系统，为你额外争取了 6 小时来决定是缴纳贡金还是开战。</VGE_JammerScrambledSalvager>
+  <!--EN: Your signal jammer scrambled the signal lock, giving you an additional {0} hours before the warplatform finds you.-->
+  <VGE_JammerScrambledSignal>你的信号干扰器扰乱了信号锁定，在战争平台发现你之前为你额外争取了 {0} 小时。</VGE_JammerScrambledSignal>
+  <!--EN: Launch warpod-->
+  <VGE_LaunchWarpod>发射战舱</VGE_LaunchWarpod>
+  <!--EN: Launch this sub-orbital warpod towards a precise target destination.-->
+  <VGE_LaunchWarpodDesc>将此亚轨道战舱精准发射至目标地点。</VGE_LaunchWarpodDesc>
+  <!--EN: Select a turret to link with. This targeting console will be used to operate that turret.-->
+  <VGE_LinkWithTurretConsoleDesc>选择一座炮塔进行连接。此瞄准控制台将用于操控该炮塔。</VGE_LinkWithTurretConsoleDesc>
+  <!--EN: Select a turret to link with. This orbital targeter will be used to operate that turret.-->
+  <VGE_LinkWithTurretTargeterDesc>选择一座炮塔进行连接。此轨道瞄准仪将用于操控该炮塔。</VGE_LinkWithTurretTargeterDesc>
+  <!--EN: Location destabilizing-->
+  <VGE_LocationDestabilizing>地点正在失稳</VGE_LocationDestabilizing>
+  <!--EN: An orbital location you're currently on is destabilizing. Soon it will collapse completely, and anything on it, including your colonists, will be gone.\n\nTime remaining: {0}\n\nEnsure you evacuate before the location burns up in atmosphere.-->
+  <VGE_LocationDestabilizingDesc>你当前所处的轨道地点正在失稳。很快它就会彻底解体，上面的一切——包括你的殖民者——都将不复存在。\n\n剩余时间：{0}\n\n请务必在该地点坠入大气层烧毁前完成撤离。</VGE_LocationDestabilizingDesc>
+  <!--EN: Must be placed in space.-->
+  <VGE_MustBePlacedInSpace>必须放置在太空中。</VGE_MustBePlacedInSpace>
+  <!--EN: Can’t place subcreep outside of the radius of exo hives or subcreepers.-->
+  <VGE_NeedsHiveOrSubcreeper>无法在外空虫巢或虫毯蔓生体的范围之外放置虫巢蔓毯。</VGE_NeedsHiveOrSubcreeper>
+  <!--EN: Can't fire: Needs a linked targeting terminal.-->
+  <VGE_NeedsLinkedTargetingTerminal>无法开火：需要连接至瞄准终端。</VGE_NeedsLinkedTargetingTerminal>
+  <!--EN: No gravship armaments present. Consider building point defense turrets and shield generators, as well as gravship artillery.-->
+  <VGE_NoArmamentsPresent>未配备重力舰武器装备。建议建造近防炮塔、护盾发生器以及重力舰火炮。</VGE_NoArmamentsPresent>
+  <!--EN: Nullipede thumper cannot be activated on the surface.-->
+  <VGE_NullipedeThumperNeedsSpace>虚无蜈蚣震地器无法在行星地表激活。</VGE_NullipedeThumperNeedsSpace>
+  <!--EN: Mechanoid orbital cluster has relayed your coordinates to another cluster in radius. It’s moving in to engage.-->
+  <VGE_OrbitalClusterRelayed>机械族轨道集群已将你的坐标转发给范围内的另一个集群。它正在逼近并准备接战。</VGE_OrbitalClusterRelayed>
+  <!--EN: Pay {0} silver-->
+  <VGE_PaySilver>支付{0}白银</VGE_PaySilver>
+  <!--EN: Pay tribute to {0}: {1} silver-->
+  <VGE_PayTribute>向{0}缴纳贡金：{1} 白银</VGE_PayTribute>
+  <!--EN: {0} accepts your request for more time and will contact you again in {1} days.-->
+  <VGE_PostponeReply>{0}接受了你延期付款的请求，并将在 {1} 天后再次联系你。</VGE_PostponeReply>
+  <!--EN: Postpone payment by {0} days-->
+  <VGE_PostponeTribute>推迟付款 {0} 天</VGE_PostponeTribute>
+  <!--EN: {0}, the captain of {1} is once again ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.\n\nRefusing to pay the tribute will initiate the attack.-->
+  <VGE_PostponedTributeDemandPopup>{1}的船长{0}再次准备好接收你缴纳的 {2} 白银贡金。他们承诺只要付钱就饶你一命。\n\n拒绝缴纳贡金将引发攻击。</VGE_PostponedTributeDemandPopup>
+  <!--EN: Raid: Enemy gravship-->
+  <VGE_RaidEnemyGravship>袭击：敌方重力舰</VGE_RaidEnemyGravship>
+  <!--EN: An enemy gravship called {0} has finally caught up. It has dropped into your local orbit and initiated a boarding sequence. You need to destroy their gravship engine, as well as all of their gravship artillery and crew to defeat them.\n\nSince they are well equipped and prepared, it may be best to defend until your gravship engine is able to launch again, and escape.\n\nIf you manage to defeat them, their wreck will offer valuable loot, including a gravcore.-->
+  <VGE_RaidEnemyGravshipDesc>一艘名为{0}的敌方重力舰终于追上了你。它已降落至你的局部轨道并启动了登舰程序。你需要摧毁他们的重力舰引擎，以及所有重力舰火炮和船员，才能击败他们。\n\n由于对方装备精良且有备而来，最好的策略可能是坚守防御，直到你的重力舰引擎能够再次发射并撤离。\n\n如果你能击败他们，其残骸将提供丰厚的战利品，其中包括一颗重力核心。</VGE_RaidEnemyGravshipDesc>
+  <!--EN: {0} is more than happy about the current state of affairs. {1} has locked in on your gravship and begins the attack.-->
+  <VGE_RefuseReply>{0}对目前的局势非常满意。{1}已锁定你的重力舰并开始发动攻击。</VGE_RefuseReply>
+  <!--EN: Refuse to pay the fee-->
+  <VGE_RefuseTribute>拒绝支付费用</VGE_RefuseTribute>
+  <!--EN: Salvager dropship-->
+  <VGE_SalvagerDropshipRaid>拾荒者运输艇</VGE_SalvagerDropshipRaid>
+  <!--EN: A salvager dropship has arrived! The salvagers have sent a boarding party to collect the tribute by force.-->
+  <VGE_SalvagerDropshipRaidDesc>一艘拾荒者运输艇已抵达！拾荒者派出了登舰突击队，准备强行收取贡金。</VGE_SalvagerDropshipRaidDesc>
+  <!--EN: Gravcore detected: Salvager stronghold-->
+  <VGE_SalvagerStrongholdLetter>探测到重力核心：拾荒者要塞</VGE_SalvagerStrongholdLetter>
+  <!--EN: You have detected the distinct energy signature of a gravcore emanating from a large asteroid. Scans reveal that a well-armed faction of salvagers has claimed the rock, building a heavily defended stronghold upon it. An active enemy signal jammer within the facility prevents your gravship from landing in close proximity, forcing you to touch down on the dangerous outskirts of the asteroid.\n\nYou must assault the base, navigate their defenses, and destroy the gravlock tether located in the center of the compound to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.-->
+  <VGE_SalvagerStrongholdLetterDesc>你从一颗大型小行星上探测到了独特的重力核心能量信号。扫描显示，一支武装精良的拾荒者派系占据了这颗岩石，并在其上建立了一座戒备森严的要塞。设施内运行中的敌方信号干扰器阻止了你的重力舰近距离着陆，迫使你只能降落在危险的小行星外围。\n\n你必须强攻基地、突破防线，并摧毁位于建筑群中央的重力锚索，才能取得重力核心。\n\n务必小心，轨道地点极其危险。请为殖民者装备真空服，并提前规划好返程路线，因为在轨道上长期生存非常困难。</VGE_SalvagerStrongholdLetterDesc>
+  <!--EN: Show the linked turret.-->
+  <VGE_SelectLinkedTurretConsoleDesc>显示已连接的炮塔。</VGE_SelectLinkedTurretConsoleDesc>
+  <!--EN: Show the linked turret.-->
+  <VGE_SelectLinkedTurretTargeterDesc>显示已连接的炮塔。</VGE_SelectLinkedTurretTargeterDesc>
+  <!--EN: Heat units stored internally: {0}/{1}-->
+  <VGE_ShieldInternalHeat>内部储存热量：{0}/{1}</VGE_ShieldInternalHeat>
+  <!--EN: Gravship shield generator has overheated due to lack of empty heatsinks. Consider building more heatsinks.-->
+  <VGE_ShieldOverheated>由于缺少空闲散热器，重力舰护盾发生器已过热。建议建造更多散热器。</VGE_ShieldOverheated>
+  <!--EN: Overheated-->
+  <VGE_ShieldOverheatedGizmo>过热</VGE_ShieldOverheatedGizmo>
+  <!--EN: Signal jammer is on cooldown for: {0}-->
+  <VGE_SignalJammerCooldown>信号干扰器冷却中：{0}</VGE_SignalJammerCooldown>
+  <!--EN: Signal jammer activated: Enemy gravship artillery stunned for 12 hours.-->
+  <VGE_SignalJammerStunnedArtillery>信号干扰器已激活：敌方重力舰火炮已瘫痪 12 小时。</VGE_SignalJammerStunnedArtillery>
+  <!--EN: Can't fire: No ammo.-->
+  <VGE_TargeterNoAmmo>无法开火：没有弹药。</VGE_TargeterNoAmmo>
+  <!--EN: Cooldown: {0}-->
+  <VGE_TargeterOnCooldown>冷却时间：{0}</VGE_TargeterOnCooldown>
+  <!--EN: Can't fire: Out of range.-->
+  <VGE_TargeterOutOfRange>无法开火：超出射程。</VGE_TargeterOutOfRange>
+  <!--EN: Targeting console can only link with gravship artillery.-->
+  <VGE_TargetingConsoleOnlyGravshipArtillery>瞄准控制台只能连接至重力舰火炮。</VGE_TargetingConsoleOnlyGravshipArtillery>
+  <!--EN: controlled by automated, ancient defensive drones, which are still active and aggressive-->
+  <VGE_ThreatDescription_Drones>由古老的自动防御无人机控制，它们至今仍处于活跃且极具攻击性的状态</VGE_ThreatDescription_Drones>
+  <!--EN: infested with a dangerous colony of exoinsectoids-->
+  <VGE_ThreatDescription_Exoinsectoids>被一群危险的外空虫族占据</VGE_ThreatDescription_Exoinsectoids>
+  <!--EN: occupied by a number of hostile mechanoids-->
+  <VGE_ThreatDescription_Mechanoids>被大量敌对机械族占据</VGE_ThreatDescription_Mechanoids>
+  <!--EN: being salvaged by a group of hostile pirates-->
+  <VGE_ThreatDescription_Pirates>正在被一伙敌对海盗拆解搜刮</VGE_ThreatDescription_Pirates>
+  <!--EN: Tribute demand-->
+  <VGE_TributeDemand>索要贡金</VGE_TributeDemand>
+  <!--EN: A salvager station is demanding tribute of {0} silver or it will open fire.\n\nTime until tribute needs to be paid: {1}\n\nYou can ask them to postpone the payment, but the grav engine will be locked remotely until the tribute is paid or the station is defeated. You can also pay the fee immediately, if you have the funds. Running away will likely have the salvagers send a search party after you.-->
+  <VGE_TributeDemandHover>一座拾荒者空间站要求缴纳 {0} 白银作为贡金，否则就会开火。\n\n缴纳贡金剩余时间：{1}\n\n你可以请求他们推迟付款，但重力引擎将被远程锁定，直到缴清贡金或击败该空间站为止。如果你资金充足，也可以立即支付费用。选择逃跑很可能会导致拾荒者派出搜捕队追击你。</VGE_TributeDemandHover>
+  <!--EN: {0}, the captain of {1} is ready to receive your tribute of {2} silver. They promise to let you live if you pay the fee.\n\nThey may also accept your plea to postpone the payment by {3} days, but they will lock your grav engine remotely, making it unable to leave. Only paying the tribute or defeating the salvager's station will unlock the grav engine.-->
+  <VGE_TributeDemandPopup>{1}的船长{0}已准备好接收你缴纳的 {2} 白银贡金。他们承诺只要付钱就饶你一命。\n\n他们也可能接受你推迟 {3} 天付款的请求，但会远程锁定你的重力引擎，使其无法起飞离开。只有缴清贡金或击败拾荒者空间站才能解锁重力引擎。</VGE_TributeDemandPopup>
+  <!--EN: {0} thanks you for your generous contribution to their cause. You will not be attacked.-->
+  <VGE_TributePaidReply>{0}感谢你为他们的事业做出的慷慨贡献。你不会遭到攻击。</VGE_TributePaidReply>
+  <!--EN: Break the current link to a turret, allowing you to link with a different turret.-->
+  <VGE_UnlinkWithTurretConsoleDesc>断开当前与炮塔的连接，以便连接至其他炮塔。</VGE_UnlinkWithTurretConsoleDesc>
+  <!--EN: Break the current link to a turret, allowing you to link with a different turret.-->
+  <VGE_UnlinkWithTurretTargeterDesc>断开当前与炮塔的连接，以便连接至其他炮塔。</VGE_UnlinkWithTurretTargeterDesc>
+  <!--EN: charge-->
+  <VGE_UsedCharge>充能</VGE_UsedCharge>
+  <!--EN: Evacuate area when unsafe vacuum level reached-->
+  <VGE_VacuumEmergencyLight_EvacuatePawns>达到危险真空度时撤离区域</VGE_VacuumEmergencyLight_EvacuatePawns>
+  <!--EN: Select dangerous vacuum level-->
+  <VGE_VacuumEmergencyLight_UnsafeVacuumLevel>选择危险真空度阈值</VGE_VacuumEmergencyLight_UnsafeVacuumLevel>
+  <!--EN: Select a vacuum level that will be considered unsafe. Once the vacuum reaches this level the light will turn on and any undrafted colonists (without vacuum protective gear) will attempt to seek safety.-->
+  <VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc>选择一个将被视为不安全的真空度阈值。一旦真空度达到此水平，应急灯就会亮起，所有未被征召的殖民者（未穿戴真空防护装备者）都将尝试前往安全区域。</VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc>
+  <!--EN: Unsafe vacuum level: {0_percentage}-->
+  <VGE_VacuumEmergencyLight_UnsafeVacuumSlider>危险真空度：{0_percentage}</VGE_VacuumEmergencyLight_UnsafeVacuumSlider>
+  <!--EN: Others are becoming aware of your gravship. Consider laying low for a while, or construct a signal jammer.-->
+  <VGE_Visibility400k>其他势力正在注意到你的重力舰。考虑暂时保持低调，或建造一台信号干扰器。</VGE_Visibility400k>
+  <!--EN: Gravship visibility-->
+  <VGE_Visibility600k>重力舰可见度</VGE_Visibility600k>
+  <!--EN: Your gravship, {0}, has caught attention of others. If you continue to generate visibility, you will encounter a gravship-level threat.\n\nVisibility is generated as your gravship travels, but also when you use gravship weaponry or perform orbital scans from your gravship. It lowers passively over time.\n\nGravship-level threats can include orbital bombardment platforms, pirate installations or even enemy gravships. They will actively engage you with powerful artillery over huge distances. If your gravship is unprepared, it will be obliterated.\n\nAt this moment, your gravship is armed with:\n\n{1}-->
+  <VGE_Visibility600kDesc>你的重力舰{0}已引起其他势力的注意。如果你继续产生暴露度，将会遭遇重力舰级别的威胁。\n\n重力舰航行时会产生暴露度，使用重力舰武器或从重力舰进行轨道扫描时同样如此。暴露度会随时间推移自然下降。\n\n重力舰级别的威胁可能包括轨道轰击平台、海盗设施，甚至敌方重力舰。它们会从极远距离使用强力火炮主动向你开火。如果你的重力舰没有做好准备，将会被彻底摧毁。\n\n目前，你的重力舰配备的武装有：\n\n{1}</VGE_Visibility600kDesc>
+  <!--EN: Hostile warcomputer hacked. {0} gravdata stored in the gravship black box.-->
+  <VGE_WarcomputerHackedBlackBox>已骇入敌方战争主机。{0} 点重力数据已存入重力舰黑匣子。</VGE_WarcomputerHackedBlackBox>
+  <!--EN: Hostile warcomputer hacked. {0} gravdata added to {1} research.-->
+  <VGE_WarcomputerHackedResearch>已骇入敌方战争主机。已向{1}研究添加 {0} 点重力数据。</VGE_WarcomputerHackedResearch>
+  <!--EN: Can't launch warpods here: location needs to be revealed.-->
+  <VGE_WarpodLocationNeedRevealed>无法向此处发射战舱：必须先探索揭示该地点。</VGE_WarpodLocationNeedRevealed>
+  <!--EN: warpods-->
+  <VGE_Warpods>战舱</VGE_Warpods>
+</LanguageData>
