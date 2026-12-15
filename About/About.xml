@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>DD—Vanilla Expanded-ZH</name>
+	<name>DD-Vanilla Expanded-ZH</name>
 	<author>DayDay</author>
 	<supportedVersions>
                 <li>1.7</li>
@@ -418,9 +418,25 @@
         <!-- Vanilla Quests Expanded - Deadlife -->
         <li>vanillaquestsexpanded.deadlife</li>
 	</loadAfter>
-	<description>
-		Vanilla Expanded 中文翻译
-		原本扩展中文翻译只有下载这一个就行了。
-	</description>
-	<url></url>
+        <description>Vanilla Expanded（原版扩展 / VE）全系列简体中文整合汉化包（DD版），适配 RimWorld 1.7。
+
+                【主要特点】
+                • 一站式覆盖：整合 VE 框架及全系列 90+ 模组与联动子模块，订阅这一个汉化包即可，无需逐个寻找零散汉化。
+                • 术语统一：对齐边缘世界官方简中标准（如殖民者、穿梭机、化合燃料、玻璃钢、远行队等），修正大量机翻与漏译。
+                • 稳定无报错：全库经过 XML 语法、占位符及动态文本规则校验，按需自动加载对应模组的汉化。
+
+                【关于前置依赖】
+                模组列表中列出的 VE 系列前置是为了方便一键订阅与批量启用；本汉化包已配置按需加载，如果你只安装了其中部分 VE 模组，忽略未安装项同样可以正常游戏。
+
+                【加载顺序】
+                请将本汉化包放在所有 Vanilla Expanded 系列模组之后加载（使用 RimSort 等排序工具自动排序即可）。
+
+                【问题反馈】
+                如在游戏中发现漏译、错译或新出 VE 模组尚未适配，欢迎在创意工坊评论区或 GitHub 仓库留言反馈，我会持续跟进更新。
+
+                【版权声明】
+                本汉化包仅包含简体中文文本翻译，原模组本体及美术资源版权归 Oskar Potocki 及 Vanilla Expanded 开发团队所有。
+                本汉化内容由 DayDay 结合 AI 独立补充、校对与修补完成，未参考或搬运任何第三方汉化作品，仅授权个人免费订阅游玩；未经本人允许，禁止任何形式的商业用途、私自倒卖或去除署名后二次上传发布（整合包引用请保留原作者署名与本工坊链接）。
+        </description>
+	<url>https://github.com/q847633684/vanilla-expanded-zh</url>
 </ModMetaData>
